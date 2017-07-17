@@ -4,6 +4,8 @@ Interfaces: TargetedLocationSpell
 
 Parent: TargetedSpell
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/targeted/AreaEffectSpell.java)
+
 Functionality:
 The 'Area of Effect' spell is used for converting, or applying, all spells listed in it's string to an area, of which is  defined and limited by it's configuration options.  
 
