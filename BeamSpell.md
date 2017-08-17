@@ -13,4 +13,9 @@ Configuration:
 `y-offset` the starting position of the beam's trajectory according to the caster's location. Expects an integer value and defaults to `0`.  
 `max-distance` the distance the beam will travel before dissipating. Expects an integer value and defaults to `0`.  
 `interval` how often to play the spell's listed effects. Expects an integer value and defaults to `5`.
- 
+
+Example:
+
+    Testing
+    This
+    Code Block
