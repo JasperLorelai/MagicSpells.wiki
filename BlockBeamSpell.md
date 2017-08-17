@@ -9,6 +9,7 @@ Functionality: A ranged mechanic which shoots in a line that travels instantly t
 Configuration:
 
 `spell` the spell to cast on hit. Expects a string value and defaults to `null`, which will error.  
+`block-type` the block that will be used in the effect. Expects a block data value and defaults to `iron_block`.  
 `beam-width` the hit radius of the beam. Expects an integer value and defaults to `1`.  
 `y-offset` the starting position of the beam's trajectory according to the caster's location. Expects an integer value and defaults to `0.5`.  
 `remove-delay` the amount of time it takes for the block effect to disappear after cast. Expects an integer value and defaults to `40`.  
