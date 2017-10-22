@@ -3,7 +3,7 @@ Welcome to the MagicSpells wiki!
 
 **Links:**  
 . Spell List  
-. Configuation  
+. Configuration  
 . Permissions  
 . [Source](https://github.com/TheComputerGeek2/MagicSpells)  
 
