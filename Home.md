@@ -5,7 +5,7 @@
 * **Configuration** 
 * **Permissions** 
 * [**Forums**](http://magicspells.site.nfoservers.com/forums/)
-* [**Discord**](discord.gg/6bYqnNy) 
+* [**Discord**](https://discord.gg/6bYqnNy) 
 * [**Latest Release** 1.9+](https://github.com/TheComputerGeek2/MagicSpells/releases) 
 * [**Source Code**](https://github.com/TheComputerGeek2/MagicSpells)  
 
