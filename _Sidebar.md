@@ -1,3 +1,9 @@
+# General
+* Spell List
+* Modifier List
+* Effect List
+* Supported Plugins
+
 # Guides
 ### Starter Guides
 * [Dragons Starter Kit I - The Basics](http://magicspells.site.nfoservers.com/forums/discussion/22/dragons-starter-kit-part-i-the-absolute-basics#latest)
