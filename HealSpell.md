@@ -1,10 +1,10 @@
 # **HealSpell**
 
-**Targeted Spell. A spell that heals the target.**
+### Description:
 
+Targeted Spell. A spell that heals the target.
 
-**Configuration Options:**
-
+### Configuration Options:
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
@@ -13,7 +13,7 @@
 | heal-amount | Determines the amount of healing the target obtains | 10 |
 ----
 
-**Example:**
+### Spell Default:
 
 ````yaml
 Heal: 
@@ -29,4 +29,5 @@ Heal:
     str-cast-self: You have healed %t.
     str-cast-target: "%a has healed you."
     str-no-target: No target to heal.
-    str-max-health: "%t is already at max health."````
+    str-max-health: "%t is already at max health."
+````
