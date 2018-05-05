@@ -21,4 +21,4 @@
 * [Cast Arguments (Modes/Power/Delays)](http://magicspells.site.nfoservers.com/forums/discussion/30/cast-arguments-modes-delays-power#latest)
 
 ### Misc Guides
-[Conversation Spell](http://magicspells.site.nfoservers.com/forums/discussion/29/conversation-spell#latest)
+* [Conversation Spell](http://magicspells.site.nfoservers.com/forums/discussion/29/conversation-spell#latest)
