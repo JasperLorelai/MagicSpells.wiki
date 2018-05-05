@@ -1,8 +1,8 @@
 # General
-* Spell List
-* Modifier List
+* [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
+* [Modifier List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers)
 * Effect List
-* Supported Plugins
+* [Supported Plugins](https://github.com/TheComputerGeek2/MagicSpells/wiki/Supported-Plugins)
 
 # Guides
 ### Starter Guides
