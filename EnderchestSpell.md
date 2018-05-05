@@ -18,4 +18,5 @@ Enderchest:
     name: Enderchest
     cast-item: blaze_rod
     description: Opens your ender chest inventory.
-    cooldown: 60````
+    cooldown: 60
+````
