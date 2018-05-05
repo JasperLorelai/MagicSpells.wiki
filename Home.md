@@ -1,8 +1,7 @@
 # Welcome to the MagicSpells wiki!   
 >Warning, This page is still in development!
 
-### Useful Links  
-* **Spell List**  
+### Useful Links   
 * **Configuration** 
 * **Permissions** 
 * [**Forums**](http://magicspells.site.nfoservers.com/forums/)
