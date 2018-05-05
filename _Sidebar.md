@@ -3,6 +3,7 @@
 * [Modifier List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers)
 * Effect List
 * [Supported Plugins](https://github.com/TheComputerGeek2/MagicSpells/wiki/Supported-Plugins)
+* [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ)
 
 # Guides
 ### Starter Guides
