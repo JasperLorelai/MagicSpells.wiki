@@ -18,6 +18,7 @@
 ````yaml
 Heal: 
     spell-class: ".targeted.HealSpell"
+    name: Heal
     cast-item: stick
     heal-amount: 5
     cancel-if-full: true
