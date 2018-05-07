@@ -11,8 +11,8 @@
 
 ## Instant Spells
 
-* Beam Spell
-* Block Beam Spell
+* [Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell)
+* [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
 * Cast At Mark Spell
 * Confusion Spell
 * Conjure Book Spell
@@ -20,7 +20,7 @@
 * Craft Spell
 * Dowse Spell
 * Enchant Spell
-* Enderchest Spell
+* [Ender Chest Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderchestSpell)
 * Firenova Spell
 * Flight Path Spell
 * Food Spell
@@ -45,10 +45,10 @@
 * Roar Spell
 * Steed Spell
 * Throw Block Spell
-* Time Spell
+* [Time Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TimeSpell)
 * Unconjure Spell
 * Variable Cast Spell
-* Velocity Spell
+* [Velocity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell)
 * Wall Spell
 * Wither Skull Spell
 
@@ -56,9 +56,9 @@
 
 ### External
 * PlaceholderAPI Data Spell
-### Interal
+### Internal
 * Age Spell
-* Area Effect Spell
+* [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
 * Blink Spell
 * Bomb Spell
 * Build Spell
@@ -88,7 +88,7 @@
 * Geyser Spell
 * Glide Spell
 * Grip Spell
-* Heal Spell
+* [Heal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HealSpell)
 * Hold Right Spell
 * Homing Arrow Spell
 * Homing Missile Spell
