@@ -13,7 +13,7 @@
 
 * [Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell)
 * [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
-* Cast At Mark Spell
+* [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
 * Confusion Spell
 * Conjure Book Spell
 * Conjure Spell
