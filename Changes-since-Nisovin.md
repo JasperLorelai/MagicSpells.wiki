@@ -11,6 +11,8 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
    * `vertical-hit-radius` expands the vertical hit radius of the beam. Defaults `2`.
    * `hit-radius` expands the hit radius of the beam. Defaults `2`
    * `relative-offset` augments the starting offset based on where the player is looking based on x,y,z. Defaults `0,0,0`
+* ``.instant.ConjureSpell``
+   * fixed a bug where you couldn't conjure items at the position of a dying entity
 * `.targeted.GripSpell` now supports relative offset and `trail`/`line` effect positions.
    * `relative-offset` modifies the teleport location based on x,y,z. Defaults `0,0.5,0`.
 * `.targeted.TeleportSpell` now supports 4 new values.
@@ -45,8 +47,40 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
    * `spell-after-duration` spell to fire at the end of the missiles life.
    * `relative-offset` whether or not to modify the starting location based on relative x,y,z. Defaults `0,0.6,0`
 
+### New Spells
+* ``.targeted.ParseSpell`` looks for a specific value within a variable and produces a specified output in another
+   * ``variable-to-parse`` the variable to parse
+   * ``expected-value`` the expected value of that variable to produce an output
+   * ``parse-to-variable`` the variable in which the output is set to
+   * ``parse-to`` the value that is produced when the expected value is met
+* ``.targeted.RegrowSpell`` a spell that regrows the wool of a targeted sheep
+   * ``force-wool-color`` forces the regrown wool to be a specific color
+   * ``random-wool-color`` randomizes the color of the regrown wool
+   * ``wool-color`` the color of the wool that is regrown
+      * ``force-wool-color`` must be enabled for this to take effect
+      * _if no color is stated, the regrown wool will take the color of the sheep_
+* ``.targeted.ShearSpell`` a spell that shears the wool of a targeted sheep
+   * ``force-wool-color`` forces the sheared wool to be a specific color
+   * ``random-wool-color`` randomizes the color of the sheared wool
+   * ``wool-color`` the color of the wool that is dropped
+      * ``force-wool-color`` must be enabled for this to take effect
+      * _if no color is stated, the sheared wool will take the color of the sheep_
+   * ``min-wool-drop`` | ``max-wool-drop``
+      * dictates the drop count of the sheared wool when the sheep is sheared
+   * ``drop-offset``
+      * the y-offset from which the sheared wool drops from relative to the sheep
 ### Modifier Changes
 * `storm` was forked into three modifiers to support the two types of weather individually.
    * `thundering` will pass if there is currently a thunder storm.
    * `raining` will pass if it is only raining.
    * `storm` will pass with either of the above true.
+
+### New Modifiers
+* ``onleash``
+   * checks if the target entity is on a leash
+* ``underblock`` | ``overblock``
+   * searches for a list of blocks over a specific height | depth at a target location
+* ``variablecompare``
+   * compares the values of two variables. Supports lessthan, morethan or equal operators 
+* ``variablestringequals``
+   * checks if a string variable has the same value as it's input
