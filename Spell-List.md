@@ -78,7 +78,7 @@
 * Drainlife Spell
 * Entity Select Spell
 * Entity Silence Spell
-* Entomb Spell
+* [Entomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntombSpell)
 * Explode Spell
 * Farm Spell
 * Fireball Spell
@@ -108,14 +108,14 @@
 * Remove Marks Spell
 * Replace Spell
 * Resource Pack Spell
-* Rotate Spell
+* [Rotate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RotateSpell)
 * Shadowstep Spell
 * Silence Spell
 * Skin Spell
 * Slime Size Spell
 * Spawn Monster Spell
 * Spawn Tnt Spell
-* Stun Spell
+* [Stun Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/StunSpell)
 * Summon Spell
 * Switch Health Spell
 * Telekinesis Spell
