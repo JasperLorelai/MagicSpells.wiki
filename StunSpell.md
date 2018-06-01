@@ -15,7 +15,7 @@ Targeted Spell. Stuns the target.
 
 ````yaml
 Stun: 
-    spell-class: ".targeted.HealSpell"
+    spell-class: ".targeted.StunSpell"
     name: Stun
     cast-item: stick
     cooldown: 15
