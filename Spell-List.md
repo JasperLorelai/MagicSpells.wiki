@@ -14,7 +14,7 @@
 * [Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell)
 * [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
 * [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
-* Confusion Spell
+* [Confusion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConfusionSpell)
 * Conjure Book Spell
 * Conjure Spell
 * Craft Spell
@@ -84,8 +84,8 @@
 * Fireball Spell
 * Fly Spell
 * Force Bomb Spell
-* Force Toss Spell
-* Geyser Spell
+* [Force Toss Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcetossSpell)
+* [Geyser Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GeyserSpell)
 * Glide Spell
 * Grip Spell
 * [Heal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HealSpell)
