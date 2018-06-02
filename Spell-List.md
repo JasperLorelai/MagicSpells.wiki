@@ -34,7 +34,7 @@
 * Mana Spell
 * Mark Spell
 * Particle Projectile Spell
-* Phase Spell
+* [Phase Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PhaseSpell)
 * Portal Spell
 * Prayer Spell
 * Projectile Spell
@@ -155,4 +155,4 @@
 * Walkway Spell
 * Water Walk Spell
 * Wind Glide Spell
-* Wind Walk Spell
+* [Wind Walk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/WindWalkSpell)
