@@ -21,7 +21,7 @@ Configuration:
 | interval | How often it will play the spell's listed effects in ticks. | 5 |
 
 Example:
-
+````yaml
     LightBeam:
         spell-class: ".instant.BeamSpell"
         spell: LightBeamHit
@@ -29,3 +29,4 @@ Example:
         y-offset: 0
         max-distance: 30
         interval: 1
+````
