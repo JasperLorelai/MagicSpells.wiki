@@ -8,15 +8,17 @@ Functionality: A ranged mechanic which shoots in a line that travels instantly t
 
 Configuration:
 
-`spell` the spell to cast on hit. Expects a string and defaults to `null`, which will error.  
-`hit-radius` the hit radius of the beam. Expects a double and defaults to `2`.  
-`vertical-hit-radius` the hit radius of the beam. Expects a double and defaults to `2`.  
-`y-offset` the starting position of the beam's trajectory according to the caster's location. Expects an integer and defaults to `0`.  
-`rotation` the rotation of the beam over time and distance to the degree given. Expects a float and defaults to `0`.  
-`beam-horiz-offset` the starting position of the projectile horizontally. Expects a float and defaults to `0`.  
-`beam-vert-offset` the starting position of the projectile vertically. Expects a float and defaults to `0`.  
-`max-distance` the distance the beam will travel before dissipating. Expects an integer and defaults to `0`.  
-`interval` how often to play the spell's listed effects. Expects an integer and defaults to `5`.
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| spell | The spell cast on hit. | null(will error) |  
+| hit-radius | Radius around projectile that will be collided with. | 2 |  
+| vertical-hit-radius | Radius of vertical collision. | 2 |  
+| y-offset | Starting position of the beam according to caster's location. | 0 |  
+| rotation | Rotation of the beam over time and distance to the degree given. | 0 |  
+| beam-horiz-offset | Starting position horizontally. | 0 |  
+| beam-vert-offset | Starting position vertically. | 0 |
+| max-distance | Max distance it will travel before removal. | 50 |
+| interval | How often it will play the spell's listed effects in ticks. | 5 |
 
 Example:
 
