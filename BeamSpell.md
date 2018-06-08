@@ -22,11 +22,11 @@ Configuration:
 
 Example:
 ````yaml
-    LightBeam:
-        spell-class: ".instant.BeamSpell"
-        spell: LightBeamHit
-        beam-width: 2
-        y-offset: 0
-        max-distance: 30
-        interval: 1
+LightBeam:
+    spell-class: ".instant.BeamSpell"
+    spell: LightBeamHit
+    beam-width: 2
+    y-offset: 0
+    max-distance: 30
+    interval: 1
 ````
