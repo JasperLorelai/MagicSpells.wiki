@@ -46,6 +46,16 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
    * `hit-air-after-duration` whether or not to fire a spell at the end of the duration. Defaults `false`
    * `spell-after-duration` spell to fire at the end of the missiles life.
    * `relative-offset` whether or not to modify the starting location based on relative x,y,z. Defaults `0,0.6,0`
+* `.targeted.MaterializeSpell` supports patterns and area generation.
+   * `area` A rectangle with a geometrical center of any size Defaults `1x1`
+   * `height` The height of the materialized area Defaults `1`
+   * `use-pattern` Whether or not to use a pattern, Defaults `false`.
+   * `patterns` the patterns for each row to generate over the ``area``.
+   * `restart-pattern-each-row` restarts the pattern each row to ensure consistency. Defaults `false`
+   * `randomize-pattern` randomizes the pattern of all the rows. Defaults `false`
+   * `stretch-pattern` generates one floor then `streches` it until the height is reached. Defaults `false`
+   * `fall-height` the height at which the block drops from. Falling must be true. Defaults `0.5`
+* 
 
 ### New Spells
 * ``.targeted.ParseSpell`` looks for a specific value within a variable and produces a specified output in another
