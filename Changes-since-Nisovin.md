@@ -46,7 +46,7 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
    * `hit-air-after-duration` whether or not to fire a spell at the end of the duration. Defaults `false`
    * `spell-after-duration` spell to fire at the end of the missiles life.
    * `relative-offset` whether or not to modify the starting location based on relative x,y,z. Defaults `0,0.6,0`
-* `.targeted.MaterializeSpell` supports patterns and area generation.
+* ``.targeted.MaterializeSpell`` supports patterns and area generation.
    * `area` A rectangle with a geometrical center of any size Defaults `1x1`
    * `height` The height of the materialized area Defaults `1`
    * `use-pattern` Whether or not to use a pattern, Defaults `false`.
@@ -55,9 +55,12 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
    * `randomize-pattern` randomizes the pattern of all the rows. Defaults `false`
    * `stretch-pattern` generates one floor then `streches` it until the height is reached. Defaults `false`
    * `fall-height` the height at which the block drops from. Falling must be true. Defaults `0.5`
-* 
+* ``.targeted.FarmSpell`` now supports beetroot growth.
+   * `grow-beetroot` accepts `true` or `false`.
+* ``.targeted.ShadowStepSpell`` supports a new value to change where the caster appears relative to target.
+   * `distance` changes how far behind or in front of the target the caster appears. Defaults `-1`.
 
-### New Spells
+### Spell Additions
 * ``.targeted.ParseSpell`` looks for a specific value within a variable and produces a specified output in another
    * ``variable-to-parse`` the variable to parse
    * ``expected-value`` the expected value of that variable to produce an output
@@ -68,29 +71,55 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
    * ``random-wool-color`` randomizes the color of the regrown wool
    * ``wool-color`` the color of the wool that is regrown
       * ``force-wool-color`` must be enabled for this to take effect
-      * _if no color is stated, the regrown wool will take the color of the sheep_
-* ``.targeted.ShearSpell`` a spell that shears the wool of a targeted sheep
-   * ``force-wool-color`` forces the sheared wool to be a specific color
-   * ``random-wool-color`` randomizes the color of the sheared wool
-   * ``wool-color`` the color of the wool that is dropped
-      * ``force-wool-color`` must be enabled for this to take effect
-      * _if no color is stated, the sheared wool will take the color of the sheep_
+         * if no color is stated, the regrown wool will take the color of the sheep.
+* ``.targeted.ShearSpell`` a spell that shears the wool of a targeted sheep.
+   * ``force-wool-color`` forces the sheared wool to be a specific color.
+   * ``random-wool-color`` randomizes the color of the sheared wool.
+   * ``wool-color`` the color of the wool that is dropped.
+      * ``force-wool-color`` must be enabled for this to take effect.
+         * if no color is stated, the sheared wool will take the color of the sheep.
    * ``min-wool-drop`` | ``max-wool-drop``
-      * dictates the drop count of the sheared wool when the sheep is sheared
+      * dictates the drop count of the sheared wool when the sheep is sheared.
    * ``drop-offset``
-      * the y-offset from which the sheared wool drops from relative to the sheep
+      * the y-offset from which the sheared wool drops from relative to the sheep.
+* ``.buff.WindglideSpell`` causes the target to glide without elytras present (uses the anim).
+   * `velocity` the force at which the player glides. Accepts `special` effect position. Defaults `20`.
+   * `height` modifies the height location of the gliding. Defaults `O`.
+   * `interval` the interval between the velocity push, spells, and effects. Defaults `4`.
+   * `cancel-on-collision` whether or not to turn off the spell when collision happens. Defaults `false`.
+   * `block-collision-dmg` whether or not to stop damage taken by colliding with blocks. Defaults `true`.
+   * `collision-spell` the spell cast at the players location when colliding with a block. Defaults `null`.
+   * `spell` the spell to cast at the players location whenever the `interval` occurs. Defaults `null`.
+* ``.targeted.ext.PlaceholderAPIDataSpell`` grabs data from PlaceholderAPI which allows MagicSpells to be compatible with many different plugins.
+   * `variable-name` name of the variable to store the requested data in. Defaults `null`.
+   * `placeholderapi-template` the placeholder that will be given to PAPI in order to receive data.
+* ``.targeted.EntitySilenceSpell`` allows the caster to silence a targeted entity. They will not make any sounds.
+   * `target-state` defaults to `toggle`.
+* ``.targeted.SlimeSizeSpell`` changes the size of targeted slimes.
+   * `size` adds to, removes from, or sets the size of the slime with `+`,`-`, or `=`. Defaults `=5`.
+* ``.buff.*`` all buff spells now have two new options.
+   * `spell-on-use-increment` requests a spell to be cast each time the use counter is fired.
+   * `spell-on-cost` a spell to be cast just before the cost of the buff is run even if there is nothing set for the usage cost itself.
+
 ### Modifier Changes
 * `storm` was forked into three modifiers to support the two types of weather individually.
    * `thundering` will pass if there is currently a thunder storm.
    * `raining` will pass if it is only raining.
    * `storm` will pass with either of the above true.
+* `behindtarget` is now defined and will work as a modifier.
 
-### New Modifiers
+### Modifier Additions
 * ``onleash``
-   * checks if the target entity is on a leash
+   * checks if an entity is on a leash.
 * ``underblock`` | ``overblock``
-   * searches for a list of blocks over a specific height | depth at a target location
+   * searches for a list of blocks over a specific height | depth at a target location.
 * ``variablecompare``
-   * compares the values of two variables. Supports lessthan, morethan or equal operators 
+   * compares the values of two variables. Supports lessthan ``<``, morethan ``>``, or equal ``:`` operators.
 * ``variablestringequals``
-   * checks if a string variable has the same value as it's input
+   * checks if a string variable equals the specified amount ``variable:expectedstring``.
+* ``receivingredstonestrongerthan`` & ``receivingredstoneweakerthan`` 
+   * passes if the target block is receiving a redstone signal stronger/weaker than the specified amount.
+* ``variablematches``
+   * checks if the variable of the caster and target match.
+* ``hasitemprecise``,``wearingitemprecise``,``holdingprecise``
+   * functions exactly like `hasitem`, `wearingitem`, and `holdingitem` but is meant for predefined items instead.
