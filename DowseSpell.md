@@ -13,7 +13,7 @@
 | str-not-found  | The message that is displayed when the block is not found.  |  No dowsing target found.  |
 | radius  | The search radius. Affected by Spell Power  |  4  |
 
-**Example:**
+**Examples:**
 ````yaml
 dowse:
     spell-class: ".instant.DowseSpell"
