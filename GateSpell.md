@@ -1,5 +1,5 @@
 # Gate Spell
-##### instant spell. Teleports you to the existing world and defined coordinates, And It's case sensitive for both the world, and coordinates
+##### Instant spell. Teleports you to the existing world and defined coordinates, And It's case sensitive for both the world, and coordinates
 
 
 **Configuration Options**:
