@@ -7,7 +7,7 @@
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
 | rotation  | Changes the direction of forward-velocity in degrees right 90 left -90 back 180  |  0  |
-| forward-velocity  | The power at which the player is launched. Negative numbers will send you backwards  |  40  |
+| forward-velocity  | The power at which the player is launched. Negative numbers will send you backward |  40  |
 | upward-velocity  | The power at which the player is launched upward. You need at least some height to properly move forward.  |  15  |
 | cancel-damage  | Whether or not the player should ignore the next instance of fall damage when using this spell.  |  true  |
 | client-only  | Whether to use packets or not.  |  false  |
@@ -19,6 +19,7 @@ leap:
   spell-class: ".instant.LeapSpell"
   name: leap
   cooldown: 6
+  cast-item: stick
   cost:
     - mana 10
     - feather 1
