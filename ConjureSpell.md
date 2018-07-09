@@ -46,7 +46,7 @@ TOME:tome:leap:1 = A tome that teaches the leap spell will drop
 
 Example:
 
-`conjure:
+```conjure:
     spell-class: ".instant.ConjureSpell"
     name: conjure
     spell-icon: redstone
@@ -64,4 +64,4 @@ Example:
         - spider_eye 1-2 25%
     add-to-inventory: false
     str-cost: free
-    str-cast-self: You have conjured some potion reagents!`
+    str-cast-self: You have conjured some potion reagents!
