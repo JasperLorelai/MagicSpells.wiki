@@ -1,10 +1,10 @@
-Qualified Name: com.nisovin.magicspells.spells.instant.ConjureSpell
+**Qualified Name:** com.nisovin.magicspells.spells.instant.ConjureSpell
 
-Parent: InstantSpell
+**Parent:** InstantSpell
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/ConjureSpell.java)
 
-Configuration:
+**Configuration:**
 
 | Option                       | Description                                                                                                                                                                                                                                                                                                              | Default Value |
 |------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------:|
@@ -24,7 +24,7 @@ Configuration:
 | gravity                      | If "add-to-inventory" is false and this is set to false, the item(s) will be unaffected by gravity.                                                                                                                                                                                                                      | true          |
 | delay                        | The delay between casting the spell and the item(s) being conjured.                                                                                                                                                                                                                                                      | -1            |
 
-Item Formatting:
+**Item Formatting:**
 
 Each item in the list follows this format:
 
@@ -39,12 +39,16 @@ TOME:tome_spell_name:spell_name_to_put_on_tome:uses
 A few examples:
 
 331 5-7 = Five to seven redstone dust will drop
+
 265 1-2 10% = There is a 10% chance for 1-2 iron bars to drop
+
 351:4 1 10% = There is a 10% chance for 1 lapis to drop
+
 SCROLL:scroll:blink:5 = A scroll with five charges of blink will drop
+
 TOME:tome:leap:1 = A tome that teaches the leap spell will drop
 
-Example:
+**Example:**
 
 ```conjure:
     spell-class: ".instant.ConjureSpell"
