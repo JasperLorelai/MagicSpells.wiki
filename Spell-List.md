@@ -16,7 +16,7 @@
 * [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
 * [Confusion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConfusionSpell)
 * Conjure Book Spell
-* Conjure Spell
+* [Conjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell)
 * Craft Spell
 * Dowse Spell
 * Enchant Spell
