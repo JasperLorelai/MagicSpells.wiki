@@ -4,6 +4,8 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/ConjureSpell.java)
 
+**Functionality:** Spawns items in different ways.
+
 **Configuration:**
 
 | Option                       | Description                                                                                                                                                                                                                                                                                                              | Default Value |
