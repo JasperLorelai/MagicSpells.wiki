@@ -9,7 +9,7 @@
 * [**Latest Release** 1.9+](https://github.com/TheComputerGeek2/MagicSpells/releases) 
 * [**Source Code**](https://github.com/TheComputerGeek2/MagicSpells)  
 
-* [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ's)
+* [**Frequently Asked Questions**](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ's)
 
 ### Usage 
 Before a player can cast a spell, they must already know it. There are several ways a player can learn a spell:  
