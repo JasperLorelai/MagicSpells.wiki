@@ -28,7 +28,7 @@
 * Freeze Spell
 * Gate Spell
 * Item Bomb Spell
-* Item Projectile Spell
+* [Item Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
 * Leap Spell
 * Magnet Spell
 * Mana Spell
