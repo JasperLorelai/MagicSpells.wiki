@@ -17,7 +17,7 @@
 * [Confusion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConfusionSpell)
 * [Conjure Book Spell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell)
 * [Conjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell)
-* Craft Spell
+* [Craft Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CraftSpell)
 * Dowse Spell
 * Enchant Spell
 * [Ender Chest Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderchestSpell)
