@@ -3,7 +3,7 @@
 
 ### Useful Links   
 * **Configuration** 
-* **Permissions** 
+* [**Permissions**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions) 
 * [**Forums**](http://magicspells.site.nfoservers.com/forums/)
 * [**Discord**](https://discord.gg/6bYqnNy) 
 * [**Latest Release** 1.9+](https://github.com/TheComputerGeek2/MagicSpells/releases) 
