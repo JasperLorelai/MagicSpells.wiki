@@ -1,5 +1,5 @@
 ## General Spells
-* [Dumm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
+* [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
 * External Command Spell
 * Arrow Spell
 * Bow Spell
