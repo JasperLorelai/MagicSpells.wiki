@@ -1,4 +1,3 @@
-[**Source Code**](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/ConjureBookSpell.java)
 # Conjure Book Spell
 
 Function: A spell that allows you to conjure pre-formatted books
