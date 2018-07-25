@@ -52,5 +52,5 @@ magicspells.advanced.*
 magicspells.advanced.list - Allows you to use the List Spell to see a list of that player's known spells (`/cast list <player>`)
 magicspells.advanced.forget - Allows you to use the Forget Spell to force a player to forget a spell (`/cast forget <player>`)
 magicspells.advanced.scroll - Allows you to use the Scroll Spell to create a base scroll (`/cast scroll -base <spell> [uses]`)
-magicspells.advanced.imbue - **Awaiting Description** 
+magicspells.advanced.imbue - Allows you to imbue (bind) spells to a scroll for a certain amount of time (`/cast imbue <spell> [uses]`)
 ````
