@@ -1,8 +1,8 @@
 ## General Spells
 * [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
 * External Command Spell
-* Arrow Spell
-* Bow Spell
+* [Arrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ArrowSpell)
+* [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
 * Menu Spell
 * Multi Spell
 * Passive Spell
@@ -18,20 +18,20 @@
 * [Conjure Book Spell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell)
 * [Conjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell)
 * [Craft Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CraftSpell)
-* Dowse Spell
+* [Dowse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DowseSpell)
 * Enchant Spell
 * [Ender Chest Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderchestSpell)
 * Firenova Spell
 * Flight Path Spell
-* Food Spell
+* [Food Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FoodSpell)
 * Forcepush Spell
-* Freeze Spell
-* Gate Spell
+* [Freeze Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FreezeSpell)
+* [Gate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GateSpell
 * Item Bomb Spell
-* [Item Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
-* Leap Spell
-* Magnet Spell
-* Mana Spell
+* [Item Projectile Spel]l(https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
+* [Leap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LeapSpell)
+* [Magnet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagnetSpell)
+* [Mana Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ManaSpell)
 * Mark Spell
 * Particle Projectile Spell
 * [Phase Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PhaseSpell)
