@@ -1,4 +1,3 @@
-# Mark Spell
 Instant spell. Marks the caster's location, used with other spells.
 
 **Configuration Options**:
