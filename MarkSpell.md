@@ -1,0 +1,27 @@
+# Mark Spell
+Instant spell. Marks the caster's location, used with other spells.
+
+**Configuration Options**:
+
+| Option  | Description | Default Value |
+| ------------- | ------------- | ------------- |
+| permanent-marks | Whether the marks are permanent | true |
+| use-as-respawn-location | Whether the mark should be used as a respawn location  | false |
+| enable-default-marks | Whether to enable default marks | false |
+| default-mark | Location of the default mark, format: world, x, y, z, yaw, pitch | world,0,0,0 |
+
+**Example:**
+```yaml
+mark:
+    spell-class: ".instant.MarkSpell"
+    name: mark
+    cast-item: stick
+    cooldown: 60
+    description: Marks your location.
+    permanent-marks: true
+    cost:
+        - mana 75
+        - redstone 5
+    str-cost: 75 mana, 5 redstone dust.
+    str-cast-self: You have marked your location.
+```
