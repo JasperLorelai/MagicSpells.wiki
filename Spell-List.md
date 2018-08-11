@@ -15,7 +15,7 @@
 * [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
 * [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
 * [Confusion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConfusionSpell)
-* [Conjure Book Spell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell)
+* [Conjure Book Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell)
 * [Conjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell)
 * [Craft Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CraftSpell)
 * [Dowse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DowseSpell)
@@ -26,9 +26,9 @@
 * [Food Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FoodSpell)
 * Forcepush Spell
 * [Freeze Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FreezeSpell)
-* [Gate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GateSpell
+* [Gate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GateSpell)
 * Item Bomb Spell
-* [Item Projectile Spel]l(https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
+* [Item Projectile Spel](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
 * [Leap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LeapSpell)
 * [Magnet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagnetSpell)
 * [Mana Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ManaSpell)
