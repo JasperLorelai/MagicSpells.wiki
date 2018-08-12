@@ -7,7 +7,7 @@
 * [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
 * Passive Spell
 * Random Spell
-* Targeted Multi Spell
+* [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
 
 ## Instant Spells
 
