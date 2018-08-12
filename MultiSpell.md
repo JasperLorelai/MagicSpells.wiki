@@ -10,6 +10,9 @@ Multi spells can be used to combine spells to form new spells.
 | enable-individual-chances | Whether to enable individual spell cast chances | false |
 | spells | A list of spells to cast, in order. You can also use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty |
 
+**Delays:**<br>
+You can add a delay between spells by using the special “DELAY #” fake spell, where # is a number of server ticks to delay (1 second = 20 ticks). Please keep in mind that this simply delays the cast of the spells and does not maintain any state when the multispell was cast. If the player moves or turns, the delayed spell will target whatever they are looking at when it fires, not what they were looking at when they first cast the spell.
+
 **Example:**
 ```yaml
 multispell:
