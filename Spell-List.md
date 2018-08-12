@@ -4,7 +4,7 @@
 * [Arrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ArrowSpell)
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
 * Menu Spell
-* Multi Spell
+* [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
 * Passive Spell
 * Random Spell
 * Targeted Multi Spell
