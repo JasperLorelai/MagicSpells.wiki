@@ -98,6 +98,7 @@
 * Materialize Spell
 * Modify Cooldown Spell
 * Mount Spell
+* Nova Spell
 * Offset Location Spell
 * Orbit Spell
 * Pain Spell
