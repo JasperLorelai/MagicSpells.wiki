@@ -98,7 +98,7 @@
 * Materialize Spell
 * Modify Cooldown Spell
 * Mount Spell
-* Nova Spell
+* [Nova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/NovaSpell)
 * Offset Location Spell
 * Orbit Spell
 * Pain Spell
