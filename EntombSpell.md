@@ -12,6 +12,7 @@ Targeted Spell. Entombs the target
 | allow-breaking | If the target is allowed to break tomb| true |
 | close-top-and-bottom | Determines if the top and bottom of the tomb is open or not| true |
 | tomb-block-type | Block used for the tomb| glass |
+| block-destroy-message | Message to send when someone tries to break the entomb | "" |
 
 ### Spell Default:
 
