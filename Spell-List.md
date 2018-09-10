@@ -24,7 +24,7 @@
 * Firenova Spell
 * Flight Path Spell
 * [Food Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FoodSpell)
-* Forcepush Spell
+* [Forcepush Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcepushSpell)
 * [Freeze Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FreezeSpell)
 * [Gate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GateSpell)
 * Item Bomb Spell
