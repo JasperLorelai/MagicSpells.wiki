@@ -5,7 +5,7 @@
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
 * Menu Spell
 * [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
-* Passive Spell
+* [Passive Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Passive-Spell)
 * Random Spell
 * [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
 
