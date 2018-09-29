@@ -4,7 +4,7 @@ Parent: InstantSpell
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/BeamSpell.java)
 
-Functionality: A ranged mechanic which shoots in a line that travels instantly to it's end destination.
+Functionality: A ranged mechanic which shoots in a line that travels instantly to its end destination.
 
 Configuration:
 
