@@ -9,7 +9,7 @@ Targeted Spell. Throws your opponent.
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
 | horizontal-force | Horizontal force of the spell| 20 |
-| veritcal-force | Veritcal force of the spell | 10 |
+| vertical-force | Vertical force of the spell | 10 |
 | damage | Damage of the spell | 0 |
 | rotation | How much the target is rotated | 0 |
 ----
@@ -18,7 +18,7 @@ Targeted Spell. Throws your opponent.
 
 ````yaml
 Forcetoss: 
-    spell-class: ".targeted.HealSpell"
+    spell-class: ".targeted.ForcetossSpell"
     name: Forcetoss
     cast-item: stick
     damage: 2
