@@ -23,7 +23,7 @@ Forcetoss:
     cast-item: stick
     damage: 2
     rotation: 160
-    veritcal-force: 13
+    vertical-force: 13
     horizontal-force: 25
     cooldown: 15
     range: 12
