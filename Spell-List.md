@@ -49,7 +49,7 @@
 * Unconjure Spell
 * Variable Cast Spell
 * [Velocity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell)
-* Wall Spell
+* [Wall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wall-Spell)
 * Wither Skull Spell
 
 ## Targeted Spells
