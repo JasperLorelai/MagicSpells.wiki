@@ -2,12 +2,12 @@ Spell used to create walls.
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| wall-width | The spell cast on hit. | 5 |  
-| wall-height | Radius around projectile that will be collided with. | 3 |  
-| wall-depth | Radius of vertical collision. | 1 |  
-| wall-type | Starting position of the beam according to caster's location. | brick |  
-| wall-duration | Rotation of the beam over time and distance to the degree given. | 15 |  
-| range | Starting position horizontally. | 3 |  
+| wall-width | How many blocks wide. | 5 |  
+| wall-height | Height of the wall. | 3 |  
+| wall-depth | How thick the wall is. | 1 |  
+| wall-type | Block type wall is made of. | brick |  
+| wall-duration | how many seconds wall is activated for. | 15 |  
+| range | how far the wall should be placed from where you cast it. | 3 |  
 
 Example:
 ````yaml
