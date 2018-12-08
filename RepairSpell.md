@@ -22,7 +22,7 @@ RepairSpell:
     spell-class: ".instant.RepairSpell"
     name: Repair
     description: Repairs your gear.
-    cast-item: book
+    cast-item: stick
     cooldown: 40
     to-repair:
         - held
@@ -36,10 +36,6 @@ RepairSpell:
     ignore-items:
         - 259
         - 346
-    cost:
-        - mana 10
-        - iron_ingot 2
-    str-cost: 10 mana and 2 iron bars
     str-cast-self: You've repaired your gear!
     str-nothing-to-repair: You have nothing to repair.  
 ````
