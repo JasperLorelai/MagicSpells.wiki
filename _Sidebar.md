@@ -1,7 +1,7 @@
 # General
 * [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
 * [Modifier List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers)
-* Effect List
+* [Effect List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effect-List)
 * [Supported Plugins](https://github.com/TheComputerGeek2/MagicSpells/wiki/Supported-Plugins)
 * [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ)
 
