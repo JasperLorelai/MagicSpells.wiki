@@ -19,7 +19,7 @@
 * [Conjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell)
 * [Craft Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CraftSpell)
 * [Dowse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DowseSpell)
-* Enchant Spell
+* [Enchant Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnchantSpell)
 * [Ender Chest Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderchestSpell)
 * Firenova Spell
 * Flight Path Spell
