@@ -50,7 +50,7 @@
 * Variable Cast Spell
 * [Velocity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell)
 * [Wall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wall-Spell)
-* Wither Skull Spell
+* Wither Skull Spell(https://github.com/TheComputerGeek2/MagicSpells/wiki/Wither-Skull-Spell)
 
 ## Targeted Spells
 
