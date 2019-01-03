@@ -75,7 +75,7 @@
 * Disarm Spell
 * Disguise Spell
 * DoT Spell
-* Drainlife Spell
+* [Drainlife Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Drainlife-Spell)
 * Entity Select Spell
 * Entity Silence Spell
 * [Entomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntombSpell)
