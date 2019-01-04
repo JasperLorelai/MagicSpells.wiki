@@ -38,7 +38,7 @@
 * Portal Spell
 * Prayer Spell
 * Projectile Spell
-* Purge Spell
+* [Purge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Purge-Spell)
 * Recall Spell
 * Repair Spell
 * Ritual Spell
