@@ -36,7 +36,7 @@
 * Particle Projectile Spell
 * [Phase Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PhaseSpell)
 * Portal Spell
-* Prayer Spell
+* [Prayer Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Prayer-Spell)
 * Projectile Spell
 * [Purge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Purge-Spell)
 * Recall Spell
