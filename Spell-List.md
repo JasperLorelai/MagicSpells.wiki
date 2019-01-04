@@ -42,7 +42,7 @@
 * Recall Spell
 * [Repair Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Repair-Spell)
 * Ritual Spell
-* Roar Spell
+* [Roar Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Roar-Spell)
 * Steed Spell
 * Throw Block Spell
 * [Time Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TimeSpell)
