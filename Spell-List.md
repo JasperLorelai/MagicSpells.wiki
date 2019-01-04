@@ -118,7 +118,7 @@
 * Spawn Tnt Spell
 * [Stun Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/StunSpell)
 * Summon Spell
-* Switch Health Spell
+* [Switch Health Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Switch-Health-Spell)
 * Telekinesis Spell
 * Teleport Spell
 * Totem Spell
