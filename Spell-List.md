@@ -35,7 +35,7 @@
 * [Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MarkSpell)
 * Particle Projectile Spell
 * [Phase Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PhaseSpell)
-* Portal Spell
+* [Portal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Portal-Spell)
 * [Prayer Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Prayer-Spell)
 * Projectile Spell
 * [Purge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Purge-Spell)
