@@ -21,7 +21,7 @@
 * [Dowse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DowseSpell)
 * [Enchant Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnchantSpell)
 * [Ender Chest Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderchestSpell)
-* Firenova Spell
+* [Firenova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Firenova-Spell)
 * Flight Path Spell
 * [Food Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FoodSpell)
 * [Forcepush Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcepushSpell)
