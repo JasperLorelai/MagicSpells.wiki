@@ -40,7 +40,7 @@
 * Projectile Spell
 * [Purge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Purge-Spell)
 * Recall Spell
-* Repair Spell
+* [Repair Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Repair-Spell)
 * Ritual Spell
 * Roar Spell
 * Steed Spell
