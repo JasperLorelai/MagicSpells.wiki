@@ -44,7 +44,7 @@
 * [Ritual Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Ritual-Spell)
 * [Roar Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Roar-Spell)
 * Steed Spell
-* Throw Block Spell
+* [Throw Block Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Throw-Block-Spell)
 * [Time Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TimeSpell)
 * Unconjure Spell
 * Variable Cast Spell
