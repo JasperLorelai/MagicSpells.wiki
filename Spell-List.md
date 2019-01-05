@@ -41,7 +41,7 @@
 * [Purge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Purge-Spell)
 * [Recall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Recall-Spell)
 * [Repair Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Repair-Spell)
-* Ritual Spell
+* [Ritual Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Ritual-Spell)
 * [Roar Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Roar-Spell)
 * Steed Spell
 * Throw Block Spell
