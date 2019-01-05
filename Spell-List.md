@@ -33,7 +33,7 @@
 * [Magnet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagnetSpell)
 * [Mana Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ManaSpell)
 * [Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MarkSpell)
-* Particle Projectile Spell
+* [Particle Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Projectile-Spell)
 * [Phase Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PhaseSpell)
 * [Portal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Portal-Spell)
 * [Prayer Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Prayer-Spell)
