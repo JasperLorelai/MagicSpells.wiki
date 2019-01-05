@@ -39,7 +39,7 @@
 * [Prayer Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Prayer-Spell)
 * [Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Projectile-Spell)
 * [Purge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Purge-Spell)
-* Recall Spell
+* [Recall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Recall-Spell)
 * [Repair Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Repair-Spell)
 * Ritual Spell
 * [Roar Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Roar-Spell)
