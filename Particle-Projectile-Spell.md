@@ -4,10 +4,11 @@ Projectile Spell that shoots particles.
 | ------------- | ------------- | ------------- |  
 | projectile-velocity | How fast the projectile moves, roughly in blocks per second. | 10 |  
 | projectile-horiz-offset [v3.2] | An offset of the direction the projectile moves horizontally, in degrees. | 0 |  
-| projectile-vert-offset [v3.2] | An offset of the direction the projectile moves vertically, in some weird metric. You'll just have to play with it. | 0 |  
+| projectile-vert-offset [v3.2] | An offset of the direction the projectile moves vertically, in tangent values. | 0 |  
 | projectile-gravity | How fast the projectile falls, roughly in blocks per second. | 0.25 |  
 | projectile-spread | Effectively the opposite of accuracy. A higher number means less accurate. | 0 |  
 | power-affects-velocity | Whether the spell power affects the velocity of the projectile. | true |  
+| relative-offset | The relative x,y,z offset of the projectile separated by commas. | 0,0,0 |
 | hug-surface | Whether this projectile should hug the surface rather than follow an arc. If this is true, the projectile-gravity will be ignored. | false |  
 | height-from-surface | If hug-surface is true, this controls how high off the ground the projectile is. | 0.6 |  
 | tick-interval | How often to play the particle effect. It will play every X ticks. | 2 |  
