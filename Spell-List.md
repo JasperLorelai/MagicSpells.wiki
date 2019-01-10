@@ -59,18 +59,18 @@
 ### Internal
 * Age Spell
 * [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
-* Blink Spell
+* [Blink Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlinkSpell)
 * Bomb Spell
 * Build Spell
 * Capture Spell
 * Chain Spell
-* Cleanse Spell
+* [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
 * Collision Spell
 * Combust Spell
 * Conversation Spell
 * Cripple Spell
 * Custom Name Visibility Spell
-* Data Spell
+* [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
 * Destroy Spell
 * Disarm Spell
 * Disguise Spell
