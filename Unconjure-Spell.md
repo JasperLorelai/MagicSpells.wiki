@@ -1,4 +1,3 @@
-# https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell#item-formatting
 **Qualified Name:** com.nisovin.magicspells.spells.instant.UnconjureSpell
 
 **Parent:** InstantSpell
