@@ -15,7 +15,7 @@
 
 
 #### Example:
-```
+`
     spell-class: ".instant.UnconjureSpell"
     items:
-        - paper 64```
+        - paper 64`
