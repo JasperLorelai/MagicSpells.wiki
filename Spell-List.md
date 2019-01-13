@@ -46,7 +46,7 @@
 * Steed Spell
 * [Throw Block Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Throw-Block-Spell)
 * [Time Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TimeSpell)
-* Unconjure Spell
+* [Unconjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/UnconjureSpell)
 * Variable Cast Spell
 * [Velocity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell)
 * [Wall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wall-Spell)
