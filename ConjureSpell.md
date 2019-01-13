@@ -26,7 +26,7 @@
 | gravity                      | If "add-to-inventory" is false and this is set to false, the item(s) will be unaffected by gravity.                                                                                                                                                                                                                      | true          |
 | delay                        | The delay between casting the spell and the item(s) being conjured.                                                                                                                                                                                                                                                      | -1            |
 
-**Item Formatting:**
+### **Item Formatting:**
 
 Each item in the list follows this format:
 
