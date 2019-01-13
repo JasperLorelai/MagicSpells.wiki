@@ -12,6 +12,9 @@
 |--------|--------------------------------------------------------------------------------------------------|
 | items  | A list of item(s) that will be spawned. (Fromatting is the same as the one on the [ConjureSpell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell#item-formatting)) |
 
+
+
+#### Example:
 ```
     spell-class: ".instant.UnconjureSpell"
     items:
