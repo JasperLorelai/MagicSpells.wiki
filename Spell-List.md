@@ -6,7 +6,7 @@
 * Menu Spell
 * [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
 * [Passive Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Passive-Spell)
-* Random Spell
+* [Random Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RandomSpell)
 * [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
 
 ## Instant Spells
