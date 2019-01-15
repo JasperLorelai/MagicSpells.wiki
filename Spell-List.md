@@ -1,6 +1,6 @@
 ## General Spells
 * [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
-* External Command Spell
+* [External Command Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell)
 * [Arrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ArrowSpell)
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
 * Menu Spell
