@@ -10,7 +10,7 @@ Casts a random spell from the specified options.
 #### Examples
 
 **Realistic dice with options that can be picked in sequence.**
-```
+```yaml
 dice:
     spell-class: ".RandomSpell"
     pseudo-random: false
@@ -26,7 +26,7 @@ dice:
 
 
 **Example with psuedo randomness.**
-```
+```yaml
 notSoRandom:
     spell-class: ".RandomSpell"
     pseudo-random: true
@@ -39,7 +39,7 @@ notSoRandom:
 
 
 **Despite weight being 10 on one option, this spell will switch between the two options due to psuedo-random being enabled.**
-```
+```yaml
 switch:
     spell-class: ".RandomSpell"
     pseudo-random: true
