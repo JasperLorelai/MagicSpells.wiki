@@ -2,13 +2,13 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/targeted/ext/PlaceholderAPIDataSpell.java)
 
-### Options
-| **Options**               | **Description |
+### Options:
+| **Options**               | **Description** |
 | ------------------------- | ------------- |
 | `variable-name`           | Variable of playerstring type to save the placeholder value to. |
 | `placeholderapi-template` | The placeholder to save to the playerstring variable. [List of placeholders.](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders). |
 
-### Examples
+### Examples:
 ```yaml
 # Requires the Server PlaceholderAPI expansion.
 # Type /tps to use.
