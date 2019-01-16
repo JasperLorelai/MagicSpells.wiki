@@ -24,7 +24,7 @@ The 'Area of Effect' spell is used for converting, or applying, all spells liste
 | `entity-target-modifiers` | | String List | |
 
 ### Examples
-```
+```yaml
 sweep:
     spell-class: ".targeted.AreaEffectSpell"
     cast-item: watch
@@ -51,7 +51,7 @@ pain:
     spell-class: ".targeted.PainSpell"
     damage: 2
 ```
-```
+```yaml
 storm:
     spell-class: ".targeted.AreaEffectSpell"
     cast-item: paper
