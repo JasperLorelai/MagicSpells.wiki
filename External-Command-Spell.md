@@ -38,14 +38,14 @@ The commands can use these parameters to fill in certain values inside them.
 
 
 ### Example
-```
+```yaml
 console:
     spell-class: ".ExternalCommandSpell"
     execute-on-console-instead: true
     command-to-execute:
         - say %a casted an External Command spell!
 ```
-```
+```yaml
 version:
     spell-class: ".ExternalCommandSpell"
     temporary-op: true
