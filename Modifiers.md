@@ -1,10 +1,10 @@
 | Modifier Name | Description | Value |
 | -------------- | --------------- | -------------- |
-| absorptionlessthan | |  | |  |
-| absorptionmorethan | |  | |  |
+| absorptionlessthan | If the absorption hearts are less than X amount. |  |
+| absorptionmorethan |  | If the absorption hearts are more than X amount. |  |
 | abstractworldguard | |  | |  |
 | abstractworldguardflag | |  | |  |
-| age | |  | |  |
+| age | | If the age of the target is either Baby or Adult. This option only works on mobs. | | "baby" or "adult" |
 | alivelessthan | |  | |  |
 | alivemorethan | |  | |  |
 | behindtarget | |  | |  |
