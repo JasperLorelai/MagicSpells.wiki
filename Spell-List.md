@@ -62,7 +62,7 @@
 * [Blink Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlinkSpell)
 * Bomb Spell
 * Build Spell
-* Capture Spell
+* [Capture Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Capture-Spell)
 * Chain Spell
 * [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
 * Collision Spell
