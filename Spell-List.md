@@ -101,7 +101,7 @@
 * [Nova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/NovaSpell)
 * Offset Location Spell
 * Orbit Spell
-* Pain Spell
+* [Pain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Pain-Spell)
 * Particle Cloud Spell
 * Paste Spell
 * Potion Effect Spell
