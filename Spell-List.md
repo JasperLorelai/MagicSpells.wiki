@@ -71,7 +71,7 @@
 * Cripple Spell
 * Custom Name Visibility Spell
 * [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
-* Destroy Spell
+* [Destroy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Destroy-Spell)
 * Disarm Spell
 * Disguise Spell
 * DoT Spell
