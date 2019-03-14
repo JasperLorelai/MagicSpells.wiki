@@ -66,7 +66,7 @@
 * Chain Spell
 * [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
 * Collision Spell
-* Combust Spell
+* [Combust Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Combust-Spell)
 * Conversation Spell
 * Cripple Spell
 * Custom Name Visibility Spell
