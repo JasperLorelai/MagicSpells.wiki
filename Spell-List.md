@@ -63,7 +63,7 @@
 * Bomb Spell
 * [Build Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Build-Spell)
 * [Capture Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Capture-Spell)
-* Chain Spell
+* [Chain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Chain-Spell)
 * [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
 * Collision Spell
 * [Combust Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Combust-Spell)
