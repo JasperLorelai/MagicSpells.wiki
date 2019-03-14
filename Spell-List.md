@@ -61,7 +61,7 @@
 * [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
 * [Blink Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlinkSpell)
 * Bomb Spell
-* Build Spell
+* [Build Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Build-Spell)
 * [Capture Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Capture-Spell)
 * Chain Spell
 * [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
