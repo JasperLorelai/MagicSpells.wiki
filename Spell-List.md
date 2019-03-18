@@ -68,7 +68,7 @@
 * Collision Spell
 * [Combust Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Combust-Spell)
 * Conversation Spell
-* Cripple Spell
+* [Cripple Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cripple-Spell)
 * Custom Name Visibility Spell
 * [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
 * [Destroy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Destroy-Spell)
