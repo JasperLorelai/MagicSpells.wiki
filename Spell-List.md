@@ -155,5 +155,5 @@
 * Stone Vision Spell
 * Walkway Spell
 * Water Walk Spell
-* Wind Glide Spell
+* [Wind Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/WindGlide-Spell)
 * [Wind Walk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/WindWalkSpell)
