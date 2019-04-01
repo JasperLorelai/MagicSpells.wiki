@@ -149,7 +149,7 @@
 * Minion Spell
 * [Reach Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Reach-Spell)
 * Reflect Spell
-* Resist Spell
+* [Resist Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Resist-Spell)
 * See Health Spell
 * Spell Haste Spell
 * Stone Vision Spell
