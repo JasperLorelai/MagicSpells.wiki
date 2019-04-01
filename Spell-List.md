@@ -126,7 +126,7 @@
 * Tree Spell
 * Undisguise Spell
 * Vines Spell
-* Volley Spell
+* [Volley Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Volley-Spell)
 * Zap Spell
 
 ## Buff Spells
