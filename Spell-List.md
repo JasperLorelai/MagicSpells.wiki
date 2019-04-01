@@ -81,7 +81,7 @@
 * [Entomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntombSpell)
 * Explode Spell
 * Farm Spell
-* Fireball Spell
+* [Fireball Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Fireball-Spell)
 * Fly Spell
 * Force Bomb Spell
 * [Force Toss Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcetossSpell)
