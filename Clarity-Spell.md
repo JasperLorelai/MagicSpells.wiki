@@ -1,0 +1,19 @@
+# Clarity Spell
+#### Buff spell that modifies the reagent cost of spells.
+
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| multiplier | A number to multiply spell costs by. If you want to reduce spell costs, this number should be less than 1. | 0.5 |
+| spells | A list of spells to be affected by this spell. If this is empty, it will affect all spells. | null |
+| denied-spells | A list of spells that will not be affected by this spell. | null |
+| spell-tags | Any spell with a tag in this list will be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration) | null |
+| denied-spell-tags | Any spell with a tag in this list will not be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration) | null |
+
+Example:
+````yaml
+Clarity:
+    spell-class: ".buff.ClaritySpell"
+    multiplier: 0.5
+    duration: 60
+````
+
