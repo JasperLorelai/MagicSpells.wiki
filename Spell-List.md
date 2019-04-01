@@ -133,7 +133,7 @@
 
 * [Armor Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armor-Spell)
 * Carpet Spell
-* Clarity Spell
+* [Clarity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Clarity-Spell)
 * Empower Spell
 * Flamewalk Spell
 * Frostwalk Spell
