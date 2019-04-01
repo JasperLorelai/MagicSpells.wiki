@@ -1,4 +1,5 @@
-Targeted spell that removes the target's held item.
+# Disarm Spell
+##### Targeted spell that removes the target's held item.
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
