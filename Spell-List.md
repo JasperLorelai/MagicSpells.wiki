@@ -105,7 +105,7 @@
 * Particle Cloud Spell
 * Paste Spell
 * [Potion Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-Spell)
-* Pulser Spell
+* [Pulser Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Pulser-Spell)
 * Remove Marks Spell
 * Replace Spell
 * Resource Pack Spell
