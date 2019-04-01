@@ -127,7 +127,7 @@
 * Undisguise Spell
 * Vines Spell
 * [Volley Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Volley-Spell)
-* Zap Spell
+* [Zap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Zap-Spell)
 
 ## Buff Spells
 
