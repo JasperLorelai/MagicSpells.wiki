@@ -138,7 +138,7 @@
 * [Flamewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Flamewalk)
 * [Frostwalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Frost-Walk)
 * Gills Spell
-* Haste Spell
+* [Haste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Haste-Spell)
 * Impact Record Spell
 * Invisibility Spell
 * Invulnerability Spell
