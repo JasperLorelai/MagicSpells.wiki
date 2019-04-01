@@ -142,7 +142,7 @@
 * Impact Record Spell
 * [Invisibility Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Invisibility-Spell)
 * [Invulnerability Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Invulnerability-Spell)
-* Lifewalk Spell
+* [Lifewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lifewalk-Spell)
 * Lightwalk Spell
 * Lilywalk Spell
 * Mana Regen Spell
