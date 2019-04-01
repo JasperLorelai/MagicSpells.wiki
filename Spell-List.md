@@ -151,7 +151,7 @@
 * Reflect Spell
 * [Resist Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Resist-Spell)
 * See Health Spell
-* Spell Haste Spell
+* [Spell Haste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Haste-Spell)
 * Stone Vision Spell
 * Walkway Spell
 * Water Walk Spell
