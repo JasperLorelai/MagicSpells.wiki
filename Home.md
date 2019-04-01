@@ -2,7 +2,7 @@
 >Warning, This page is still in development!
 
 ### Useful Links   
-* **Configuration** 
+* [**Configuration**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration)
 * [**Permissions**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions) 
 * [**Forums**](http://magicspells.site.nfoservers.com/forums/)
 * [**Discord**](https://discord.gg/6bYqnNy) 
