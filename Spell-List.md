@@ -99,7 +99,7 @@
 * [Modify Cooldown Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modify-Cooldown-Spell)
 * Mount Spell
 * [Nova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/NovaSpell)
-* Offset Location Spell
+* [Offset Location Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Offset-Location-Spell)
 * Orbit Spell
 * [Pain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Pain-Spell)
 * Particle Cloud Spell
