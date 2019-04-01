@@ -152,7 +152,7 @@
 * [Resist Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Resist-Spell)
 * See Health Spell
 * [Spell Haste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Haste-Spell)
-* Stone Vision Spell
+* [Stone Vision Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Stonevision-Spell)
 * Walkway Spell
 * Water Walk Spell
 * [Wind Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/WindGlide-Spell)
