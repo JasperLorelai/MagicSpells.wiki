@@ -9,7 +9,7 @@
 | helmet | The helmet to conjure to the player. For information about magicspells item syntax, please check the [predefined items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Predefined-Items) page. | "" |
 | chestplate | The chestplate to conjure to the player. | "" |
 | leggings | The leggings to conjure to the player. | "" |
-| boots The boots to conjure to the player. | "" |
+| boots | The boots to conjure to the player. | "" |
 | str-lore-text | String option that defines the line of lore to display on any conjured armor piece. | "Conjured" |
 | str-has-armor | String message to send if the caster already has armor on and replace is not set to true. | "You cannot cast this spell if you are wearing armor." |
 
