@@ -111,7 +111,7 @@
 * Resource Pack Spell
 * [Rotate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RotateSpell)
 * Shadowstep Spell
-* Silence Spell
+* [Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell)
 * Skin Spell
 * Slime Size Spell
 * Spawn Monster Spell
