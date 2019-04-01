@@ -120,7 +120,7 @@
 * Summon Spell
 * [Switch Health Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Switch-Health-Spell)
 * Telekinesis Spell
-* Teleport Spell
+* [Teleport Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Teleport-Spell)
 * Totem Spell
 * Transmute Spell
 * Tree Spell
