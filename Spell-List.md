@@ -131,7 +131,7 @@
 
 ## Buff Spells
 
-* Armor Spell
+* [Armor Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armor-Spell)
 * Carpet Spell
 * Clarity Spell
 * Empower Spell
