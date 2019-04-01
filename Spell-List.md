@@ -74,7 +74,7 @@
 * [Destroy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Destroy-Spell)
 * [Disarm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disarm-Spell)
 * Disguise Spell
-* DoT Spell
+* [DoT Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dot-Spell)
 * [Drainlife Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Drainlife-Spell)
 * Entity Select Spell
 * Entity Silence Spell
