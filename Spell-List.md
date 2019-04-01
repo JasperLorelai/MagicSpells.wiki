@@ -96,7 +96,7 @@
 * [Lightning Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lightning-Spell)
 * Magic Bond Spell
 * Materialize Spell
-* Modify Cooldown Spell
+* [Modify Cooldown Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modify-Cooldown-Spell)
 * Mount Spell
 * [Nova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/NovaSpell)
 * Offset Location Spell
