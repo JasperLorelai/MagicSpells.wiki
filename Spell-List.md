@@ -92,7 +92,7 @@
 * Hold Right Spell
 * Homing Arrow Spell
 * Homing Missile Spell
-* Levitate Spell
+* [Levitate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Levitate-Spell)
 * Lightning Spell
 * Magic Bond Spell
 * Materialize Spell
