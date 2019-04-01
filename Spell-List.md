@@ -154,6 +154,6 @@
 * [Spell Haste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Haste-Spell)
 * [Stone Vision Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Stonevision-Spell)
 * Walkway Spell
-* Water Walk Spell
+* [Water Walk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Waterwalk-Spell)
 * [Wind Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/WindGlide-Spell)
 * [Wind Walk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/WindWalkSpell)
