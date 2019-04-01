@@ -72,7 +72,7 @@
 * Custom Name Visibility Spell
 * [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
 * [Destroy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Destroy-Spell)
-* Disarm Spell
+* [Disarm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disarm-Spell)
 * Disguise Spell
 * DoT Spell
 * [Drainlife Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Drainlife-Spell)
