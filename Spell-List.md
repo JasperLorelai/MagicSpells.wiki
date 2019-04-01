@@ -140,7 +140,7 @@
 * Gills Spell
 * [Haste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Haste-Spell)
 * Impact Record Spell
-* Invisibility Spell
+* [Invisibility Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Invisibility-Spell)
 * Invulnerability Spell
 * Lifewalk Spell
 * Lightwalk Spell
