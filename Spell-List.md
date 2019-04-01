@@ -147,7 +147,7 @@
 * Lilywalk Spell
 * [Mana Regen Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Mana-Regen-Spell)
 * Minion Spell
-* Reach Spell
+* [Reach Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Reach-Spell)
 * Reflect Spell
 * Resist Spell
 * See Health Spell
