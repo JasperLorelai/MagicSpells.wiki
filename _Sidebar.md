@@ -1,4 +1,5 @@
 # General
+* [General Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration)
 * [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
 * [Modifier List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers)
 * [Effect List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effect-List)
