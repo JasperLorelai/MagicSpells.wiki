@@ -95,7 +95,7 @@
 * [Levitate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Levitate-Spell)
 * [Lightning Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lightning-Spell)
 * Magic Bond Spell
-* Materialize Spell
+* [Materialize Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Materialize-Spell)
 * [Modify Cooldown Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modify-Cooldown-Spell)
 * Mount Spell
 * [Nova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/NovaSpell)
