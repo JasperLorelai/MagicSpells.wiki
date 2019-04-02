@@ -85,16 +85,17 @@ entity-names:
     squid: a slimy squid
     irongolem: a friendly iron golem
 ````
+#### [Back to top](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#configuration)
 
 
 # Mana Configuration  
-
+#### [Back to top](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#configuration)
 
 # Spell Configuration  
-
+#### [Back to top](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#configuration)
 
 # Spell Copies  
-
+#### [Back to top](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#configuration)
 
 # No Magic Zones  
-
+#### [Back to top](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#configuration)
