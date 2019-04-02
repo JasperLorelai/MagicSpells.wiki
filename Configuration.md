@@ -11,7 +11,7 @@ Please be aware that this page has not been created fully yet. Be patient, and f
 
 
 # General Configuration  
-### This section details the general.yml file and all the options within it. The default general.yml can be found [here](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/general.yml).
+#### This section details the general.yml file and all the options within it. The default general.yml can be found [here](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/general.yml).
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
