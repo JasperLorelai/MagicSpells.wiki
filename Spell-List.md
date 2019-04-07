@@ -144,7 +144,7 @@
 * [Invulnerability Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Invulnerability-Spell)
 * [Lifewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lifewalk-Spell)
 * Lightwalk Spell
-* Lilywalk Spell
+* [Lilywalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lilywalk-Spell)
 * [Mana Regen Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Mana-Regen-Spell)
 * [Minion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Minion-Spell)
 * [Reach Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Reach-Spell)
