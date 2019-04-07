@@ -27,7 +27,7 @@
 | follow-speed | The speed at which the minion will run to the caster when it reaches max-distance. | 1 |
 | max-distance | The maximum distance the minion can be from the caster before running to them. | 30 |
 | power-affects-health | Whether to let spell power influence the health option. | false |
-| power-health-factor | **Explanation needed, arthurpendragon is not aware of this option** | 1 |
+| power-health-factor | The factor of which to change the mob's health based on spell power. | 1 |
 | max-health | The maximum health the minion is able to have. | 20 |
 | health | The beginning health of the mob on spawning. | 20 |
 | minion-name | The name of the minion. If defined, the nameplate will always display above the mobs head. | "" |
