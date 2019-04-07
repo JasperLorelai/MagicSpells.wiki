@@ -132,7 +132,7 @@
 ## Buff Spells
 
 * [Armor Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armor-Spell)
-* Carpet Spell
+* [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
 * [Clarity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Clarity-Spell)
 * [Empower Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Empower-Spell)
 * [Flamewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Flamewalk)
