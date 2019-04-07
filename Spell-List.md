@@ -146,7 +146,7 @@
 * Lightwalk Spell
 * Lilywalk Spell
 * [Mana Regen Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Mana-Regen-Spell)
-* Minion Spell
+* [Minion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Minion-Spell)
 * [Reach Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Reach-Spell)
 * Reflect Spell
 * [Resist Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Resist-Spell)
