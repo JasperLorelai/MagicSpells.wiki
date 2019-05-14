@@ -1,4 +1,3 @@
-# Menu Spell
 ##### A spell that opens a GUI with options
 
 
