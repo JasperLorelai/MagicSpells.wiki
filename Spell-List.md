@@ -3,7 +3,7 @@
 * [External Command Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell)
 * [Arrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ArrowSpell)
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
-* Menu Spell
+* [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell)
 * [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
 * [Passive Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Passive-Spell)
 * [Random Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RandomSpell)
