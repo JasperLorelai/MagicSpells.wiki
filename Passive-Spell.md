@@ -67,7 +67,7 @@ Based on the trigger the sub-spells that are casted are able to target entity th
 | stopsprint | Fires when a player stops sprinting | This is a child of the sprint listener. This listener has an event that comes in different forms and therefore has different triggers supporting each one. |
 | givedamage | Fires when a player deals damage to an entity | Specific materials can be defined and separated by a ``,`` Example: ironsword, torch |
 | teleport | Fires when a player teleport | You can define a specific teleport cause like ``plugin`` that must occur for the sub-spells to cast |
-| ticks | Fires when repeatedly at a specified interval | Ticks 20 would fire the passive spell every 20 ticls |
+| ticks | Fires when repeatedly at a specified interval | Ticks 20 would fire the passive spell every 20 ticks, or other known as 1 second. {1 tick = 0.05 seconds} |
 
 **Example:**
 ```yaml
