@@ -1,4 +1,9 @@
-| Modifier Name | Description | Value |
+Modifiers allow a certain action to take place when a certain condition is met upon a spell being cast.
+## Conditions 
+
+[(Source)](https://github.com/TheComputerGeek2/MagicSpells/tree/master/src/com/nisovin/magicspells/castmodifiers/conditions)
+
+| Condition Name | Description | Value (multiple values can be set, separated by commas) |
 | -------------- | --------------- | -------------- |
 | absorptionlessthan | If the absorption hearts are less than X amount. |  |
 | absorptionmorethan | If the absorption hearts are more than X amount. |  |  |
@@ -9,7 +14,7 @@
 | alivemorethan | |  | |  |
 | behindtarget | |  | |  |
 | biome | |  | |  |
-| blocking | |  | |  |
+| blocking | If the player is blocking with a shield.|  | |  |
 | buffactive | If the player is presently affected by a [BuffSpell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List#buff-spells) named X. |  |  |
 | canpickupitems | |  | |  |
 | chance | |  | |  |
@@ -27,7 +32,7 @@
 | flying | If the player is flying. | |  |
 | foodabove | If the player's hunger level is above X value. |  |
 | foodbelow | If the player's hunger level is below X value. |  |
-| gliding | |  | |  |
+| gliding | If the player is gliding with an elytra.|  | |  |
 | griefpreventionisowner | |  | |  |
 | hasitem | If the player has X item in their inventory. | |  |
 | hasitemlessthan | If the player has less than X of Y item in their inventory. | |  |
@@ -113,11 +118,11 @@
 | underblock | |  | |  |
 | uptime | | | |  |
 | variablecompare | |  | |  |
-| variableequals | If a variable is equal to X value. |  |
-| variablelessthan | If a variable is less than X value. |  |
+| variableequals | If a variable is equal to X value. | A variable name, followed by a numerical value |
+| variablelessthan | If a variable is less than X value. | A variable name, followed by a numerical value |
 | variablematches |  |  |
-| variablemorethan | If a variable is more than X value. |  |
-| variablestringequals | If a variable string is equal to X value.  |  |
+| variablemorethan | If a variable is more than X value. | A variable name, followed by a numerical value |
+| variablestringequals | If a variable string is equal to X value.  | A variable name, followed by a string |
 | wearing | |  | |  |
 | wearinginslot | |  | |  |
 | wearingprecise | |  | |  |
@@ -126,3 +131,26 @@
 | worldguardstateflag | |  | |  |
 | yawabove | |  | |  |
 | yawbelow | |  | |  |
+
+
+## Actions
+
+[(Source)](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/castmodifiers/ModifierType.java)
+
+| Action Name | Description | Value (multiple values can be set, separated by commas) |
+| -------------- | --------------- | -------------- |
+| required | The spell will be cancelled if the preceding condition is not met. | n/a |
+| denied | The spell will be cancelled if the preceding condition is met.  | n/a |
+| power |  |  |  |
+| addpower |  |  |  |
+| cooldown |  |  |  |
+| reagents|  |  |  |
+| cast| Another spell will be cast in addition to the first if the preceding condition is met. |  A spell name |
+| stop|  |  n/a |
+| continue|   | n/a |
+| cast_time|  |  | |
+| castinstead| The spell will be cancelled if the preceding condition is met and another spell will be cast instead. | A spell name |
+| variable|  | A variable name |
+| string|  |  |  |
+
+## Examples
