@@ -9,7 +9,7 @@ Modifiers allow a certain action to take place when a certain condition is met u
 | absorptionmorethan | If the absorption hearts are more than X amount. |  |  |
 | abstractworldguard | |  | |  |
 | abstractworldguardflag | |  | |  |
-| age | If the age of the target is either Baby or Adult. This option only works on mobs.| "baby" or "adult" |
+| age | If the age of the target is either Baby or Adult. This option only works on mobs.| ``baby`` / ``adult`` |
 | alivelessthan | |  | |  |
 | alivemorethan | |  | |  |
 | behindtarget | |  | |  |
@@ -23,6 +23,7 @@ Modifiers allow a certain action to take place when a certain condition is met u
 | disguised | If the player is presently disguised using a [DisguiseSpell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DisguiseSpell) (named X?) | |  |
 | distancelessthan | |  | |  |
 | distancemorethan | |  | |  |
+| durabilitymorethan | |  | |  |
 | durabilitylessthan | |  | |  |
 | elevationabove | |  | |  |
 | elevationbelow | |  | |  |
@@ -33,7 +34,7 @@ Modifiers allow a certain action to take place when a certain condition is met u
 | foodabove | If the player's hunger level is above X value. |  |
 | foodbelow | If the player's hunger level is below X value. |  |
 | gliding | If the player is gliding with an elytra.|  | |  |
-| griefpreventionisowner | |  | |  |
+| griefpreventionisowner | |  | | Checks if the ``player`` target is the owner of the claim at the current location. |
 | hasitem | If the player has X item in their inventory. | |  |
 | hasitemlessthan | If the player has less than X of Y item in their inventory. | |  |
 | hasitemmorethan | If the player has more than X of Y item in their inventory. | |  |
@@ -117,12 +118,12 @@ Modifiers allow a certain action to take place when a certain condition is met u
 | time | |  | |  |
 | underblock | |  | |  |
 | uptime | | | |  |
-| variablecompare | |  | |  |
-| variableequals | If a variable is equal to X value. | A variable name, followed by a numerical value |
-| variablelessthan | If a variable is less than X value. | A variable name, followed by a numerical value |
-| variablematches |  |  |
-| variablemorethan | If a variable is more than X value. | A variable name, followed by a numerical value |
-| variablestringequals | If a variable string is equal to X value.  | A variable name, followed by a string |
+| variablecompare | |  | Compares two variables against each other | ``variablename:variablename``,``variablename<variablename``,``variablename>variablename`` |
+| variableequals | If a variable is equal to X value. | ``variablename:number`` |
+| variablelessthan | If a variable is less than X value. | ``variablename:number`` |
+| variablematches | Checks if the ``caster`` has a variable equal to the ``target``. | ``variablename`` |
+| variablemorethan | If a variable is more than X value. | ``variablename:number`` |
+| variablestringequals | If a variable string is equal to X value.  | ``variablename:string`` |
 | wearing | |  | |  |
 | wearinginslot | |  | |  |
 | wearingprecise | |  | |  |
@@ -145,12 +146,12 @@ Modifiers allow a certain action to take place when a certain condition is met u
 | addpower |  |  |  |
 | cooldown |  |  |  |
 | reagents|  |  |  |
-| cast| Another spell will be cast in addition to the first if the preceding condition is met. |  A spell name |
 | stop|  |  n/a |
 | continue|   | n/a |
 | cast_time|  |  | |
-| castinstead| The spell will be cancelled if the preceding condition is met and another spell will be cast instead. | A spell name |
-| variable|  | A variable name |
+| cast| Another spell will be cast in addition to the first if the preceding condition is met. |  ``spellname`` |
+| castinstead| The spell will be cancelled if the preceding condition is met and another spell will be cast instead. | ``spellname`` |
+| variable|  | ``variablename`` |
 | string|  |  |  |
 
 ## Examples
