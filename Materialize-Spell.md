@@ -38,7 +38,7 @@ This options makes it...
 Example:
 ````yaml
 Materialize:
-    spell-class: "targeted.MaterializeSpell"
+    spell-class: ".targeted.MaterializeSpell"
     block-type: stone
     reset-delay: 0
     falling: false
