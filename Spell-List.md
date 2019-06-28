@@ -57,7 +57,7 @@
 ### External
 * [PlaceholderAPI Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Placeholder-API-Data-Spell)
 ### Internal
-* Age Spell
+* [Age Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AgeSpell)
 * [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
 * [Blink Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlinkSpell)
 * Bomb Spell
