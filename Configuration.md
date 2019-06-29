@@ -115,7 +115,7 @@ entity-names:
 The sections not listed above are as follows.
 ### Mana Ranks:
 
-The magicspells mana system has a functionality called "ranks". These can be assigned via permission, `magicspells.rank.\<rankname\>`. The config section defaults to having 3, but you can make as many as you want, and distribute them however you'd like.
+The magicspells mana system has a functionality called "ranks". These can be assigned via permission, `magicspells.rank.(rank)`. The config section defaults to having 3, but you can make as many as you want, and distribute them however you'd like.
 ````yaml
 ranks:
     master:
@@ -139,7 +139,7 @@ ranks:
 ````
 
 ### Mana Potions:
-The final config section is of mana potion items and associated mana restoration. Each item in the list should be in the format “itemid:data mana”. The data is optional. See the example below. By default, a lapiz item, glowstone dust, and redstone item are set as mana potions. The list uses numerical ID's, however these are not reccomended as they have been deprecated as of 1.13. This section will be changed to reflect that soon. 
+The final config section is of mana potion items and associated mana restoration. Each item in the list should be in the format `itemid:data mana`. The data is optional. See the example below. By default, a lapiz item, glowstone dust, and redstone item are set as mana potions. The list uses numerical ID's, however these are not recommended as they have been deprecated in 1.13 and above. This section will be changed to reflect that soon.
 ````yaml
 mana-potions:
     - 351:4 100
@@ -150,7 +150,13 @@ mana-potions:
 #### [Back to top](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#configuration)
 
 # Spell Configuration
-The section covers all base spell options. For individual spell options visit the [spell list](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List).
+* The section covers all base spell options. For individual spell options visit the [spell list](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List).
+* Click on the following to jump to the right section:
+    * [**General Spell Options**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#general-spell-options)
+    * [**Instant spell configuration options**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#instant-spell-configuration)
+    * [**Targeted spell configuration options**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#targeted-spell-configuration)
+    * [**Buff spell configuration options**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#buff-spell-configuration).
+* [**Click Here**](http://magicspells.site.nfoservers.com/forums/discussion/30/cast-arguments-modes-delays-power#latest) for a guide about Subspell arguments.
 
 #### General Spell Options:
 |             Option             |                                                                                                                                                                                                                                 Description                                                                                                                                                                                                                                 |     Variable Type     |        Default Value        |
