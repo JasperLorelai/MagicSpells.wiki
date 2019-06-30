@@ -1,17 +1,6 @@
 # Welcome to the MagicSpells wiki!   
-> Warning, This page is still in development! Anyone can edit the wiki so if you feel like you need to edit or add something or if you find some spelleing mistakses, please do help us out because we would appreciate it.
+> Warning, this page is still in development! Anyone can edit the wiki so if you feel like you need to edit or add something or if you find some spelleing mistakses, please do help us out because we would appreciate it.
 
-### Useful Links   
-* [**Configuration**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration)
-* [**Permissions**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions) 
-* [**Forums**](http://magicspells.site.nfoservers.com/forums/)
-* [**Discord**](https://discord.gg/6bYqnNy) 
-* [**Latest Release** 1.9+](https://github.com/TheComputerGeek2/MagicSpells/releases) 
-* [**Source Code**](https://github.com/TheComputerGeek2/MagicSpells)  
-* [**Frequently Asked Questions**](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ's)
-* [**Niblexis' Example Library**](https://github.com/Niblexis/ms-examples)
-
-### Usage 
 Before a player can cast a spell, they must already know it. There are several ways a player can learn a spell:  
 * Taught with the ``/c teach``
 * Learned from a spellbook  
