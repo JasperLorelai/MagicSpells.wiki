@@ -1,21 +1,26 @@
 ## General Spells
-* [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
-* [External Command Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell)
 * [Arrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ArrowSpell)
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
+* [Buff Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#buff-spell-configuration)
+* [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
+* [External Command Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell)
+* Location Spell
 * [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell)
 * [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
+* OffhandCooldown Spell
 * [Passive Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Passive-Spell)
+* Permission Spell
 * [Random Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RandomSpell)
+* [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#targeted-spell-configuration)
 * [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
 
 ## Instant Spells
-
 * [Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell)
 * [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
 * [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
 * [Confusion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConfusionSpell)
 * [Conjure Book Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell)
+* Conjure Firework Spell
 * [Conjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell)
 * [Craft Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CraftSpell)
 * [Dowse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DowseSpell)
@@ -53,7 +58,6 @@
 * [Wither Skull Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wither-Skull-Spell)
 
 ## Targeted Spells
-
 ### External
 * [PlaceholderAPI Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Placeholder-API-Data-Spell)
 ### Internal
@@ -63,6 +67,7 @@
 * Bomb Spell
 * [Build Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Build-Spell)
 * [Capture Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Capture-Spell)
+* Carpet Spell
 * [Chain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Chain-Spell)
 * [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
 * Collision Spell
@@ -102,15 +107,19 @@
 * [Offset Location Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Offset-Location-Spell)
 * Orbit Spell
 * [Pain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Pain-Spell)
+* Parse Spell
 * Particle Cloud Spell
 * Paste Spell
 * [Potion Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-Spell)
 * [Pulser Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Pulser-Spell)
+* Regrow Spell
 * Remove Marks Spell
 * Replace Spell
 * Resource Pack Spell
+* Rewind Spell
 * [Rotate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RotateSpell)
 * Shadowstep Spell
+* Shear Spell
 * [Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell)
 * Skin Spell
 * Slime Size Spell
@@ -130,7 +139,6 @@
 * [Zap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Zap-Spell)
 
 ## Buff Spells
-
 * [Armor Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armor-Spell)
 * [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
 * [Clarity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Clarity-Spell)
