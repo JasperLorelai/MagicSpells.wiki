@@ -1,11 +1,16 @@
-# General
-* [Main Page](https://github.com/TheComputerGeek2/MagicSpells/wiki#welcome-to-the-magicspells-wiki)
+# Useful Links
+* [Main Page](https://github.com/TheComputerGeek2/MagicSpells/wiki)
 * [Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration)
 * [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
-* [Modifier List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers)
-* [Effect List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effect-List)
-* [Supported Plugins](https://github.com/TheComputerGeek2/MagicSpells/wiki/Supported-Plugins)
-* [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ)
+* [Modifiers](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers)
+* [Spell Effects](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effect-List)
+* [Permissions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions)
+* [The Forums](http://magicspells.site.nfoservers.com/forums/)
+* [Discord](https://discord.gg/6bYqnNy)
+* [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)
+* [Plugin Releases](https://github.com/TheComputerGeek2/MagicSpells/releases)
+* [Source Code](https://github.com/TheComputerGeek2/MagicSpells)
+* [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ's)
 
 # Guides
 ### Starter Guides
