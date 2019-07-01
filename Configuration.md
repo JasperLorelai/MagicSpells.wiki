@@ -6,7 +6,6 @@ Please be aware that this page has not been created fully yet. Be patient, and f
 * [General Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#general-configuration)
 * [Mana Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#mana-configuration)
 * [Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#spell-configuration)
-* Spell Copies
 * [No Magic Zones](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#no-magic-zones)
 
 
@@ -271,9 +270,6 @@ mana-potions:
 |    `cancel-on-logout`    | Defines whether the buff spell will cancel if the caster leaves the game.                                                                                                                                                                                                                                                                                                                                                                                            |    Boolean    |     false     |
 | `spell-on-use-increment` | Spell that will be casted whenever the buff spell has been used. This spell will be casted once even if `num-uses` is set to 0.                                                                                                                                                                                                                                                                                                                                      |     String    |      null     |
 |      `spell-on-cost`     | Spell that will be casted whenever the buff spell tries to charge cost.                                                                                                                                                                                                                                                                                                                                                                                              |     String    |      null     |
-#### [Back to top](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#configuration)
-
-# Spell Copies
 #### [Back to top](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#configuration)
 
 # No Magic Zones
