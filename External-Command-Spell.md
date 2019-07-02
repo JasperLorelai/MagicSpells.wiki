@@ -42,16 +42,30 @@ The commands can use these parameters to fill in certain values inside them.
 console:
     spell-class: ".ExternalCommandSpell"
     execute-on-console-instead: true
-    command-to-execute:
-        - say %a casted an External Command spell!
+    command-to-execute: ["say %a casted an External Command spell!"]
 ```
 ```yaml
 version:
     spell-class: ".ExternalCommandSpell"
     temporary-op: true
-    command-to-execute:
-        - version MagicSpells
+    command-to-execute: [version MagicSpells]
     command-delay: 20
-    command-to-execute-later:
-        - version Effectlib
+    command-to-execute-later: [version Effectlib]
+```
+```yaml
+maxhp:
+    # Set max health to a value with:
+    # /c maxhp (number)
+    spell-class: ".ExternalCommandSpell"
+    temporary-op: true
+    command-to-execute: ["c modifyvariable meta_max_health %a =%1"]
+```
+```
+tpToBed:
+    spell-class: ".ExternalCommandSpell"
+    incantations: ["/home bed"]
+    temporary-op: true
+    do-variable-replacement: true
+    command-to-execute: ["minecraft:teleport %a %var:meta_bed_location_x:0% %var:meta_bed_location_y:0% %var:meta_bed_location_z:0%"]
+    str-cast-self: "Teleported to bed location. If nothind happend, your bed location is not set and you should see an error in console."
 ```
