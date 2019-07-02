@@ -13,7 +13,7 @@
 
 Example:
 ````yaml
-Forcebomb
+Forcebomb:
     spell-class: ".targeted.ForcebombSpell"
     can-cast-by-command: false
     range: 25
