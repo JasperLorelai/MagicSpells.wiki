@@ -60,7 +60,7 @@ maxhp:
     temporary-op: true
     command-to-execute: ["c modifyvariable meta_max_health %a =%1"]
 ```
-```
+```yml
 tpToBed:
     spell-class: ".ExternalCommandSpell"
     incantations: ["/home bed"]
