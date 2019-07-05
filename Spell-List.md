@@ -4,12 +4,12 @@
 * [Buff Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#buff-spell-configuration)
 * [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
 * [External Command Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell)
-* Location Spell
+* [Location Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LocationSpell)
 * [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell)
 * [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
-* OffhandCooldown Spell
+* [Offhand Cooldown Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/OffhandCooldownSpell)
 * [Passive Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Passive-Spell)
-* Permission Spell
+* [Permission Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PermissionSpell)
 * [Random Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RandomSpell)
 * [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#targeted-spell-configuration)
 * [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
