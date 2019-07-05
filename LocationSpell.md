@@ -9,7 +9,7 @@ The Location Spell casts another spell at a configured location. Rather than use
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| location  | The location at which the spell will cast, written as <world name>,x,y,z.  |  world,0,0,0  |
+| location  | The location at which the spell will cast, written as worldname,x,y,z.  |  world,0,0,0  |
 | spell  | The spell to cast at the configured location.  |    |
 
 **Example:**
