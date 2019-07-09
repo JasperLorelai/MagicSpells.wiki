@@ -10,7 +10,7 @@
 * [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)
 * [Plugin Releases](https://github.com/TheComputerGeek2/MagicSpells/releases)
 * [Source Code](https://github.com/TheComputerGeek2/MagicSpells)
-* [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ's)
+* [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ)
 
 # Guides
 ### Starter Guides
