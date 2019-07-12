@@ -4,23 +4,30 @@
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
 | tick-interval | How often, in ticks, the spell should update the caster's position to attempt to place more flowers and shrubs. | 15 |
-| red-flower-chance | Percentage chance to spawn red flowers. | 15 |
-| yellow-flower-chance | Percentage chance to spawn yellow flowers. | 15 |
-| sapling-chance | Percentage chance to spawn saplings. | 5 |
-| tallgrass-chance | Percentage chance to spawn tall grass. | 25 |
-| fern-chance | Percentage chance to spawn ferns. | 15 |
+| blocks | material list with its chance to spawn | null |
+
 
 
 Example:
 ````yaml
-Lifewalk:
+lifewalk:
     spell-class: ".buff.LifewalkSpell"
+    name: lifewalk
+    description: Flowers grow in your footsteps!
+    cast-item: book
     tick-interval: 15
-    red-flower-chance: 20
-    yellow-flower-chance: 10
-    sapling-chance: 15
-    tallgrass-chance: 15
-    fern-chance: 15
-    toggle: false
-    duration: 15
+    blocks:
+        - dandelion 25
+        - poppy 50
+    cost:
+        - mana 25
+        - poppy 1
+        - dandelion 1
+    use-cost:
+        - dandelion 1
+    use-cost-interval: 25
+    str-cost: 25 mana, 1 poppy, 1 dandelion, plus 1 flower every so often
+    str-cast-self: Flowers grow in your footsteps!
+    str-cast-others: Flowers grow in %a's footsteps!
+    str-fade: Flowers no longer grow in your footsteps.
 ````
