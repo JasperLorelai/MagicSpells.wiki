@@ -2,20 +2,14 @@ Walk on a flying carpet of glass. This spell can be glitchy. Use Windwalk Spell 
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| radius | Radius of blocks the platform is | 1 |  
-| block | What the platform is made of | carpet:0 |  
-| duration | How fast the projectile travels. | 0 | 
-| circle | How fast the projectile travels. | false | 
-| spell-on-touch | Spell that is called when the platform touches an entity | null | 
-| touch-check-interval | how many ticks should trigger a check if an entity is touching the platform | 3 | 
-| remove-on-touch | Should the platform be removed if something touches the platform | true | 
+| platform-block | What the platform is made of | glass | 
+| size | Size of the platform (in blocks) | 1 |  
 
 Example:
 ````yaml
 carpet:
     spell-class: ".buff.CarpetSpell"
     name: carpet
-    spell-icon: thin_glass
     description: Lets you walk on a platform of glass.
     cast-item: book
     cooldown: 30
