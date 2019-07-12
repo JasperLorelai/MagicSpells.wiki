@@ -2,17 +2,18 @@ Buff spell that allows the user to breath underwater
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| glass-head-effect | Should the player get a glass block placed on their head | true |  
+| head-effect | Should the player get a block placed on their head | true |  
+| head-block | Material name of the head block | glass |  
+| refill-air-bar | Should the player's air bar be refilled? | true |  
 
 Example:
 ````yaml
 gills:
     spell-class: ".buff.GillsSpell"
     name: gills
-    spell-icon: gold_helmet
     description: Allows you to breath underwater.
     cast-item: book
-    glass-head-effect: true
+    head-effect: true
     cooldown: 60
     duration: 300
     num-uses: 5
