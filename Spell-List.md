@@ -139,6 +139,8 @@
 * [Zap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Zap-Spell)
 
 ## Buff Spells
+* [All Buff Spells](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell)
+
 * [Armor Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armor-Spell)
 * [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
 * [Clarity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Clarity-Spell)
