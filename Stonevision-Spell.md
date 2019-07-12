@@ -1,22 +1,34 @@
 # Stonevision Spell
-#### Buff spell that turns nearby blocks into glass, client side only.
+#### Buff spell that turns nearby blocks into any other block, client side only.
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| range | The radius that blocks get turned into glass. | 4 |
+| radius | The radius that blocks get turned into glass. | 4 |
 | unobfuscate | If you are running a plugin that obfuscates ore, you will need to set this to true if you want the player to see the real ores when using this spell. If you don't use such a plugin, you should leave this false to save system resources. | false |
 | transparent-types | A list of blocks to turn into a new block. | null |
-| glass | Block to show the `transparent-types` as. | glass |
+| material | Block to show the `transparent-types` as. | barrier |
 
 
 Example:
 ````yaml
-Stonevision:
+stonevision:
     spell-class: ".buff.StonevisionSpell"
+    name: stonevision
+    spell-icon: stone
+    description: See through stone.
+    cast-item: book
     range: 4
-    unobfuscate: false
-    glass: gold_block
     transparent-types:
         - stone
-        - grass
+    unobfuscate: false
+    material: barrier
+    cooldown: 60
+    duration: 30
+    cost:
+        - mana 50
+        - stone 2
+        - glass 2
+    str-cost: 50 mana, 2 stone, and 2 glass
+    str-cast-self: You can see through stone!
+    str-fade: You can no longer see through stone.
 ````
