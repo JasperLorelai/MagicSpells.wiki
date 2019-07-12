@@ -12,16 +12,26 @@
 
 Example:
 ````yaml
-Reach:
+reach:
     spell-class: ".buff.ReachSpell"
+    name: reach
+    spell-icon: dispenser
+    description: Place and destroy blocks from far away.
+    cast-item: stick
+    cooldown: 120
+    duration: 60
     range: 15
     consume-blocks: true
     drop-blocks: true
-    disallowed-break-blocks: 
+    disallowed-break-blocks:
+        - air
         - bedrock
-        - obsidian
     disallowed-place-blocks:
-        - lava
-        - water
-        - tnt
+        - air
+        - bedrock
+    cost:
+        - mana 50
+    str-cost: 50 mana
+    str-cast-self: You gain the ability to manipulate the world around you.
+    str-fade: You can no longer manipulate the world around you.
 ````
