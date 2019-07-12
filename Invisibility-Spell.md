@@ -4,11 +4,7 @@
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
 | prevent-pickups | Stop the caster from picking up any items while vanished. | true |
-| cancel-on-spell-cast | If true, the player will reappear on casting any spells. | true |
-| cancel-on-give-damage | If true, the player will reappear on giving damage. | true |
-| cancel-on-take-damage | If true, the player will reappear when taking damage. | true |
-| cancel-on-logout | If true, the buff will be removed when the player logs out. | false |
-
+| mob-radius | If any creature is within the radius and targets you, its target is set to null | true |
 
 Example:
 ````yaml
