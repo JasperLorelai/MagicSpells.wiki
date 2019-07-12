@@ -162,6 +162,7 @@
 * [Resist Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Resist-Spell)
 * [See Health Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/See-Health-Spell)
 * [Spell Haste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Haste-Spell)
+* [Stealth Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Stealth-Spell)
 * [Stone Vision Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Stonevision-Spell)
 * [Walkway Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Walkway-spell)
 * [Water Walk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Waterwalk-Spell)
