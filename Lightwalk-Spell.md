@@ -1,17 +1,20 @@
-Buff spell that Lights your path.(Creates fake light sources, can be laggy)
+Buff spell that Lights your path.
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| null | NO OPTIONS FOR THIS SPELL | null |  
+| material | material of the light block | glowstone |
+| allowed-types | material list to allow the light block to spawn | null |
 
 Example:
 ````yaml
 lightwalk:
     spell-class: ".buff.LightwalkSpell"
     name: lightwalk
-    spell-icon: glowstone
+    cast-item: golden_boots
     description: Light your path.
-    cast-item: 317
+    material: glowstone
+    allowed-types:
+        - grass_block
     cost:
         - mana 25
         - torch 3
