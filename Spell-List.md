@@ -142,6 +142,7 @@
 * [Armor Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armor-Spell)
 * [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
 * [Clarity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Clarity-Spell)
+* [Damage Empower Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Damage-Empower-Spell)
 * [Empower Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Empower-Spell)
 * [Flamewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Flamewalk)
 * [Frostwalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Frost-Walk)
