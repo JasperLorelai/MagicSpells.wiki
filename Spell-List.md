@@ -149,7 +149,7 @@
 * [Frostwalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Frost-Walk)
 * [Gills Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Gills-Spell)
 * [Haste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Haste-Spell)
-* Impact Record Spell
+* [Impact Record Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Impact-Record-Spell)
 * [Invisibility Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Invisibility-Spell)
 * [Invulnerability Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Invulnerability-Spell)
 * [Lifewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lifewalk-Spell)
