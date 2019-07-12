@@ -13,9 +13,6 @@ Buff Spell. This spell lets the caster fly through the air, which works the same
 | max-y | The maximum height y-value a player can fly. | 260 |
 | max-altitude | The maximum altitude (blocks above ground) the player can fly. | 100 |
 | cancel-on-land| Whether the windwalk effect is canceled upon landing on the ground. | true |
-| cancel-on-teleport | Whether the windwalk effect is canceled when the caster teleports (more than 50 blocks).| true |
-| cancel-on-logout| Whether the windwalk effect is canceled when the caster logs out. | true |
-----
 
 ### Spell Default:
 
