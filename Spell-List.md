@@ -158,9 +158,9 @@
 * [Mana Regen Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Mana-Regen-Spell)
 * [Minion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Minion-Spell)
 * [Reach Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Reach-Spell)
-* Reflect Spell
+* [Reflect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Reflect-Spell)
 * [Resist Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Resist-Spell)
-* See Health Spell
+* [See Health Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/See-Health-Spell)
 * [Spell Haste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Haste-Spell)
 * [Stone Vision Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Stonevision-Spell)
 * [Walkway Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Walkway-spell)
