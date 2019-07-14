@@ -5,7 +5,7 @@ The EnderChest spell is an instant spell that Opens the enderchest inventory of 
 
 If the caster has the `magicspells.advanced.enderchest` permission, they can specify a player name to open that player's ender chest instead. Example: `/cast enderchest Yu_Tah`
 
-## Spell Default
+## Spell Example
 
 ````yaml
 Enderchest:
