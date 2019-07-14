@@ -7,19 +7,28 @@ Function: A spell throws an item like a projectile for example, throwing a block
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
 | item | Type of the item. | iron_sword | 
-| item | Type of the item. | iron_sword | 
-| item | Type of the item. | iron_sword | 
-| item | Type of the item. | iron_sword | 
-| item | Type of the item. | iron_sword | 
-| speed | Speed the projectile launches at | 1 |  
-| vert-speed | How fast upwards the projectile is launched | 0 |  
-| hit-radius | The hit-radius of the projectile | 1 |  
-| y-offset | From what y coordinate, relative to the caster, the projectile launches from | 0 |  
-| pages | The amount of pages the book contains | n/a (must be assigned int value) |  
-| gravity| Whether or not the item eventually falls to the ground | true |
-| spell-on-hit-entity |Which spell to cast on the projectile colliding with an entity `players,monsters,animals| null (requires value) |
-| spell-on-hit-ground|Which spell to cast on the projectile colliding with the ground| null (requires value) |
-
+| spell-delay | Delay before casting the spell-on-delay. | 40| 
+| pickup-delay | Delay before entities are able to pick up the item. | 100 | 
+| remove-delay | Delay before the item is removed. | 100 | 
+| tick-interval | How often to play the particle effect and check hitboxes. It will check every X ticks. | 1 | 
+| spell-interval | Interval between casting spell-on-tick. | 2 | 
+| item-name-delay | Delay before applying the name to the item. | 10 | 
+| special-effect-interval | Interval between playing effects. | 2 | 
+| speed | Speed the projectile launches at. | 1 | 
+| y-offset | From what y coordinate, relative to the caster, the projectile launches from. | 0 |  
+| hit-radius | The hit-radius of the projectile. | 1 |
+| vert-speed | How fast upwards the projectile is launched. | 0 |
+| vertical-hit-radius | The vertical-hit-radius of the projectile. | 1.5 |  
+| rotation-offset | Turns the start location around a specified angle. | 0 |
+| stop-on-hit-ground | Whether the projectile should stop when it hits ground. | true |
+| gravity | Whether or not the item eventually falls to the ground. | true |
+| relative-offset | Relative offset applied at the start location. | "0,0,0" |  
+| item-name | Name of the item. | "" |  
+| spell-on-tick | Spell to cast when the projectile continues flying. | "" |  
+| spell-on-delay | Spell to cast after a delay. | "" |  
+| spell-on-hit-entity | Spell to cast when the projectile hits an entity. | "" |  
+| spell-on-hit-ground | Spell to cast when the projectile hits ground. | "" | 
+ 
 Example:
 ````yaml
 itemprojectilepainspell:
