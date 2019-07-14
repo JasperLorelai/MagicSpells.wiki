@@ -5,12 +5,11 @@
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| x | The x position to travel to | 0 |
-| y | The y position to travel to  | 150 |
-| z | The z position to travel to | 0 |
-| cruising-altitude | The height the caster will fly to before flying toward the target position. | 150 |
 | speed | The speed you travel at | 1.5 |
-| mount |  If set, the caster will ride a mount for the flight. I wouldn't really rely on this. | empty |
+| x | The x position to travel to | 0 |
+| z | The z position to travel to | 0 |
+| interval | Interval between traveling | 5 |
+| cruising-altitude | The height the caster will fly to before flying toward the target position. | 150 |
 
 ## **Example:**
 ```yaml
@@ -20,9 +19,7 @@ flightpath:
     cast-item: stick
     cooldown: 20
     x: 0 
-    y: 70 
     z: 0
     cruising-altitude: 150 
     speed: 1.5 
-    mount: "" 
 ```
