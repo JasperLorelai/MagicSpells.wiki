@@ -6,8 +6,9 @@
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| food  | How much hunger to restore to restore!  |  4  |
-| saturation  | How much saturation to add before your hunger decays  |  2.5  |
+| food | How much hunger to restore. | 4 |
+| saturation | How much saturation to add before your hunger decays. | 2.5 |
+| max-saturation | Max saturation. | 0 |
 
 **Example:**
 ````yaml
