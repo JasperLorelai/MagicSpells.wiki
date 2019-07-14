@@ -6,6 +6,11 @@ Function: A spell throws an item like a projectile for example, throwing a block
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
+| item | Type of the item. | iron_sword | 
+| item | Type of the item. | iron_sword | 
+| item | Type of the item. | iron_sword | 
+| item | Type of the item. | iron_sword | 
+| item | Type of the item. | iron_sword | 
 | speed | Speed the projectile launches at | 1 |  
 | vert-speed | How fast upwards the projectile is launched | 0 |  
 | hit-radius | The hit-radius of the projectile | 1 |  
