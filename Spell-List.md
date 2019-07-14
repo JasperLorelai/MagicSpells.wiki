@@ -20,20 +20,20 @@
 * [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
 * [Confusion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConfusionSpell)
 * [Conjure Book Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell)
-* Conjure Firework Spell
+* [Conjure Firework Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureFireworkSpell)
 * [Conjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell)
 * [Craft Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CraftSpell)
 * [Dowse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DowseSpell)
 * [Enchant Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnchantSpell)
 * [Ender Chest Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderchestSpell)
-* [Firenova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Firenova-Spell)
-* [Flight Path Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FlightPathSpell) 
+* [Firenova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Firenova-Spell) - Deprecated in 4.0
+* [Flight Path Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FlightPathSpell)
 * [Food Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FoodSpell)
 * [Forcepush Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcepushSpell)
-* [Freeze Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FreezeSpell)
+* [Freeze Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FreezeSpell) - Deprecated in 4.0
 * [Gate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GateSpell)
-* Item Bomb Spell
-* [Item Projectile Spel](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
+* Item Bomb Spell - Deprecated in 4.0
+* [Item Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
 * [Leap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LeapSpell)
 * [Magnet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagnetSpell)
 * [Mana Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ManaSpell)
@@ -41,21 +41,21 @@
 * [Particle Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Projectile-Spell)
 * [Phase Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PhaseSpell)
 * [Portal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Portal-Spell)
-* [Prayer Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Prayer-Spell)
+* [Prayer Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Prayer-Spell) - Deprecated in 4.0
 * [Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Projectile-Spell)
 * [Purge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Purge-Spell)
 * [Recall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Recall-Spell)
 * [Repair Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Repair-Spell)
 * [Ritual Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Ritual-Spell)
 * [Roar Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Roar-Spell)
-* Steed Spell
+* [Steed Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Steed-Spell)
 * [Throw Block Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Throw-Block-Spell)
 * [Time Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TimeSpell)
 * [Unconjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/UnconjureSpell)
-* Variable Cast Spell
+* [Variable Cast Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/VariableCastSpell)
 * [Velocity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell)
 * [Wall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wall-Spell)
-* [Wither Skull Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wither-Skull-Spell)
+* [Wither Skull Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wither-Skull-Spell) - Deprecated in 4.0
 
 ## Targeted Spells
 ### External
