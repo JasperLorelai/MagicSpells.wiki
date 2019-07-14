@@ -8,17 +8,33 @@ Functionality: A ranged mechanic which shoots in a line that travels instantly t
 
 Configuration:
 
-`spell` the spell to cast on hit. Expects a string value and defaults to `null`, which will error.  
-`block-type` the block that will be used in the effect. Expects a block value and defaults to `iron_block` or `42`.  
-`beam-width` the hit radius of the beam. Expects an integer value and defaults to `1`.  
-`y-offset` the starting position of the beam's trajectory according to the caster's location. Expects an integer value and defaults to `0.5`.  
-`remove-delay` the amount of time it takes for the block effect to disappear after cast. Expects an integer value and defaults to `40`.  
-`rotation-x` the rotation of the block effect around the X-axis. Expects an integer value and defaults to `0`.  
-`rotation-y` the rotation of the block effect around the Y-axis. Expects an integer value and defaults to `0`.  
-`small` the size of the block effect. Expects a Boolean value and defaults to `false`.  
-`use-hp-fix` will the armor stands posing as the blocks in this spell be unkillable. Expects a boolean value and defaults to `false`.  
-`max-distance` the distance the beam will travel before dissipating. Expects an integer value and defaults to `20`.  
-`interval` how often to play the spell's listed effects. Expects an integer value and defaults to `1`.  
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| block-type | Type of the block used in the spell | stone |
+| relative-offset | Modifies the start location of the beam by the defined vector. | 0,0.5,0 |
+| target-relative-offset | Modifies the entity target location of the beam by the defined vector. | 0,0.5,0 |
+| remove-delay | Delay before removing the blocks | 40 | 
+| health | Health of each block | 2000 | 
+| hit-radius | Radius around the beam that will be collided with. | 2 | 
+| max-distance | Max distance it will travel before removal. | 30 |
+| vertical-hit-radius | Radius of the vertical collision. | 2 | 
+| gravity | How fast the beam falls, roughly in blocks per travelled distance. | 0 |
+| y-offset | Starting position of the beam according to caster's location. (Overrides relative-offset) | 0 |
+| interval | How often it will play the spell's listed effects in ticks. | 1 |
+| rotation | Rotation of the beam over time and distance to the degree given. | 0 | 
+| rotation-x | Rotation of the beam around its x axis | 0 | 
+| rotation-y | Rotation of the beam around its y axis | 0 | 
+| rotation-z | Rotation of the beam around its z axis | 0 | 
+| beam-vert-offset | Starting position vertically. | 0 |
+| beam-horiz-offset | Starting position horizontally. | 0 |  
+| small | Whether the blocks should be smaller. | false | 
+| use-hp-fix | Whether to use the hp fix. | false | 
+| change-pitch | Whether to change start location's pitch. | true | 
+| stop-on-hit-entity | Should the beam stop itself when it hits an entity? | false |
+| stop-on-hit-ground | Should the beam stop itself when it hits ground? | false |   
+| spell | The spell cast on hit. | "" | 
+| spell-on-end | The spell cast on beam's end position. | "" | 
+| spell-on-hit-ground | The spell cast when the beam hits ground. | "" | 
 
 Example:
 
