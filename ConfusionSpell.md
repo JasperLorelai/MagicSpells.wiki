@@ -6,7 +6,7 @@
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| range  | The radius of the spell.  | 10  |
+| radius | The radius of the spell. | 10 |
 
 **Example:**
 ````yaml
@@ -15,7 +15,7 @@ confusion:
   description: Cause nearby monsters to attack each other.
   cast-item: stick
   cooldown: 20
-  range: 10
+  radius: 10
   cost:
       - mana 30
   str-cost: 30 mana
