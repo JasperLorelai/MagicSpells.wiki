@@ -1,7 +1,8 @@
 # EnchantSpell
 
 ###  Description:
-This spell allows the caster to enchant an item with the provided enchantments.You can find a list of enchantment names [here.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
+This spell allows the caster to enchant an item with the provided enchantments. 
+You can find a list of enchantment names [here.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
 
 **Qualified Name:** _com.nisovin.magicspells.spells.instant.EnchantSpell_
 
@@ -9,19 +10,13 @@ This spell allows the caster to enchant an item with the provided enchantments.Y
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/EnchantSpell.java)
 
-### Configuration Options:
-<table>
-  <tr>
-    <th>Option</th>
-    <th>Description</th>
-    <th>Default Value</th>
-  </tr>
-  <tr>
-    <td>enchantments</td>
-    <td>Which enchantments to use for the spell, and what level they are</td>
-    <td>null</td>
-  </tr>
-</table>
+Configuration:
+
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| enchantments | Which enchantments to use for the spell, and what level they are. | null |
+| safe-enchants | Whether to use safe enchants | true |
+
 
 ### Spell Example
 
@@ -29,9 +24,9 @@ This spell allows the caster to enchant an item with the provided enchantments.Y
 Holy_Sword:
      spell-class: ".instant.EnchantSpell"
      enchantments:
-          DAMAGE_ALL: 5
-          DAMAGE_UNDEAD: 3
-          KNOCKBACK: 2
+          - unbreaking 1
+          - knockback 1
+          - fire_aspect 1
 ```
 
 ### Notes:
