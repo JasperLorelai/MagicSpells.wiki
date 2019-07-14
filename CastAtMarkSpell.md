@@ -1,5 +1,5 @@
 # Cast At Mark Spell
-##### Instant spell. Casts a spell at your mark!.
+##### Instant spell. Casts a spell at your mark.
 
 
 **Configuration Options**:
