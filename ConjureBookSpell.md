@@ -1,19 +1,18 @@
 # Conjure Book Spell
 **Description:** Spell conjures a book formated by the configuration.
 
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/ConjureBookSpell.java)
 
 ## Configuration:
-|       Option       |                                                                     Description                                                                    | Variable Type | Default Value |
-|:------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|:-------------:|
-| `add-to-inventory` | Defines if the book should be dropped or spawned in the next free slot.                                                                            |    Boolean    |      true     |
-|   `pickup-delay`   | If `add-to-inventory` is set to false, this will determine the pickup delay in server ticks.                                                       |    Integer    |       0       |
-|       `title`      | Supports color codes and the spell [parameters](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell#parameters)                  |     String    |      Book     |
-|      `author`      | Supports color codes and the spell [parameters](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell#parameters)                  |     String    |     Steve     |
-|       `pages`      | String list that supports color codes and the spell [parameters](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell#parameters) |  String List  |      null     |
-|       `lore`       | Item lore. Supports color codes.                                                                                                                   |  String List  |      null     |
-|      `gravity`     | Defines whether the dropped item should float.                                                                                                     |    Boolean    |      true     |
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| pickup-delay | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
+| gravity | Defines whether the dropped item should float. | true |
+| add-to-inventory | Defines if the book should be dropped or spawned in the next free slot. | true |
+| title | Title of the book. | "Book" |
+| author | Author of the book. | "Steve" |
+| pages | String list, supports color codes. | null |
+| lore | Item lore, supports color codes.  | null |
 
 # Example:
 ```yml
@@ -30,7 +29,7 @@ book:
         effect: particlecloud
         particle-name: endRod
         radius: 2
-        radius-per-tick: .01
+        radius-per-tick: 0.01
         duration: 100
-        y-offset: .2
+        y-offset: 0.2
 ```
