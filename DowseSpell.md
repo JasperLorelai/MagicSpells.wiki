@@ -6,12 +6,12 @@
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| block-type  | The [block type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to find. Overrides entity-type.  |    |
-| entity-type  | The [entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) to find  |    |
-| rotate-player  | Whether to rotate the player to face the found block/entity.  |  true  |
-| set-compass  | Whether to set the compass target to the found block/entity.  |  true  |
-| str-not-found  | The message that is displayed when the block is not found.  |  No dowsing target found.  |
-| radius  | The search radius. Affected by Spell Power  |  4  |
+| block-type | The [block type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to find. Overrides entity-type. | "" |
+| entity-type  | The [entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) to find | "" |
+| str-not-found | The message that is displayed when the block is not found. | No dowsing target found. |
+| radius | The search radius. Affected by Spell Power | 4 |
+| set-compass | Whether to set the compass target to the found block/entity. | true |
+| rotate-player | Whether to rotate the player to face the found block/entity. | true |
 
 **Examples:**
 ````yaml
