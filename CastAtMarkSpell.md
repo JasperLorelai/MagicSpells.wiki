@@ -6,8 +6,8 @@
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| mark-spell  | The internal name of the mark spell.  |   |
-| spell  | The internal name of the spell you want to cast at the mark.  |   |
+| mark-spell  | The internal name of the mark spell.  | "" |
+| spell  | The internal name of the spell you want to cast at the mark.  | "" |
 | str-no-mark  | The message to send when the player doesn't have a mark set.  | You do not have a mark specified  |
 
 **Example:**
