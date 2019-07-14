@@ -4,9 +4,9 @@ Instant spell. Marks the caster's location, used with other spells.
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| permanent-marks | Whether the marks are permanent | true |
-| use-as-respawn-location | Whether the mark should be used as a respawn location  | false |
-| enable-default-marks | Whether to enable default marks | false |
+| permanent-marks | Whether the marks are permanent. | true |
+| enable-default-marks | Whether to enable default marks. | false |
+| use-as-respawn-location | Whether the mark should be used as a respawn location. | false |
 | default-mark | Location of the default mark, format: world, x, y, z, yaw, pitch | world,0,0,0 |
 
 **Example:**
