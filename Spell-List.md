@@ -95,8 +95,9 @@
 * Grip Spell
 * [Heal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HealSpell)
 * Hold Right Spell
-* Homing Arrow Spell
+* Homing Arrow Spell - Deprecated in 4.0
 * Homing Missile Spell
+* [Homing Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell)
 * [Levitate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Levitate-Spell)
 * [Lightning Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lightning-Spell)
 * Magic Bond Spell
