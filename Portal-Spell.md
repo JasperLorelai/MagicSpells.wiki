@@ -18,8 +18,8 @@ Instant Spell that opens a portal to your marked location for a short time, whic
 | str-no-mark | Message displayed when the mark-spell doesn't have a marked location. | "You have not marked a location to make a portal to." |
 | str-too-far | Message displayed when you are too far from the marked location. | "You are too far away from your marked location." |
 | str-too-close | Message displayed when you are too close to the marked location. | "You are too close to your marked location." |
-| str-teleport-cost-fail | Message displayed when you dont have enough reagents to pass through the portal. | "" |
-| str-teleport-cooldown-fail | Message displayed when your portal is cooldown and you try to go through it. | "" |
+| str-teleport-cost-fail | Message displayed when you don't have enough reagents to pass through the portal. | "" |
+| str-teleport-cooldown-fail | Message displayed when your portal is on cooldown and you try to go through it. | "" |
 
 Example:
 ````yaml
