@@ -1,15 +1,21 @@
 Instant Spell that forces nearby enemies to attack you.
 
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- | 
+| radius | Radius of the spell. | 8 |
+| str-no-target | Message sent to the caster when there are no targets. | "No targets found." |
+| cancel-if-no-targets | Whether the spell should be cancelled when there are no targets. | true |
+
 Example:
 ````yaml
 roar:
     spell-class: ".instant.RoarSpell"
     name: roar
-    spell-icon: mob_spawner
     description: Forces nearby enemies to attack you.
     cast-item: book
     cooldown: 15
-    range: 8
+    radius: 8
+    can-target: monsters
     cost:
         - mana 10
     str-cost: 10 mana
