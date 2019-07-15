@@ -64,7 +64,7 @@
 * [Age Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AgeSpell)
 * [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
 * [Blink Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlinkSpell)
-* Bomb Spell
+* [Bomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BombSpell)
 * [Build Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Build-Spell)
 * [Capture Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Capture-Spell)
 * [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
