@@ -15,8 +15,9 @@
 
 
 #### Example:
-```
+````yaml
 unconjure:
     spell-class: ".instant.UnconjureSpell"
     items:
         - paper 64
+````
