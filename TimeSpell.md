@@ -9,8 +9,8 @@ Spell Power does not affect this spell.
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| str-announce | The message to send to all players in the world when the time is changed. | The sun suddenly appears in the sky. |
 | time-to-set | The time to set. This is a number from 0 to 24000. Some approximate values are: 0 is dawn, 6000 is noon, 12000 is dusk, and 18000 is midnight. | 0 |
+| str-announce | The message to send to all players in the world when the time is changed. | The sun suddenly appears in the sky. |
 
 ----
 
