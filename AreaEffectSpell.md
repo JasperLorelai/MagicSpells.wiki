@@ -16,7 +16,7 @@ The 'Area of Effect' spell is used for converting, or applying, all spells liste
 | fail-if-no-targets | If set to false, if the aoe fails to find targets, it won't play any effects specified on it. | Boolean | true |
 | spell-source-in-center | If point-blank is set to false and this to true, it will attempt to make the source of all targeted spells the center of the aoe. For example, if the aoe casts a HomingMissileSpell, the missile will spawn in the center of the aoe. | Boolean | false |
 
-### Examples
+### Examples:
 ```yaml
 sweep:
     spell-class: ".targeted.AreaEffectSpell"
