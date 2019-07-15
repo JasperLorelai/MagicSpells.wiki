@@ -5,16 +5,16 @@ The 'Area of Effect' spell is used for converting, or applying, all spells liste
 ### Configuration:
 | **Option** | **Description** | **Type** | **Default Value** |
 |----------- | --------------- | -------- | ----------------- |
-| `horizontal-radius` | | Double | 10 |
-| `vertical-radius` | | Double | 5 |
-| `point-blank` | While set to true, when casted the source of the aoe will be the caster. When it's set to false, the aoe center will be the block the caster was pointing at while casting the spell. | Boolean | true |
-| `cone` | If `point-blank` is set to true, which it is by default, this will make the aoe a cone instead of it being 360 degrees around the caster. Best way to explan it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | | 0 |
-| `fail-if-no-targets` | If set to false, if the aoe fails to find targets, it won't play any effects specified on it. | Boolean | true |
-| `max-targets` | | Integer  | 0 |
-| `spell-source-in-center` | If `point-blank` is set to false and this to true, it will attempt to make the source of all targeted spells the center of the aoe. For example, if the aoe casts a HomingMissileSpell, the missile will spawn in the center of the aoe. | Boolean | false |
-| `spells` | If empty, the spell will error. | String List | |
-| `location-target-modifiers` | | String List | |
-| `entity-target-modifiers` | | String List | |
+| location-target-modifiers | Modifier list for the targeted location. | String List | null |
+| entity-target-modifiers | Modifier list for each entity targeted by the AOE. | String List | null |
+| spells | List of spells to cast. | String List | null |
+| max-targets | Max targets for the AOE. | Integer  | 0 |
+| cone | If point-blank is set to true, which it is by default, this will make the aoe a cone instead of it being 360 degrees around the caster. Best way to explan it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | 0 |
+| vertical-radius | Vertical hit radius for the AOE. | Double | 5 |
+| horizontal-radius | Horizontal hit radius for the AOE. | Double | 10 |
+| point-blank | While set to true, when casted the start location of the aoe will be the caster's location. When it's set to false, the aoe center will be the block the caster was pointing at while casting the spell. | Boolean | true |
+| fail-if-no-targets | If set to false, if the aoe fails to find targets, it won't play any effects specified on it. | Boolean | true |
+| spell-source-in-center | If point-blank is set to false and this to true, it will attempt to make the source of all targeted spells the center of the aoe. For example, if the aoe casts a HomingMissileSpell, the missile will spawn in the center of the aoe. | Boolean | false |
 
 ### Examples
 ```yaml
