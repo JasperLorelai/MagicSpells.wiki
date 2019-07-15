@@ -1,14 +1,18 @@
 # Cleanse Spell
-##### Targeted spell. Removes debuffs/buffs and BuffSpells.
-
+##### Targeted spell. Removes debuffs/buffs and Spells like buffs, stuns, dots, silences, levitates.
 
 **Configuration Options**:
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| target-players  | Whether to target players or not.  |  true  |
-| target-non-players  | Whether to target nonplayers or not.  |  false  |
-| remove  | ***list*** of [debuffs/buffs](https://minecraft.gamepedia.com/Status_effect) to remove(Use "buff:{internalname}" to remove BuffSpells).  |  "fire", "17", "19", "20"  |
+| remove  | list of [debuffs/buffs](https://minecraft.gamepedia.com/Status_effect) to remove. | "fire", "17", "19", "20" |
+
+To remove spells use those prefixes:
+  * `buff:buffSpellName`
+  * `dot:dotSpellName`
+  * `stun:stunSpellName`
+  * `silence:silenceSpellName`
+  * `levitate:levitateSpellName`
 
 **Example:**
 ````yaml
