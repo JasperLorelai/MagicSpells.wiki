@@ -2,28 +2,48 @@ Projectile Spell that shoots a normal entity projectile.
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| projectile |	The type of projectile. Options are arrow, snowball, egg, and enderpearl. For more information, see below. | arrow |
-| velocity | The velocity of the projectile. Leaving it at 0 will use the default velocity. | 0 |
-| apply-spell-power-to-velocity | Whether to apply the Spell Power for this spell to the velocity. | false |
-| horizontal-spread | Increases projectile 'spread' (decreases accuracy) horizontally. | 0 |
-| vertical-spread | Increases projectile 'spread' (decreases accuracy) vertically. | 0 |
-| require-hit-entity | Whether the projectile must hit an entity in order to cause its effects. | false |
-| cancel-damage | Whether to cancel normal projectile damage. | true |
-| remove-projectile | Whether to remove the projectile once it has landed. | true |
-| target-players | Whether this spell is allowed to hit players. | false |
-| allow-target-change |	Whether the targeted entity can be changed (for example, the reflect spell will attempt to change the target to the caster instead). | true |
-| max-distance | The max distance the projectile can be fired before the spell effects are not allowed. Setting this to 0 means infinite distance. | 0 |
-| spells | A list of spells to trigger when the projectile lands. | (none) |
-| aoe-radius |	If this is greater than 0, the spell will act as an area of effect spell instead. Rather than casting the spell(s) at the landing location of the projectile, it will cast the spell(s) on every entity in this range. | 0 |
+| projectile-type | The type of projectile. For more information, see below. | arrow |
+| relative-offset | Relative offset applied at the start location. | "0,1.5,0" |
+| tick-interval | How often to play the particle effect and check hitboxes (in ticks) | 1 | 
+| spell-interval | Casts the spell-on-tick each defined ticks | 20 |
+| special-effect-interval | How often to play the particle effects (in ticks) | 0 |
+| rotation | Rotation of the start direction in angles. | 0 |
+| velocity | The velocity of the projectile. | 1 |
+| hit-radius | How far from the center of the particle to look for entities to hit. | 2 |  
+| vertical-hit-radius | How far vertically from the center of the particle to look for entities to hit. | 2 |
+| vertical-spread | Effectively the opposite of vertical accuracy. A higher number means less accurate. | 0 |
+| horizontal-spread | Effectively the opposite of horizontal accuracy. A higher number means less accurate. | 0 |
+| gravity | Should gravity be applied to the projectile? | true |
+| charged | Should the wither skull be charged? | false |
+| stop-on-modifier-fail | Whether the projectile should disappear if projectile-modifiers will fail | true | 
+| max-duration | The maximum duration this projectile is allowed to exist. | 10 | 
+| spell | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |  
+| spell-on-hit-air | The spell to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" | 
+| spell-on-hit-ground | The spell to cast when the projectile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" | 
+| spell-on-modifier-fail | The spell to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires projectile-modifiers) | "" |  
+| spell-after-duration | The spell to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" | 
+| projectile-modifiers | Modifier list for the projectile, if modifier check wont pass, the projectile will stop flying. | null | 
 
-**Projectile Type**
+**Projectile Types**
 * Arrow
-* Snowball
+* Dragonfireball
 * Egg
-* Enderpearl = The enderpearl cannot be used to hit other entities, only the ground.
-* (item) = It can only be used to hit the ground and players.
-
-
+* Enderpearl
+* Fireball
+* Fishhook
+* Largefireball
+* Lingeringpotion
+* Llamaspit
+* Shulkerbullet
+* Smallfireball
+* Snowball
+* Spectralarrow
+* Splashpotion
+* Thrownexpbottle
+* Thrownpotion
+* Tippedarrow
+* Trident
+* Witherskull
 
 Example:
 ````yaml
@@ -34,15 +54,15 @@ explosivearrow:
     description: Cause an explosion where an arrow lands
     cast-item: blaze_rod
     cooldown: 30
-    projectile: arrow
-    velocity: 0
-    require-hit-entity: false
-    cancel-damage: true
-    remove-projectile: true
-    max-distance: 25
-    spells: [explode]
+    projectile-type: arrow
+    velocity: 1
+    max-duration: 3
+    spell: explode
+    spell-on-hit-ground: explode
     cost:
         - mana 25
+        - gunpowder 1
+        - arrow 1
     str-cost: 25 mana, 1 gunpowder, and 1 arrow
     str-cast-self: You fire an explosive arrow.
 ````
