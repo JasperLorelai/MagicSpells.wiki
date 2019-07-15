@@ -26,20 +26,19 @@ sweep:
     cone: 45
     spells: [pain]
     effects:
-      Sound:
-        position: caster
-        sound: entity.player.attack.sweep
-      Particles:
-        position: special
-        effect: particles
-        forward-offset: 1
-        height-offset: 1
-        particle-name: sweepAttack
-        horiz-spread: 1
-        vert-spread: 1
-        count: 10
-        speed: 0
-
+        Sound:
+            position: caster
+            sound: entity.player.attack.sweep
+        Particles:
+            position: special
+            effect: particles
+            forward-offset: 1
+            height-offset: 1
+            particle-name: SWEEP_ATTACK
+            horiz-spread: 1
+            vert-spread: 1
+            count: 10
+            speed: 0
 pain:
     spell-class: ".targeted.PainSpell"
     damage: 2
