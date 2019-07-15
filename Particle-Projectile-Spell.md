@@ -29,8 +29,8 @@ Projectile Spell that shoots particles.
 | hit-radius | How far from the center of the particle to look for entities to hit. | 1.5 |  
 | vertical-hit-radius | How far vertically from the center of the particle to look for entities to hit. | 1.5 |
 | max-entities-hit | How many targets can it hit before it disappears. | 0 |
-| hug-surface | Whether this projectile should hug the surface rather than follow an arc. If this is true, the projectile-gravity will be ignored. | false | 
 | height-from-surface | If hug-surface is true, this controls how high off the ground the projectile is. | 0.6 | 
+| hug-surface | Whether this projectile should hug the surface rather than follow an arc. If this is true, the projectile-gravity will be ignored. | false | 
 | controllable | If set to true, the projectile will follow your cursor's direction | false | 
 | change-pitch | If set to false, the projectile's start location will set its pitch to 0 | true | 
 | hit-self | Whether the projectile should hit the caster. | false |  
@@ -47,16 +47,7 @@ Projectile Spell that shoots particles.
 | power-affects-velocity | Whether the spell power affects the velocity of the projectile. | true |  
 | can-target | Target list for the projectile. (overrides hit-self, hit-players, hit-non-players) | null | 
 | projectile-modifiers | Modifier list for the projectile, if modifier check wont pass, the projectile will stop flying. | null | 
-| interactions | Interaction list (- projectileToCollideWith spellOnCollision) | null | 
-
-| tick-interval | How often to play the particle effect. It will play every X ticks. | 2 |  
-| special-effect-interval | How often to play the “special” spell effect. This is based on tick-interval (meaning multiply the two together to get how often the effect will play in game ticks) | 0 |  
-| spell-interval | Used with the hit-air-during option. | 20 |  
-| particle-name | The type of particle effect. | reddust |  
-| particle-speed | The speed of the individual particles in the effect. Also sometimes changes other things, depending on the effect. | 0.3 |  
-| particle-count | How many particles in the effect. | 15 |  
-| particle-horizontal-spread | How far apart particles are spread horizontally in the effect. | 0.3 |  
-| particle-vertical-spread | How far apart particles are spread vertically in the effect. | 0.3 |  
+| interactions | Interaction list (- projectileToCollideWith spellOnCollision) | null |   
 | spell | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |  
 | spell-on-hit-air | The spell to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires hit-air-at-end) | "" | 
 | spell-on-hit-self | The spell to cast when the projectile hits the caster. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires hit-self) | "" | 
