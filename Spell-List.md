@@ -67,75 +67,73 @@
 * Bomb Spell
 * [Build Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Build-Spell)
 * [Capture Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Capture-Spell)
-* Carpet Spell
+* [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
 * [Chain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Chain-Spell)
 * [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
-* Collision Spell
+* [Collision Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CollisionSpell)
 * [Combust Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Combust-Spell)
-* Conversation Spell
+* [Conversation Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConversationSpell)
 * [Cripple Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cripple-Spell)
-* Custom Name Visibility Spell
+* [Custom Name Visibility Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CustomNameVisibilitySpell)
 * [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
 * [Destroy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Destroy-Spell)
 * [Disarm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disarm-Spell)
-* Disguise Spell
+* [Disguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disguise-Spell)
 * [DoT Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dot-Spell)
 * [Drainlife Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Drainlife-Spell)
-* Entity Select Spell
-* Entity Silence Spell
+* [Entity Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntitySilenceSpell)
 * [Entomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntombSpell)
-* Explode Spell
-* Farm Spell
+* [Explode Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ExplodeSpell)
+* [Farm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FarmSpell)
 * [Fireball Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Fireball-Spell)
-* Fly Spell
+* [Fly Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Fly-Spell)
 * [Force Bomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Forcebomb-Spell)
 * [Force Toss Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcetossSpell)
 * [Geyser Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GeyserSpell)
-* Glide Spell
-* Grip Spell
+* [Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlideSpell)
+* [Grip Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GripSpell)
 * [Heal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HealSpell)
-* Hold Right Spell
 * Homing Arrow Spell - Deprecated in 4.0
-* Homing Missile Spell
+* Homing Missile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingMissileSpell)
 * [Homing Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell)
 * [Levitate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Levitate-Spell)
 * [Lightning Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lightning-Spell)
-* Magic Bond Spell
+* [Magic Bond Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagicBondSpell)
 * [Materialize Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Materialize-Spell)
 * [Modify Cooldown Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modify-Cooldown-Spell)
-* Mount Spell
+* [Mount Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MountSpell)
 * [Nova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/NovaSpell)
 * [Offset Location Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Offset-Location-Spell)
-* Orbit Spell
+* [Orbit Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/OrbitSpell)
 * [Pain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Pain-Spell)
-* Parse Spell
-* Particle Cloud Spell
-* Paste Spell
+* [Parse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ParseSpell)
+* [Particle Cloud Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ParticleCloudSpell)
+* [Paste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PasteSpell)
 * [Potion Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-Spell)
 * [Pulser Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Pulser-Spell)
-* Regrow Spell
-* Remove Marks Spell
-* Replace Spell
-* Resource Pack Spell
-* Rewind Spell
+* [Regrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RegrowSpell)
+* [Remove Marks Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RemoveMarksSpell)
+* [Replace Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ReplaceSpell)
+* [Resource Pack Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ResourcePackSpell)
+* [Rewind Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RewindSpell)
 * [Rotate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RotateSpell)
-* Shadowstep Spell
-* Shear Spell
+* [Shadowstep Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ShadowstepSpell)
+* [Shear Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ShearSpell)
 * [Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell)
-* Skin Spell
-* Slime Size Spell
-* Spawn Monster Spell
-* Spawn Tnt Spell
+* [Skin Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SkinSpell)
+* [Slime Size Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SlimeSizeSpell)
+* [Spawn Monster Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnMonsterSpell)
+* [Spawn Tnt Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnTntSpell)
 * [Stun Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/StunSpell)
-* Summon Spell
+* [Summon Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SummonSpell)
 * [Switch Health Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Switch-Health-Spell)
-* Telekinesis Spell
+* [Telekinesis Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TelekinesisSpell)
 * [Teleport Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Teleport-Spell)
-* Totem Spell
-* Transmute Spell
-* Tree Spell
-* Undisguise Spell
-* Vines Spell
+* [Totem Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TotemSpell)
+* [Transmute Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TransmuteSpell)
+* [Tree Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TreeSpell)
+* [Undisguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/UndisguiseSpell)
+* [Vines Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/VinesSpell)
 * [Volley Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Volley-Spell)
 * [Zap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Zap-Spell)
 
