@@ -1,15 +1,20 @@
 Instant spell that kills all monsters and animals around you.
 
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| radius | Radius of the spell. | 15 |
+| entities | Entity list (if null, can target all entities). | null |
+
 Example:
 ````yaml
 purge:
     spell-class: ".instant.PurgeSpell"
     name: purge
-    spell-icon: potion:16396
     description: Kill all monsters and animals around you.
     cast-item: bone
     cooldown: 60
-    range: 8
+    radius: 8
+    can-target: monsters,animals
     cost:
         - mana 50
     str-cost: 50 mana
