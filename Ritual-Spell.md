@@ -3,15 +3,16 @@ Instant spell. The ritual spell allows you to create spells that must be cast by
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
 | ritual-duration | The duration of the ritual, in server ticks. | 200 |
-| req-participants | The number of ritual participants required for the ritual to be successful. | 3 |
-| need-spell-to-participate | Whether a participant needs to know the spell to participate in the ritual. | false |
-| show-progress-on-exp-bar | Whether to show the ritual's progress on the experience bar. | true |
-| charge-reagents-immediately |	If this is true, the reagents for the spell will be removed from the caster at the beginning of the ritual. If this is false, they will be removed at the end, and only if the spell was successful. | true |
-| set-cooldown-immediately | If this is true, the cooldown for the spell will begin at the beginning of the ritual. If this is false, the cooldown will not start until the end of the ritual, and only if the spell was successful. |	true |
-| set-cooldown-for-all | If this is true, all players who participate in the ritual will have their cooldown set for the ritual spell as well. |	true |
-| spell | The internal name of the spell to cast when the ritual is complete. |	(none) |
 | tick-interval | How often the ritual updates, in server ticks. This affects how often the experience bar updates and how often it checks for player movement. | 5 |
 | effect-interval | How often to apply spell effects, in server ticks. This should be a multiple of tick-interval to work properly. | 20 |
+| req-participants | The number of ritual participants required for the ritual to be successful. | 3 |
+| set-cooldown-for-all | If this is true, all players who participate in the ritual will have their cooldown set for the ritual spell as well. | true |
+| show-progress-on-exp-bar | Whether to show the ritual's progress on the experience bar. | true |
+| set-cooldown-immediately | If this is true, the cooldown for the spell will begin at the beginning of the ritual. If this is false, the cooldown will not start until the end of the ritual, and only if the spell was successful. | true |
+| need-spell-to-participate | Whether a participant needs to know the spell to participate in the ritual. | false |
+| charge-reagents-immediately |	If this is true, the reagents for the spell will be removed from the caster at the beginning of the ritual. If this is false, they will be removed at the end, and only if the spell was successful. | true |
+| spell | The internal name of the spell to cast when the ritual is complete. |	(none) |
+| str-ritual-left | Message sent to someone who leaves an already-started ritual. | (empty) |
 | str-ritual-joined | Message sent to someone who joins an already-started ritual. | (empty) |
 | str-ritual-success | Message sent to all participants when the ritual is successful. | (empty) |
 | str-ritual-interrupted | Message sent to all participants when the ritual is interrupted by movement. | (empty) |
@@ -19,33 +20,45 @@ Instant spell. The ritual spell allows you to create spells that must be cast by
 
 Example:
 ````yaml
-summonhelper:
+summon_helper:
     spell-class: ".targeted.SummonSpell"
+    can-cast-with-item: false
+    can-cast-by-command: false
+    require-exact-name: false
     require-acceptance: true
     max-accept-delay: 90
     accept-command: accept
-    str-no-target: Player not found.
+    str-usage: |
+        Usage: /cast summon <playername>, or /cast summon 
+        while looking at a sign with a player name on the first line.
+    str-no-target: Target player not found.
     str-summon-pending: You are being summoned! Type /accept to teleport.
     str-summon-accepted: You have been summoned.
     str-summon-expired: The summon has expired.
 summon:
     spell-class: ".instant.RitualSpell"
-    description: Summon another player to your position. This ritual requires 3 participants.
     name: summon
+    spell-icon: portal
+    description: Summon another player to your position. This ritual requires 3 participants.
+    cast-item: stick
     cooldown: 300
     ritual-duration: 200
     req-participants: 3
-    need-spell-to-participate: false
-    show-progress-on-exp-bar: true
-    charge-reagents-up-front: false
-    spell: summonhelper
+    charge-reagents-immediately: true
+    set-cooldown-immediately: true
+    set-cooldown-for-all: true
+    spell: summon_helper
+    tick-interval: 5
+    effect-interval: 20
     cost:
-        - 331 5
-    str-cost: 5 redstone dust
+        - mana 75
+        - redstone 3
+        - iron_ingot 3
+    str-cost: 75 mana, 3 redstone, and 3 iron bars
     str-cast-self: You begin a summoning ritual.
     str-cast-others: "%a has begun a summoning ritual. Right-click to participate."
     str-ritual-joined: You have joined the summoning ritual.
     str-ritual-success: The summoning ritual is a success!
     str-ritual-interrupted: The summoning ritual has been interrupted.
-    str-ritual-fail: The summoning ritual has failed.
+    str-ritual-failed: The summoning ritual has failed.
 ````
