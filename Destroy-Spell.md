@@ -2,14 +2,14 @@ Targeted spell. This spell causes major destruction at the target location by th
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| horiz-radius | Horizontal radius | 3 | 
-| vert-radius | Vertical radius | 3 | 
-| velocity | Velocity | 0 | 
-| velocity-type | Options: out, up, fountain, random, randomup, down, toward, away, none | none | 
-| prevent-landing-blocks | If this is true, blocks will disappear rather than land on the ground. | false | 
+| vert-radius | Vertical radius | 3 |
+| horiz-radius | Horizontal radius | 3 |
 | falling-block-damage | The amount of damage caused when a falling block lands on a player. | 0 | 
-| block-types-to-throw | A list of block ids to throw. If this is not defined, it will throw all solid blocks except bedrock.	 | null | 
-| block-types-to-remove | A list of block ids to remove completely. If this is not defined, it will remove all non-solid blocks. | null | 
+| velocity | Velocity | 0 | 
+| velocity-type | Options: up, random, randomup, down, toward, away, none | none | 
+| prevent-landing-blocks | If this is true, blocks will disappear rather than land on the ground. | false | 
+| block-types-to-throw | A list of block materials to throw. If this is not defined, it will throw all solid blocks except bedrock. | null | 
+| block-types-to-remove | A list of block materials to remove completely. If this is not defined, it will remove all non-solid blocks. | null | 
 
 Example:
 ````yaml
@@ -18,5 +18,5 @@ destroy:
     horiz-radius: 3
     vert-radius: 3
     velocity: 1
-    velocity-type: fountain
+    velocity-type: randomup
 ````
