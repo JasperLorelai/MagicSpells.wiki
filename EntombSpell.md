@@ -1,7 +1,5 @@
 # **EntombSpell**
 
-### Description:
-
 Targeted Spell. Entombs the target
 
 ### Configuration Options:
@@ -12,7 +10,7 @@ Targeted Spell. Entombs the target
 | duration | Duration of the entomb (in ticks). | 20 |
 | allow-breaking | If the target is allowed to break tomb. | true |
 | close-top-and-bottom | Determines if the top and bottom of the tomb is open or not. .| true |
-| block-destroy-message | Message to send when someone tries to break the entomb | "" |
+| block-destroy-message | Message to send when someone tries to break the entomb. | "" |
 
 ### Spell Default:
 
