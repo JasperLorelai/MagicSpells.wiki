@@ -1,4 +1,4 @@
-Projectile Spell that shoots particles.
+Instant spell that shoots a projectile made of particles.
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
