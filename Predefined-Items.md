@@ -66,10 +66,10 @@ You can give yourself predefined items using the command: `/c magicitem (predefi
 |  `pages` | A list of strings that would become the pages of the book. This supports color codes. Next line can be specified with "`\n`" or you can use the yaml literal style where you start the string with the character "`|`". Any indented text will be considered a string and it preserves line breaks. (Example below) |  String List  |
 
 #### Banner
-|   Option   |                                                                                                               Description                                                                                                              | Variable Type |
-|:----------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
-|   `color`  | Banner's base color defined as a [Dye color string](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) (case insensitive).                                                                                             |     String    |
-| `patterns` | A string list of the banner patterns. Format: `([dye color]((https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html))) ([pattern type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html))` |  String List  |
+|   Option   |                                                                                                                                                 Description                                                                                                                                                 | Variable Type |
+|:----------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
+|   `color`  | Banner's base color defined as a [Dye color string](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) (case insensitive).                                                                                                                                                                  |     String    |
+| `patterns` | A string list of the banner patterns. Format: `(dye color) (bannel pattern)`. Click [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) for valid dye types, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns. |  String List  |
 
 
 
