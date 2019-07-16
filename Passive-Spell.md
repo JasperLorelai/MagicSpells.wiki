@@ -1,13 +1,11 @@
 # **PassiveSpell**
 
 ### Description:
+Passive spells are different from the rest of the spells in a way that they cannot be casted by the cast command, by cast items (clicking) or as subspells (by another spell like the Multi spell). Instead Passive spells are considered as main spells, and they only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its subspells listed in `spells`.
 
-Passive Spells are spells that are defined but not castable through the use of commands or cast items. They instead are attached to triggers that fire when an in-game action or a certain time interval has passed. When those triggers are **fired** the passive spell will cast its own set of sub-spells and proceed to wait until the trigger is **fired** once again. 
-
-Based on the trigger the sub-spells that are casted are able to target entity that might have caused them. For instance, a **takedamage** trigger fires whenever the caster is attacked. Attaching a pain spell in the trigger will hurt the attacker.
+Based on the trigger is specified the subspells casted are able to target entity that have caused them. For instance, a `takedamage` trigger fires whenever the caster is attacked. Attaching a pain spell with this trigger will hurt the attacker.
 
 ### Configuration Options
-
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
 | triggers | A list of triggers that the passive spell will attach itself to | empty |
