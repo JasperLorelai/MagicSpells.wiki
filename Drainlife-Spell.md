@@ -1,4 +1,4 @@
-Spell used to create walls.
+Spell used to drain resources from the target.
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
