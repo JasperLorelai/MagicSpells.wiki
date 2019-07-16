@@ -14,6 +14,22 @@
 * [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#targeted-spell-configuration)
 * [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
 
+## Command Spells
+* Bind Spell
+* Forget Spell
+* Help Spell
+* Imbue Spell
+* [Item Serialize Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Item-Serialize-Spell)
+* Keybind Spell
+* List Spell
+* Reset Spell
+* Scroll Spell
+* Spellbook Spell
+* Sublist Spell
+* Teach Spell
+* Tome Spell
+* UnbindSpell
+
 ## Instant Spells
 * [Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell)
 * [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
