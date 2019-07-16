@@ -1,4 +1,4 @@
-# **EexplodeSpell**
+# **ExplodeSpell**
 
 Targeted Spell. Creates an explosion at the targeted location.
 
