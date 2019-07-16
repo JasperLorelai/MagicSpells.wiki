@@ -82,7 +82,6 @@ Homing-Projectile:
             horiz-spread: 0.1
             vert-spread: 0.1
             count: 10
-            render-distance: 150
 DMG_HOMING_PROJECTILE:
     spell-class: ".targeted.PainSpell"
     helper-spell: true
