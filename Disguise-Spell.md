@@ -17,8 +17,8 @@
 | undisguise-on-death | Whether the target should be undisguised on death. | true |
 | undisguise-on-logout | Whether the target should be undisguised on logout. | false |
 | always-show-nameplate | Whether it should always show the nameplate. | true |
-| undisguise-on-give-damage | Whether the target should be undisguised when it damages someone. | false  |
-| undisguise-on-take-damage | Whether the target should be undisguised when it receives damage . | false |
+| undisguise-on-give-damage | Whether the target should be undisguised when it damages someone. | false |
+| undisguise-on-take-damage | Whether the target should be undisguised when it receives damage. | false |
 
 Example:
 ````yaml
