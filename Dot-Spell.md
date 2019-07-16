@@ -15,8 +15,8 @@ Example:
 dot:
     spell-class: ".targeted.DotSpell"
     damage: 1
-    delay: 1
-    interval: 5
+    delay: 10
+    interval: 10
     duration: 60
     prevent-knockback: true
     spell-damage-type: CONTACT
