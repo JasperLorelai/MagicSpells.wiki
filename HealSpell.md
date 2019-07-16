@@ -11,7 +11,7 @@ Targeted Spell that heals the target.
 | cancel-if-full | Stop healing after full health. | true |
 | str-max-health | Message at max health | %t is already at max health. | "%t is already at max health." |
 
-### Spell Default:
+### Spell Example:
 
 ````yaml
 heal: 
