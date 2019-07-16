@@ -1,0 +1,14 @@
+A targeted spell that sets entity's gliding state.
+
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| target-state | Target state (on/off/toggle). | toggle |
+
+Example:
+````yaml
+glide:
+    spell-class: ".targeted.GlideSpell"
+    range: 20
+    target-state: toggle
+    can-target: nonplayers
+````
