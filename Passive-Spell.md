@@ -40,6 +40,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | hotbarselect | Fires when a player selects an item from their hotbar | This is a child of the hotbar listener. This listener has an event that comes in different forms and therefore has different triggers supporting each one. |
 | hotbardeselect | Fires when a player de-selects an item from their hotbar | This is a child of the hotbar listener. This listener has an event that comes in different forms and therefore has different triggers supporting each one. |
 | join | Fires when a player joins the server |  |
+| jump | Fires when a player jumps |  |
 | kill | Fires when a player kills an entity | You can define a specific entity-type that must be killed in order for the spells to cast. |
 | leavebed | Fires when a player leaves a bed |  |
 | leftclickblockcoord | Fires when a player left-clicks a block in a specified co-ordinate | Specific co-ordinates, can be defined and separated by a ``;`` Example: spawn,0,0,0;build,231,76,283 |
