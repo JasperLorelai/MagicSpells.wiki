@@ -4,7 +4,6 @@ This is a special type of [Multi Spell](https://github.com/TheComputerGeek2/Magi
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| check-individual-cooldowns | Whether to check the cooldowns of the individual spells making up the multi-spell. If this is true and one of those spells is on cooldown for the player, then this spell will also be on cooldown. If this is false, it will ignore the cooldowns of the spells. | false |
 | require-entity-target | Whether this spell requires the caster to target an entity. | false |
 | point-blank | Whether the spell should be centered on the player, or if it should be targeted. If this is true, the spell is centered at the casting player. If it's false, it will be centered at the targeted block. | false |
 | y-offset | Modifies the height of the targeted location | 0 |
@@ -26,7 +25,6 @@ smite:
     str-cost: 5 mana
     stop-on-fail: false
     require-entity-target: false
-    check-individual-cooldowns: false
     spells:
         - lightning
         - DELAY 10
