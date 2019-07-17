@@ -1,4 +1,4 @@
-# Lightning Spell
+# MagicBondSpell Spell
 #### Targeted spell, creates a bond between the caster and targeted player which makes the target cast the same spells the caster does.
 
 | Option | Description | Default Value |  
