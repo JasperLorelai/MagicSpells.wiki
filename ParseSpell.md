@@ -6,6 +6,7 @@ Targeted spell.
 | expected-value | | "" |
 | parse-to-variable | | "" |  
 | variable-to-parse | | "" |
+
 Example:
 ````yaml
 
