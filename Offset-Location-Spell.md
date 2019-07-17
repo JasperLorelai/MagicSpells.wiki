@@ -5,7 +5,7 @@
 | ------------- | ------------- | ------------- |  
 | relative-offset | The offset to use relative to the player. | 0,0,0 |
 | absolute-offset | A hard offset related to the player's coordinates, not where they're looking. | 0,0,0 |
-| spells | List of spells to cast at an offset. | null |
+| spell | Spell to cast at an offset. | "" |
 
 
 Example:
@@ -18,11 +18,10 @@ Meteor:
 OffsetLocation:
     spell-class: ".targeted.OffsetLocationSpell"
     relative-offset: 0,10,0
-    spells:
-        - MateralizeMagma
+    spell: MaterializeMagma
 MaterializeMagma:
     spell-class: ".targeted.MaterializeSpell"
-    block-type: magma
+    block-type: magma_block
     falling: true
     apply-physics: true
     play-break-effect: true
