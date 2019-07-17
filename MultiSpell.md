@@ -4,7 +4,6 @@ Multi spells can be used to combine spells to form new spells.
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| check-individual-cooldowns | Whether to check the cooldowns of the individual spells making up the multi-spell. If this is true and one of those spells is on cooldown for the player, then this spell will also be on cooldown. If this is false, it will ignore the cooldowns of the spells. | false |
 | cast-random-spell-instead | Casts a random spell from the list instead of casting all the spells. | false |
 | enable-custom-spell-cast-chance | Whether to enable custom spell cast chance | false |
 | enable-individual-chances | Whether to enable individual spell cast chances | false |
@@ -22,7 +21,6 @@ multispell:
     cost:
         - mana 5
     str-cost: 5 mana
-    check-individual-cooldowns: false
     spells:
         - leap
         - DELAY 20
