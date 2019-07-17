@@ -3,35 +3,41 @@
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| arrows | The amount of arrows to shoot in total. | 10 |
-| speed | The velocity to apply to the arrows shot. | 20 |
-| spread | How wide a spray the arrows should cover. | 150 |
 | fire | How long to set the targets on fire. | 0 |
-| shoot-interval | Time between arrows firing, in ticks. | 0 |
+| speed | The velocity to apply to the arrows shot. | 20 |
+| arrows | The amount of arrows to shoot in total. | 10 |
+| spread | How wide a spray the arrows should cover. | 150 |
 | remove-delay | How long to wait before erasing the arrows that land in the ground. | 0 |
-| no-target | Whether to require a target for the spell. | false |
-| power-affects-arrow-count | Whether power should affect how many arrows get fired. | true |
-| power-affects-speed | Whether power should affect the speed the arrows fly at. | false | 
+| shoot-interval | Time between arrows firing, in ticks. | 0 |
+| knockback-strength | Strength of the knockback. | 0 |
+| damage | Damage dealt by arrows. | 4 |
+| y-offset | Start height offset of the location. | 3 |
 | gravity | Whether to apply gravity to the arrows or not. | true |
-
+| critical | Should the arrow have a critical effect? | false |
+| no-target | Whether to require a target for the spell. | false |
+| power-affects-speed | Whether power should affect the speed the arrows fly at. | false | 
+| power-affects-arrow-count | Whether power should affect how many arrows get fired. | true |
 
 Example:
 ````yaml
-Volley:
+volley:
     spell-class: ".targeted.VolleySpell"
-    cooldown: 21
-    range: 58
-    arrows: 100
-    speed: 30
-    spread: 90
-    start-y-offset: 0.5
-    can-target: players, nonplayers, invisibles, wolves, slimes
-    shoot-interval: 1
-    remove-delay: 55
+    name: volley
+    spell-icon: bow
+    description: Send a volley of arrows at your targeted location.
+    cast-item: blaze_rod
+    cooldown: 45
+    range: 30
+    arrows: 10
+    speed: 20
+    spread: 150
+    shoot-interval: 0
     cost:
-        - mana 50
-        - arrow 48
-    str-cost: 48 arrows, 50 mana
+        - mana 20
+        - arrow 2
+    str-cost: 20 mana and 2 arrows
+    str-cast-self: You fire a volley of magic arrows.
+    str-cast-others: "%a fires a volley of arrows."
     str-no-target: No target found.
 ````
 
