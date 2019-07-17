@@ -12,12 +12,11 @@ Example:
 ````yaml
 ModifyCooldown:
     spell-class: ".targeted.ModifyCooldownSpell"
+    seconds: 5
+    multiplier: 0.3
     spells:
         - Silence
         - Disarm
-        - Prayer
         - Cleanse
-    seconds: 5
-    multiplier: 0.3
 ````
 
