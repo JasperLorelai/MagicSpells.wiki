@@ -4,38 +4,62 @@ Creates an expanding block nova, which casts spells on its path.
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| type | block type | water |
-| relative-offset| relative offset | 0,0,0 |
-| spell-on-end | requires remove-previous-blocks to be set to false, casts it when all block waves are gone | "" |
-| spell | spell casted when a new wave forms | "" |
-| spell-on-wave-remove | requires remove-previous-blocks to be set to true, casts on the previous removed wave | "" |
-| radius | radius of the nova | 3 |
-| start-radius | start radius of the nova | 0 |
-| height-per-tick | height per new wave | 0 |
-| expand-interval | interval between forming a new wave | 5 |
-| expanding-radius-change | how big should each wave be, in blocks | 1 |
-| visible-range | visible range of the nova | 20 |
-| point-blank | point blank | true |
-| circle-shape | whether the nova should be a circle or a square | false |
-| remove-previous-blocks | whether it should remove the previous wave of blocks | true |
+| type | Block type. | water |
+| relative-offset| Relative offset applied at the start location. | 0,0,0 |
+| spell-on-end | Spell to cast when all block waves disappear. (requires remove-previous-blocks set to false) | "" |
+| spell | Spell to cast at each block, when a new wave forms. | "" |
+| spell-on-wave-remove | Spell to cast when the previous wave is removed. (requires remove-previous-blocks set to true) | "" |
+| radius | Radius of the nova. | 3 |
+| start-radius | Start radius of the nova. | 0 |
+| height-per-tick | Height per new wave. | 0 |
+| expand-interval | Interval between forming a new wave. | 5 |
+| expanding-radius-change | How big should each wave be, in blocks. | 1 |
+| visible-range | Visible range of the nova. | 20 |
+| point-blank | If set to true, the start location will be set to the caster's current location. | true |
+| circle-shape | If set to true, nova will form a circle, if set to false, a square. | false |
+| remove-previous-blocks | Whether it should remove the previous wave of blocks. | true |
 
 
 ### Example:
 
 ````yaml
-Nova:
+Fire-Nova:
     spell-class: ".targeted.NovaSpell"
-    name: Nova
-    type: water
-    radius: 6
-    start-radius: 0
-    expand-interval: 10
-    expanding-radius-change: 1
-    visible-range: 80
-    height-per-tick: 1
-    circle-shape: true
+    name: "Fire Nova"
+    cast-item: bone
+    cooldown: 10
+    cost:
+        - mana 15
+    str-cost: 15 mana
+    str-cast-self: "You summon an expanding ring of fire."
+    str-cast-others: "%a summons an expanding ring of fire."
+    permission-name: fire_nova
+    type: fire
+    radius: 5
+    expand-interval: 5
+    visible-range: 50
     point-blank: true
-    relative-offset: 3,1,0
-    remove-previous-blocks: true
-    spell: lightning
+    circle-shape: true
+    spell: AOE_FIRE_NOVA
+AOE_FIRE_NOVA:
+    spell-class: ".targeted.AreaEffectSpell"
+    helper-spell: true
+    permission-name: fire_nova
+    horizontal-radius: 1
+    vertical-radius: 1
+    can-target: players,nonplayers
+    point-blank: false
+    fail-if-no-targets: false
+    spell-source-in-center: true
+    spells:
+        - COMBUST_FIRE_NOVA
+COMBUST_FIRE_NOVA:
+    spell-class: ".targeted.CombustSpell"
+    helper-spell: true
+    permission-name: fire_nova
+    fire-ticks: 100
+    fire-tick-damage: 1
+    prevent-immunity: true
+    check-plugins: true
+    can-target: players,nonplayers
 ````
