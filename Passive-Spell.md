@@ -45,7 +45,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | leavebed | Fires when a player leaves a bed |  |
 | leftclickblockcoord | Fires when a player left-clicks a block in a specified co-ordinate | Specific co-ordinates, can be defined and separated by a ``;`` Example: spawn,0,0,0;build,231,76,283 |
 | leftclickblocktype | Fires when a player left-clicks a block with a specific material | Specific materials can be defined and separated by a ``,`` Example: grass,stone |
-| offhandswap | Fires when a player swaps an item from their mainhand to offhand and vice-versa | |
+| swaphanditem | Fires when a player swaps an item from their mainhand to offhand and vice-versa | |
 | pickupitem | Fires when a player picks up an item | Specific materials can be defined and separated by a ``,`` Example: grass,coal |
 | quit | Fires when a player quits the server |  |
 | resource | Fires when a player tries to download a resource pack | You are able to define the state(s) of the event in which the trigger will only fire. ``loaded`` activates the spells when the resource-pack successfully loaded. ``declined`` activates the spells when the player refuses to download the pack. ``failed`` activates the spells when the resource pack failed to downloaded. ``accepted`` activates the spells when the player downloads the pack |
