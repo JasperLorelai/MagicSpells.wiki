@@ -34,7 +34,7 @@ explode:
     damage-multiplier: 10
     add-fire: false
     simulate-tnt: true
-    ignore-canceled: false
+    ignore-cancelled: false
     cost:
         - mana 40
         - gunpowder 1
