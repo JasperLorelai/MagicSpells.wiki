@@ -59,10 +59,25 @@ Instant spell that shoots a projectile made of particles.
 
 Example:
 ````yaml
-test:
+proj_test:
     spell-class: ".instant.ParticleProjectileSpell"
+    change-pitch: true
+    controllable: false
     projectile-velocity: 10
-    tick-interval: 2
-    spell-on-hit-air: spelltest
-    spell-on-hit-entity: explode
+    tick-interval: 1
+    max-distance: 40
+    special-effect-interval: 1
+    stop-on-hit-entity: false
+    stop-on-hit-ground: true
+    relative-offset: 0,1,0
+    effects:
+        eff1:
+            position: special
+            effect: particles
+            particle-name: REDSTONE
+            color: FFFF00
+            horiz-spread: 0.1
+            vert-spread: 0.1
+            size: 1
+            count: 25
 ````
