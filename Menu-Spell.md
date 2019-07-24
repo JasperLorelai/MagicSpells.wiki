@@ -40,8 +40,8 @@ Menu:
             stay-open: true # When true leaves the menu open if you select this option
             spell: StoneDummy
 StoneDummy: # This does nothing just for the sake of the showcase
-  spell-class: ".instant.DummySpell"
-  str-cast-self: "This spell does Nothing!"
+    spell-class: ".instant.DummySpell"
+    str-cast-self: "This spell does Nothing!"
 ````
 
 **Another Example(Requires a bit of knowledge on variables):**
@@ -75,5 +75,5 @@ CoordsMenu: # A simple example yet great way to use variable replacement in a Me
             stay-open: true
             spell: dummy
 dummy:
-  spell-class: ".instant.DummySpell"
+    spell-class: ".instant.DummySpell"
 ````
