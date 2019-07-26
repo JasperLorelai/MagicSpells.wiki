@@ -12,7 +12,6 @@
 **Example:**
 ````yaml
 blink:
-  spell-class: ".targeted.BlinkSpell"
-  range: 20
-
+    spell-class: ".targeted.BlinkSpell"
+    range: 20
 ````
