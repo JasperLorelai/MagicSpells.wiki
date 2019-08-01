@@ -176,7 +176,7 @@ You might ask what the point of this is. There is a modifier action `castinstead
 |               `cast`               | If the condition passes, the spell specified in **Value** will be cast.                                             |                                                           Internal Spell Name                                                          |
 |            `castinstead`           | If the condition passes, the spell specified in **Value** will be cast instead of this spell.                       |                                                           Internal Spell Name                                                          |
 |             `variable`             | If the condition passes, the variable modification specified in **Value** will be done.                             | Format: `[<caster\|target>:]<variableToModify>;[=\|+\|*\|/][-]<amount\|[<caster\|target>:]<modifyingVariableName>>` (Example: `varName;=10`) |
-|              `string`              | If the condition passes, the string variable specified in **Value** will be set to the value also specified there.  |                              Format: `stringVar newValue`. `newValue` shouldn't include a space character.                             |
+|              `string`              | If the condition passes, the string variable specified in **Value** will be set to the value also specified there.  |                              Format: `stringVar newValue`.                            |
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
