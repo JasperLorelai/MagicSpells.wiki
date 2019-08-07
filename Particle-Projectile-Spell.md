@@ -9,7 +9,7 @@ Instant spell that shoots a projectile made of particles.
 | target-y-offset | Modifies the target's y offset. | 0 |
 | relative-offset | Relative offset applied at the start location. (Overrides all options above) | "1,1,0" |
 | projectile-acceleration | Increases the projectile's speed over time. | 0 |
-| projectile-acceleration | How often should it increase the projectile's speed? (in ticks). | 0 |
+| projectile-acceleration-delay | How often should it increase the projectile's speed? (in ticks). | 0 |
 | projectile-turn | Rotates the projectile around this angle each tick it flies (forms a circle) | 0 |
 | projectile-velocity | How fast the projectile moves, roughly in blocks per second. | 10 | 
 | projectile-vert-offset | An offset of the direction the projectile moves vertically in tangent values. | 0 | 
