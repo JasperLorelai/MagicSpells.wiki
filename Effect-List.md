@@ -1,34 +1,26 @@
-* Action Bar Text
-* Angry
-* Big Smoke
-* Block Break
-* Blue Sparkle
-* Broadcast
-* Cloud
-* Dragon Death
-* Effect Lib
-* EffectLib Entity
-* EffectLib Line
-* EffectLib Particles
-* Ender Signal
-* Explosion
-* Fireworks
-* Green Sparkle
-* Hearts
-* Item Cooldown
-* Item Spray
-* Lightning
-* Mob Spawner
-* Nova
-* Particle Cloud
-* Particle Line
-* Particles
-* Potion
-* Smoke
-* Smoke Swirl
-* Smoke Trail
-* Sound
-* Sound Personal
-* Spell
-* Splash Potion
-* Title
+* [Action Bar Text](https://github.com/TheComputerGeek2/MagicSpells/wiki/ActionBarTextEffect)
+* [Boss Bar](https://github.com/TheComputerGeek2/MagicSpells/wiki/BossBarEffect)
+* [Broadcast](https://github.com/TheComputerGeek2/MagicSpells/wiki/BroadcastEffect)
+* [Cloud](https://github.com/TheComputerGeek2/MagicSpells/wiki/CloudEffect)
+* [Dragon Death](https://github.com/TheComputerGeek2/MagicSpells/wiki/DragonDeathEffect)
+* [Effectlib](https://github.com/TheComputerGeek2/MagicSpells/wiki/EffectlibEffect)
+* [Effectlib Entity](https://github.com/TheComputerGeek2/MagicSpells/wiki/EffectlibEntityEffect)
+* [Effectlib Line](https://github.com/TheComputerGeek2/MagicSpells/wiki/EffectlibLineEffect)
+* [Ender Signal](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderSignalEffect)
+* [Explosion](https://github.com/TheComputerGeek2/MagicSpells/wiki/ExplosionEffect)
+* [Fireworks](https://github.com/TheComputerGeek2/MagicSpells/wiki/FireworksEffect)
+* [Item Cooldown](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemCooldownEffect)
+* [Item Spray](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemSprayEffect)
+* [Lightning](https://github.com/TheComputerGeek2/MagicSpells/wiki/LightningEffect)
+* [Mob Spawner](https://github.com/TheComputerGeek2/MagicSpells/wiki/MobSpawnerEffect)
+* [Nova](https://github.com/TheComputerGeek2/MagicSpells/wiki/NovaEffect)
+* [Particle Cloud](https://github.com/TheComputerGeek2/MagicSpells/wiki/ParticleCloudEffect)
+* [Particles](https://github.com/TheComputerGeek2/MagicSpells/wiki/ParticlesEffect)
+* [Particles Personal](https://github.com/TheComputerGeek2/MagicSpells/wiki/ParticlesPersonalEffect)
+* [Potion](https://github.com/TheComputerGeek2/MagicSpells/wiki/PotionEffect)
+* [Smoke Swirl](https://github.com/TheComputerGeek2/MagicSpells/wiki/SmokeSwirlEffect)
+* [Smoke Trail](https://github.com/TheComputerGeek2/MagicSpells/wiki/SmokeTrailEffect)
+* [Sound](https://github.com/TheComputerGeek2/MagicSpells/wiki/SoundEffect)
+* [Sound Personal](https://github.com/TheComputerGeek2/MagicSpells/wiki/SoundPersonalEffect)
+* [Splash Potion](https://github.com/TheComputerGeek2/MagicSpells/wiki/SplashhPotionEffect)
+* [Title](https://github.com/TheComputerGeek2/MagicSpells/wiki/TitleEffect)
