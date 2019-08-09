@@ -11,7 +11,7 @@ We will look into modifier collections [**on this guide**](http://magicspells.si
 
 Modifiers are a general spell option that contains a list of strings. Each of these strings contain a modifier, a pair with one condition and one action. The format for a modifier can be seen below. What's specified in round brackets is always required, what's specified in square brackets is only required if the condition or action expects a `var` value - more about that in the condition and action tables below.
 
-#### ([condition](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers#conditions)) [condition var] ([action](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers#actions)) [action var]
+### ([condition](#conditions)) [condition var] ([action](#actions)) [action var]`
 
 You can specify a string to be sent to the caster of the spell if all modifiers fail to cast using the option `str-modifier-failed`. You can also send a string if a specific modifier fails by seperating the message from the modifier with `$$`. Here's an example:
 ```yml
@@ -157,7 +157,7 @@ You might ask what the point of this is. There is a modifier action `castinstead
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/master/src/com/nisovin/magicspells/castmodifiers/conditions)
 
-#### [**Back To Top**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers#configuration)
+#### [**Back To Top**](#configuration)
 
 
 
@@ -180,4 +180,4 @@ You might ask what the point of this is. There is a modifier action `castinstead
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
-#### [**Back To Top**](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers#configuration)
+#### [**Back To Top**](#configuration)
