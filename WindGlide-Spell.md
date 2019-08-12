@@ -1,14 +1,14 @@
-Buff spell that allows the user to fly(Elytra Fly without a visible elytra. The player can also travel upward)
+Elytra flight without visible elytra
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| spell | what spell should be casted | null |  
-| collision-spell | what spell should be casted when the caster collides with something | null |  
-| block-collision-dmg | whether or not the player should take damage colliding with blocks | true |  
-| cancel-on-collision | whether or not the spell should cancel on collision | false |  
+| spell | Spell to be casted | null |  
+| collision-spell | Spell to be casted when the caster collides with a block | null |  
+| block-collision-dmg | Should damage on block collision be disabled? | true |  
+| cancel-on-collision | Should the spell be cancelled on block collision? | false |  
 | velocity | How fast the player moves | 20.0 |  
 | height | Whether or not the player sinks or rises | 0.0 | 
-| interval | How many ticks until the spell is executed | 4 | 
+| interval | How many ticks until the spell and velocity is executed | 4 | 
 
 Example:
 ````yaml
