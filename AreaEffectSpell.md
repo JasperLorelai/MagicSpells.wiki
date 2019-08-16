@@ -5,8 +5,6 @@ The 'Area of Effect' spell is used for converting, or applying, all spells liste
 ### Configuration:
 | **Option** | **Description** | **Type** | **Default Value** |
 |----------- | --------------- | -------- | ----------------- |
-| location-target-modifiers | Modifier list for the targeted location. | String List | null |
-| entity-target-modifiers | Modifier list for each entity targeted by the AOE. | String List | null |
 | spells | List of spells to cast. | String List | null |
 | max-targets | Max targets for the AOE. | Integer  | 0 |
 | cone | If point-blank is set to true, which it is by default, this will make the aoe a cone instead of it being 360 degrees around the caster. Best way to explan it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | 0 |
