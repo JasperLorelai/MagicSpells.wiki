@@ -22,12 +22,16 @@ Instant spell that shoots a projectile made of particles.
 | projectile-horizontal-spread | Effectively the opposite of horizontal accuracy. A higher number means less accurate. (overrides projectile-spread) | 0 |
 | tick-interval | How often to play the particle effect and check hitboxes (in ticks) | 2 |  
 | spell-interval | Used with the hit-air-during option, casts the spell-on-tick each defined ticks | 20 |  
-| intermediate-effects | How often to play the particle effects between travelled locations (in ticks) | 0 |
+| intermediate-effects | How often to play the particle effects between travelled locations | 0 |
+| intermediate-hitboxes | How often to check hitboxes between travelled locations | 0 |
 | special-effect-interval | How often to play the particle effects (in ticks) | 1 |
 | max-distance | The maximum distance this particle is allowed to travel. | 15 |  
 | max-duration | The maximum duration this particle is allowed to exist. | 0 | 
 | hit-radius | How far from the center of the particle to look for entities to hit. | 1.5 |  
 | vertical-hit-radius | How far vertically from the center of the particle to look for entities to hit. | 1.5 |
+| ground-hit-radius | How far from the center of the particle to look for ground blocks. | 1 |  
+| ground-vertical-hit-radius | How far vertically from the center of the particle to look for ground blocks. | 1 |
+| ground-materials | A list of block materials, defined ground blocks for the projectile. | null (pathable blocks by default) |  
 | max-entities-hit | How many targets can it hit before it disappears. | 0 |
 | height-from-surface | If hug-surface is true, this controls how high off the ground the projectile is. | 0.6 | 
 | hug-surface | Whether this projectile should hug the surface rather than follow an arc. If this is true, the projectile-gravity will be ignored. | false | 
