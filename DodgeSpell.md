@@ -1,0 +1,22 @@
+# Dodge Spell
+#### Buff spell that makes you dodge incoming ParticleProjectileSpells
+
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| distance | Distance away from the projectile where the player will be teleported. | 2 |
+| spells | A list of spells to be affected by this spell. If this is empty, it will affect all spells. | null |
+| denied-spells | A list of spells that will not be affected by this spell. | null |
+| spell-tags | Any spell with a tag in this list will be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration) | null |
+| denied-spell-tags | Any spell with a tag in this list will not be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration) | null |
+
+Example:
+````yaml
+dodge:
+    spell-class: ".buff.DodgeSpell"
+    toggle: true
+    duration: 20
+    distance: 2
+    spells:
+        - particleProjectileSpellName
+````
+
