@@ -4,7 +4,7 @@
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
 | distance | Distance away from the projectile where the player will be teleported. | 2 |
-| spell-on-dodge | Spell to be casted at the caster location before the dodge. | "" |
+| spell-before-dodge | Spell to be casted at the caster location before the dodge. | "" |
 | spell-after-dodge | Spell to be casted at the caster location after the dodge. | "" |
 | spells | A list of spells to be affected by this spell. If this is empty, it will affect all spells. | null |
 | denied-spells | A list of spells that will not be affected by this spell. | null |
