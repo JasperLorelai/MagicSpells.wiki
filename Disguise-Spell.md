@@ -23,7 +23,7 @@
 Example:
 ````yaml
 disguise:
-    spell-class: ".targeted.DiguiseSpell"
+    spell-class: ".targeted.DisguiseSpell"
     entity-type: zombie
     duration: 100
 ````
