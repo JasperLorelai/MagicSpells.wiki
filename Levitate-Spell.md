@@ -5,6 +5,7 @@
 | ------------- | ------------- | ------------- |  
 | tick-rate | How often to pull the target towards the player's mouse. Lower numbers can cause lag, but are more accurate and steady, while higher numbers can cause the target to be thrown around somewhat. | 5 |
 | duration | Time in ticks that the spell will last. | 10 |
+| y-offset | Modifies the y-offset of the location. | 0 |
 | min-distance | The minimum distance the target can be. Mostly used to counterbalance distance-change. | 1 | 
 | distance-change | How many blocks to pull the target towards the caster. | 0 |
 | cancel-on-spell-cast | Whether to cancel the levitation if you cast another spell (see below). | false |
