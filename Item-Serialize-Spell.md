@@ -21,6 +21,18 @@ predefined-items:
 
 
 
+### Example:
+```yml
+item-serialise:
+    spell-class: ".command.ItemSerializeSpell"
+    always-granted: true
+    incantations: ["/serialise","/serialize"]
+    indentation: 2
+    str-cast-self: "Item serialised."
+```
+
+
+
 ### Extra Links:
 * [Spell Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/command/ItemSerializeSpell.java)
 * [More info about ItemStack Serialization](https://www.spigotmc.org/wiki/itemstack-serialization/)
