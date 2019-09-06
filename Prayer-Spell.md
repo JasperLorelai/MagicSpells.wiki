@@ -1,5 +1,12 @@
 An Instant Spell that heals yourself.
 
+### Configuration Options:
+
+| Option  | Description | Default Value |
+| ------------- | ------------- | ------------- |
+| amount-healed | The amount of health to heal | 10 |
+| str-at-full-health | Message that appears if the caster is already at full health | "You are already at full health." |
+
 Example:
 ````yaml
 prayer:
