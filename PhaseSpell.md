@@ -10,7 +10,7 @@ Targeted Spell. Phase through blocks.
 | ------------- | ------------- | ------------- |
 | phasable-blocks | A list of block types that can be phased through. If this option is empty or left out, all blocks can be phased through. | (empty) |
 | max-distance | The maximum distance the caster can travel through solid matter to reach open air. This includes the distance leading up to the wall (the range). | 15 |
-| range | The maximum distance the caster can be from the wall they are trying to phase through.| true | 
+| range | The maximum distance the caster can be from the wall they are trying to phase through.| 5 | 
 | str-cant-phase | The message that appears if the spell fails. | Unable to find a place to phase to. |
 
 ### Spell Default:
