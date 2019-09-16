@@ -83,9 +83,14 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
 
 **Types:**
+* [`particles`](#particles)
 * [`actionbartext`](#action-bar-text)
 * [`bossbar`](#boss-bar)
 * [`broadcast`](#broadcast)
+* [`nova`](#nova)
+* [`sound`](#sound)
+* [`title`](#title)
+* [`effectlib`](#effectlib)
 * `cloud` - has `radius` in block distance, 3 by default.
 * `dragondeath`
 * `ender`
@@ -94,19 +99,15 @@ The effect types that have a hyperlink include special options that are specific
 * `itemcooldown` **(not documented yet)**
 * `itemspray` **(not documented yet)**
 * `lightning`
-* `nova` **(not documented yet)**
 * `particles` **(not documented yet)**
 * `particlespersonal` **(not documented yet)**
 * `particlecloud` **(not documented yet)**
 * `potion` **(not documented yet)**
 * `smokeswirl` **(not documented yet)**
 * `smoketrail` **(not documented yet)**
-* `sound` **(not documented yet)**
 * `soundpersonal` **(not documented yet)**
 * `spawn`
 * `splash` **(not documented yet)**
-* `title` **(not documented yet)**
-* `effectlib` **(not documented yet)**
 * `effectlibline` **(not documented yet)**
 * `effectlibentity` **(not documented yet)**
 
@@ -224,5 +225,212 @@ broadcast:
             effect: broadcast
             message: "&bTest Broadcast!"
             range: 25
+```
+[Back to Effect Types](#effect-types)
+
+
+
+---
+### Nova:
+**Description:** Creates an expanding block nova
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/NovaEffect.java)
+
+**Configuration:**
+
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `type` | Block type. |         51        |
+|  `radius` | Radius of the nova. |         3        |
+|   `circle-shape`  | If set to true, nova will form a circle, if set to false, a square.                                                                                          |         false         | 
+| `expanding-radius-change` | How big should each wave be, in blocks.                                                       |       1       | 
+|  `start-radius` | The starting radius of the nova. |         0        |
+|  `height-per-tick` | Height per new wave. |         0        |
+|  `expanding-radius-change` | How big should each wave be, in blocks. |         1        |
+|  `expand-interval` | Interval between forming a new wave. |         5        |
+|  `remove-previous-blocks` | Whether it should remove the previous wave of blocks. |         true        |
+
+
+**Example:**
+```yaml
+nova:
+    spell-class: ".instant.DummySpell"
+    effects:
+        eff1:
+            position: caster
+            effect: nova
+            range: 1
+            type: stone
+            start-radius: 1
+            expanding-radius-change: 1
+            radius: 10
+            circle-shape: true
+            expand-interval: 4
+```
+[Back to Effect Types](#effect-types)
+
+
+
+---
+### Sound:
+**Description:** Plays a minecraft sound.
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/SoundEffect.java)
+
+**Configuration:**
+
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `sound` | Sound name. |         random.pop        |
+|  `volume` | The volume of the sound |         1.0F        |
+|   `pitch`  | The pitch of the sound|         1.0F         | 
+
+Sound names can be found at https://goo.gl/QaqiyF
+
+**Example:**
+```yaml
+sound:
+    spell-class: ".instant.DummySpell"
+    effects:
+      Sound:
+        position: target
+        effect: sound 
+        sound: entity.zombie_villager.converted
+        volume: 4
+        pitch: 0.8
+```
+[Back to Effect Types](#effect-types)
+
+
+
+---
+### Title:
+**Description:** Plays a title on your screen.
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/TitleEffect.java)
+
+**Configuration:**
+
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `fade-in` | Time it takes for the title to fade in. |         10        |
+|  `stay` | Duration of the title. |         40        |
+|   `fade-out`  | Time it takes for the title to fade out.|         10         |
+|   `broadcast`  | Defines if this message should be broadcasted to all players. |         false        |  
+
+**Example:**
+```yaml
+title1:
+    spell-class: ".instant.DummySpell"
+    effects:
+        titleeffect:
+          position: caster
+          effect: title
+          title:
+          subtitle: "&4> &c&lYou have been killed. &4<"
+          fade-in: 5
+          stay: 40
+          fade-out: 5
+```
+[Back to Effect Types](#effect-types)
+
+
+
+---
+### Particles:
+**Description:** Plays a particle effect.
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/ParticlesEffect.java)
+
+**Configuration:**
+
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `particle-name` | the name of the particle that is displayed. |         ""        |
+|  `horiz-spread` | Defines How much the particle is spread horizontally. |         0.2F        |
+|   `vert-spread`  | Defines How much the particle is spread vertically. |         0.2F         |
+|   `speed`  | The speed of the particle |         0.2F        |  
+|   `count`  | The amount of particles that are displayed in the effect. |         5        |  
+|   `y-offset`  | Offsets the start position along the Y axis |         1        |  
+
+All particle names can be found at https://goo.gl/5mnajo.
+
+**Example:**
+```yaml
+lavabuff:
+    spell-class: ".buff.DummySpell"
+    duration: 10
+    effect-interval: 5
+    effects:
+          lava:
+               position: caster
+               effect: particles
+               particle-name: lava
+               horiz-spread: 0.3
+               vert-spread: 0.3
+               speed: 0.2
+               count: 8
+```
+[Back to Effect Types](#effect-types)
+
+
+
+---
+### Effectlib:
+**Description:** Allows you to use effectlib effects in your spells (Effectlib is an external plugin that allows you to create things like particle spheres easily)
+
+**Effectlib plugin page:** https://dev.bukkit.org/projects/effectlib
+**Plugin Source:** https://github.com/Slikey/EffectLib
+
+**Configuration:**
+
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `effectlib` |  Starts a section where you define the effect specific options |         null        |
+|  `class` | Defines the effectlib class |         ""        |
+|   `particle`  | the name of the particle that is displayed. (uses different particle names compared to general magicspells) |         spell_mob         |
+|   `particles`  | the amount of particles that are displayed |         50         |
+|   `color`  | The HEX color of the particle. `REDSTONE`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` particles can be colored.   |         000000        |  
+|   `relativeOffset`  | The x,y,z offset to the caster |         0,0,0        |  
+|   `iterations`  | How many times the effect is played |         500        |  
+|   `period`  | How many ticks in between each iteration |         1        |  
+|   `material`  | Defines the block type to be used in `BLOCK_CRACK`, `BLOCK_DUST` and `FALLING_DUST` |         ""        |  
+|   `materialData`  | The data value of the material being used |         0        |
+
+All effectlib particle names with more information regarding them can be found at https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/util/ParticleEffect.java.
+
+A list of classes and their specific options can be found at http://reference.elmakers.com/#effectlib.
+
+**Example:**
+```yaml
+sphere:
+    spell-class: ".instant.DummySpell"
+    effects:
+      Effect1:
+        position: caster
+        effect: effectlib 
+        effectlib:
+            class: SphereEffect
+            particle: REDSTONE
+            color: 2AB4DD
+            radius: 1
+            particles: 10
+            period: 1
+            iterations: 1
+            relativeOffset: 0,1,0
+            delay: 0
+      Effect2:
+        position: caster
+        effect: effectlib 
+        effectlib:
+            class: SphereEffect
+            particle: REDSTONE
+            color: 2AB4DD
+            radius: 1
+            particles: 10
+            period: 1
+            iterations: 1
+            relativeOffset: 0,2,0
+            delay: 0
 ```
 [Back to Effect Types](#effect-types)
