@@ -90,26 +90,25 @@ The effect types that have a hyperlink include special options that are specific
 * [`nova`](#nova)
 * [`sound`](#sound)
 * [`title`](#title)
-* [`effectlib`](#effectlib)
-* `cloud` - has `radius` in block distance, 3 by default.
-* `dragondeath`
-* `ender`
-* `explosion`
-* `fireworks` **(not documented yet)**
+* [`fireworks`](#fireworks)
+* [`particlecloud`](#particlecloud)
+* smokeswirl - Creates an orbiting swirl of smoke, has the `duration` option.
+* `cloud`- Creates a cloud of smoke, has the `radius` option.
+* `dragondeath` - Creates the visual of an enderdragon death.
+* `ender` - Plays the effect when an eye of ender is broken.
+* `explosion` - Creates a small explosion.
+* `lightning` - Creates a lightning strike.
+* `spawn` - Plays the effect when a spawner spawns a mob.
+* `splash` - Plays the effect when a splash potion is thrown.
 * `itemcooldown` **(not documented yet)**
 * `itemspray` **(not documented yet)**
-* `lightning`
-* `particles` **(not documented yet)**
 * `particlespersonal` **(not documented yet)**
-* `particlecloud` **(not documented yet)**
 * `potion` **(not documented yet)**
-* `smokeswirl` **(not documented yet)**
 * `smoketrail` **(not documented yet)**
 * `soundpersonal` **(not documented yet)**
-* `spawn`
-* `splash` **(not documented yet)**
-* `effectlibline` **(not documented yet)**
-* `effectlibentity` **(not documented yet)**
+* [`effectlib`](#effectlib)
+* `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
+* `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
 
 
 
@@ -391,11 +390,24 @@ lavabuff:
 |   `particle`  | the name of the particle that is displayed. (uses different particle names compared to general magicspells) |         spell_mob         |
 |   `particles`  | the amount of particles that are displayed |         50         |
 |   `color`  | The HEX color of the particle. `REDSTONE`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` particles can be colored.   |         000000        |  
-|   `relativeOffset`  | The x,y,z offset to the caster |         0,0,0        |  
+|   `relativeOffset`  | The x,y,z offset relative to the caster, will follow where you look |         0,0,0        |  
 |   `iterations`  | How many times the effect is played |         500        |  
 |   `period`  | How many ticks in between each iteration |         1        |  
 |   `material`  | Defines the block type to be used in `BLOCK_CRACK`, `BLOCK_DUST` and `FALLING_DUST` |         ""        |  
 |   `materialData`  | The data value of the material being used |         0        |
+|   `speed`  | The speed of the particle |         0        |
+|   `delay`  | a delay before the effect is played (in ticks) |         0        |
+|   `visibleRange`  | display particles to players within this radius |         32        |
+|   `offset`  | The x,y,z offset relative to the caster, will not follow where you look |         0,0,0        |
+|   `targetOffset`  | will offset the target location |         0,0,0        |
+|   `yaw`, `yawOffset`  | Used to modify the direction of the origin location |         0        |
+|   `pitch`, `pitchOffset`  | Used to modify the direction of the origin location |         0        |
+|   `particleOffsetX`  | This can be used to apply an x offset to spawned particles |         0        |
+|   `particleOffsetY`  | This can be used to apply an y offset to spawned particles |         0        |
+|   `particleOffsetZ`  | This can be used to apply an z offset to spawned particles |         0        |
+|   `particleSize`  | Used to scale up or down the size of a particles, currently only works with the redstone particle in 1.13+ |         1        |
+|   `disappearWithOriginEntity`  | Should this effect stop playing if the origin entity becomes invalid? |         false        |
+|   `disappearWithTargetEntity`  | Should this effect stop playing if the target entity becomes invalid? |         false        |
 
 All effectlib particle names with more information regarding them can be found at https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/util/ParticleEffect.java.
 
@@ -434,3 +446,70 @@ sphere:
             delay: 0
 ```
 [Back to Effect Types](#effect-types)
+
+
+
+---
+### Fireworks:
+**Description:** Plays a firework explosion
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/FireworksEffect.java)
+
+**Configuration:**
+
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `flicker` | Whether the firework should flicker |         no        |
+|  `trail` | Should the firework have a trail? |         no        |
+|   `colors`  | a list of hexidecimal colors for the explosion (example: `ffffff,000000`) |         FF0000         |
+|   `fade-colors`  | a list of hexidecimal colors for the after fade of the explosion (example: `ffffff,000000`) |         FF0000        |  
+|   `flight`  | How long should the firework fly before exploding |         0        |  
+
+**Example:**
+```yaml
+effects:
+  0:
+    position: caster
+    effect: fireworks
+    flicker: no
+    trail: no
+    colors: 0700D6
+    fade-colors: 28672
+```
+[Back to Effect Types](#effect-types)
+
+
+
+---
+### Particle Cloud:
+**Description:** Creates a 'cloud' of particles.
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/ParticleCloudEffect.java)
+
+**Configuration:**
+
+| **Option** |                                                         **Description**                                                         | **Default Value** |
+|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+|  `duration` | How long should the cloud last (in ticks) |         60        |
+|  `radius-per-tick` | How much bigger should the radius get every tick? |         0        |
+|   `particle`  | The particle name to use for the cloud |         EXPLOSION_NORMAL        |
+|   `radius`  | The initial radius for the cloud |         5       |
+|   `y-offset`  | the starting y offset of the effect |         0       |
+
+**Example:**
+```yaml
+cloud:
+    spell-class: .instant.DummySpell
+    effects:
+        '1':
+            position: caster
+            effect: particlecloud
+            duration: 200
+            radius-per-tick: 0.1
+            y-offset: 8
+```
+[Back to Effect Types](#effect-types)
+
+
+
+---
