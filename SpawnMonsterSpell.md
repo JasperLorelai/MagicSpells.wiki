@@ -25,7 +25,7 @@ Targeted Spell. Spawns a mob at the targeted location.
 | target-interval | Interval between targetting. | -1 |
 | target-range | Target range. | 20 |
 | retarget-range | Retarget range. | 50 |
-| location | Location where the mob should be spawned (focus, target, caster, random, casteroffset:y) | target |
+| location | Location where the mob should be spawned (focus, target, caster, random, casteroffset:y), random will spawn the mob in randomly in a radius (radius determined by spell power) | target |
 | nameplate-text | Name above the mob | "" |
 | baby | Should it spawn a baby version of the mob? | false |
 | no-ai | Should the mob spawn with no ai? | false |
