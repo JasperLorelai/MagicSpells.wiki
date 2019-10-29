@@ -149,7 +149,7 @@ mana-potions:
 #### [Back to top](#configuration)
 
 # Spell Configuration
-* The section covers all base spell options. For individual spell options visit the [spell list]https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List).
+* The section covers all base spell options. For individual spell options visit the [spell list](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List).
 * Click on the following to jump to the right section:
     * [**General Spell Options**](#general-spell-options)
     * [**Instant spell configuration options**](#instant-spell-configuration)
