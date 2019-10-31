@@ -29,8 +29,8 @@ Instant spell that shoots a projectile made of particles.
 | max-duration | The maximum duration this particle is allowed to exist. | 0 | 
 | hit-radius | How far from the center of the particle to look for entities to hit. | 1.5 |  
 | vertical-hit-radius | How far vertically from the center of the particle to look for entities to hit. | 1.5 |
-| ground-hit-radius | How far from the center of the particle to look for ground blocks. | 1 |  
-| ground-vertical-hit-radius | How far vertically from the center of the particle to look for ground blocks. | 1 |
+| ground-hit-radius | How far from the center of the particle to look for ground blocks. | 0 |  
+| ground-vertical-hit-radius | How far vertically from the center of the particle to look for ground blocks. | 0 |
 | ground-materials | A list of block materials, defined ground blocks for the projectile. | null (pathable blocks by default) |  
 | max-entities-hit | How many targets can it hit before it disappears. | 0 |
 | height-from-surface | If hug-surface is true, this controls how high off the ground the projectile is. | 0.6 | 
