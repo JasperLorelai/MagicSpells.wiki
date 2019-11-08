@@ -8,7 +8,7 @@ ProjectileModifySpell modifies all nearby ParticleProjectiles
 | horizontal-radius | Horizontal hit radius for the spell. | Double | 10 |
 | max-targets | Max targets for the spell. | Integer | 0 |
 | point-blank | While set to true, when casted the start location of the spell will be the caster's location. When it's set to false, the spell center will be the block the caster was pointing at while casting the spell. | Boolean | true |
-| claim-projectiles | Should the caster own all targeted projectiles? | Boolean | false |
+| claim-projectiles | Should only the projectles owned by the caster be used? | Boolean | false |
 | spells | A list of spells to be affected by this spell. If this is empty, it will affect all spells. | String List | null |
 | denied-spells | A list of spells that will not be affected by this spell. | String List | null |
 | spell-tags | Any spell with a tag in this list will be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration) | String List | null |
