@@ -15,15 +15,15 @@ An [instant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#
 **Example:**
 ````yaml
 leap:
-  spell-class: ".instant.LeapSpell"
-  name: leap
-  cooldown: 6
-  cast-item: stick
-  cost:
-    - mana 10
-    - feather 1
-  str-cost: "10 mana, 1 feather"
-  forward-velocity: 40
-  upward-velocity: 15
-  cancel-damage: true
+    spell-class: ".instant.LeapSpell"
+    name: leap
+    cooldown: 6
+    cast-item: stick
+    cost:
+        - mana 10
+        - feather 1
+    str-cost: "10 mana, 1 feather"
+    forward-velocity: 40
+    upward-velocity: 15
+    cancel-damage: true
 ````
