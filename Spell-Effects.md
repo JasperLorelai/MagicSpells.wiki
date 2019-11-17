@@ -124,7 +124,7 @@ The effect types that have a hyperlink include special options that are specific
 
 |  **Option** |                        **Description**                        | **Default Value** |
 |:-----------:|:-------------------------------------------------------------:|:-----------------:|
-|  `message`  | Text to display. Supports color codes.                        |        null       |
+|  `message`  | Text to display. Supports color code and variable replacement.|        null       |
 | `broadcast` | Defines if this message should be broadcasted to all players. |       false       |
 
 **Example:**
