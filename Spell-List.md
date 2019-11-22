@@ -90,6 +90,7 @@
 * [Combust Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Combust-Spell)
 * [Conversation Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConversationSpell)
 * [Cripple Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cripple-Spell)
+* [Creature Target Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CreatureTargetSpell)
 * [Custom Name Visibility Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CustomNameVisibilitySpell)
 * [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
 * [Destroy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Destroy-Spell)
