@@ -54,17 +54,17 @@ HellKnight:
     max-distance: 25
     main-hand: stone_axe
     off-hand: shield
-    helmet: 298#000000;durability--100|&0Sacrificial__Helmet
-    chestplate: 299#000000;durability--100|&0Sacrificial__Plate
-    leggings: 300#000000;durability--100|&0Sacrificial__Leggings
-    boots: 301#000000;durability--100|&0Sacrificial__Boots
+    helmet: diamond_helmet#000000;durability--100|&0Sacrificial__Helmet
+    chestplate: diamond_chestplate#000000;durability--100|&0Sacrificial__Plate
+    leggings: diamond_leggings#000000;durability--100|&0Sacrificial__Leggings
+    boots: diamond_boots#000000;durability--100|&0Sacrificial__Boots
     toggle: false
     minion-targets:
         - players
         - nonplayers
     attributes:
-        - "generic.knockbackResistance 5 add"
-        - "generic.armor 4 add"
+        - "knockback_resistance 5 addnumber"
+        - "armor 4 addnumber"
     potion-effects:
         - 2 1200 1
 MinionSpawnEffect:
