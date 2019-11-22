@@ -98,6 +98,7 @@
 * [Disguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disguise-Spell)
 * [DoT Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dot-Spell)
 * [Drainlife Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Drainlife-Spell)
+* [Entity Edit Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntityEditSpell)
 * [Entity Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntitySilenceSpell)
 * [Entomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntombSpell)
 * [Explode Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ExplodeSpell)
