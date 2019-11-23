@@ -7,6 +7,7 @@ Please be aware that this page has not been created fully yet. Be patient, and f
 * [Mana Configuration](#mana-configuration)
 * [Spell Configuration](#spell-configuration)
 * [No Magic Zones](#no-magic-zones)
+* [Entity Data](#entity-data)
 
 
 # General Configuration  
@@ -323,3 +324,89 @@ When a spell is cast the no magic zones are processed in the order based on defi
 - If there are no more zones to check, then the spell will be allowed.
 
 #### [Back to top](#configuration)
+
+# Entity Data
+# EntityData Configuration
+**This section explains how to properly configure entitydata section in spells**
+
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| size | Sets the size of the entity (slime and pufferfish size) | 0 |
+| baby | Spawns baby version of the entity | false |
+| tamed | Spawns tamed version of the entity | false |
+| angry | Spawns angry version of the entity | false |
+| chested | Spawns chested version of the entity | false |
+| powered  | Spawns powered version of the entity | false |
+| saddled | Spawns saddled version of the entity | false |
+| sheared | Spawns sheared version of the entity | false |
+| material | Defines the material. | "" |
+| type | Defines entity type. | "" |
+| color | Defines the entity color. | "" |
+| pattern-color | Defines the pattern color. | "" |
+| style | Defines the entity style | "" |
+| entity | Defines the entity type | ""  |
+
+**Supported entities and how options affect them:**
+
+| Entity | Options |  
+| ------------- | ------------- |
+| player | - |
+| wither_skeleton | - |
+| zombie_villager | - |
+| creeper | powered - makes the creeper powered |
+| villager | type - sets the villager profession |
+| sheep | color - sets the sheep color <br> sheared - makes the sheep sheared |
+| rabbit | type - sets the rabbit type |
+| wolf | color - sets the wolf's collar color <br> tamed - makes the wolf tamed <br> angry - makes the wolf angry |
+| pig | saddled - makes the pig saddled |
+| iron_golem | - |
+| mooshrom | - |
+| magma_cube | size - sets the magma cube size |
+| ocelot | - |
+| snow_golem | - |
+| wither | - |
+| ender_dragon | - |
+| horse | color - sets the horse color <br> style - sets the horse style <br> saddled - makes the horse wear a saddle |
+| skeleton_horse | saddled - makes the horse wear a saddle |
+| zombie_horse| saddled - makes the horse wear a saddle |
+| mule | chested - makes the mule wear chests |
+| donkey | chested - makes the mule wear chests |
+| elder_guardian | - |
+| slime | size - sets the slime size |
+| cod | - |
+| salmon | - |
+| pufferfish | size - sets the pufferfish size |
+| tropical_fish | type - sets the fish pattern <br> color - sets the fish base color <br> pattern-color - sets the pattern color |
+| llama | color - sets the llama color <br> material - sets the decor material |
+| polar_bear | - |
+| armor_stand | - |
+| bat | - |
+| blaze | - |
+| dolphin | - |
+| enderman | - |
+| ghast | - |
+| guardian | - |
+| illusioner | - |
+| vindicator | - |
+| evoker | - |
+| skeleton | - |
+| spider | - |
+| cave_spider | - |
+| giant | - |
+| zombie | baby - makes the zombie a baby |
+| zombie_pigman  | - |
+| silverfish | - |
+| witch | - |
+| endermite | - |
+| shulker | - |
+| cow | - |
+| chicken  | - |
+| squid | - |
+| parrot | type - sets the parrot variant |
+| turtle | - |
+| phantom | - |
+| drowned | - |
+| falling_block | material - sets the falling block material |
+| item | material - sets the item material |
+
+
