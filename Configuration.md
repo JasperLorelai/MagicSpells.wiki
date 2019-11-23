@@ -7,7 +7,7 @@ Please be aware that this page has not been created fully yet. Be patient, and f
 * [Mana Configuration](#mana-configuration)
 * [Spell Configuration](#spell-configuration)
 * [No Magic Zones](#no-magic-zones)
-* [Entity Data](#entity-data)
+* [Entity Data Configuration](#entity-data-configuration)
 
 
 # General Configuration  
@@ -325,8 +325,7 @@ When a spell is cast the no magic zones are processed in the order based on defi
 
 #### [Back to top](#configuration)
 
-# Entity Data
-# EntityData Configuration
+# Entity Data Configuration
 **This section explains how to properly configure entitydata section in spells**
 
 | Option | Description | Default Value |  
