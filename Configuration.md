@@ -367,7 +367,7 @@ When a spell is cast the no magic zones are processed in the order based on defi
 | ender_dragon | - |
 | horse | color - sets the horse color <br> style - sets the horse style <br> saddled - makes the horse wear a saddle |
 | skeleton_horse | saddled - makes the horse wear a saddle |
-| zombie_horse| saddled - makes the horse wear a saddle |
+| zombie_horse | saddled - makes the horse wear a saddle |
 | mule | chested - makes the mule wear chests |
 | donkey | chested - makes the mule wear chests |
 | elder_guardian | - |
@@ -403,7 +403,7 @@ When a spell is cast the no magic zones are processed in the order based on defi
 | squid | - |
 | parrot | type - sets the parrot variant |
 | turtle | - |
-| phantom | - |
+| phantom | size - sets the size of the phantom |
 | drowned | - |
 | falling_block | material - sets the falling block material |
 | item | material - sets the item material |
