@@ -1,5 +1,6 @@
 # Disguise Spell
 #### Buff spell that allows the user to disguise as another entity
+#### LibsDisguises is required for this spell!
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
