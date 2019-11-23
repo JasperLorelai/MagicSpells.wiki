@@ -95,7 +95,7 @@
 * [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
 * [Destroy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Destroy-Spell)
 * [Disarm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disarm-Spell)
-* [Disguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disguise-Spell)
+* [Disguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disguise-Spell) - Deprecated in 4.0
 * [DoT Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dot-Spell)
 * [Drainlife Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Drainlife-Spell)
 * [Entity Edit Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntityEditSpell)
@@ -152,13 +152,16 @@
 * [Totem Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TotemSpell)
 * [Transmute Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TransmuteSpell)
 * [Tree Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TreeSpell)
-* [Undisguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/UndisguiseSpell)
+* [Undisguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/UndisguiseSpell) - Deprecated in 4.0
 * [Vines Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/VinesSpell)
 * [Volley Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Volley-Spell)
 * [Zap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Zap-Spell)
 
 ## Buff Spells
 * [All Buff Spells](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell)
+### External
+* [Disguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ExternalDisguiseSpell)
+### Internal
 * [Armor Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armor-Spell)
 * [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
 * [Clarity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Clarity-Spell)
