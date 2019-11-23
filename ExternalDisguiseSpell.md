@@ -1,0 +1,24 @@
+# Disguise Spell
+#### Buff spell that allows the user to disguise as another entity
+
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
+| player-name | player name if the disguise entity is a player | "" |  
+| skin-name | skin name if the disguise entity is a player | player-name |  
+| data | data used for disguises | 0 |  
+| burning | Should the disguised entity burn? | false |  
+| glowing | Should the disguised entity glow? | false |  
+| disguise | EntityData config section, learn more about [EntityData](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#entity-data-configuration) | - |  
+
+Example:
+````yaml
+Disguise:
+    spell-class: ".buff.ext.DisguiseSpell"
+    name: "Disguise"
+    toggle: true
+    disguise:
+        entity: tropical_fish
+        type: clayfish
+        color: red
+        pattern-color: blue
+````
