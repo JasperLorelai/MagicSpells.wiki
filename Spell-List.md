@@ -141,7 +141,8 @@
 * [Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell)
 * [Skin Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SkinSpell)
 * [Slime Size Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SlimeSizeSpell)
-* [Spawn Monster Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnMonsterSpell)
+* [Spawn Monster Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnMonsterSpell) - Deprecated in 4.0
+* [Spawn Entity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnEntitySpell)
 * [Spawn Tnt Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnTntSpell)
 * [Stun Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/StunSpell)
 * [Summon Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SummonSpell)
