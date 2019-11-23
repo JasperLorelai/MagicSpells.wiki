@@ -382,7 +382,7 @@ When a spell is cast the no magic zones are processed in the order based on defi
 | bat | - |
 | blaze | - |
 | dolphin | - |
-| enderman | - |
+| enderman | material - sets the item in its hands |
 | ghast | - |
 | guardian | - |
 | illusioner | - |
