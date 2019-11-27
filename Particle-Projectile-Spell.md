@@ -32,6 +32,7 @@ Instant spell that shoots a projectile made of particles.
 | ground-hit-radius | How far from the center of the particle to look for ground blocks. | 0 |  
 | ground-vertical-hit-radius | How far vertically from the center of the particle to look for ground blocks. | 0 |
 | ground-materials | A list of block materials, defined ground blocks for the projectile. | null (pathable blocks by default) |  
+| tick-spell-limit | How many times can the spell-on-tick be casted? Works only if the value is more than 0 | 0 |
 | max-entities-hit | How many targets can it hit before it disappears. | 0 |
 | height-from-surface | If hug-surface is true, this controls how high off the ground the projectile is. | 0.6 | 
 | hug-surface | Whether this projectile should hug the surface rather than follow an arc. If this is true, the projectile-gravity will be ignored. | false | 
