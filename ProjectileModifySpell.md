@@ -26,6 +26,7 @@ ProjectileModifySpell modifies all nearby ParticleProjectiles
 | max-distance | Modifies max-distance. | Double | 15 |
 | max-duration | Modifies max-duration. | Double | 0 |
 | intermediate-hitboxes | Modifies intermediate-hitboxes. | Integer | 0 |
+| tick-spell-limit | Modifies tick-spell-limit | 0 |
 | max-entities-hit | Modifies max-entities-hit. | Integer | 0 |
 | hit-radius | Modifies hit-radius. | Float | 1.5 |
 | vertical-hit-radius | Modifies vertical-hit-radius. | Float | 1.5 |
