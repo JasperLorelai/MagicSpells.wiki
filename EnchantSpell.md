@@ -22,11 +22,11 @@ Configuration:
 
 ```
 Holy_Sword:
-     spell-class: ".instant.EnchantSpell"
-     enchantments:
-          - unbreaking 1
-          - knockback 1
-          - fire_aspect 1
+    spell-class: ".instant.EnchantSpell"
+    enchantments:
+        - unbreaking 1
+        - knockback 1
+        - fire_aspect 1
 ```
 
 ### Notes:
