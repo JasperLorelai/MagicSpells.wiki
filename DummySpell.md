@@ -1,6 +1,6 @@
 # Dummy Spell
 ##### These spells have no exclusive configuration options but can be used in a variety of ways because of that.
-##### For example, using the insantdummyspell to change a [variable](http://magicspells.site.nfoservers.com/forums/discussion/7/tutorial-variables-i-introduction).
+##### For example, using the instantdummyspell to change a [variable](http://magicspells.site.nfoservers.com/forums/discussion/7/tutorial-variables-i-introduction).
 
 Variable Example:
 ````yaml
