@@ -48,6 +48,7 @@ ProjectileModifySpell modifies all nearby ParticleProjectiles
 | spell-on-hit-entity | Modifies spell-on-hit-entity. | String  | "" |
 | spell-on-duration-end | Modifies spell-on-duration-end. | String | "" |
 | spell-on-modifier-fail | Modifies spell-on-modifier-fail. | String | "" |
+| spell-on-entity-location | Modifies spell-on-entity-location. | String | "" |
 | projectile-modifiers | Modifies projectile-modifiers. | String List | "" |
 
 ### Examples:
