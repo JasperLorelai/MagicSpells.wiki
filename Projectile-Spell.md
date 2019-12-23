@@ -18,7 +18,7 @@ Projectile Spell that shoots a normal entity projectile.
 | stop-on-modifier-fail | Whether the projectile should disappear if projectile-modifiers will fail | true | 
 | max-duration | The maximum duration this projectile is allowed to exist. | 10 | 
 | spell | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |  
-| spell-on-hit-air | The spell to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" | 
+| spell-on-tick | The spell to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" | 
 | spell-on-hit-ground | The spell to cast when the projectile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" | 
 | spell-on-modifier-fail | The spell to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires projectile-modifiers) | "" |  
 | spell-after-duration | The spell to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" | 
