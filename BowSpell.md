@@ -13,9 +13,8 @@
 **Example:**
 ````yaml
 bow:
-  spell-class: ".BowSpell"
-  bow-name: "Bow Of Volley"
-  use-bow-force: true
-  spell:
-    - volley
+    spell-class: ".BowSpell"
+    bow-name: "Bow Of Volley"
+    use-bow-force: true
+    spell: volley
 ````
