@@ -5,7 +5,7 @@
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
-| remove  | list of [debuffs/buffs](https://minecraft.gamepedia.com/Status_effect) to remove. | "fire", "17", "19", "20" |
+| remove  | list of [debuffs/buffs](https://minecraft.gamepedia.com/Status_effect) to remove. | "fire", "hunger", "poison", "wither" |
 
 To remove spells use those prefixes:
   * `buff:buffSpellName`
@@ -13,6 +13,10 @@ To remove spells use those prefixes:
   * `stun:stunSpellName`
   * `silence:silenceSpellName`
   * `levitate:levitateSpellName`
+
+If you want to remove all spells of a certain type use `*`:
+
+`- buff:*` - this will cleanse all buff spells from the target
 
 **Example:**
 ````yaml
@@ -24,5 +28,5 @@ cleanse:
   target-self: true
   remove:
     - fire
-    - 2
+    - slowness
 ````
