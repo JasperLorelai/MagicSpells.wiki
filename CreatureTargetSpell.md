@@ -1,6 +1,8 @@
+## Description
+
 Targeted spell - If the caster is a mob it will cast a spell on the mob's current target.
 
-Example:
+## Spell Example
 ````yaml
 mythicmob-ability1:
     spell-class: "targeted.CreatureTargetSpell"
