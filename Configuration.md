@@ -382,7 +382,7 @@ When a spell is cast the no magic zones are processed in the order based on defi
 | tropical_fish | type - sets the fish pattern <br> color - sets the fish base color <br> pattern-color - sets the pattern color |
 | llama | color - sets the llama color <br> material - sets the decor material |
 | polar_bear | - |
-| armor_stand | - |
+| armor_stand | small - makes the armor stand small <br> has-arms - should the armor stand have arms? <br> marker - should it be a marker? (meaning it has a very small collision box) <br> visible - should the armor stand be visible? <br> has-base-plate - should the armor stand have its base plate? <br> head-angle - head angle <br> body-angle - body angle <br> left-arm-angle - left arm angle <br> right-arm-angle - right arm angle <br> left-leg-angle - left leg angle <br> right-leg-angle - right leg angle |
 | bat | - |
 | blaze | - |
 | dolphin | - |
