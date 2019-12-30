@@ -96,21 +96,21 @@ entity-names:
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
 | enable-mana-system | Whether to use the native mana system. At more advanced levels of the plugin, you may consider replacing this with a custom variable system. To learn more about variables, check [here](http://magicspells.site.nfoservers.com/forums/discussion/7/tutorial-variables-i-introduction#latest). | true |
-| mana-bar-prefix | The prefix to use for the chat-based mana bar. | "Mana:" |
-| mana-bar-size | The number of characters to use in chat to represent the mana bar. | 35 |
-| color-full | The color to use in the chat mana bar to represent filled mana. Accepts values from 0 to 9, and a to f. | 1 |
-| color-empty | The color to use in the chat mana bar to represent empty mana space. Accepts values from 0 to 9, and a to f. | 0 |
+| default-prefix | The prefix to use for the chat-based mana bar. | "Mana:" |
+| default-symbol | The symbol to use for the chat-based mana bar. | '=' |
+| default-size | The number of characters to use in chat to represent the mana bar. | 35 |
+| default-color-full | The color to use in the chat mana bar to represent filled mana. Accepts values from 0 to 9, and a to f. | 1 |
+| default-color-empty | The color to use in the chat mana bar to represent empty mana space. Accepts values from 0 to 9, and a to f. | 0 |
 | default-max-mana | The maximum amount of mana to give the default user. | 100 |
+| default-starting-mana | The default amount of starting mana to give the default user. | 100 |
 | default-regen-amount | How much mana to regen per regeneration "tick". | 5 |
-| regen-interval | The frequency of mana regeneration. Measured in ticks, where 20 equals 1 second. | 100 |
+| default-regen-interval | The frequency of mana regeneration. Measured in ticks, where 20 ticks equals 1 second. | 20 |
 | show-mana-on-use | Whether to display the mana bar in chat when the player uses it. | false |
 | show-mana-on-regen | Whether to display the mana bar in chat when regeneration ticks happen. | false |
-| show-mana-on-wood-tool | Attempts to display mana count on a durability bar in the defined tool-slot. | false |
 | show-mana-on-hunger-bar | Moves the mana bar to the player's hunger bar. | false |
+| show-mana-on-action-bar | Moves the mana bar to the player's action bar. | false |
 | show-mana-on-experience-bar | The standard location for mana, moves the mana bar to the player's exp bar. Vanilla exp is not overwritten, only visually changed. Players retain their vanilla exp count even when it displays their mana. | true |
-| tool-slot | The slot to place the wooden tool from show-mana-on-wood-tool in the player's inventory. | 8 |
-| mana-potion-cooldown | The cooldown on mana potion usage. | 30 |
-| str-mana-potion-on-cooldown | The string message for the mana potion cooldown. | You cannot use another mana potion yet (%c seconds). |
+
 
 The sections not listed above are as follows.
 ### Mana Ranks:
@@ -119,33 +119,37 @@ The magicspells mana system has a functionality called "ranks". These can be ass
 ````yaml
 ranks:
     master:
-        max-mana: 200
-        regen-amount: 10
         prefix: "Mana:"
+        symbol: '='
+        size: 35
+        max-mana: 200
+        starting-mana: 200
+        regen-amount: 10
+        regen-interval: 20
         color-full: 1
         color-empty: 0
     adept:
-        max-mana: 150
-        regen-amount: 7
         prefix: "Mana:"
+        symbol: '='
+        size: 35
+        max-mana: 150
+        starting-mana: 150
+        regen-amount: 7
+        regen-interval: 20
         color-full: 1
         color-empty: 0
     novice:
-        max-mana: 100
-        regen-amount: 5
         prefix: "Mana:"
+        symbol: '='
+        size: 35
+        max-mana: 100
+        starting-mana: 100
+        regen-amount: 5
+        regen-interval: 20
         color-full: 1
         color-empty: 0
 ````
 
-### Mana Potions:
-The final config section is of mana potion items and associated mana restoration. Each item in the list should be in the format `itemid:data mana`. The data is optional. See the example below. By default, a lapiz item, glowstone dust, and redstone item are set as mana potions. The list uses numerical ID's, however these are not recommended as they have been deprecated in 1.13 and above. This section will be changed to reflect that soon.
-````yaml
-mana-potions:
-    - 351:4 100
-    - 348 60
-    - 331 30
-````
 
 #### [Back to top](#configuration)
 
