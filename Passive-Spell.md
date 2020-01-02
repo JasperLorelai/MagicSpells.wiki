@@ -1,4 +1,5 @@
 
+
 # **PassiveSpell**
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/PassiveSpell.java)
@@ -7,7 +8,7 @@ Passive spells are different from the rest of the spells in a way that they cann
 
 Based on the trigger is specified the subspells casted are able to target entity that have caused them. For instance, a `takedamage` trigger fires whenever the caster is attacked. Attaching a pain spell with this trigger will hurt the attacker.
 
-### Configuration Options
+### Configuration Options:
 |                  Option                 |                                                                             Description                                                                            | Default Value |
 |:---------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
 |                 `chance`                | The likelihood that the passive spell will activate.                                                                                                               | 100           |
@@ -21,7 +22,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 |                `triggers`               | A list of triggers that the passive spell will attach itself to                                                                                                    |               |
 |                 `spells`                | A list of spells to cast, in order. **DELAY** cannot be specified as they are not spells                                                                           | empty         |
 
-### Triggers
+### Triggers:
 **TriggerVar** references the string after the listener seperated by a space. Some listeners have extra data which can be configured here. E.g. `ticks 1`
 |            Listener           |                                                                                                                                  Description                                                                                                                                 |
 |:-----------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -74,7 +75,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 |          `stopglide`          | Fires whenever the player stops gliding. This event can be cancelled.                                                                                                                                                                                                        |
 |           `signbook`          | Fires whenever the player signs a book. **TriggerVar** can be used to whitelist this. Only the books that contain a page specified by it would fire.                                                                                                                         |
 
-**Example:**
+### Example:
 ```yaml
 darkcloak:
     spell-class: ".PassiveSpell"
