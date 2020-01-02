@@ -24,6 +24,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 
 ### Triggers:
 **TriggerVar** references the string after the listener seperated by a space. Some listeners have extra data which can be configured here. E.g. `ticks 1`
+
 |            Listener           |                                                                                                                                  Description                                                                                                                                 |
 |:-----------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |          `takedamage`         | **TriggerVar** can be empty, but it does accept a list of [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html), or items (can include a custom name seperated with the `|` char). This event is cancellable. |
