@@ -10,6 +10,7 @@
 * [Offhand Cooldown Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/OffhandCooldownSpell)
 * [Passive Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Passive-Spell)
 * [Permission Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PermissionSpell)
+* [Player Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PlayerMenuSpell)
 * [Random Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RandomSpell)
 * [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#targeted-spell-configuration)
 * [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
@@ -141,6 +142,7 @@
 * [Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell)
 * [Skin Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SkinSpell)
 * [Slime Size Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SlimeSizeSpell)
+* [Slot Select Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SlotSelectSpell)
 * [Spawn Monster Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnMonsterSpell) - Deprecated in 4.0
 * [Spawn Entity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnEntitySpell)
 * [Spawn Tnt Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnTntSpell)
