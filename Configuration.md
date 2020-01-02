@@ -297,7 +297,7 @@ ranks:
 |   `allowed-spells`  | String list of internal spell names. These will be spells that will be allowed in this zone. Scroll below for more info about [Zone Processing](#zone-processing).                           |    String List    |              null             |
 | `disallowed-spells` | String list of internal spell names. These will be spells that won't be allowed in this zone. Scroll below for more info about [Zone Processing](#zone-processing).                          |    String List    |              null             |
 |     `allow-all`     | Defines whether all spells should be allowed in the zone. Scroll below for more info about [Zone Processing](#zone-processing).                                                              |      Boolean      |             false             |
-|    `disallow-all`   | Defines whether all spells should be disallowed in the zone. Scroll below for more info about [Zone Processing](#zone-processing).                                                           |      Boolean      |             false             |
+|    `disallow-all`   | Defines whether all spells should be disallowed in the zone. Scroll below for more info about [Zone Processing](#zone-processing).                                                           |      Boolean      |             true             |
 
 ### Zone Type-Specific Configuration:
 #### Cuboid:
