@@ -10,7 +10,7 @@ This spell opens a menu with player heads of the currently online players. Spell
 |         Options        |                                                                  Description                                                                 | Default Value |
 |:----------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
 |         `title`        | Supports color codes, variable replacement, and replaces `%a` with caster's username.                                                        |               |
-|         delay`         | Delay in server ticks.                                                                                                                       |       1       |
+|         `delay`         | Delay in server ticks.                                                                                                                       |       1       |
 |        `radius`        | When set to 0, shows all online players, otherwise all in radius.                                                                            |       0       |
 |       `stay-open`      | When a player is selected in the menu, this defines if the menu should close.                                                                |     false     |
 |      `skull-name`      | Supports color codes, variable replacement, replaces %a with caster's name, and %t with target's name.                                       |               |
@@ -26,3 +26,44 @@ This spell opens a menu with player heads of the currently online players. Spell
 | `spell-on-sneak-right` | Same as above, but for sneak right click.                                                                                                    |               |
 |   `player-modifiers`   | If these modifiers don't pass, the player won't be shown in the menu.                                                                        |               |
 |    `variable-target`   | Stores the selected player's username in this variable.                                                                                      |               |
+
+### Examples:
+```yml
+damagePlayerMenu:
+    spell-class: ".PlayerMenuSpell"
+    always-granted: true
+    title: "L - Smite | R - Teleport"
+    # Menu opens for target. We need the caster to open it here.
+    target-self: true
+    # If false, closes the menu on click.
+    stay-open: true
+    spell-on-left: lightning
+    # Click spells don't have to be specified. If they aren't, that click won't do anything.
+    spell-on-right: teleport
+    # Conditions are checked against the target. If empty or not specified, they aren't checked.
+    player-modifiers: [sneaking deny]
+
+lightning:
+    spell-class: ".targeted.PainSpell"
+    helper-spell: true
+    damage: 5
+    effects:
+      Lightning:
+          position: target
+          effect: lightning
+
+teleport:
+    spell-class: ".targeted.ShadowstepSpell"
+    helper-spell: true
+    distance: 0
+    str-no-landing-spot: "Cannot teleport to that player."
+```
+```yml
+selectPlayerMenu:
+    spell-class: ".PlayerMenuSpell"
+    always-granted: true
+    # Menu opens for target. We need the caster to open it here.
+    target-self: true
+    # The value of the string variable can be used in further spells.
+    variable-target: username
+```
