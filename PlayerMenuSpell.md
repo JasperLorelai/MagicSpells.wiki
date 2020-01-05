@@ -59,11 +59,24 @@ teleport:
     str-no-landing-spot: "Cannot teleport to that player."
 ```
 ```yml
+variables:
+    username: {type: playerstring}
+
 selectPlayerMenu:
     spell-class: ".PlayerMenuSpell"
     always-granted: true
-    # Menu opens for target. We need the caster to open it here.
     target-self: true
+    title: "&9Select to teleport"
+    add-opener: true
+    # ExternalCommandSpell extends Targeted, and we don't want it to be treated so.
+    cast-spells-on-target: false
+    spell-on-left: teleport
     # The value of the string variable can be used in further spells.
     variable-target: username
+
+teleport:
+    spell-class: ".ExternalCommandSpell"
+    helper-spell: true
+    do-variable-replacement: true
+    command-to-execute: ["minecraft:tp %a %var:username%"]
 ```
