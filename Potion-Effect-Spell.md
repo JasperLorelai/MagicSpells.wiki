@@ -3,7 +3,7 @@
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| type | The type of potion to use. List of potion effects can be found [here](https://minecraft.gamepedia.com/Status_effect) | 1 |
+| type | The type of potion to use. List of potion effects can be found [here](https://minecraft.gamepedia.com/Status_effect) | speed |
 | duration | How long, in ticks, to apply the potion effect for. | 0 |
 | strength | The level of potion to apply. This starts at 0, meaning `strength: 0` will give a level 1 potion effect. `strength: 1` will apply level 2, and so on. | 0 |
 | hidden | Makes the potion swirls invisible if turned on. | false |
@@ -16,7 +16,7 @@ Example:
 ````yaml
 Potion:
     spell-class: ".targeted.PotionEffectSpell"
-    type: 10
+    type: speed
     duration: 80
     strength: 1
     targeted: false
