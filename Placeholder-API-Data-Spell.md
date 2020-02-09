@@ -12,7 +12,7 @@
 ```yaml
 # Requires the Server PlaceholderAPI expansion.
 # Type /tps to use.
-variable:
+variables:
     String:
         type: playerstring
 
