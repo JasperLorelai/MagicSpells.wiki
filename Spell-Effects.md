@@ -69,7 +69,7 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 |           **Options**          |                                                          **Description**                                                          |   **Default Value**  |
 |:------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------:|:--------------------:|
 |         `orbit-radius`         | The starting radius of the orbit.                                                                                                 | 1.0 (Block distance) |
-|        `orbit-y-offset`        | Teh starting height offset.                                                                                                       | 0.0 (Block distance) |
+|        `orbit-y-offset`        | The starting height offset.                                                                                                       | 0.0 (Block distance) |
 |      `orbit-horiz-offset`      | The starting horizontal offset.                                                                                                   | 0.0 (Block distance) |
 |   `orbit-horiz-expand-radius`  | The horizontal radius to expand on interval defined by ` orbit-horiz-expand-delay`.                                               | 0.0 (Block distance) |
 |   `orbit-horiz-expand-delay`   | The interval in ticks at which to expand the horizontal radius of the orbit - distance is defined by `orbit-horiz-expand-radius`. |        0 ticks       |
