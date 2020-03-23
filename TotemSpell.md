@@ -1,29 +1,34 @@
-# Teleport Spell
-#### Targeted spell that spawns an armor stand pulsing spells.
+**Description:** Totem spell spawns an armor stand which can pulse spells.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| helmet | Helmet. | air |
-| chestplate | Chestplate. | air |
-| leggings | Leggings. | air |
-| boots | Boots. | air |
-| hand | Item in off hand.| air |
-| main-hand | Item in main hand. | air |
-| y-offset | The vertical offset to place the totem. | 0 |
-| interval | The time in ticks between each spellcast the totem makes. | 30 |
-| total-pulses | How many times the totem should attempt to cast its spells before expiring. | 5 |
-| cap-per-player | How many totems each player can have at once. | 10 |
-| max-distance | The maximum amount of blocks the player can be from their totem before it vanishes. | 30 |
-| gravity | Should gravity be applied to the armor stand? | false |
-| visible | Should the armor stand be visible? | true |
-| targetable | Should the armor stand be targetable? | true |
-| only-count-on-success | If true, only succesfully casted spells (requiring targets, as an example) will count towards total-pulses. Useful in making trap-style spells. | false |
-| str-at-cap | String message for if the player has the maximum amount of totems out already. | "You have too many effects at once." |
-| totem-name | Name above the totem | "" |
-| spells | The spells the totem should cast. Must be able to target a radius or the ground. | null |
-| spell-on-break | The spell the totem should cast if it is broken. | "" |
+[(Source Code)](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/TotemSpell.java)
 
-Example:
+#### Configuration:
+
+| Option | Description | Default Value |
+|:-----------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------:|
+| `helmet` |  | air |
+| `chestplate` |  | air |
+| `leggings` |  | air |
+| `boots` |  | air |
+| `hand` | (Offhand) | air |
+| `main-hand` |  | air |
+| `y-offset` |  | 0 |
+| `interval` | The time in ticks between each spellcast the totem makes. | 30 |
+| `total-pulses` | How many times the totem should attempt to cast its spells before expiring. | 5 |
+| `cap-per-player` | How many totems each player can have at once. | 10 |
+| `max-distance` | The maximum amount of blocks the player can be from their totem before it vanishes. | 30 |
+| `marker` | When marker is set to true the armorstand's hitbox is set to 0 and the interaction with it is disabled. | false |
+| `gravity` | Should gravity be applied to the armor stand? | false |
+| `visible` | Should the armor stand be visible? | true |
+| `targetable` | Should the armor stand be targetable? | true |
+| `totem-name-visible` | This toggles the visiblity of the custom name - in case the totem is named for targeting purposes (modifiers). | true |
+| `only-count-on-success` | If true, only succesfully casted spells (requiring targets, as an example) will count towards total-pulses. Useful in making trap-style spells. | false |
+| `str-at-cap` | String message for if the player has the maximum amount of totems out already. | "You have too many effects at once." |
+| `totem-name` | The entitiy's custom name. | "" |
+| `spells` | The spell list to pulse through. | Empty |
+| `spell-on-break` | The spell the totem should cast if it is broken. | null |
+
+### Example:
 ````yaml
 Totem:
     spell-class: ".targeted.TotemSpell"
