@@ -1,6 +1,7 @@
 # Arrow Spell
-##### General spell. A spell that defines a bow when the arrow hits an entity or the ground it would cast a spell the bow-name is case sensitive.
+### Warning!! This spell has been deprecated and merged with [bow spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell) as of beta 5!
 
+##### General spell. A spell that defines a bow when the arrow hits an entity or the ground it would cast a spell the bow-name is case sensitive.
 
 **Configuration Options**:
 
