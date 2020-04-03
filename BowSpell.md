@@ -12,6 +12,7 @@
 
 
 The following example is for version beta 5 of magicspells. As of 4/3/2020 the above options have not been updated to include all of them, I just wanted to get this example on the wiki for ease of access. Thank you for your patience!
+
 **Example:**
 ````yaml
 bow:
