@@ -1,4 +1,12 @@
-Instant spell that shoots a projectile made of particles.
+Qualified Name: com.nisovin.magicspells.spells.instant.ParticleProjectileSpell
+
+Parent: InstantSpell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ParticleProjectileSpell.java)
+
+Functionality: Fires a projectile composed of particles
+
+Configuration:
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
