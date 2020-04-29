@@ -7,6 +7,8 @@
 ```yml
 CloseInventory:
   spell-class: ".CloseInventorySpell"
+  description: "Closes your inventory."
+  delay: 5
   cast-item: stick
   cooldown: 10
   str-cast-self: "&bYour inventory was closed!"
