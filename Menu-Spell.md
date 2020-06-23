@@ -12,6 +12,7 @@
 | target-opens-menu-instead  | If set to true opens the GUI for the targeted entity **IF** require-entity-target is true  |  false  |
 | bypass-normal-cast  | If set to false it will check for Reagents/Modifiers/Messages/Cooldowns  |  true  |
 | option  | A configuration section has it's own options  |    |
+| stay-open-non-option  | If set to true, when empty slots are clicked, menu will stay open  | false   |
 
 
 **Example:**
