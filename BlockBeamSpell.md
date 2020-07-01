@@ -41,7 +41,7 @@ Example:
     StoneBeam:
         spell-class: ".instant.BlockBeamSpell"
         spell: StoneBeamHit
-        block-type: 4
+        block-type: stone
         max-distance: 20
         hit-radius: 1
         remove-delay: 20
