@@ -13,7 +13,7 @@ Example:
 ````yaml
 Damage-Empower:
     spell-class: ".buff.DamageEmpowerSpell"
-    multiplier: 1.5
+    damage-multiplier: 1.5
     duration: 60
 ````
 
