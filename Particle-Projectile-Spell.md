@@ -16,6 +16,7 @@ Configuration:
 | start-z-offset | Modifies the start z offset. | 0 |
 | target-y-offset | Modifies the target's y offset. | 0 |
 | relative-offset | Relative offset applied at the start location. (Overrides all options above) | "1,1,0" |
+| effect-offset | Effect offset applied at the projectile location. | "0,0,0" |
 | projectile-acceleration | Increases the projectile's speed over time. | 0 |
 | projectile-acceleration-delay | How often should it increase the projectile's speed? (in ticks). | 0 |
 | projectile-turn | Rotates the projectile around this angle each tick it flies (forms a circle) | 0 |
