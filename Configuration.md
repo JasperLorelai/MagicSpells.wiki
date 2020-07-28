@@ -363,7 +363,7 @@ When a spell is cast the no magic zones are processed in the order based on defi
 | wolf | color - sets the wolf's collar color <br> tamed - makes the wolf tamed <br> angry - makes the wolf angry |
 | pig | saddled - makes the pig saddled |
 | iron_golem | - |
-| mooshrom | - |
+| mooshroom | - |
 | magma_cube | size - sets the magma cube size |
 | ocelot | - |
 | snow_golem | - |
