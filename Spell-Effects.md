@@ -85,6 +85,7 @@ The effect types that have a hyperlink include special options that are specific
 **Types:**
 * [`particles`](#particles)
 * [`actionbartext`](#action-bar-text)
+* `armorstand` - Spawns an armorstand that follows the projectile as it flies **(not documented yet)**
 * [`bossbar`](#boss-bar)
 * [`broadcast`](#broadcast)
 * [`nova`](#nova)
@@ -92,7 +93,7 @@ The effect types that have a hyperlink include special options that are specific
 * [`title`](#title)
 * [`fireworks`](#fireworks)
 * [`particlecloud`](#particlecloud)
-* smokeswirl - Creates an orbiting swirl of smoke, has the `duration` option.
+* `smokeswirl` - Creates an orbiting swirl of smoke, has the `duration` option.
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
 * `dragondeath` - Creates the visual of an enderdragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
