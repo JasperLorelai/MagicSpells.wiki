@@ -88,6 +88,7 @@
 * [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
 * [Chain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Chain-Spell)
 * [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
+* [Close Inventory Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Close-Inventory-Spell)
 * [Collision Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CollisionSpell)
 * [Combust Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Combust-Spell)
 * [Conversation Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConversationSpell)
