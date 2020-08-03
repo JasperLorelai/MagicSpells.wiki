@@ -6,7 +6,7 @@
 | **Options**               | **Description** |
 | ------------------------- | ------------- |
 | `variable-name`           | Variable of playerstring type to save the placeholder value to. |
-| `placeholderapi-template` | The placeholder to save to the playerstring variable. [List of placeholders.](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders). |
+| `placeholderapi-template` | The placeholder to save to the playerstring variable. This supports bracket placeholders and variable replacement. [List of placeholders.](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders). |
 
 ### Examples:
 ```yaml
