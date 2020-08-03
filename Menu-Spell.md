@@ -1,59 +1,60 @@
 ##### A spell that opens a GUI with options
 
 
-**Configuration Options**:
-
+### Configuration:
 | Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| title  | The title of the GUI  |  Window Title  + <spellName>   |
-| delay  | Delays the GUI in **TICKS** before it opens  |  0  |
-| require-entity-target  | If set to true targets entities to cast the spell on  |  false  |
-| require-location-target  | If set to true targets locations to cast the spell at  |  false  |
-| target-opens-menu-instead  | If set to true opens the GUI for the targeted entity **IF** require-entity-target is true  |  false  |
-| bypass-normal-cast  | If set to false it will check for Reagents/Modifiers/Messages/Cooldowns  |  true  |
-| option  | A configuration section has it's own options  |    |
-| stay-open-non-option  | If set to true, when empty slots are clicked, menu will stay open  | false   |
+| ------- | ----------- | ------------- |
+| `title` | The title of the menu. Supports variable replacement. | "Window Title  + (internalName)" |
+| `delay` | Delay the open event by server ticks. You should set this to at least 1 when chaining menu spells. | 0 |
+| `require-entity-target` | If set to true targets entities to cast the spell on. | false |
+| `require-location-target` | If set to true targets locations to cast the spell at. | false |
+| `target-opens-menu-instead` | If set to true opens the GUI for the targeted entity if `require-entity-target` is true. | false |
+| `bypass-normal-cast` | If set to false it will check for Reagents/Modifiers/Messages/Cooldowns. | true |
+| `filler` | An item to fill slots without items. | null |
+| `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | false |
+| `min-rows` | If set to true, a menu with preset size will be created and filled. If false, the menu rows will automatically expand depending on if an item is located inside it or not. | false |
+| `options` | It's a section with  multiple [menu option](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell#option-configuration) sections. The key can be named whatever. | |
 
+#### Option configuration:
+| Option  | Description |
+| ------- | ----------- |
+| `slot` | The slot to put this item in. If two items have the same slot, the latest will override the previous item. Option modifiers can be used to control this and have a specific item appear based on condition. |
+| `slots` | A list of slots to put the item in. The behaviour is the same as above. If both `slot` and `slots` are defined, `slot` will be ignored. |
+| `item` | Magic item to display. Can be in string format or a configuration section. Custom name and lore support variable replacement. |
+| `items` | List of magic items, in string format, to pick one random item from. If this is defined, it will ignore `item`. |
+| `quantity` | Quantity of the specified `item`. |
+| `modifiers` | Option modifiers which determine whether the item is displayed in the slot. |
+| `spell` | Spell casted if item is left clicked. |
+| `spell-right` | Spell casted if item is right clicked. |
+| `spell-middle` | Spell casted if item is middle mouse clicked. |
+| `spell-sneak-left` | Spell casted if item is left clicked while sneaking. |
+| `spell-sneak-right` | Spell casted if item is right clicked while sneaking. |
+| `power` | The spell power of the clicked spell. |
+| `stay-open` | Determines wether the menu should stay open when an item is clicked. Menu is reopened (refreshed) if the item clicked casted a spell which was casted successfully. If it didn't cast successfully, it doesn't close the menu. |
 
-**Example:**
-````yaml
+### Examples:
+```yaml
 Menu:
     spell-class: ".MenuSpell"
-    name: "Menu"
     cooldown: 2
-    bypass-normal-cast: false # Since this is false it will check the Cooldowns, Regeants, Modifiers, Etc for the casted spell
-    delay: 20 # Will wait 20 ticks(1 second) before opening the menu up
+    bypass-normal-cast: false
     options: # You can have more than one defined option
         option1: # The name of the option can be anything
-            slot: 0 # The first slot starts from 0 not 1(don't go higher than slot #53 you will break the menu)
-            item: stone # The item to display id of items can be used below 1.13 can be a configuration section
-            power: 1 # cast power of the spell
-            quantity: 64 # the number of the item to display
-            modifiers: [] # A list of Modifiers
-            stay-open: false # When false closes the menu if you select this option
-            spell: StoneDummy # Spell to cast
+            slot: 0 # The first slot starts from 0 to 53
+            item: stone
+            quantity: 64
+            stay-open: false
         option2:
             slot: 1
             item: stone
-            power: 1
             quantity: 32
-            modifiers: []
-            stay-open: true # When true leaves the menu open if you select this option
-            spell: StoneDummy
-StoneDummy: # This does nothing just for the sake of the showcase
-    spell-class: ".instant.DummySpell"
-    str-cast-self: "This spell does Nothing!"
-````
-
-**Another Example(Requires a bit of knowledge on variables):**
-````yaml
+            stay-open: true # Leave the menu open if you select this
+```
+```yml
 CoordsMenu: # A simple example yet great way to use variable replacement in a MenuSpell
     spell-class: ".MenuSpell"
-    name: "Coordinates Menu"
     cast-item: compass
     title: "&4This GUI shows your coordinates!"
-    cooldown: 1
-    delay: 0
     options:
         coordinates:
             slot: 1
@@ -64,7 +65,6 @@ CoordsMenu: # A simple example yet great way to use variable replacement in a Me
                 - "&9You are now at..."
                 - "&cX: &4%var:meta_location_x:0% &cY: &4%var:meta_location_y:0% &cZ: &4%var:meta_location_z:0%"
             stay-open: true
-            spell: dummy
         bedcordinates:
             slot: 7
             item:
@@ -74,7 +74,4 @@ CoordsMenu: # A simple example yet great way to use variable replacement in a Me
                 - "&9You are now at..."
                 - "&cX: &4%var:meta_bed_location_x:0% &cY: &4%var:meta_bed_location_y:0% &cZ: &4%var:meta_bed_location_z:0%"
             stay-open: true
-            spell: dummy
-dummy:
-    spell-class: ".instant.DummySpell"
-````
+```
