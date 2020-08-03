@@ -30,14 +30,17 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
 
 ### General Configuration:
-|    **Option**    |                    **Description**                   |
-|:----------------:|:----------------------------------------------------:|
-|      `delay`     | Defines delay in ticks before the effect is played.  |
-|     `chance`     | Defines chance of the effect playing.                |
-|    `z-offset`    | Defines offset of the effect location on the Z axis. |
-|  `height-offset` | Same as above, but for the Y axis.                   |
-| `forward-offset` | Same as above, but for the X axis.                   |
-
+| **Option**           	| **Description**                                                             	| **Default value**   	|
+|----------------------	|-----------------------------------------------------------------------------	|---------------------	|
+| `delay`              	| Defines delay in ticks before the effect is played.                         	| 0                   	|
+| `chance`             	| Defines chance of the effect playing.                                       	| -1 (basically 100%) 	|
+| `z-offset`           	| Defines offset of the effect location on the Z axis.                        	| 0                   	|
+| `height-offset`      	| Same as above, but for the Y axis.                                          	| 0                   	|
+| `forward-offset`     	| Same as above, but for the X axis.                                          	| 0                   	|
+| `offset`             	| Vector offset instead of the above properties. Format: "x,y,z".             	| "0,0,0"             	|
+| `relative-offset`    	| Same as above, but it's relative.                                           	| "0,0,0"             	|
+| `modifiers`          	| Modifiers which determine whether the spell effect should be played or not. 	|                     	|
+| `location-modifiers` 	| Same as above but the conditions check location.                            	|                     	|
 
 ### Effect Positions (and their options):
 |                               **The configuration name**                              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
@@ -153,14 +156,15 @@ actionbar:
 
 |  **Option** |                                                  **Description**                                                 | **Default Value** |
 |:-----------:|:----------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|   `title`   | Title of the boss bar.                                                                                           |         ""        |
-|   `color`   | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`.                  |        red        |
-|   `style`   | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. |       solid       |
-|  `variable` | Name of the variable to display on the boss bar.                                                                 |         ""        |
-| `max-value` | Max value for the variable.                                                                                      |        100        |
-|  `duration` | Duration of the boss bar.                                                                                        |         60        |
-|  `progress` | Progress of the boss bar.                                                                                        |         1         |
-| `broadcast` | Defines if this bossbar should be broadcasted to all players.                                                    |       false       |
+|     `title`     | Title of the boss bar.                                                                                           |         ""        |
+|     `color`     | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`.                  |        red        |
+|     `style`     | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. |       solid       |
+|    `variable`   | Name of the variable to display on the boss bar.                                                                 |         ""        |
+|   `max-value`   | Max value for the variable.                                                                                      |        100        |
+|    `duration`   | Duration of the boss bar. 0 is indefinite.                                                                       |         60        |
+|    `progress`   | Progress of the boss bar.                                                                                        |         1         |
+|   `broadcast`   | Defines if this bossbar should be broadcasted to all players.                                                    |       false       |
+| `namespace-key` | Defines bossbar namespace to allow for mutliple bars to be present at a time.                                    |         ""        |
 
 **Example:**
 ```yaml
