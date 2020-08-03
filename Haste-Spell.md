@@ -1,14 +1,15 @@
 # Haste Spell
 #### Buff spell that heavily increases the caster's sprint speed.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| effect-strength | How strong the speed granted is. | 3 |
-| boost-duration | The maximum amount of time the speed effect lasts before it expires (in ticks), even if the player is still sprinting. | 300 |
-| acceleration-amount | Amount of accelerations. | 0 |
-| acceleration-delay | Start delay before the first acceleration. | 0 |
-| acceleration-increase | Speed increase per acceleration. | 0 |
-| acceleration-interval | Interval before each acceleration. | 0 |
+| Option | Description | Default Value |
+| ------ | ----------- | ------------- |
+| `effect-strength` | How strong the speed granted is. | 3 |
+| `boost-duration` | The maximum amount of time the speed effect lasts before it expires (in ticks), even if the player is still sprinting. | 300 |
+| `acceleration-amount` | Amount of accelerations. | 0 |
+| `acceleration-delay` | Start delay before the first acceleration. | 0 |
+| `acceleration-increase` | Speed increase per acceleration. | 0 |
+| `acceleration-interval` | Interval before each acceleration. | 0 |
+| `hidden` | Toggles particle visiblity. | false |
 
 
 Example:
