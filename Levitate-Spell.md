@@ -7,6 +7,7 @@
 | duration | Time in ticks that the spell will last. | 10 |
 | y-offset | Modifies the y-offset of the location. | 0 |
 | min-distance | The minimum distance the target can be. Mostly used to counterbalance distance-change. | 1 | 
+| max-distance | The maximum distance the target can be. | 200 |
 | distance-change | How many blocks to pull the target towards the caster. | 0 |
 | cancel-on-spell-cast | Whether to cancel the levitation if you cast another spell (see below). | false |
 | cancel-on-item-switch | Whether to cancel the levitation if you switch items. | true |
