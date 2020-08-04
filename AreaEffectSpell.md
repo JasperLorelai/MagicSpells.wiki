@@ -7,6 +7,7 @@ The 'Area of Effect' spell is used for converting, or applying, all spells liste
 |----------- | --------------- | -------- | ----------------- |
 | spells | List of spells to cast. | String List | null |
 | max-targets | Max targets for the AOE. | Integer  | 0 |
+| circle-shape | Whether the hitbox of the AOE should be a circle. | Boolean | false |
 | cone | If point-blank is set to true, which it is by default, this will make the aoe a cone instead of it being 360 degrees around the caster. Best way to explan it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | 0 |
 | vertical-radius | Vertical hit radius for the AOE. | Double | 5 |
 | horizontal-radius | Horizontal hit radius for the AOE. | Double | 10 |
