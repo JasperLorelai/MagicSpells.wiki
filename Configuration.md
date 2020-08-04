@@ -61,6 +61,7 @@ Please be aware that this page has not been created fully yet. Be patient, and f
 | ignore-cast-item-durability | A list of items to ignore durability on when looking at cast items. | [ ] |
 | los-transparent-blocks | A list of blocks that count as "transparent" in line of sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | [ ] |
 | global-cooldown | A length of time, determined in milliseconds, to force players to wait between casting any and all spells. A value of 500 equals half a second. | 500 |
+| global-radius| Global radius limit for all spells that support it. | 500 |
 | check-world-pvp-flag | Whether to check if pvp is enabled in a world before harming another player. | true |
 | cast-on-animate | **Need Explanation** | false |
 | use-exp-bar-as-cast-time-bar | Whether to use the exp bar as a cast time bar. When waiting for a cast time to go through, the bar will slowly move from left to right as if being filled with exp. It will revert to its normal state after the spell has been cast. | true |
