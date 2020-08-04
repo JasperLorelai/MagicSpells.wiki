@@ -32,7 +32,7 @@ You can give yourself magic items using the command: `/c magicitem (magic item) 
 |   `enchants`   | A string list of enchangments using the format: `<ench> <lvl>`. If this is defined empty, the item's enchants will be set to a fake one (just the glow).                                                                                                                                                                                                  |      String List      |
 | `custom-model-data` | Sets the item's custom model data                                                                                                                                                                                                                                                                                      | Integer |
 | `hide-tooltip` | Defines whether all of the item's flags should be hidden.                                                                                                                                                                                                                                                                                                 |        Boolean        |
-|  `attributes`  | A configuration section where any key name can be defined. Format: `someName: (attribute name) (operation) (value) (slot)`. Operation is optional and if it's not one of the valid ones it will assume the operation of `add`, but the valid operations are: `mult` and `addperc`. (as mentioned, if it's anything else, it will assume `add`) Slot can be of the following options: `head`, `chest`, `legs`, `feet`, `mainhand`, `offhand`.                   | Configuration Section |
+|  `attributes`  | A configuration section where any key name can be defined. Format: `(attribute name) (value) (operation) (slot)`. Operation is optional and if it's not one of the valid ones it will assume the operation of `add_number`, but the valid operations are: `add_number`, `add_scalar` and `multiply_scalar`. (as mentioned, if it's anything else, it will assume `add_number`) Slot is also optional and can be of the following options: `hand`, `off_hand`, `feet`, `legs`, `chest`, `head`.                   | Configuration Section |
 
 #### Firework Star
 |  Option |           Description           | Variable Type |
@@ -40,19 +40,19 @@ You can give yourself magic items using the command: `/c magicitem (magic item) 
 | `firework-type` | Type of the firework (ball, ball_large, star, burst, creeper) | String |
 | `trail` | Should the firework have a trail? | Boolean |
 | `flicker` | Should the firework flicker? | Boolean |
-| `colors` | Colors of the firework <hexColors> separated by a comma | String|
-| `fade-colors` | Fade colors of the firework <hexColors> separated by a comma | String |
+| `colors` | Colors of the firework (hexColors) separated by a comma | String|
+| `fade-colors` | Fade colors of the firework (hexColors) separated by a comma | String |
 
 #### Fireworks
 |  Option |           Description           | Variable Type |
 |:-------:|:-------------------------------:|:-------------:|
-| `firework-effects` | Firework effects of the rocket. (<type> <trail> <flicker> <colors>(,) <fadeColors>(,)) | String List |
+| `firework-effects` | Firework effects of the rocket. (type) (trail) (flicker) (colors)(,) (fadeColors)(,) | String List |
 | `power` | Power of the firework rocket | Integer |
 
 #### Suspicious Stew
 |  Option |           Description           | Variable Type |
 |:-------:|:-------------------------------:|:-------------:|
-| `potion-effects` | Potion effects of the stew. (<potionEffectType> (duration)) | String List |
+| `potion-effects` | Potion effects of the stew. (potionEffectType) (duration) | String List |
 
 #### Leather Armor
 |  Option |           Description           | Variable Type |
