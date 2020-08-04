@@ -91,7 +91,7 @@ You can give yourself magic items using the command: `/c magicitem (magic item) 
 #### Banner
 |     Option    |                  Description                  | Variable Type |
 |:-------------:|:---------------------------------------------:|:-------------:|
-|  `patterns` | A string list of the banner patterns. Format: `(bannel pattern) (dye color)`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye types, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns. |    String List|
+|  `patterns` | A string list of the banner patterns. Format: `(banner pattern) (dye color)`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye types, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns. |    String List|
 
 
 
