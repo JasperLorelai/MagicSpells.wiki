@@ -172,7 +172,3 @@ SpeedMagic:
     cost:
         - ManaCrystal 1
 ```
-
-#### Cast Items
-
-
