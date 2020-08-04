@@ -30,8 +30,29 @@ You can give yourself magic items using the command: `/c magicitem (magic item) 
 |     `name`     | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell), they will be parsed.                                                                              |         String        |
 |     `lore`     | This is item lore defined as a string list. Its capabilities are the same as above.                                                                                                                                                                                                                                                                       |      String List      |
 |   `enchants`   | A string list of enchangments using the format: `<ench> <lvl>`. If this is defined empty, the item's enchants will be set to a fake one (just the glow).                                                                                                                                                                                                  |      String List      |
+| `custom-model-data` | Sets the item's custom model data                                                                                                                                                                                                                                                                                      | Integer |
 | `hide-tooltip` | Defines whether all of the item's flags should be hidden.                                                                                                                                                                                                                                                                                                 |        Boolean        |
 |  `attributes`  | A configuration section where any key name can be defined. Format: `someName: (attribute name) (operation) (value) (slot)`. Operation is optional and if it's not one of the valid ones it will assume the operation of `add`, but the valid operations are: `mult` and `addperc`. (as mentioned, if it's anything else, it will assume `add`) Slot can be of the following options: `head`, `chest`, `legs`, `feet`, `mainhand`, `offhand`.                   | Configuration Section |
+
+#### Firework Star
+|  Option |           Description           | Variable Type |
+|:-------:|:-------------------------------:|:-------------:|
+| `firework-type` | Type of the firework (ball, ball_large, star, burst, creeper) | String |
+| `trail` | Should the firework have a trail? | Boolean |
+| `flicker` | Should the firework flicker? | Boolean |
+| `colors` | Colors of the firework <hexColors> separated by a comma | String|
+| `fade-colors` | Fade colors of the firework <hexColors> separated by a comma | String |
+
+#### Fireworks
+|  Option |           Description           | Variable Type |
+|:-------:|:-------------------------------:|:-------------:|
+| `firework-effects` | Firework effects of the rocket. (<type> <trail> <flicker> <colors>(,) <fadeColors>(,)) | String List |
+| `power` | Power of the firework rocket | Integer |
+
+#### Suspicious Stew
+|  Option |           Description           | Variable Type |
+|:-------:|:-------------------------------:|:-------------:|
+| `potion-effects` | Potion effects of the stew. (<potionEffectType> (duration)) | String List |
 
 #### Leather Armor
 |  Option |           Description           | Variable Type |
@@ -55,8 +76,9 @@ You can give yourself magic items using the command: `/c magicitem (magic item) 
 #### Items with durability
 |     Option    |                  Description                  | Variable Type |
 |:-------------:|:---------------------------------------------:|:-------------:|
-|  `repair-cost` | This specifies the item's repair cost.        |    Integer    |
+| `repair-cost` | This specifies the item's repair cost.        |    Integer    |
 | `unbreakable` | The item will be unbreakable if this is true. |    Boolean    |
+| `durability` | Sets the item's durability. | Integer |
 
 #### Books
 |  Option  |                                                                                                                                                     Description                                                                                                                                                     | Variable Type |
