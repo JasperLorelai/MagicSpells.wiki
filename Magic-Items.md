@@ -100,7 +100,7 @@ You can give yourself magic items using the command: `/c magicitem (magic item) 
 ```yaml
 magic-items:
     sun_sword:
-        type: "gold_sword"
+        type: "golden_sword"
         name: "&6Sun Sword"
         lore:
           - "&eIt &6glows &ewith the"
@@ -115,7 +115,7 @@ magic-items:
           - "&eprotects you from &cfire&e."
         color: "FFFF55"
     sun_chestplate:
-        type: "gold_chestplate"
+        type: "golden_chestplate"
         name: "&6Sun Chestplate"
         lore:
           - "&eThe power of the &6sun"
