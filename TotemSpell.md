@@ -10,13 +10,14 @@
 | `chestplate` |  | air |
 | `leggings` |  | air |
 | `boots` |  | air |
-| `hand` | (Offhand) | air |
+| `off-hand` | (Offhand) | air |
 | `main-hand` |  | air |
 | `y-offset` |  | 0 |
 | `interval` | The time in ticks between each spellcast the totem makes. | 30 |
 | `total-pulses` | How many times the totem should attempt to cast its spells before expiring. | 5 |
 | `cap-per-player` | How many totems each player can have at once. | 10 |
 | `max-distance` | The maximum amount of blocks the player can be from their totem before it vanishes. | 30 |
+| `allow-caster-target` | Whether the caster should be able to target the totem with his spells. | false |
 | `marker` | When marker is set to true the armorstand's hitbox is set to 0 and the interaction with it is disabled. | false |
 | `gravity` | Should gravity be applied to the armor stand? | false |
 | `visible` | Should the armor stand be visible? | true |
@@ -24,7 +25,7 @@
 | `totem-name-visible` | This toggles the visiblity of the custom name - in case the totem is named for targeting purposes (modifiers). | true |
 | `only-count-on-success` | If true, only succesfully casted spells (requiring targets, as an example) will count towards total-pulses. Useful in making trap-style spells. | false |
 | `str-at-cap` | String message for if the player has the maximum amount of totems out already. | "You have too many effects at once." |
-| `totem-name` | The entitiy's custom name. | "" |
+| `totem-name` | The entitiy's custom name. Supports variable replacement | "" |
 | `spells` | The spell list to pulse through. | Empty |
 | `spell-on-break` | The spell the totem should cast if it is broken. | null |
 
