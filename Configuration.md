@@ -46,6 +46,7 @@ Please be aware that this page has not been created fully yet. Be patient, and f
 | ops-ignore-cooldowns | Whether to let opped players ignore all cooldowns. | true |
 | ops-ignore-cast-times | Whether to let opped players ignore all cast times. | true |
 | default-all-perms-false | Whether to negate all permissions by default so that you can set which ones you'd like to have given to all players yourself. | false |
+| hide-magic-item-tooltips | Whether to hide the tooltips of magic items.| false |
 | ignore-default-bindings | Whether to ignore all set cast-item options in spells. | false |
 | ignore-cast-item-enchants | If true, cast items will be used regardless of what enchantments are on them. If cast-item is a stick, all sticks will work, even if they have enchantments on them. | true |
 | ignore-cast-item-names | Whether to ignore named cast items. If cast-item is a stick, all sticks, regardless of their name, will work. If disabled, you can use colored names to differentiate cast items. | false |
