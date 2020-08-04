@@ -244,15 +244,17 @@ broadcast:
 
 | **Option** |                                                         **Description**                                                         | **Default Value** |
 |:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `type` | Block type. |         51        |
+|  `type` | Block type. |         fire        |
+|  `types` | Block types that will be randomly appearing | [ ] |
 |  `radius` | Radius of the nova. |         3        |
-|   `circle-shape`  | If set to true, nova will form a circle, if set to false, a square.                                                                                          |         false         | 
+|  `range` | Display range of the nova. |         20        |
+|  `circle-shape` | If set to true, nova will form a circle, if set to false, a square.                                                                                        |  false | 
 | `expanding-radius-change` | How big should each wave be, in blocks.                                                       |       1       | 
 |  `start-radius` | The starting radius of the nova. |         0        |
 |  `height-per-tick` | Height per new wave. |         0        |
 |  `expanding-radius-change` | How big should each wave be, in blocks. |         1        |
 |  `expand-interval` | Interval between forming a new wave. |         5        |
-|  `remove-previous-blocks` | Whether it should remove the previous wave of blocks. |         true        |
+|  `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | true |
 
 
 **Example:**
@@ -355,7 +357,6 @@ title1:
 |   `vert-spread`  | Defines How much the particle is spread vertically. |         0.2F         |
 |   `speed`  | The speed of the particle |         0.2F        |  
 |   `count`  | The amount of particles that are displayed in the effect. |         5        |  
-|   `y-offset`  | Offsets the start position along the Y axis |         1        |  
 
 All particle names can be found at https://goo.gl/5mnajo.
 
