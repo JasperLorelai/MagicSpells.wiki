@@ -13,7 +13,8 @@ Targeted spell that shoots a homing missile made of particles.
 | spell | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |  
 | spell-on-hit-air | The spell to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires hit-air-during and spell-interval) | "" | 
 | spell-on-hit-ground | The spell to cast when the missile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires hit-ground) | "" | 
-| spell-on-modifier-fail | The spell to cast when the missile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires homing-modifiers) | "" |  
+| spell-on-modifier-fail | The spell to cast when the missile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires homing-modifiers) | "" |
+| spell-on-entity-location | The spell to cast when the missile hits a target. Must be a targeted spell that can hit the ground. | "" | 
 | spell-after-duration | The spell to cast when the missile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires hit-air-after-duration) | "" | 
 | max-duration | The maximum duration this missile is allowed to exist. (in seconds) | 20 | 
 | y-offset | Modifies the start y offset. (overrides relative-offset) | 0.6 | 
