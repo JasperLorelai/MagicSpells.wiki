@@ -49,8 +49,17 @@ Please be aware that this page has not been created fully yet. Be patient, and f
 | ignore-default-bindings | Whether to ignore all set cast-item options in spells. | false |
 | ignore-cast-item-enchants | If true, cast items will be used regardless of what enchantments are on them. If cast-item is a stick, all sticks will work, even if they have enchantments on them. | true |
 | ignore-cast-item-names | Whether to ignore named cast items. If cast-item is a stick, all sticks, regardless of their name, will work. If disabled, you can use colored names to differentiate cast items. | false |
-| ignore-cast-item-durability | A list of items to ignore durability on when looking at cast items. | \[ 268, 269, 270, 271, 283, 284, 285, 286, 290, 294, 314, 315, 316, 317 \] |
-| los-transparent-blocks | A list of blocks that count as "transparent" in line of sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | \[ 0, 27, 28, 31, 32, 37, 38, 39, 40, 50, 51, 55, 63, 65, 66, 68, 69, 70, 72, 75, 76, 77, 78, 93, 94, 106, 111 \] |
+| ignore-cast-item-amount | Whether to ignore the amount of cast items.| true |
+| ignore-cast-item-name-colors | Whether to ignore the name colors of cast items.| false |
+| ignore-cast-item-breakability | Whether to ignore the breakability of cast items.| true |
+| ignore-cast-item-color | Whether to ignore the color of cast items.| true |
+| ignore-cast-item-potion-types | Whether to ignore the potion types of cast items.| true |
+| ignore-cast-item-title | Whether to ignore the book title of cast items.| true |
+| ignore-cast-item-author | Whether to ignore the book author of cast items.| true |
+| ignore-cast-item-lore | Whether to ignore the lore of cast items.| true |
+| ignore-cast-item-custom-model-data| Whether to ignore the custom model data of cast items.| true |
+| ignore-cast-item-durability | A list of items to ignore durability on when looking at cast items. | [ ] |
+| los-transparent-blocks | A list of blocks that count as "transparent" in line of sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | [ ] |
 | global-cooldown | A length of time, determined in milliseconds, to force players to wait between casting any and all spells. A value of 500 equals half a second. | 500 |
 | check-world-pvp-flag | Whether to check if pvp is enabled in a world before harming another player. | true |
 | cast-on-animate | **Need Explanation** | false |
