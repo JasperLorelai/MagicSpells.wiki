@@ -9,12 +9,14 @@ Targeted Spell. Spawns an entity at the targeted location.
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
 | entity | EntityData config section, learn more about [EntityData](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#entity-data-configuration) | - |
-| holding | Item in hand. | air |
+| main-hand | Item in main hand. | air |
+| off-hand | Item in off hand. | air |
 | helmet | Helmet. | air |
 | chestplate | Chestplate. | air |
 | leggings | Leggings. | air |
 | boots | Boots. | air |
-| holding-drop-chance | Chance of dropping item in hand. | 0 |
+| main-hand-drop-chance | Chance of dropping item in main hand. | 0 |
+| off-hand-drop-chance | Chance of dropping item in off hand. | 0 |
 | helmet-drop-chance | Chance of dropping helmet. | 0 |
 | chestplate-drop-chance | Chance of dropping chestplate. | 0 |
 | leggings-drop-chance | Chance of dropping leggings. | 0 |
