@@ -5,7 +5,7 @@
 | ------------- | ------------- | ------------- |  
 | permanent | Whether the armor is permanent, or temporary. If permanent, it will be removable, and if temporary, it will not be able to be taken off for the duration. | false |
 | replace | Whether the conjured armor should replace any armor the caster currently has on. If this is not enabled, and there is ANY armor currently equipped, the spell will not be able to be cast. | false |
-| helmet | The helmet to conjure to the player. For information about magicspells item syntax, please check the [predefined items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Predefined-Items) page. | "" |
+| helmet | The helmet to conjure to the player. Supports [Magic Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) and [Single string magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | "" |
 | chestplate | The chestplate to conjure to the player. | "" |
 | leggings | The leggings to conjure to the player. | "" |
 | boots | The boots to conjure to the player. | "" |
@@ -17,12 +17,13 @@ Example:
 ````yaml
 BloodyArmor:
     spell-class: ".buff.ArmorSpell"
-    chestplate: 299#FF0000;blastprotection-2
-    leggings: 300#FF0000;blastprotection-2
-    boots: 301#FF0000;blastprotection-2
     toggle: false
-    duration: 60
     replace: true
-    permanent: true
+    permanent: false
+    duration: 30
+    helmet: leather_helmet{name:"&4Bloody Helmet",color:FF0000,enchants:{blast_protection:2}}
+    chestplate: leather_chestplate{name:"&4Bloody Chestplate",color:FF0000,enchants:{blast_protection:2}}
+    leggings: leather_leggings{name:"&4Bloody Leggings",color:FF0000,enchants:{blast_protection:2}}
+    boots: leather_boots{name:"&4Bloody Boots",color:FF0000,enchants:{blast_protection:2}}
 ````
 
