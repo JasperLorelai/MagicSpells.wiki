@@ -6,7 +6,7 @@ Function: A spell throws an item like a projectile for example, throwing a block
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| item | Type of the item. | iron_sword | 
+| item | Type of the item. Supports [Magic Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) and [Single string magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) | iron_sword | 
 | spell-delay | Delay before casting the spell-on-delay. | 40| 
 | pickup-delay | Delay before entities are able to pick up the item. | 100 | 
 | remove-delay | Delay before the item is removed. | 100 | 
