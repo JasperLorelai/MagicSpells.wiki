@@ -6,6 +6,7 @@
 * [Spell Effects](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Effects)
 * [Magic Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)
 * [Cast Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items)
+* [Custom Recipes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Custom-Recipes)
 * [Permissions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions)
 * [The Forums](http://magicspells.site.nfoservers.com/forums/)
 * [Discord](https://discord.gg/6bYqnNy)
