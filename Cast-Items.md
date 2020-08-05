@@ -1,8 +1,9 @@
 # Cast Items
 ### Description:
-Cast items are basically magic items defined in a single string line, that also comes with more limitations, with 4.0 release comes an entirely new cast item format
+Cast items are basically magic items defined in a single string line, that also comes with more limitations, with 4.0 release comes an entirely new cast item format.
+
 The cast-item format is very simple: `itemType{itemData,itemData,...}`
-<h>
+
 
 What can you type in the place of `itemData`?:
 
