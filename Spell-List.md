@@ -2,7 +2,6 @@
 * [Arrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ArrowSpell)
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
 * [Buff Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#buff-spell-configuration)
-* [Close Inventory Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Close-Inventory-Spell)
 * [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
 * [External Command Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell)
 * [Location Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LocationSpell)
