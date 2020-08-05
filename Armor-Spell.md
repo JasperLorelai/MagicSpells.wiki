@@ -21,9 +21,9 @@ BloodyArmor:
     replace: true
     permanent: false
     duration: 30
-    helmet: leather_helmet{name:"&4Bloody Helmet",color:FF0000,enchants:{blast_protection:2}}
-    chestplate: leather_chestplate{name:"&4Bloody Chestplate",color:FF0000,enchants:{blast_protection:2}}
-    leggings: leather_leggings{name:"&4Bloody Leggings",color:FF0000,enchants:{blast_protection:2}}
-    boots: leather_boots{name:"&4Bloody Boots",color:FF0000,enchants:{blast_protection:2}}
+    helmet: leather_helmet{name:"&4Bloody Helmet", color:FF0000, enchants:{ blast_protection:2 }}
+    chestplate: leather_chestplate{name:"&4Bloody Chestplate", color:FF0000, enchants:{ blast_protection:2 }}
+    leggings: leather_leggings{name:"&4Bloody Leggings", color:FF0000, enchants:{ blast_protection:2 }}
+    boots: leather_boots{name:"&4Bloody Boots", color:FF0000, enchants:{ blast_protection:2 }}
 ````
 
