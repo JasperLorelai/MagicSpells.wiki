@@ -10,9 +10,9 @@
 | `require-location-target` | If set to true targets locations to cast the spell at. | false |
 | `target-opens-menu-instead` | If set to true opens the GUI for the targeted entity if `require-entity-target` is true. | false |
 | `bypass-normal-cast` | If set to false it will check for Reagents/Modifiers/Messages/Cooldowns. | true |
-| `filler` | An item to fill slots without items. | null |
+| `filler` | An item to fill slots without items. Uses the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | null |
 | `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | false |
-| `min-rows` | If set to true, a menu with preset size will be created and filled. If false, the menu rows will automatically expand depending on if an item is located inside it or not. | false |
+| `min-rows` | If set to true, a menu with pre-set size will be created and filled. If false, the menu rows will automatically expand depending on if an item is located inside it or not. | false |
 | `options` | It's a section with  multiple [menu option](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell#option-configuration) sections. The key can be named whatever. | |
 
 #### Option configuration:
@@ -20,8 +20,8 @@
 | ------- | ----------- |
 | `slot` | The slot to put this item in. If two items have the same slot, the latest will override the previous item. Option modifiers can be used to control this and have a specific item appear based on condition. |
 | `slots` | A list of slots to put the item in. The behaviour is the same as above. If both `slot` and `slots` are defined, `slot` will be ignored. |
-| `item` | Magic item to display. Can be in string format or a configuration section. Custom name and lore support variable replacement. |
-| `items` | List of magic items, in string format, to pick one random item from. If this is defined, it will ignore `item`. |
+| `item` | Magic item to display. Can be in string format using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) or a configuration section using the [Magic Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). Custom name and lore support variable replacement. |
+| `items` | List of magic items, using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items), to pick one random item from. If this is defined, it will ignore `item`. |
 | `quantity` | Quantity of the specified `item`. |
 | `modifiers` | Option modifiers which determine whether the item is displayed in the slot. |
 | `spell` | Spell casted if item is left clicked. |
@@ -30,7 +30,7 @@
 | `spell-sneak-left` | Spell casted if item is left clicked while sneaking. |
 | `spell-sneak-right` | Spell casted if item is right clicked while sneaking. |
 | `power` | The spell power of the clicked spell. |
-| `stay-open` | Determines wether the menu should stay open when an item is clicked. Menu is reopened (refreshed) if the item clicked casted a spell which was casted successfully. If it didn't cast successfully, it doesn't close the menu. |
+| `stay-open` | Determines whether the menu should stay open when an item is clicked. Menu is reopened (refreshed) if the item clicked casted a spell which was casted successfully. If it didn't cast successfully, it doesn't close the menu. |
 
 ### Examples:
 ```yaml
