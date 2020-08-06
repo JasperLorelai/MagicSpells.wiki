@@ -5,7 +5,7 @@
 ## Configuration options:
 | Option      | Description | Default Value |
 | ----------- | ----------- | ------------- |
-| `operation` | Valid operations: [`translate`](#translate) ([]`normal`](#translate)), [`difference`](#difference), [`append`](#append), and [`regex`](regex) ([`regexp`](#regex)) | "normal" |
+| `operation` | Valid operations: [`translate`](#translate) ([`normal`](#translate)), [`difference`](#difference), [`append`](#append), and [`regex`](regex) ([`regexp`](#regex)) | "normal" |
 | `parse-to-variable` | Variable to store the result in after the operation is complete. |
 
 ### Translate:
