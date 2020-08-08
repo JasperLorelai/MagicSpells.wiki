@@ -150,6 +150,7 @@
 * [Stun Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/StunSpell)
 * [Summon Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SummonSpell)
 * [Switch Health Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Switch-Health-Spell)
+* [Switch Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SwitchSpell)
 * [Telekinesis Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TelekinesisSpell)
 * [Teleport Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Teleport-Spell)
 * [Totem Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TotemSpell)
