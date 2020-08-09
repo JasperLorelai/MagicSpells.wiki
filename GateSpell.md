@@ -1,5 +1,5 @@
 # Gate Spell
-##### Instant spell. Teleports you to the existing world and defined coordinates, And It's case sensitive for both the world, and coordinates
+##### Instant spell. Teleports you to the existing world and defined coordinates; both world and coordinates are case-sensitive. Use SPAWN for the highest y-value safe location and EXACTSPAWN for the exact spawn coordinates, including y-value.
 
 
 **Configuration Options**:
