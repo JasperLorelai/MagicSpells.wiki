@@ -68,7 +68,7 @@ Configuration:
 | spell-on-tick | The spell to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires hit-air-during and spell-interval) | "" | 
 | spell-on-hit-ground | The spell to cast when the projectile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires hit-ground) | "" | 
 | spell-on-hit-entity| The spell to cast when the projectile hits a target. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires hit-players or hit-non-players or can-target list) | "" |
-| spell-on-duration-end | The spell to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires hit-air-at-end) | "" | 
+| spell-on-duration-end | The spell to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires hit-air-after-duration) | "" | 
 | spell-on-modifier-fail | The spell to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires projectile-modifiers) | "" |  
 | spell-on-entity-location | The spell to cast when the projectile hits a target. Must be a targeted spell that can hit the ground. | "" | 
 
