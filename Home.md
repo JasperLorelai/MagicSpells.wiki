@@ -1,5 +1,5 @@
 # Welcome to the MagicSpells wiki!   
-> Warning, this page is still in development! Anyone can edit the wiki so if you feel like you need to edit or add something or if you find some spelleing mistakses, please do help us out because we would appreciate it.
+> Warning, this page is still in development! Anyone can edit the wiki so if you feel like you need to edit or add something or if you find some spelleing mistakes, please do help us out because we would appreciate it.
 
 Before a player can cast a spell, they must already know it. There are several ways a player can learn a spell:  
 * Taught with the ``/c teach``
