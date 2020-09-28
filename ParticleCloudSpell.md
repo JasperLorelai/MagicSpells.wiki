@@ -6,6 +6,7 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
+| custom-name | Name that displays above the cloud. | null |
 | particle-name | Particle used to make the cloud. | EXPLOSION_NORMAL |
 | material | Material of the particle. | "" |
 | size | Redstone size. | 1 |
