@@ -2,7 +2,7 @@
 
 **Description:** Cast items are basically [Magic Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) defined in a single string line. Due to limitations, not all properties of an item are supported. **It's best to reference a Magic Item instead**.
 
-The cast-item format is very simple (JSON stringified): `itemType{itemData,itemData,...}`
+The cast-item format is very simple (JSON stringified): `itemType{itemData, itemData,...}`
 
 **What can you type in the place of `itemData`?:**
 | Data | Description | Variable Type | Example |
