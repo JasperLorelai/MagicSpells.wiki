@@ -17,3 +17,7 @@ The cast-item format is very simple (JSON stringified): `itemType{itemData, item
 | `author` | Author of the item. | String | `written_book{author:"God"}` |
 | `enchants` | Enchants of the item. | String:Integer(,) (enchantName:enchantLevel) | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
 | `lore` | Lore of the item. | String,String(,) | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
+
+### Working Example
+`
+diamond_sword{name:"&aGod Sword", amount:3, enchants:{ fire_aspect:1, smite:2, sharpness:3 }, lore:[Very, Strong, Sword]}`
