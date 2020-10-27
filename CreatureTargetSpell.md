@@ -5,7 +5,7 @@ Targeted spell - If the caster is a mob it will cast a spell on the mob's curren
 ## Spell Example
 ````yaml
 mythicmob-ability1:
-    spell-class: "targeted.CreatureTargetSpell"
+    spell-class: ".targeted.CreatureTargetSpell"
     spell: combust
 
 combust:
