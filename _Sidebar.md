@@ -1,6 +1,7 @@
 # Useful Links
 * [Main Page](https://github.com/TheComputerGeek2/MagicSpells/wiki)
 * [Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration)
+* [Commands](https://github.com/TheComputerGeek2/MagicSpells/wiki/Commands)
 * [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
 * [Modifiers](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers)
 * [Spell Effects](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Effects)
