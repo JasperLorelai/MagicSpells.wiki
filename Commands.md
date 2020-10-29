@@ -1,7 +1,12 @@
-__**<> required parameter**__
-__**[] optional parameter**__
+* __**<> required parameter**__
+* __**[] optional parameter**__
 
-### Command List:
+## Command List:
+
+#### /ms help [command]
+- **Description:** Displays command help or the list of existing commands.
+- **Permission:** `magicspells.command.help`
+- **Granted by default to:** Everyone
 
 #### /ms reload [player]
 - **Description:** Reloads MagicSpells. If player is specified, then it reloads their spellbook.
@@ -70,7 +75,7 @@ __**[] optional parameter**__
 - **Granted by default to:** OPs
 
 #### /ms util download <url> <fileName>
-- **Description:** Download a file from a specified URL and save it with the specified name. (The spell file prefix is not automatically added.)
+- **Description:** Download a file from the specified URL and save it with the specified name. (The spell file prefix is not automatically added.)
 - **Permission:** `magicspells.command.util.download`
 - **Granted by default to:** OPs
 
@@ -100,13 +105,13 @@ __**[] optional parameter**__
 - **Granted by default to:** OPs
 - **Aliases:** `/magicxp`
 
-#### /ms cast self <spell> [-p:(power)] [spellArgs]
+#### /ms cast self <spell> [[-p:[power]]](#power-parameter) [spellArgs]
 - **Description:** Cast a spell. (You can optionally define power: -p:1.0)
 - **Permission:** `magicspells.command.cast.self`
 - **Granted by default to:** Everyone
 - **Aliases:** `/cast` & `/c`
 
-#### /ms cast as <player/UUID> <spell> (-p:[power]) [spellArgs]
+#### /ms cast as <player/UUID> <spell> [(-p:[power])](#power-parameter) [spellArgs]
 - **Description:** Force a player to cast a spell. (You can optionally define power: -p:1.0)
 - **Permission:** `magicspells.command.cast.as`
 - **Granted by default to:** OPs
@@ -120,3 +125,8 @@ __**[] optional parameter**__
 - **Description:** Cast a spell at a location.
 - **Permission:** `magicspells.command.cast.at`
 - **Granted by default to:** OPs
+
+---
+
+### Power parameter:
+Access to the power parameter can be toggled using the `magicspells.command.cast.power` permission.
