@@ -1,17 +1,22 @@
 # Dot Spell
-#### Targeted spell that deals damage over time to a specified target.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| delay | Time waited in ticks before dealing the first hit of damage(?). | 1 |  
-| interval | Time in ticks between each hit. | 20 |  
-| duration | How long to keep running the ticks of damage. | 200 |
-| damage | Amount of damage per hit, in half hearts. | 2 |
-| prevent-knockback | If true, will not deal any knockback when dealing damage. | false |
-| spell-damage-type | What kind of damage to deal. List of damage types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | n/a |
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/DotSpell.java)
 
-Example:
-````yaml
+**Description:** Targeted spell that deals damage over time to a specified target.
+
+### Configuration:
+| **Option** | **Description** | **Variable Type** | **Default Value** |
+|-|-|-|-|
+| `delay` | Defines the delay before the first damage is dealt. | Integer | `1` |
+| `interval` | Defines the interval of each damage dealt, in server ticks. | Integer | `20` |
+| `duration` | Defines the duration of the spell, in server ticks. | Integer | `200` |
+| `damage` | Defines the amount of damage per hit. | Float | `2` |
+| `prevent-knockback` | Defines if the spell should cause knockback. | Boolean | `false` |
+| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
+| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
+
+### Example:
+```yaml
 dot:
     spell-class: ".targeted.DotSpell"
     damage: 1
@@ -20,4 +25,4 @@ dot:
     duration: 60
     prevent-knockback: true
     spell-damage-type: CONTACT
-````
+```
