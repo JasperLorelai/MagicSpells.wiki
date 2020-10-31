@@ -22,7 +22,7 @@
 | `slots` | A list of slots to put the item in. The behaviour is the same as above. If both `slot` and `slots` are defined, `slot` will be ignored. |
 | `item` | Magic item to display. Can be in string format using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) or a configuration section using the [Magic Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). Custom name and lore support variable replacement. |
 | `items` | List of magic items, using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items), to pick one random item from. If this is defined, it will ignore `item`. |
-| `quantity` | Quantity of the specified `item`. |
+| `quantity` | Quantity of the specified `item`. This can be a variable name. |
 | `modifiers` | Option modifiers which determine whether the item is displayed in the slot. |
 | `spell` | Spell casted if item is left clicked. |
 | `spell-right` | Spell casted if item is right clicked. |
