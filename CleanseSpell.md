@@ -1,25 +1,25 @@
 # Cleanse Spell
-##### Targeted spell. Removes debuffs/buffs and Spells like buffs, stuns, dots, silences, levitates.
 
-**Configuration Options**:
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/CleanseSpell.java)
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| remove  | list of [debuffs/buffs](https://minecraft.gamepedia.com/Status_effect) to remove. | "fire", "hunger", "poison", "wither" |
+**Description:** Targeted spell. Removes debuffs/buffs and Spells like buffs, stuns, etc.
 
-To remove spells use those prefixes:
-  * `buff:buffSpellName`
-  * `dot:dotSpellName`
-  * `stun:stunSpellName`
-  * `silence:silenceSpellName`
-  * `levitate:levitateSpellName`
+### Configuration:
+| **Option** | **Description** | **Default Value** |
+| -------- | ----------- | ------------- |
+| `remove` | List of spells or [status effects](https://minecraft.gamepedia.com/Status_effect) to remove. | "fire", "hunger", "poison", "wither" |
 
-If you want to remove all spells of a certain type use `*`:
+* To remove spells use those prefixes:
+  * `dot:spellName`
+  * `stun:spellName`
+  * `buff:spellName`
+  * `orbit:spellName`
+  * `silence:spellName`
+  * `levitate:spellName`
+* If you want to remove all spells of a certain type use `*` instead of the spell name.
 
-`- buff:*` - this will cleanse all buff spells from the target
-
-**Example:**
-````yaml
+### Example:
+```yaml
 cleanse:
   spell-class: ".targeted.CleanseSpell"
   name: cleanse
@@ -29,4 +29,4 @@ cleanse:
   remove:
     - fire
     - slowness
-````
+```
