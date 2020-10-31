@@ -1,22 +1,28 @@
-Spell used to drain resources from the target.
+# Drainlife Spell
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| take-type | What should be taken from your target: health, mana, hunger, experience. | health |  
-| take-amt | Amount to take from target. | 2 |  
-| give-type | What should be given to the caster. | health |  
-| give-amt | The amount to give to the caster. | 2 |  
-| animation-speed | The speed of the spell effect. A smaller number is faster. | 2 |
-| instant | If this is true, the caster will receive the effects (health, mana, etc) instantly. If this is false, they will not receive the effects until the animation reaches them. | true | 
-| ignore-armor | Ignores armor. | true | 
-| check-plugins | Whether to attempt to check other plugins for PvP restrictions. | true | 
-| show-spell-effect | Whether to show the animated smoke moving from target to caster. | true |  
-| avoid-damage-modification | Whether the damage of this spell shouldn't be modified by any spells. | true | 
-| spell-on-animation | Spell to cast when the animation reaches the caster. | "" |
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/DrainlifeSpell.java)
 
+**Description**: Spell used to drain resources from the target.
 
-Example:
-````yaml
+### Configuration:
+| **Option** | **Description** | **Variable Type** | **Default Value** |
+| ---------- | --------------- | ----------------- | ----------------- |
+| `take-type` | Valid values: `health`, `mana`, `hunger`, `experience`. | String | `health` |
+| `give-type` | What should be given to the caster. | String | `health` |
+| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
+| `take-amt` | Amount to take from the target. | Float | `2` |
+| `give-amt` | The amount to give to the caster. | Float | `2` |
+| `animation-speed` | The speed of the spell effect. A smaller number is faster. | Integer | `2` |
+| `instant` | Defines if the caster should receive the effect instantly or wait until the animation brings them to the caster. | Boolean | `true` |
+| `ignore-armor` | Ignores armor. | Boolean | `true` |
+| `check-plugins` | Whether to attempt to check other plugins for PvP restrictions. | Boolean | `true` |
+| `show-spell-effect` | Whether to show the animated smoke moving from target to caster. | Boolean | `true` |
+| `avoid-damage-modification` | Whether the damage of this spell shouldn't be modified by any spells. | Boolean | `true` |
+| `spell-on-animation` | Spell to cast when the animation reaches the caster. | String | Empty |
+| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
+
+### Example:
+```yaml
 drainlife:
     spell-class: ".targeted.DrainlifeSpell"
     name: drainlife
@@ -49,4 +55,4 @@ drainlife:
             horiz-spread: 0.25
             vert-spread: 0.25
             count: 10
-````
+```
