@@ -10,7 +10,7 @@ recipes:
 ### General configuration
 | Option | Description |
 | ------ | ----------- |
-| `type` | Valid types: [`shaped`](#shaped-recipe), [`shapeless`](#shapeless-recipe), and [`furnace`](#cooking-recipe).<br>1.14+: [`smoking`](#cooking-recipe), [`campfire`](#cooking-recipe), [`blasting`](#cooking-recipe), and [`stonecutting`](#stonecutter-recipe). |
+| `type` | Valid types: [`shaped`](#shaped-recipe), [`shapeless`](#shapeless-recipe), and [`furnace`](#cooking-recipe).<br>1.14+: [`smoking`](#cooking-recipe), [`campfire`](#cooking-recipe), [`blasting`](#cooking-recipe), [`stonecutting`](#stonecutter-recipe), and [`smithing`](#smithing-recipe). |
 | `result` | Magic Item |
 | `quantity` | Quantity of the result. |
 | `group` | A string. This can be used to group recipes in the Recipe Book. For example, all dye recipes are grouped. |
@@ -19,8 +19,8 @@ recipes:
 #### Shaped Recipe:
 | Option | Description |
 | ------ | ----------- |
-| `shape` | Recipe shape is a string list. Should have 3 string elements, each 3 characters long. It's representing a 3x3 shape. Check below for an example. |
-| `ingredients ` | Map of the ingredients. Key-value pair, where key is a shape character, and value is a material. Unmapped characters usually represent air. |
+| `shape` | Recipe shape is a string list. Should have 3 string elements, every 3 characters long. It's representing a 3x3 shape. Check below for an example. |
+| `ingredients ` | Map of the ingredients. Key-value pair, where the key is a shape character, and value is a material. Unmapped characters usually represent air. |
 
 **Example:**
 ```yml
@@ -49,3 +49,9 @@ This represents `smoking`, `campfire` and `blasting` recipes.
 | Option | Description |
 | ------ | ----------- |
 | `ingredient` | A material. |
+
+#### Smithing Recipe:
+| Option | Description |
+| ------ | ----------- |
+| `base` | A material. |
+| `addition` | A material. |
