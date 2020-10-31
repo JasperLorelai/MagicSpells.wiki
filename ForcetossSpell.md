@@ -1,25 +1,25 @@
 # **ForcetossSpell**
 
-### Description:
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ForcetossSpell.java)
 
-Targeted Spell. Throws your opponent.
+**Description:** Targeted Spell. Throws your opponent.
 
-### Configuration Options:
+### Configuration:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| damage | Damage of the spell. | 0 |
-| vertical-force | Vertical force of the spell. | 10 |
-| horizontal-force | Horizontal force of the spell. | 20 |
-| rotation | How much the target is rotated. | 0 |
-| check-plugins | Should the spell check damage related plugins?. | true |
-| power-affects-force | Should Spell Power affect the spell's force? | true |
-| add-velocity-instead | Should the spell add the velocity instead of setting it? | false |
-| avoid-damage-modification | Should the spell avoid damage modification? | false |
+| **Option**                  | **Description**                                                   | **Default Value** |
+| --------------------------- | ----------------------------------------------------------------- | ----------------- |
+| `damage`                    | Defines the damage.                                               | `0`               |
+| `vertical-force`            | Defines the vertical force.                                       | `10`              |
+| `horizontal-force`          | Defines horizontal force.                                         | `20`              |
+| `rotation`                  | Defines the degrees to rotate the target.                         | `0`               |
+| `check-plugins`             | Defines if events should be registered by other plugins.          | `true`            |
+| `power-affects-force`       | Defines if spell power should affect force.                       | `true`            |
+| `add-velocity-instead`      | Defines if the velocity should be added instead of set.           | `false`           |
+| `avoid-damage-modification` | Defines if damage should be modified by, for example, held items. | `true`            |
 
-### Spell Default:
+### Example:
 
-````yaml
+```yaml
 forcetoss:
     spell-class: ".targeted.ForcetossSpell"
     name: forcetoss
@@ -38,4 +38,4 @@ forcetoss:
     str-no-target: No target found.
     str-cast-self: You push back your enemy!
     str-cast-others: "%a pushes back his enemy."
-````
+```
