@@ -30,8 +30,9 @@ Some conditions do not have a dualistic sibling (e.g. night and day), an inverte
 ## Conditions:
 Some conditions don't require a condition variable. If they do it will be specified throughout this documentation as  "**ConditionVar**".
 | **Condition** | **Description** |
-| ------------- | --------------- |
+|-|-|
 | `absorption` | **ConditionVar** format: [`[operator]`](#operator)`[number]` |
+| `advancement` | Passes if the entity has the advancement defined in **ConditionVar**. Remember that minecraft advancements must start with `minecraft:` namespace key. |
 | `age` | **ConditionVar** accepts `baby` or `adult` |
 | `alive` | Player's time since last death, specified in ticks. **ConditionVar** format: [`[operator]`](#operator)`[number]` |
 | `angle` | Passes if the entity's location angle is equal/less/more than the defined value to the other location. **ConditionVar** format: [`[operator]`](#operator)`[number]` |
@@ -41,6 +42,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `buffactive` | Passes if an entity has an active buff spell. **ConditionVar** accepts the internal name of a buff spell. |
 | `canpickupitems` | If the target can pick up items. |
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. |
+| `chestcontains` | Passes if the chest at the defined location contains the defined magic item. **ConditionVar** format: `world,x,y,z,magicItem`. |
 | `collection` | More information about collections can be found [on this guide](http://magicspells.site.nfoservers.com/forums/discussion/6/tutorial-modifiers-ii-modifier-collections#latest). |
 | `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "__" or you can check it maches the value of an ms string variable value with `%var:stringVar%`. |
 | `customnamevisible` | Passes if the entity's custom name is visible. |
@@ -112,6 +114,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `roof` | Passes if the entity has a block, that isn't air, above them. You can specify a height to check for in **ConditionVar**, default is 10. |
 | `rotation` | Check's player's yaw (but supports negative degrees) using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `saturation` | Checks the player's saturation level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
+| `signtext` | Passes if the sign at the defined location contains the defined text. **ConditionVar** format: `world,x,y,z,signLines`, where `signLines` is a list of lines connected by `\n`, with spaces replaced by `__`. Example: `world,0,1,0,&6line1\nline__2` |
 | `slotselected` | **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `sneaking` | Passes if the player is sneaking. |
 | `spellcaststate` | Passes if this spell's cast state matches **ConditionVar**. |
