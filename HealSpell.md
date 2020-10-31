@@ -1,19 +1,20 @@
-# **HealSpell**
+# Heal Spell
 
-Targeted Spell that heals the target.
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/HealSpell.java)
 
-### Configuration Options:
+**Description:** Targeted Spell that heals the target.
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| heal-amount | Determines the amount of healing the target obtains. | 10 |
-| check-plugins | Should the spell check heal related plugins? | true |
-| cancel-if-full | Stop healing after full health. | true |
-| str-max-health | Message at max health | %t is already at max health. | "%t is already at max health." |
+### Configuration:
+| **Option**       | **Description**                                                      | **Default Value**            |
+|------------------|----------------------------------------------------------------------|------------------------------|
+| `heal-amount`    | Defines the amount of health to heal.                                | `10`                         |
+| `heal-percent`   | Defines the percentage of health to heal.                            | `0`                          |
+| `check-plugins`  | Defines if the spell should emit events for other plugins to check.  | `true`                       |
+| `cancel-if-full` | Defines if the spell should heal even if full health.                | `true`                       |
+| `str-max-health` | Defines a message to be sent if the target is at max health.         | %t is already at max health. |
 
-### Spell Example:
-
-````yaml
+### Example:
+```yaml
 heal: 
     spell-class: ".targeted.HealSpell"
     name: heal
@@ -27,4 +28,4 @@ heal:
     str-cast-target: "%a has healed you."
     str-no-target: "No target to heal."
     str-max-health: "%t is already at max health."
-````
+```
