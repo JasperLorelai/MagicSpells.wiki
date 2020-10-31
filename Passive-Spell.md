@@ -23,63 +23,64 @@ Based on the trigger is specified the subspells casted are able to target entity
 ### Triggers:
 **TriggerVar** references the string after the listener separated by a space. Some listeners have extra data which can be configured here. E.g. `ticks 1`
 
-| **Listener** | **Description** |
-| ------------- | -------------- |
-| `takedamage` | **TriggerVar** can be empty, but it does accept a list of [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html), or items (can include a custom name separated with the `\|` char). **This event is cancellable.** |
-| `givedamage` | **TriggerVar** can be empty, but it does accept a list of items (can include a custom name separated with the `\|` char). **This event is cancellable.** |
-| `fataldamage` | Listens for the damage that causes player's death. **This event is cancellable.** |
-| `kill` | Fires when the player kills any entity. **TriggerVar** limits this list with a list of [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). |
-| `death` | Fires on player's death. |
-| `respawn` | Fires on player's respawn event. |
-| `join` | Fires on player's login to the server. |
-| `jump` | Fires when the player "jumps" (when the Jump statistic increments). |
-| `quit` | Fires when the player leaves the server. Too bad this event isn't cancellable. |
-| `blockbreak` | **TriggerVar** can be emtpy for this to fire on any type of block broken. Otherwise the list can be specified to limit the listener. **This event is cancellable.** |
-| `blockplace` | **TriggerVar** can be emtpy for this to fire on any type of block placed. Otherwise the list can be specified to limit the listener. **This event is cancellable.** |
-| `rightclick` | Fires whenever the player right clicks a block or air (?) with their main hand while holding an item. The list of items can be specified in **TriggerVar** (can include a custom name separated with the `\|` char). **This event is cancellable.** |
-| `rightclickoffhand` | Fires whenever the player right clicks a block or air (?) with their offhand while holding an item. The list of items can be specified in **TriggerVar**  (can include a custom name separated with the `\|` char) . **This event is cancellable.** |
-| `rightclickblocktype` | **TriggerVar** accepts a list of block types to listen to. |
-| `rightclickblockcoord` | **TriggerVar** accepts a list of locations to listen to. The format is `world,x,y,z`, but multiple locations can be specified, separated by the `;` char. **This event is cancellable.** |
-| `rightclickblockcoordoffhand` | **TriggerVar** accepts a list of locations to listen to. The format is `world,x,y,z`, but multiple locations can be specified, separated by the `;` char. **This event is cancellable.** |
-| `leftclickblocktype` | **TriggerVar** accepts a list of block types to listen to. |
-| `leftclickblockcoord` | **TriggerVar** accepts a list of locations to listen to. The format is `world,x,y,z`, but multiple locations can be specified, separated by the `;` char. **This event is cancellable.** |
-| `rightclickentity` | **TriggerVar** accepts a list [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) to listen to. **This event is cancellable.** |
-| `rightclickentityoffhand` | **TriggerVar** accepts a list [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)  to listen to. **This event is cancellable.** |
-| `spellcast` | This listens for whenever a spell is "cast", but not "casted". **TriggerVar** can be a list of spell names to whitelist. **This event is cancellable.** |
-| `spellcasted` | This listens for whenever a spell is fully casted. **TriggerVar** can be a list of spell names to whitelist. |
-| `spelltarget` | Listens whenever a  player targets something with a spell. **TriggerVar** can be a list of spell names to whitelist. **This event is cancellable.** |
-| `spelltargeted` | Listens whenever a player is targeted by a spell. **TriggerVar** can be a list of spell names to whitelist. **This event is cancellable.** |
-| `sprint` | Fires whenever the player starts sprinting. This event can be cancelled, but this only happens on the server side. Use meta variables to mess with food, thus stopping a player from sprinting. |
-| `stopsprint` | Fires whenever the player stops sprinting. This event can be cancelled, but this only happens on the server side. No workaround here. |
-| `sneak` | Fires whenever the player starts sneaking. This event can be cancelled, but this only happens on the server side. |
-| `stopsneak` | Fires whenever the player stops sneaking. This event can be cancelled, but this only happens on the server side. |
-| `fly` | This event fires whenever the player starts flying (double space), if they can fly. **This event is cancellable.** |
-| `stopfly` | This event fires whenever the player stops flying (double space), if they can fly. **This event is cancellable.** |
-| `hotbarselect` | Fires whenever the player selects the item specified in **TriggerVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). **This event is cancellable.** |
-| `hotbardeselect` | Fires whenever the player deselects the item specified in **TriggerVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). **This event is cancellable.** |
-| `dropitem` | Fires whenever the player attempts to drop the items specified in the **TriggerVar** list separated by commas - using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). The list can be empty to trigger for every item. **This event is cancellable.** |
-| `pickupitem` | Fires whenever the player attempts to pick up the items specified in the **TriggerVar** list (can include a custom name separated with the `\|` char). The list can be empty to trigger for every item. **This event is cancellable.** |
-| `craft` | Fires whenever the player attempts to craft the items specified in the **TriggerVar** list separated in commas -  using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). The list can be empty to trigger for every item. **This event is cancellable.** |
-| `fish` | Fires for all types of fishing events. **TriggerVar** can limit this list to a list of the following: `fish`, `ground`, fail`, or [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). **This event is cancellable.** |
-| `shoot` | Fires whenever the player shoots a bow. **This event is cancellable.** |
-| `teleport` | Fires for all [teleport causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerTeleportEvent.TeleportCause.html), but **TriggerVar** can whitelist specific causes. **This event is cancellable.** |
-| `buff` | This event ensures the buff spells specified in the passive spell list are always active when possible. |
-| `ticks` | Fires on interval specified with **TriggerVar** (server ticks). |
-| `worldchange` | Fires whenever the player teleports to a specific world or a world listed. **TriggerVar** can be a world or multiple worlds separated by a comma. |
-| `gamemodechange` | Fires whenever the player's gamemode is changed. **TriggerVar** can be empty or a specific gamemode to listen to. |
-| `magicspellsloaded` | Fires whenever the MagicSpells plugin finishes reloading. |
-| `inventoryaction` | Fires when you open or close an inventory (Won't work if you open your own inventory). **TriggerVar** can be empty so it will trigger both on inventory open/close, but you can type `open`/`close` to define when it should trigger. |
-| `inventoryclick` | Fires whenever the player performs an inventory action in an inventory. **TriggerVar** format is `(inventoryAction) (itemCurrent) (itemCursor)` - all parameters are optional or have wildcard values. `inventoryAction` is the [Inventory Action](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryAction.html) performed on the item/slot/space, but `null` can be used as a wildcard. `itemCurrent` is the item the player clicked, but `null` can be used as a wildcard. `itemCursor` is the item on the player's cursor. The item format is the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). |
-| `spellselect` | Fires whenever the player selects a spell on an item. **TriggerVar** can be one spell (internal name) or multiple spells separated by a comma. |
-| `potioneffect` | Fires whenever the player the player gets a potion effect applied or cleared. **TriggerVar** format is `(type) (action) (cause)`. All parameters are optional and have wildcards. `type` is the [Potion Effect Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html), but `*` can be used as a wildcard. `action` is the [Potion Effect Action](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html) (what happened), but `*` can be used as a wildcard. `cause` is the [Potion Effect Cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html), or source of the event. |
-| `resourcepack` | **TriggerVar** can be one of the following: `loaded`, `declined`, `failed`, or `accepted`. If this listener is used, the passive should have `delay: 0` if no other value is used. There are issues when it uses the default value (`-1`). |
-| `enterbed` | Fires whenever the player enters a bed. |
-| `leavebed` | Fires whenever the player leaves a bed. |
-| `shearsheep` | Fires whenever the player shears a sheep. **TriggerVar** can be used to whitelist [dye color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) of the sheep. **This event is cancellable.** |
-| `swaphanditem` | Fires whenever the player swaps their main hand item to the offhand, or reverse - uses the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). **This event is cancellable.** |
-| `startglide` | Fires whenever the player starts gliding. **This event is cancellable.** |
-| `stopglide` | Fires whenever the player stops gliding. **This event is cancellable.** |
-| `signbook` | Fires whenever the player signs a book. **TriggerVar** can be used to whitelist this. Only the books that contain a page specified by it would fire. |
+| **Listener** | **Description** | **Cancellable** |
+| ------------ | --------------- | --------------- |
+| `takedamage` | Fires wheenver an entity takes damage. **TriggerVar** can be empty, but it does accept a list of [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html), or items (can include a custom name separated with the `\|` char). | **True** |
+| `givedamage` | Fires whenever an entity deals damage to another. **TriggerVar** can be empty, but it does accept a list of items (can include a custom name separated with the `\|` char). | **True** |
+| `fataldamage` | Fires whenever fatal damage causes an entity's death. | **True** |
+| `kill` | Fires when an entity kills another. **TriggerVar** limits this list with a list of [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). | **False** |
+| `death` | Fires whenever an entity dies. | **False** |
+| `respawn` | Fires on player's respawn event. | **False** |
+| `join` | Fires on player's login to the server. | **False** |
+| `jump` | Fires when a player "jumps" (when the Jump statistic increments). | **False** |
+| `quit` | Fires when a player leaves the server. Too bad this event isn't cancellable. | **False** |
+| `hitarrow` | Fires whenever a player hits an entity with an arrow shot from a bow. **TriggerVar** has to be a bow or multiple bows seperated by the `\|` character. | **True** |
+| `misarrow` | Fires whenever a player misses an arrow shot from a bow. **TriggerVar** has to be a bow or multiple bows seperated by the `\|` character. | **False** |
+| `blockbreak` | Fires whenever a player breaks a block. **TriggerVar** can be emtpy for this to fire on any type of block broken. Otherwise the list can be specified to limit the listener. | **True** |
+| `blockplace` | Fires whenever a player places a block. **TriggerVar** can be emtpy for this to fire on any type of block placed. Otherwise the list can be specified to limit the listener. | **True** |
+| `rightclickitem` | Fires whenever a player right clicks a block or airwhile holding an item. The list of items can be specified in **TriggerVar** (can include a custom name separated with the `\|` char). | **True** |
+| `rightclickblocktype` | Fires whenever a player right clicks the specified block type. **TriggerVar** accepts a list of block types to listen to. | **True** |
+| `rightclickblockcoord` | Fires whenever a player right clicks the block at the specified location. **TriggerVar** accepts a list of locations to listen to. The format is `world,x,y,z`, but multiple locations can be specified, separated by the `;` char. | **True** |
+| `leftclickblocktype` | Fires whenever a player right clicks the specified block type. **TriggerVar** accepts a list of block types to listen to. | **True** |
+| `leftclickblockcoord` | Fires whenever a player right clicks the block at the specified location. **TriggerVar** accepts a list of locations to listen to. The format is `world,x,y,z`, but multiple locations can be specified, separated by the `;` char. | **True** |
+| `rightclickentity` | Fires whenever a player right clicks an entity. **TriggerVar** accepts a list of [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) to listen to. | **True** |
+| `spellcast` | Fires whenever a spell is "cast", but not "casted". **TriggerVar** can be a list of spell names to whitelist. | **True** |
+| `spellcasted` | Fires whenever a spell is **casted**. **TriggerVar** can be a list of spell names to whitelist. | **False** |
+| `spelltarget` | Fires whenever an entity targets something with a spell. **TriggerVar** can be a list of spell names to whitelist. | **True** |
+| `spelltargeted` | Fires whenever an entity is targeted by a spell. **TriggerVar** can be a list of spell names to whitelist. | **True** |
+| `startsprint` | Fires whenever a player starts sprinting. This event can be cancelled, but this only happens on the server side. Use meta variables to mess with food, thus stopping a player from sprinting. | **False** |
+| `stopsprint` | Fires whenever a player stops sprinting. This event can be cancelled, but this only happens on the server side. No workaround here. | **False** |
+| `startsneak` | Fires whenever a  player starts sneaking. This event can be cancelled, but this only happens on the server side. | **False** |
+| `stopsneak` | Fires whenever a player stops sneaking. This event can be cancelled, but this only happens on the server side. | **False** |
+| `startswim` | Fires whenever a player starts swimming. | **True** |
+| `stopswim` | Fires whenever a player starts swimming. | **True** |
+| `startfly` | Fires whenever a player starts flying (double space), if they can fly. | **True** |
+| `stopfly` | Fires whenever a player stops flying (double space), if they can fly. | **True** |
+| `hotbarselect` | Fires whenever a player selects the item specified in **TriggerVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | **True** |
+| `hotbardeselect` | Fires whenever a player deselects the item specified in **TriggerVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | **True** |
+| `dropitem` | Fires whenever a player attempts to drop the items specified in the **TriggerVar** list separated by commas - using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). The list can be empty to trigger for every item. | **True** |
+| `pickupitem` | Fires whenever an entity attempts to pick up the items specified in the **TriggerVar** list (can include a custom name separated with the `\|` char). The list can be empty to trigger for every item. | **True** |
+| `craft` | Fires whenever a player attempts to craft the items specified in the **TriggerVar** list separated with commas -  using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). The list can be empty to trigger for every item. | **True** |
+| `fish` | Fires for a player on all types of fishing events. **TriggerVar** can limit this list to a list of the following: `fish`, `ground`, `fail`, or [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). | **True** |
+| `shoot` | Fires whenever an entity shoots a bow. | **True** |
+| `teleport` | Fires whenever a player teleports. **TriggerVar** can whitelist specific [teleport causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerTeleportEvent.TeleportCause.html). | **True** |
+| `buff` | This event ensures the buff spells specified in the passive spell list are always active when possible for all entities. | **False** |
+| `ticks` | Fires for all entities on interval specified with **TriggerVar** (server ticks). | **False** |
+| `worldchange` | Fires whenever a player teleports to a specific world or a world listed. **TriggerVar** can be a world or multiple worlds separated by a comma. | **True** |
+| `gamemodechange` | Fires whenever a player's gamemode is changed. **TriggerVar** can be empty or a specific gamemode to listen to. | **True** |
+| `magicspellsloaded` | Fires for all entities whenever the MagicSpells plugin finishes reloading. | **False** |
+| `inventoryaction` | Fires when a player opens or closes an inventory (Won't work if you open for their own). **TriggerVar** can be empty so it will trigger both on inventory open/close, but you can type `open`/`close` to define when it should trigger. This event is only cancellable on the `open` action. | **True** (if `open`) |
+| `inventoryclick` | Fires whenever a player performs an inventory action in an inventory. **TriggerVar** format is `(inventoryAction) (itemCurrent) (itemCursor)` - all parameters are optional or have wildcard values. `inventoryAction` is the [Inventory Action](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryAction.html) performed on the item/slot/space, but `null` can be used as a wildcard. `itemCurrent` is the item the player clicked, but `null` can be used as a wildcard. `itemCursor` is the item on the player's cursor. The item format is the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | **False** |
+| `spellselect` | Fires whenever a player selects a spell on a cast item or bound item. **TriggerVar** can be one spell (internal name) or multiple spells separated by a comma. | **False** |
+| `potioneffect` | Fires whenever an entity gets a potion effect applied or cleared. **TriggerVar** format is `(type) (action) (cause)`. All parameters are optional and have wildcards. `type` is the [Potion Effect Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html), but `*` can be used as a wildcard. `action` is the [Potion Effect Action](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html) (what happened), but `*` can be used as a wildcard. `cause` is the [Potion Effect Cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html), or source of the event. | **True** |
+| `resourcepack` | Fires whenever a player's resource pack status changes. **TriggerVar** can be one of the following: `loaded`, `declined`, `failed`, or `accepted`. | **False** |
+| `enterbed` | Fires whenever a player enters a bed. | **True** |
+| `leavebed` | Fires whenever a player leaves a bed. | **True** |
+| `sheepshear` | Fires whenever a player shears a sheep. **TriggerVar** can be used to whitelist [dye color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) of the sheep. | **True** |
+| `offhandswap` | Fires whenever a player swaps their main hand item to the offhand, or reverse - uses the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | **True** |
+| `startglide` | Fires whenever a player starts gliding. | **True** |
+| `stopglide` | Fires whenever a player stops gliding. | **True** |
+| `signbook` | Fires whenever a player signs (edits) a book. **TriggerVar** can be used to whitelist this. Only the books that contain a page specified by it would fire. | **False** |
 
 ### Example:
 ```yml
