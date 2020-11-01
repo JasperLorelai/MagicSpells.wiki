@@ -1,18 +1,18 @@
 Spell executes the specified commands. Can be specified to execute as the caster, targeted player, or as the console. Supports up to 10 custom parameters that can be used in commands.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/ExternalCommandSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/ExternalCommandSpell.java)
 
 ### Spell Options
 | **Option**                   | **Description**                                                                                                                                            | **Default value**                       |
 |------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|
-| can-cast-with-item           | Self explanatory.                                                                                                                                          | true                                    |
-| can-cast-by-command          | Self explanatory.                                                                                                                                          | true                                    |
+| can-cast-with-item           | Self-explanatory.                                                                                                                                          | true                                    |
+| can-cast-by-command          | Self-explanatory.                                                                                                                                          | true                                    |
 | command-to-execute           | List of commands to be executed. You leave out the first forward slash. Supports parameters specified [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell#parameters).                                            |                                         |
-| command-to-execute-later     | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. Fir some reason the `%var` and `%playervar` parameters don't work with this option. |                                         |
-| command-delay                | The amout of delay in server ticks to execute the commands in `c ommand-to-execute-later`.                                                                 | 0                                       |
+| command-to-execute-later     | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. For some reason, the `%var` and `%playervar` parameters don't work with this option. |                                         |
+| command-delay                | The amount of delay in server ticks to execute the commands in `command-to-execute-later`.                                                                 | 0                                       |
 | temporary-permissions        | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |                                         |
-| temporary-op                 | Self explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped.               | false                                   |
-| require-player-target        | Self explanatory.                                                                                                                                          | false                                   |
+| temporary-op                 | Self-explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped.               | false                                   |
+| require-player-target        | Self-explanatory.                                                                                                                                          | false                                   |
 | block-chat-output            | Set to true to block chat output of specified commands.                                                                                                    | false                                   |
 | str-blocked-output           | A custom string you can set to be sent to the player if `bloc-chat-output` is set to true.                                                                 ||
 | execute-as-target-instead    | Executes specified commands as the targeted player if `require-player-target` is set to true.                                                              | false                                   |
@@ -31,7 +31,7 @@ The commands can use these parameters to fill in certain values inside them.
 | %a | Username of the caster. 	|
 | %t | If `require-player-target` is true, it fills out the targeted player's username. 	|
 | %1-%9 | Index parameters. Executing `/c extCmdSpell hi there` will replace %1 in the command with "hi" and %2 with "there". |
-| %var:varName% | Requires `do-variable-replacement` set to true. Playerstring variables can only be parsed with this parameter. It fills the `varName` variable's value in the command. Add `:(int)` after variable name to specify decimal spaces for other types of variables. Let's say `varName`'s value is at `10.51`. If not specified it will parse to "10.51". When set to 1 it will parse "10.5", if at 0 it will only parse "10". If both `require-player-target` and `use-target-variables-instead` is set to true, it will use targeted player's values.|
+| %var:varName% | Requires `do-variable-replacement` set to true. Playerstring variables can only be parsed with this parameter. It fills the `varName` variable's value in the command. Add `:(int)` after the variable name to specify decimal spaces for other types of variables. Let's say `varName`'s value is at `10.51`. If not specified it will parse to "10.51". When set to 1 it will parse "10.5", if at 0 it will only parse "10". If both `require-player-target` and `use-target-variables-instead` is set to true, it will use targeted player's values.|
 | %playervar:playerName:varName:0% | Requires `do-variable-replacement` set to true. Similar to the parameter above but it obviously does not support global variables (or playerstring as mentioned above). You can use the last two options on the ExternalCommandSpell to achieve this with the targeted player's username. |
 | %arg:(index):defaultValue% | |
 
