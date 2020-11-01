@@ -2,7 +2,7 @@
 
 **Parent:** InstantSpell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/VariableCastSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/VariableCastSpell.java)
 
 **Functionality:** Casts a spell saved to the variable's name.
 
