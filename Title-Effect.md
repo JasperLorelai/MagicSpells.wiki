@@ -1,6 +1,6 @@
 **Description:** Plays a title on your screen.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/TitleEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/effecttypes/TitleEffect.java)
 
 ### Configuration:
 | **Option** | **Description** | **Default Value** |
