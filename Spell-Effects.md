@@ -1,5 +1,5 @@
 ## Description
-Spell effects can be played at selected positions to make the effect play at start, during or after a spell is casted. For example you could make lightning strike you when you cast a particle projectile, you could make it cast at the position of the projectile all throughout its flight at a set interval, you could make it strike where the projectile lands, etc.
+Spell effects can be played at selected positions to make the effect play at the start, during or after a spell is casted. For example, you could make lightning strike you when you cast a particle projectile, you could make it cast at the position of the projectile all throughout its flight at a set interval, you could make it strike where the projectile lands, etc.
 
 You can define spell effects in the spell option `effects`. This is not where the effect options go, but the effect name section which includes all of the effect options.
 
@@ -46,7 +46,7 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 |                               **The configuration name**                              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 |:-------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |                                 `start` or `startcast`                                | Plays when the spell starts casting. This position does not wait for `cast-time` to finish.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|                        `pos1`, `position1`, `caster` or `actor`                       | Plays the effect at the caster's position on successful cast.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+|                        `pos1`, `position1`, `caster` or `actor`                       | Plays the effect at the caster's position on the successful cast.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |                            `pos2`, `position2` or `target`                            | Plays the effect at the target's position or targeted location if either found.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |             `line` or `trail` ([Options](#line-position-specific-options))            | If a target or targeted location is present, this position plays the effect as a trail between the caster and the target (or targeted location) in that order.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | `reverse_line`, `reverseline` or `rline` ([Options](#line-position-specific-options)) | A reverse version of the above.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -65,7 +65,7 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 #### Buff position-specific options:
 |    **Options**    |                                                                   **Description**                                                                  | **Default Value** |
 |:-----------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-| `effect-interval` | The interval in ticks for the effect - the dalay to wait before playing it again until the buff ends.                                              |         20        |
+| `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends.                                              |         20        |
 |    `modifiers`    | Conditions for this spell effect to play. (It's in the buff and orbit effect position because it only supports runnable effects - these positions) |        null       |
 
 #### Orbit position-specific options:
@@ -88,7 +88,7 @@ The effect types that have a hyperlink include special options that are specific
 **Types:**
 * [`particles`](#particles)
 * [`actionbartext`](#action-bar-text)
-* `armorstand` - Spawns an armorstand that follows the projectile as it flies **(not documented yet)**
+* `armorstand` - Spawns an armor stand that follows the projectile as it flies **(not documented yet)**
 * [`bossbar`](#boss-bar)
 * [`broadcast`](#broadcast)
 * [`nova`](#nova)
@@ -98,7 +98,7 @@ The effect types that have a hyperlink include special options that are specific
 * [`particlecloud`](#particlecloud)
 * `smokeswirl` - Creates an orbiting swirl of smoke, has the `duration` option.
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
-* `dragondeath` - Creates the visual of an enderdragon death.
+* `dragondeath` - Creates the visual of an ender dragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
 * `explosion` - Creates a small explosion.
 * `lightning` - Creates a lightning strike.
@@ -163,8 +163,8 @@ actionbar:
 |   `max-value`   | Max value for the variable.                                                                                      |        100        |
 |    `duration`   | Duration of the boss bar. 0 is indefinite.                                                                       |         60        |
 |    `progress`   | Progress of the boss bar.                                                                                        |         1         |
-|   `broadcast`   | Defines if this bossbar should be broadcasted to all players.                                                    |       false       |
-| `namespace-key` | Defines bossbar namespace to allow for mutliple bars to be present at a time.                                    |         ""        |
+|   `broadcast`   | Defines if this boss bar should be broadcasted to all players.                                                    |       false       |
+| `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time.                                    |         ""        |
 
 **Example:**
 ```yaml
@@ -279,7 +279,7 @@ nova:
 
 ---
 ### Sound:
-**Description:** Plays a minecraft sound.
+**Description:** Plays a Minecraft sound.
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/SoundEffect.java)
 
@@ -356,7 +356,7 @@ title1:
 |  `horiz-spread` | Defines How much the particle is spread horizontally. |         0.2F        |
 |   `vert-spread`  | Defines How much the particle is spread vertically. |         0.2F         |
 |   `speed`  | The speed of the particle |         0.2F        |  
-|   `count`  | The amount of particles that are displayed in the effect. |         5        |  
+|   `count`  | The number of particles that are displayed in the effect. |         5        |  
 
 All particle names can be found at https://goo.gl/5mnajo.
 
@@ -393,8 +393,8 @@ lavabuff:
 |:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
 |  `effectlib` |  Starts a section where you define the effect specific options |         null        |
 |  `class` | Defines the effectlib class |         ""        |
-|   `particle`  | the name of the particle that is displayed. (uses different particle names compared to general magicspells) |         spell_mob         |
-|   `particles`  | the amount of particles that are displayed |         50         |
+|   `particle`  | The name of the particle that is displayed. (uses different particle names compared to general magicspells) |         spell_mob         |
+|   `particles`  | The number of particles that are displayed |         50         |
 |   `color`  | The HEX color of the particle. `REDSTONE`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` particles can be colored.   |         000000        |  
 |   `relativeOffset`  | The x,y,z offset relative to the caster, will follow where you look |         0,0,0        |  
 |   `iterations`  | How many times the effect is played |         500        |  
@@ -408,10 +408,10 @@ lavabuff:
 |   `targetOffset`  | will offset the target location |         0,0,0        |
 |   `yaw`, `yawOffset`  | Used to modify the direction of the origin location |         0        |
 |   `pitch`, `pitchOffset`  | Used to modify the direction of the origin location |         0        |
-|   `particleOffsetX`  | This can be used to apply an x offset to spawned particles |         0        |
-|   `particleOffsetY`  | This can be used to apply an y offset to spawned particles |         0        |
-|   `particleOffsetZ`  | This can be used to apply an z offset to spawned particles |         0        |
-|   `particleSize`  | Used to scale up or down the size of a particles, currently only works with the redstone particle in 1.13+ |         1        |
+|   `particleOffsetX`  | This can be used to apply x offset to spawned particles |         0        |
+|   `particleOffsetY`  | This can be used to apply y offset to spawned particles |         0        |
+|   `particleOffsetZ`  | This can be used to apply z offset to spawned particles |         0        |
+|   `particleSize`  | Used to scale up or down the size of particles, currently only works with the redstone particle in 1.13+ |         1        |
 |   `disappearWithOriginEntity`  | Should this effect stop playing if the origin entity becomes invalid? |         false        |
 |   `disappearWithTargetEntity`  | Should this effect stop playing if the target entity becomes invalid? |         false        |
 
@@ -467,8 +467,8 @@ sphere:
 |:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
 |  `flicker` | Whether the firework should flicker |         no        |
 |  `trail` | Should the firework have a trail? |         no        |
-|   `colors`  | a list of hexidecimal colors for the explosion (example: `ffffff,000000`) |         FF0000         |
-|   `fade-colors`  | a list of hexidecimal colors for the after fade of the explosion (example: `ffffff,000000`) |         FF0000        |  
+|   `colors`  | a list of hexadecimal colors for the explosion (example: `ffffff,000000`) |         FF0000         |
+|   `fade-colors`  | a list of hexadecimal colors for the after fading of the explosion (example: `ffffff,000000`) |         FF0000        |  
 |   `flight`  | How long should the firework fly before exploding |         0        |  
 
 **Example:**
