@@ -4,6 +4,7 @@
 * [Commands](https://github.com/TheComputerGeek2/MagicSpells/wiki/Commands)
 * [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
 * [Permissions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions)
+* [MagicSpells Dev API](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dev-API)
 * [The Forums](http://magicspells.site.nfoservers.com/forums/)
 * [Discord](https://discord.gg/6bYqnNy)
 * [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)
