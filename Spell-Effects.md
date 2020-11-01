@@ -109,43 +109,10 @@ The effect types that have a hyperlink include special options that are specific
 * `soundpersonal` **(not documented yet)**
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * `splash` - Plays the effect when a splash potion is thrown.
-* [`title`](#title)
+* [`title`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Title-Effect)
 * [`effectlib`](#effectlib)
 * `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
 * `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
-
-
-
----
-### Title:
-**Description:** Plays a title on your screen.
-
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/TitleEffect.java)
-
-**Configuration:**
-
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
-| `fade-in` | Time it takes for the title to fade in. | 10 |
-| `stay` | Duration of the title. | 40 |
-| `fade-out` | Time it takes for the title to fade out. | 10 |
-| `broadcast` | Defines if this message should be broadcasted to all players. | false |
-
-**Example:**
-```yaml
-title1:
-    spell-class: ".instant.DummySpell"
-    effects:
-        titleeffect:
-          position: caster
-          effect: title
-          title:
-          subtitle: "&4> &c&lYou have been killed. &4<"
-          fade-in: 5
-          stay: 40
-          fade-out: 5
-```
-[Back to Effect Types](#effect-types)
 
 
 
