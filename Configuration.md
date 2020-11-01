@@ -11,7 +11,7 @@ Please be aware that this page has not been created fully yet. Be patient, and f
 
 
 # General Configuration  
-**This section details the [`general.yml`](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/general.yml) file and all the options within it.**.
+**This section details the [`general.yml`](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/resources/general.yml) file and all the options within it.**.
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
@@ -102,7 +102,7 @@ entity-names:
 
 
 # Mana Configuration
-**This section details the `mana.yml` file and all the options within it. The default `mana.yml` can be found [here](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/mana.yml).**
+**This section details the `mana.yml` file and all the options within it. The default `mana.yml` can be found [here](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/resources/mana.yml).**
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
@@ -166,6 +166,8 @@ ranks:
 
 # Spell Configuration
 * The section covers all base spell options. For individual spell options visit the [spell list](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List).
+* Spell can be placed in any file which starts with "spell" and ends with ".yml" (a YAML configuration file).
+* Spell files can be placed in the root folder or any folder in root starting with "spells". This does not support subfolders of spell folders.
 * Click on the following to jump to the right section:
     * [**General Spell Options**](#general-spell-options)
     * [**Instant spell configuration options**](#instant-spell-configuration)
