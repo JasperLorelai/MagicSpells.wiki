@@ -1,4 +1,4 @@
-[Link to a detailed guide.](magicspells.site.nfoservers.com/forums/discussion/29/conversation-spell)
+[Link to a detailed guide.](http://magicspells.site.nfoservers.com/forums/discussion/29/conversation-spell)
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
