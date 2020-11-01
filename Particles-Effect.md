@@ -3,13 +3,19 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/ParticlesEffect.java)
 
 ### Configuration:
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
-| `particle-name` | the name of the particle that is displayed. | "" |
-| `horiz-spread` | Defines How much the particle is spread horizontally. | 0.2F |
-| `vert-spread` | Defines How much the particle is spread vertically. | 0.2F |
-| `speed` | The speed of the particle | 0.2F |
-| `count` | The number of particles that are displayed in the effect. | 5 |
+| **Option** | **Description** | **Variable Type** | **Default Value** |
+| ---------- | --------------- | ----------------- | ----------------- |
+| `particle-name` | the name of the particle that is displayed. | String | "" |
+| `material` | Material to use for the particle - if that particle supports material (block, falling dust, item). | String | "" |
+| `count` | The number of particles that are displayed in the effect. | Integer | 5 |
+| `speed` | The speed of the particle | Double | 0.2 |
+| `horiz-spread` | Defines how much the particle is spread horizontally. | Double | 0.2 |
+| `vert-spread` | Defines how much the particle is spread vertically. | Double | 0.2 |
+| `x-spread` | Defines x axis spread. | Double | 0.2 |
+| `y-spread` | Defines y axis spread. | Double | 0.2 |
+| `z-spread` | Defines z axis spread. | Double | 0.2 |
+| `size` | Defines particle size (currently only supported by the redstone particle). | Double | 1 |
+| `color` | Defines particle color. | String | #ff0000 |
 
 All particle names can be found at https://goo.gl/5mnajo.
 
