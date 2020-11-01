@@ -1,6 +1,6 @@
 **Description:** Creates an expanding block nova
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/NovaEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/NovaEffect.java)
 
 ### Configuration:
 | **Option** | **Description** | **Variable Type** | **Default Value** |
