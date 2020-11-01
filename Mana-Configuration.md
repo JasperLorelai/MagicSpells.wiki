@@ -1,4 +1,3 @@
-# Mana Configuration
 **This section details the `mana.yml` file and all the options within it. The default `mana.yml` can be found [here](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/resources/mana.yml).**
 
 | Option | Description | Default Value |  
