@@ -15,7 +15,7 @@
 effects:
     eff1:
         position: projectile
-        effect: armorstand
+        effect: entity
         silent: true
         entity:
             entity: pig
