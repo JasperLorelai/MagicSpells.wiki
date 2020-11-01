@@ -2,7 +2,7 @@
 
 * You can use [the Soundboard resource](https://mhaprodigy.uk/soundboard/) to assist you in setting up this effect.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/SoundEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/SoundEffect.java)
 
 ### Configuration:
 | **Option** | **Description** | **Variable Type** | **Default Value** |
