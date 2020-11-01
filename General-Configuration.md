@@ -1,4 +1,3 @@
-# General Configuration  
 **This section details the [`general.yml`](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/resources/general.yml) file and all the options within it.**.
 
 | Option | Description | Default Value |  
