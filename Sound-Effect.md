@@ -1,15 +1,16 @@
 **Description:** Plays a Minecraft sound.
 
+* You can use [the Soundboard resource](https://mhaprodigy.uk/soundboard/) to assist you in setting up this effect.
+
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/SoundEffect.java)
 
 ### Configuration:
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
-| `sound` | Sound name. | random.pop |
-| `volume` | The volume of the sound | 1.0F |
-| `pitch` | The pitch of the sound | 1.0F |
-
-Sound names can be found at https://goo.gl/QaqiyF
+| **Option** | **Description** | **Variable Type** | **Default Value** |
+| ---------- | --------------- | ----------------- | ----------------- |
+| `sound` | Sound name. Can be a resource pack's sound name. | String | random.pop |
+| `volume` | The volume of the sound. | Float | `1` |
+| `pitch` | The pitch of the sound. (0-2) | Float | `1` |
+| `category` | Define a [sound category](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/SoundCategory.html). | String | master |
 
 ### Example:
 ```yaml
