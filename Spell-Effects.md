@@ -87,7 +87,7 @@ The effect types that have a hyperlink include special options that are specific
 **Types:**
 * `armorstand` - **(not documented yet)**
 * [`actionbartext`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Action-Bar-Text)
-* [`bossbar`](#boss-bar)
+* [`bossbar`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Boss-Bar)
 * [`broadcast`](#broadcast)
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
 * `dragondeath` - Creates the visual of an ender dragon death.
@@ -113,65 +113,6 @@ The effect types that have a hyperlink include special options that are specific
 * [`effectlib`](#effectlib)
 * `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
 * `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
-
-
-
----
-### Boss Bar:
-**Description:** Shows a message on the boss bar.
-
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/BossBarEffect.java)
-
-**Configuration:**
-
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
-| `title` | Title of the boss bar. | "" |
-| `color` | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`. | red |
-| `style` | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. | solid |
-| `variable` | Name of the variable to display on the boss bar. | "" |
-| `max-value` | Max value for the variable. | 100 |
-| `duration` | Duration of the boss bar. 0 is indefinite. | 60 |
-| `progress` | Progress of the boss bar. | 1 |
-| `broadcast` | Defines if this boss bar should be broadcasted to all players. | false |
-| `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time. | "" |
-
-**Example:**
-```yaml
-bossbar:
-    spell-class: ".instant.DummySpell"
-    effects:
-        eff1:
-            position: caster
-            effect: bossbar
-            title: "&bTest Boss Bar Message!"
-            color: RED
-            style: SOLID
-            progress: 0.75
-            duration: 100
-
-variables:
-    boss_bar:
-        type: player
-        default: 1
-        min: 1
-        max: 100
-
-bossbarvariable:
-    spell-class: ".instant.DummySpell"
-    str-cast-self: "%var:boss_bar%"
-    effects:
-        eff1:
-            position: caster
-            effect: bossbar
-            title: "&eBoss Bar Variable:"
-            color: GREEN
-            style: SEGMENTED_20
-            variable: boss_bar
-            max-value: 100
-            duration: 100
-```
-[Back to Effect Types](#effect-types)
 
 
 
