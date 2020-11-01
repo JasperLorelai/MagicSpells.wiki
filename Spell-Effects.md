@@ -85,30 +85,31 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
 
 **Types:**
-* [`particles`](#particles)
+* `armorstand` - **(not documented yet)**
 * [`actionbartext`](#action-bar-text)
-* `armorstand` - Spawns an armor stand that follows the projectile as it flies **(not documented yet)**
 * [`bossbar`](#boss-bar)
 * [`broadcast`](#broadcast)
-* [`nova`](#nova)
-* [`sound`](#sound)
-* [`title`](#title)
-* [`fireworks`](#fireworks)
-* [`particlecloud`](#particlecloud)
-* `smokeswirl` - Creates an orbiting swirl of smoke, has the `duration` option.
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
 * `dragondeath` - Creates the visual of an ender dragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
+* `entity` - **(not documented yet)**
 * `explosion` - Creates a small explosion.
-* `lightning` - Creates a lightning strike.
-* `spawn` - Plays the effect when a spawner spawns a mob.
-* `splash` - Plays the effect when a splash potion is thrown.
+* [`fireworks`](#fireworks)
 * `itemcooldown` **(not documented yet)**
 * `itemspray` **(not documented yet)**
+* `lightning` - Creates a lightning strike.
+* [`nova`](#nova)
+* [`particles`](#particles)
 * `particlespersonal` **(not documented yet)**
+* [`particlecloud`](#particlecloud)
 * `potion` **(not documented yet)**
 * `smoketrail` **(not documented yet)**
+* `smokeswirl` - Creates an orbiting swirl of smoke, has the `duration` option.
+* [`sound`](#sound)
 * `soundpersonal` **(not documented yet)**
+* `spawn` - Plays the effect when a spawner spawns a mob.
+* `splash` - Plays the effect when a splash potion is thrown.
+* [`title`](#title)
 * [`effectlib`](#effectlib)
 * `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
 * `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
