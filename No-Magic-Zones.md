@@ -1,4 +1,3 @@
-# No Magic Zones
 **No Magic Zones** are defined in `zones.yml`. The region can be defined by two points of a cuboid region. To date, other region types from that are supported are from these plugins: [**WorldGuard**](https://dev.bukkit.org/projects/worldguard) and [**Residence**](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-14.11480/).
 
 ### Zone Configuration:
