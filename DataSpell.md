@@ -5,8 +5,8 @@
 **Configuration Options**:
 
 | Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| data-element  | Data elements can be found here [DataLivingEntity](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/util/data/DataLivingEntity.java) Or [DataEntity](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/util/data/DataEntity.java).  |  uuid  |
+| ------- | ----------- | ------------- |
+| data-element  | Data elements can be found here [DataLivingEntity](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/util/data/DataLivingEntity.java) Or [DataEntity](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/util/data/DataEntity.java).  |  uuid  |
 | variable-name  | Which variable to place the data-element in.  |    |
 
 **Example:**
