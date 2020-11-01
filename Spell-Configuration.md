@@ -3,9 +3,9 @@
 * Spell files can be placed in the root folder or any folder in root starting with "spells". This does not support subfolders of spell folders.
 * Links to specific spell types:
     * [Instant spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Instant-Spell)
+    * [Targeted spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell)
 * Click on the following to jump to the right section:
     * [**General Spell Options**](#general-spell-options)
-    * [**Targeted spell configuration options**](#targeted-spell-configuration)
     * [**Buff spell configuration options**](#buff-spell-configuration).
 * [**Click Here**](http://magicspells.site.nfoservers.com/forums/discussion/30/cast-arguments-modes-delays-power#latest) for a guide about Subspell arguments.
 
@@ -85,17 +85,6 @@
 |        `str-interrupted`       | String sent to the caster if `cast-time` has been interrupted.                                                                                                                                                                                                                                                                                                                                                                                                              |         String        |           null           |
 |      `str-modifier-failed`     | String sent to the caster when but a modifier that was specified failed.                                                                                                                                                                                                                                                                                                                                                                                                    |         String        |           null           |
 |             `tags`             | Define a list of strings. Some spells support the feature of spell filters that utilize this feature. E.g. `allowed-spell-tags` on the [Silence spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell).                                                                                                                                                                                                                                                 |      String List      |           null           |
-#### [Back to top](#spell-configuration)
-
-### Targeted Spell Configuration:
-|        **Option**       |                                                         **Description**                                                        | **Variable Type** | **Default Value** |
-|:-------------------:|:--------------------------------------------------------------------------------------------------------------------------:|:-------------:|:-------------:|
-|  `always-activate`  | Defines if the spell's reagents will be charged and the cooldown activated even if the spell fails to find a valid target. |    Boolean    |     false     |
-| `play-fizzle-sound` | Defines if the spell should play the fire extinguish sound if the spell fails to find a valid target.                      |    Boolean    |     false     |
-|    `target-self`    | Forces the targeting handler to target the caster instead.                                                                 |    Boolean    |     false     |
-|   `spell-on-fail`   | Spell to cast if the spell fails to cast (e.g. if it fails to find a target).                                              |     String    |      null     |
-|  `str-cast-target`  | String to send to the target if the target is a player.                                                                    |     String    |      null     |
-|   `str-no-target`   | String to send to the caster if the target handler failed to find a valid target.                                          |     String    |      null     |
 #### [Back to top](#spell-configuration)
 
 ### Buff Spell Configuration:
