@@ -85,26 +85,26 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
 
 **Types:**
-* `armorstand` - **(not documented yet)**
+* [`armorstand`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armorstand-Effect)
 * [`actionbartext`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Action-Bar-Text-Effect)
 * [`bossbar`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Boss-Bar-Effect)
 * [`broadcast`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Broadcast-Effect)
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
 * `dragondeath` - Creates the visual of an ender dragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
-* `entity` - **(not documented yet)**
+* [`entity`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Effect)
 * `explosion` - Creates a small explosion.
 * [`fireworks`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Firework-Effect)
-* `itemcooldown` **(not documented yet)**
-* `itemspray` - **(not documented yet)**
+* `itemcooldown` - Displays item cooldown (like the ender pearl cooldown) for the set `duration` on the set `item` material type.
+* [`itemspray`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Item-Spray-Effect)
 * `lightning` - Creates a lightning strike.
 * [`nova`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Nova-Effect)
 * [`particles`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particles-Effect)
 * [`particlespersonal`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particles-Effect) - Same as the particles effect, but it is only played to the player targeted by the effect's spell.
 * [`particlecloud`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Cloud-Effect)
-* `potion` - **(not documented yet)**
-* `smoketrail` - **(not documented yet)**
-* `smokeswirl` - Creates an orbiting swirl of smoke, has the `duration` option.
+* `potion` - Creats a potion effect particles. Has `duration` in ticks and `color` - hex format.
+* `smoketrail` - Creates a trail of smoke. Has the `duration` and `interval` options.
+* `smokeswirl` - Creates an orbiting swirl of smoke. Has the `duration` option.
 * [`sound`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sound-Effect)
 * [`soundpersonal`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sound-Effect) - Same as the sound effect, but it is only played to the player targeted by the effect's spell.
 * `spawn` - Plays the effect when a spawner spawns a mob.
