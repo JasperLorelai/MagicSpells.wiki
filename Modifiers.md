@@ -1,3 +1,4 @@
+# Modifiers
 Modifiers allow an action to take place when a condition is met upon a spell being casted. For example, spells can require a condition to pass in order to cast successfully.
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/4.0/core/src/main/java/com/nisovin/magicspells/castmodifiers)
@@ -65,7 +66,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `hasmark` | If the player has a mark set specified in **ConditionVar** as the mark's internal spell name. |
 | `hastarget` | Passes if the entity has a target. |
 | `health` | Checks the entity's health with **ConditionVar**'s format: [`[operator]`](#operator)`[number](%)`. |
-| `holding` | Passes if the entity is holding the item specified in **ConditionVar** using the [Item Format](#item-format). This could be one item or multiple. seperated by a comma, no space after. |
+| `holding` | Passes if the entity is holding the item specified in **ConditionVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). This could be one item or multiple. seperated by a comma, no space after. |
 | `holdingprecise` | Passes if the entity is holding the item specified with the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) in **ConditionVar**. |
 | `hoveringwith` | Passes if the entity is hovering with an item using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) specified in **ConditionVar** in an open inventory. |
 | `inblock` | If the entity is inside the block or blocks specified in **ConditionVar**. |
@@ -86,7 +87,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `name` | Passes if the player's username or display name is equal to the **ConditionVar**. This does work with other entities and it does not support the space character - use CustomName condition instead. |
 | `namepattern` | Passes if the entity's name, or the player's username or display name matches the regex pattern specified in the **ConditionVar**. |
 | `night` | Passes if time is greater than `13000 ` and less than `23000`. |
-| `offhand` | Passes if the player is holding, in the offhand slot, the item specified in **ConditionVar** using the [Item Format](#item-format). This can be one item or multiple seperated by a comma, no space after. |
+| `offhand` | Passes if the player is holding, in the offhand slot, the item specified in **ConditionVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). This can be one item or multiple seperated by a comma, no space after. |
 | `onblock` | Passes if the entity is standing on the block or blocks specified in **ConditionVar**. This can be one item or multiple seperated by a comma, no space after. |
 | `oncooldown` | Passes if the player has the spell specified in **ConditionVar** is currently on cooldown. |
 | `onfire` | Passes if the entity is presently on fire. |
@@ -131,7 +132,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `variable` | Checks the player's variable using the **ConditionVar** format:  `[varName]`[`[operator]`](#operator)`[number/variableName]` |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's variable. The **ConditionVar** must be the variable name. |
 | `variablestringequals` | Passes if the player's string variable value matches the one specified. **ConditionVar** format: `varName:value` . Value must be a string, with no space character. Value can be "null" to check for empty values. |
-| `wearing` | Passes if the player has any of the [Item Types](#item-type) specified in **ConditionVar** in the wearable slots.  Can be multiple item types seperated by a comma, no space after. |
+| `wearing` | Passes if the player has any of the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) specified in **ConditionVar** in the wearable slots.  Can be multiple item types seperated by a comma, no space after. |
 | `wearinginslot` | Passes if the player has the item specified in the specific wearable slot. **ConditionVar** format: `slot=itemType`. Valid slot types: `helm` (`hat`, `head`), `chest` (`tunic`), `leg` (`pant`), `boot` (`shoe`, `feet`). |
 | `wearingprecise` | Passes if the player is wearing the item specified in **ConditionVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) in any of their wearable slots. |
 | `world` | Passes if the entity or targeted location is in the world specified in **ConditionVar**. |
