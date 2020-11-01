@@ -1,11 +1,11 @@
 # Conjure Firework Spell
-**Description:** Spell conjures a firework formated by the configuration.
+**Description:** Spell conjures a firework formatted by the configuration.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/ConjureFireworkSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ConjureFireworkSpell.java)
 
 ## Configuration:
 | Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
+| ------ | ----------- | ------------- |  
 | count | Amount of fireworks. | 1 |
 | flight | Flight duration. | 2 |
 | pickup-delay | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
