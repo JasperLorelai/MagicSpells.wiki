@@ -88,7 +88,7 @@ The effect types that have a hyperlink include special options that are specific
 * `armorstand` - **(not documented yet)**
 * [`actionbartext`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Action-Bar-Text)
 * [`bossbar`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Boss-Bar)
-* [`broadcast`](#broadcast)
+* [`broadcast`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Broadcast-Effect)
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
 * `dragondeath` - Creates the visual of an ender dragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
@@ -113,35 +113,6 @@ The effect types that have a hyperlink include special options that are specific
 * [`effectlib`](#effectlib)
 * `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
 * `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
-
-
-
----
-### Broadcast:
-**Description:** Broadcasts a message
-
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/BroadcastEffect.java)
-
-**Configuration:**
-
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
-| `message` | Text to be sent. Supports color codes and these placeholders: `%a` - caster's name, `%t` - target's name, `%n` - entity's name. | "" |
-| `range` | Range of the broadcast. (0 is global) | 0 |
-| `targeted` | Defines whether the message should be broadcasted to the target instead. | false |
-
-**Example:**
-```yaml
-broadcast:
-    spell-class: ".instant.DummySpell"
-    effects:
-        eff1:
-            position: caster
-            effect: broadcast
-            message: "&bTest Broadcast!"
-            range: 25
-```
-[Back to Effect Types](#effect-types)
 
 
 
