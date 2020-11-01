@@ -86,8 +86,8 @@ The effect types that have a hyperlink include special options that are specific
 
 **Types:**
 * `armorstand` - **(not documented yet)**
-* [`actionbartext`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Action-Bar-Text)
-* [`bossbar`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Boss-Bar)
+* [`actionbartext`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Action-Bar-Text-Effect)
+* [`bossbar`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Boss-Bar-Effect)
 * [`broadcast`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Broadcast-Effect)
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
 * `dragondeath` - Creates the visual of an ender dragon death.
