@@ -17,11 +17,11 @@
 | horiz-expand-radius | How much to expand the orbit radius horizontally?. (requires horiz-expand-delay) | 0 |
 | seconds-per-revolution | How many seconds does the orbit need to make a full circle? | 3 |
 | stop-on-hit-entity | Should the orbit disappear when it hits an entity? | false |
-| stop-on-hit-ground | Should the orbit disappear when it hits ground? | false |
+| stop-on-hit-ground | Should the orbit disappear when it hits the ground? | false |
 | counter-clockwise | Should the orbit rotate in a reverse way? | false |
 | require-entity-target | Should the orbit rotate around an entity target? | true |
 | spell | Spell to cast at the orbit location. | "" |
-| spell-on-hit-ground | Spell to cast at the orbit location when it hits ground. | "" |
+| spell-on-hit-ground | Spell to cast at the orbit location when it hits the ground. | "" |
 | spell-on-hit-entity | Spell to cast at the entity target. | "" |
 
 Example:
@@ -39,7 +39,7 @@ Astral-Spheres:
         - ORBIT_ASTRAL_SPHERES_1
         - ORBIT_ASTRAL_SPHERES_2
         - ORBIT_ASTRAL_SPHERES_3
-ORBIT_ASTRAL_SPHERES_1: &astralSphere
+ORBIT_ASTRAL_SPHERES_1:
     spell-class: ".targeted.OrbitSpell"
     helper-spell: true
     permission-name: astral_spheres
