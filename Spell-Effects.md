@@ -105,7 +105,7 @@ The effect types that have a hyperlink include special options that are specific
 * `potion` **(not documented yet)**
 * `smoketrail` **(not documented yet)**
 * `smokeswirl` - Creates an orbiting swirl of smoke, has the `duration` option.
-* [`sound`](#sound)
+* [`sound`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sound-Effect)
 * `soundpersonal` **(not documented yet)**
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * `splash` - Plays the effect when a splash potion is thrown.
@@ -113,38 +113,6 @@ The effect types that have a hyperlink include special options that are specific
 * [`effectlib`](#effectlib)
 * `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
 * `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
-
-
-
----
-### Sound:
-**Description:** Plays a Minecraft sound.
-
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/SoundEffect.java)
-
-**Configuration:**
-
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
-| `sound` | Sound name. | random.pop |
-| `volume` | The volume of the sound | 1.0F |
-| `pitch` | The pitch of the sound | 1.0F |
-
-Sound names can be found at https://goo.gl/QaqiyF
-
-**Example:**
-```yaml
-sound:
-    spell-class: ".instant.DummySpell"
-    effects:
-      Sound:
-        position: target
-        effect: sound 
-        sound: entity.zombie_villager.converted
-        volume: 4
-        pitch: 0.8
-```
-[Back to Effect Types](#effect-types)
 
 
 
