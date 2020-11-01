@@ -43,44 +43,43 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 | `location-modifiers` 	| Same as above but the conditions check location.                            	|                     	|
 
 ### Effect Positions (and their options):
-|                               **The configuration name**                              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|:-------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|                                 `start` or `startcast`                                | Plays when the spell starts casting. This position does not wait for `cast-time` to finish.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|                        `pos1`, `position1`, `caster` or `actor`                       | Plays the effect at the caster's position on the successful cast.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|                            `pos2`, `position2` or `target`                            | Plays the effect at the target's position or targeted location if either found.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|             `line` or `trail` ([Options](#line-position-specific-options))            | If a target or targeted location is present, this position plays the effect as a trail between the caster and the target (or targeted location) in that order.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| `reverse_line`, `reverseline` or `rline` ([Options](#line-position-specific-options)) | A reverse version of the above.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|                                       `disabled`                                      | Plays when: a [Beam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell) or [BlockBeam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell) spell hits a non transparent block, a Buff spell fades, the entity has an active [Haste spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Haste-Spell) and they stop sprinting, the entity dismounts from a [Steed spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Steed-Spell), a [Totem spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TotemSpell) ends (at it's location), etc.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|                                       `delayed`                                       | Plays when a spell ends at the location - when projectiles land or hit something, when pulsers or totem spells end, etc.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|                                       `special`                                       | Plays the effect instantly at the center of an [AreaEffect spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell).<br> It can also play at the location of these spells: *[Beam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell), [BlockBeam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell), [Bomb](https://github.com/TheComputerGeek2/MagicSpells/wiki/BombSpell), [HomingMissile](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingMissileSpell), [HomingProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell), [ItemProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell), [Orbit](https://github.com/TheComputerGeek2/MagicSpells/wiki/OrbitSpell), [ParticleProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Projectile-Spell), [Projectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/Projectile-Spell)* - on the interval defined by the specific spell option on these spells, until they land or hit something.<br> Or it can play at the location of entities created by the types of conjure spells until they are picked up or despawned. The interval is also specified by their specific spell options. |
-|             `buff` or `active`([Options](#buff-position-specific-options))            | Plays the effect at the affected entity until the buff ends.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-|                 `orbit` ([Options](#orbit-position-specific-options))                 | Plays the effect at orbit's location until the buff ends.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **The configuration name** | **Description** |
+| -------------------------- | --------------- |
+| `start` or `startcast` | Plays when the spell starts casting. This position does not wait for `cast-time` to finish. |
+| `pos1`, `position1`, `caster` or `actor` | Plays the effect at the caster's position on the successful cast. |
+| `pos2`, `position2` or `target` | Plays the effect at the target's position or targeted location if either found. |
+| `line` or `trail` ([Options](#line-position-specific-options)) | If a target or targeted location is present, this position plays the effect as a trail between the caster and the target (or targeted location) in that order. |
+| `reverse_line`, `reverseline` or `rline` ([Options](#line-position-specific-options)) | A reverse version of the above. |
+| `disabled` | Plays when: a [Beam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell) or [BlockBeam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell) spell hits a non transparent block, a Buff spell fades, the entity has an active [Haste spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Haste-Spell) and they stop sprinting, the entity dismounts from a [Steed spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Steed-Spell), a [Totem spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TotemSpell) ends (at it's location), etc. |
+| `delayed` | Plays when a spell ends at the location - when projectiles land or hit something, when pulsers or totem spells end, etc. |
+| `special` | Plays the effect instantly at the center of an [AreaEffect spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell).  It can also play at the location of these spells: *[Beam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell), [BlockBeam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell), [Bomb](https://github.com/TheComputerGeek2/MagicSpells/wiki/BombSpell), [HomingMissile](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingMissileSpell), [HomingProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell), [ItemProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell), [Orbit](https://github.com/TheComputerGeek2/MagicSpells/wiki/OrbitSpell), [ParticleProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Projectile-Spell), [Projectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/Projectile-Spell)* - on the interval defined by the specific spell option on these spells, until they land or hit something.  Or it can play at the location of entities created by the types of conjure spells until they are picked up or despawned. The interval is also specified by their specific spell options. |
+| `buff` or `active`([Options](#buff-position-specific-options)) | Plays the effect at the affected entity until the buff ends. |
+| `orbit` ([Options](#orbit-position-specific-options)) | Plays the effect at orbit's location until the buff ends. |
 
 #### Line position-specific options:
-|     **Options**    |                                                      **Description**                                                     | **Default Value**                  |
-|:------------------:|:------------------------------------------------------------------------------------------------------------------------:|------------------------------------|
-| `max-distance`     | If the distance between the two points is greater than the max distance defined by this option the effect will not play. | 100 (Blocks)                       |
-| `distance-between` | Defines the distance before the next effect should be played - until the second point is reached.                        | 1.0 (Block distance, double value) |
+| **Options** | **Description** | **Default Value** |
+| ----------- | --------------- | ----------------- |
+| `max-distance` | If the distance between the two points is greater than the max distance defined by this option the effect will not play. | 100 (Blocks) |
+| `distance-between` | Defines the distance before the next effect should be played - until the second point is reached. | 1.0 (Block distance, double value) |
 
 #### Buff position-specific options:
-|    **Options**    |                                                                   **Description**                                                                  | **Default Value** |
-|:-----------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-| `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends.                                              |         20        |
-|    `modifiers`    | Conditions for this spell effect to play. (It's in the buff and orbit effect position because it only supports runnable effects - these positions) |        null       |
+| **Options** | **Description** | **Default Value** |
+| ----------- | --------------- | ----------------- |
+| `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends. | 20 |
+| `modifiers` | Conditions for this spell effect to play. (It's in the buff and orbit effect position because it only supports runnable effects - these positions) | null |
 
 #### Orbit position-specific options:
-|           **Options**          |                                                          **Description**                                                          |   **Default Value**  |
-|:------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------:|:--------------------:|
-|         `orbit-radius`         | The starting radius of the orbit.                                                                                                 | 1.0 (Block distance) |
-|        `orbit-y-offset`        | The starting height offset.                                                                                                       | 0.0 (Block distance) |
-|      `orbit-horiz-offset`      | The starting horizontal offset.                                                                                                   | 0.0 (Block distance) |
-|   `orbit-horiz-expand-radius`  | The horizontal radius to expand on interval defined by ` orbit-horiz-expand-delay`.                                               | 0.0 (Block distance) |
-|   `orbit-horiz-expand-delay`   | The interval in ticks at which to expand the horizontal radius of the orbit - distance is defined by `orbit-horiz-expand-radius`. |        0 ticks       |
-|   `orbit-vert-expand-radius`   | The vertical radius to expand on interval defined by `orbit-vert-expand-delay`.                                                   | 0.0 (Block distance) |
-|    `orbit-vert-expand-delay`   | The interval in ticks at which to expand the vertical radius of the orbit - distance is defined by `orbit-vert-expand-radius`.    |        0 ticks       |
-| `orbit-seconds-per-revolution` | Duration of one full cycle of the orbit defined in seconds.                                                                       |         3.0s         |
-|      `orbit-tick-interval`     | The interval in ticks for the orbit effect task.                                                                                  |        0 ticks       |
-
+| **Options** | **Description** | **Default Value** |
+| ----------- | --------------- | ----------------- |
+| `orbit-radius` | The starting radius of the orbit. | 1.0 (Block distance) |
+| `orbit-y-offset` | The starting height offset. | 0.0 (Block distance) |
+| `orbit-horiz-offset` | The starting horizontal offset. | 0.0 (Block distance) |
+| `orbit-horiz-expand-radius` | The horizontal radius to expand on interval defined by ` orbit-horiz-expand-delay`. | 0.0 (Block distance) |
+| `orbit-horiz-expand-delay` | The interval in ticks at which to expand the horizontal radius of the orbit - distance is defined by `orbit-horiz-expand-radius`. | 0 ticks |
+| `orbit-vert-expand-radius` | The vertical radius to expand on interval defined by `orbit-vert-expand-delay`. | 0.0 (Block distance) |
+| `orbit-vert-expand-delay` | The interval in ticks at which to expand the vertical radius of the orbit - distance is defined by `orbit-vert-expand-radius`. | 0 ticks |
+| `orbit-seconds-per-revolution` | Duration of one full cycle of the orbit defined in seconds. | 3.0s |
+| `orbit-tick-interval` | The interval in ticks for the orbit effect task. | 0 ticks |
 
 ### Effect Types:
 The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
@@ -154,17 +153,17 @@ actionbar:
 
 **Configuration:**
 
-|  **Option** |                                                  **Description**                                                 | **Default Value** |
-|:-----------:|:----------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|     `title`     | Title of the boss bar.                                                                                           |         ""        |
-|     `color`     | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`.                  |        red        |
-|     `style`     | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. |       solid       |
-|    `variable`   | Name of the variable to display on the boss bar.                                                                 |         ""        |
-|   `max-value`   | Max value for the variable.                                                                                      |        100        |
-|    `duration`   | Duration of the boss bar. 0 is indefinite.                                                                       |         60        |
-|    `progress`   | Progress of the boss bar.                                                                                        |         1         |
-|   `broadcast`   | Defines if this boss bar should be broadcasted to all players.                                                    |       false       |
-| `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time.                                    |         ""        |
+| **Option** | **Description** | **Default Value** |
+| ---------- | --------------- | ----------------- |
+| `title` | Title of the boss bar. | "" |
+| `color` | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`. | red |
+| `style` | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. | solid |
+| `variable` | Name of the variable to display on the boss bar. | "" |
+| `max-value` | Max value for the variable. | 100 |
+| `duration` | Duration of the boss bar. 0 is indefinite. | 60 |
+| `progress` | Progress of the boss bar. | 1 |
+| `broadcast` | Defines if this boss bar should be broadcasted to all players. | false |
+| `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time. | "" |
 
 **Example:**
 ```yaml
@@ -213,11 +212,11 @@ bossbarvariable:
 
 **Configuration:**
 
-| **Option** |                                                         **Description**                                                         | **Default Value** |
-|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `message` | Text to be sent. Supports color codes and these placeholders: `%a` - caster's name, `%t` - target's name, `%n` - entity's name. |         ""        |
-|   `range`  | Range of the broadcast. (0 is global)                                                                                           |         0         |
-| `targeted` | Defines whether the message should be broadcasted to the target instead.                                                        |       false       |
+| **Option** | **Description** | **Default Value** |
+| ---------- | --------------- | ----------------- |
+| `message` | Text to be sent. Supports color codes and these placeholders: `%a` - caster's name, `%t` - target's name, `%n` - entity's name. | "" |
+| `range` | Range of the broadcast. (0 is global) | 0 |
+| `targeted` | Defines whether the message should be broadcasted to the target instead. | false |
 
 **Example:**
 ```yaml
@@ -242,19 +241,19 @@ broadcast:
 
 **Configuration:**
 
-| **Option** |                                                         **Description**                                                         | **Default Value** |
-|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `type` | Block type. |         fire        |
-|  `types` | Block types that will be randomly appearing | [ ] |
-|  `radius` | Radius of the nova. |         3        |
-|  `range` | Display range of the nova. |         20        |
-|  `circle-shape` | If set to true, nova will form a circle, if set to false, a square.                                                                                        |  false | 
-| `expanding-radius-change` | How big should each wave be, in blocks.                                                       |       1       | 
-|  `start-radius` | The starting radius of the nova. |         0        |
-|  `height-per-tick` | Height per new wave. |         0        |
-|  `expanding-radius-change` | How big should each wave be, in blocks. |         1        |
-|  `expand-interval` | Interval between forming a new wave. |         5        |
-|  `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | true |
+| **Option** | **Description** | **Default Value** |
+|-|-|-|
+| `type` | Block type. | fire |
+| `types` | Block types that will be randomly appearing | [ ] |
+| `radius` | Radius of the nova. | 3 |
+| `range` | Display range of the nova. | 20 |
+| `circle-shape` | If set to true, nova will form a circle, if set to false, a square. | false |
+| `expanding-radius-change` | How big should each wave be, in blocks. | 1 |
+| `start-radius` | The starting radius of the nova. | 0 |
+| `height-per-tick` | Height per new wave. | 0 |
+| `expanding-radius-change` | How big should each wave be, in blocks. | 1 |
+| `expand-interval` | Interval between forming a new wave. | 5 |
+| `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | true |
 
 
 **Example:**
@@ -285,11 +284,11 @@ nova:
 
 **Configuration:**
 
-| **Option** |                                                         **Description**                                                         | **Default Value** |
-|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `sound` | Sound name. |         random.pop        |
-|  `volume` | The volume of the sound |         1.0F        |
-|   `pitch`  | The pitch of the sound|         1.0F         | 
+| **Option** | **Description** | **Default Value** |
+| ---------- | --------------- | ----------------- |
+| `sound` | Sound name. | random.pop |
+| `volume` | The volume of the sound | 1.0F |
+| `pitch` | The pitch of the sound | 1.0F |
 
 Sound names can be found at https://goo.gl/QaqiyF
 
@@ -317,12 +316,12 @@ sound:
 
 **Configuration:**
 
-| **Option** |                                                         **Description**                                                         | **Default Value** |
-|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `fade-in` | Time it takes for the title to fade in. |         10        |
-|  `stay` | Duration of the title. |         40        |
-|   `fade-out`  | Time it takes for the title to fade out.|         10         |
-|   `broadcast`  | Defines if this message should be broadcasted to all players. |         false        |  
+| **Option** | **Description** | **Default Value** |
+| ---------- | --------------- | ----------------- |
+| `fade-in` | Time it takes for the title to fade in. | 10 |
+| `stay` | Duration of the title. | 40 |
+| `fade-out` | Time it takes for the title to fade out. | 10 |
+| `broadcast` | Defines if this message should be broadcasted to all players. | false |
 
 **Example:**
 ```yaml
@@ -350,13 +349,13 @@ title1:
 
 **Configuration:**
 
-| **Option** |                                                         **Description**                                                         | **Default Value** |
-|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `particle-name` | the name of the particle that is displayed. |         ""        |
-|  `horiz-spread` | Defines How much the particle is spread horizontally. |         0.2F        |
-|   `vert-spread`  | Defines How much the particle is spread vertically. |         0.2F         |
-|   `speed`  | The speed of the particle |         0.2F        |  
-|   `count`  | The number of particles that are displayed in the effect. |         5        |  
+| **Option** | **Description** | **Default Value** |
+| ---------- | --------------- | ----------------- |
+| `particle-name` | the name of the particle that is displayed. | "" |
+| `horiz-spread` | Defines How much the particle is spread horizontally. | 0.2F |
+| `vert-spread` | Defines How much the particle is spread vertically. | 0.2F |
+| `speed` | The speed of the particle | 0.2F |
+| `count` | The number of particles that are displayed in the effect. | 5 |
 
 All particle names can be found at https://goo.gl/5mnajo.
 
@@ -389,31 +388,31 @@ lavabuff:
 
 **Configuration:**
 
-| **Option** |                                                         **Description**                                                         | **Default Value** |
-|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `effectlib` |  Starts a section where you define the effect specific options |         null        |
-|  `class` | Defines the effectlib class |         ""        |
-|   `particle`  | The name of the particle that is displayed. (uses different particle names compared to general magicspells) |         spell_mob         |
-|   `particles`  | The number of particles that are displayed |         50         |
-|   `color`  | The HEX color of the particle. `REDSTONE`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` particles can be colored.   |         000000        |  
-|   `relativeOffset`  | The x,y,z offset relative to the caster, will follow where you look |         0,0,0        |  
-|   `iterations`  | How many times the effect is played |         500        |  
-|   `period`  | How many ticks in between each iteration |         1        |  
-|   `material`  | Defines the block type to be used in `BLOCK_CRACK`, `BLOCK_DUST` and `FALLING_DUST` |         ""        |  
-|   `materialData`  | The data value of the material being used |         0        |
-|   `speed`  | The speed of the particle |         0        |
-|   `delay`  | a delay before the effect is played (in ticks) |         0        |
-|   `visibleRange`  | display particles to players within this radius |         32        |
-|   `offset`  | The x,y,z offset relative to the caster, will not follow where you look |         0,0,0        |
-|   `targetOffset`  | will offset the target location |         0,0,0        |
-|   `yaw`, `yawOffset`  | Used to modify the direction of the origin location |         0        |
-|   `pitch`, `pitchOffset`  | Used to modify the direction of the origin location |         0        |
-|   `particleOffsetX`  | This can be used to apply x offset to spawned particles |         0        |
-|   `particleOffsetY`  | This can be used to apply y offset to spawned particles |         0        |
-|   `particleOffsetZ`  | This can be used to apply z offset to spawned particles |         0        |
-|   `particleSize`  | Used to scale up or down the size of particles, currently only works with the redstone particle in 1.13+ |         1        |
-|   `disappearWithOriginEntity`  | Should this effect stop playing if the origin entity becomes invalid? |         false        |
-|   `disappearWithTargetEntity`  | Should this effect stop playing if the target entity becomes invalid? |         false        |
+| **Option** | **Description** | **Default Value** |
+| ---------- | --------------- | ----------------- |
+| `effectlib` | Starts a section where you define the effect specific options | null |
+| `class` | Defines the effectlib class | "" |
+| `particle` | The name of the particle that is displayed. (uses different particle names compared to general magicspells) | spell_mob |
+| `particles` | The number of particles that are displayed | 50 |
+| `color` | The HEX color of the particle. `REDSTONE`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` particles can be colored. | 000000 |
+| `relativeOffset` | The x,y,z offset relative to the caster, will follow where you look | 0,0,0 |
+| `iterations` | How many times the effect is played | 500 |
+| `period` | How many ticks in between each iteration | 1 |
+| `material` | Defines the block type to be used in `BLOCK_CRACK`, `BLOCK_DUST` and `FALLING_DUST` | "" |
+| `materialData` | The data value of the material being used | 0 |
+| `speed` | The speed of the particle | 0 |
+| `delay` | a delay before the effect is played (in ticks) | 0 |
+| `visibleRange` | display particles to players within this radius | 32 |
+| `offset` | The x,y,z offset relative to the caster, will not follow where you look | 0,0,0 |
+| `targetOffset` | will offset the target location | 0,0,0 |
+| `yaw`, `yawOffset` | Used to modify the direction of the origin location | 0 |
+| `pitch`, `pitchOffset` | Used to modify the direction of the origin location | 0 |
+| `particleOffsetX` | This can be used to apply x offset to spawned particles | 0 |
+| `particleOffsetY` | This can be used to apply y offset to spawned particles | 0 |
+| `particleOffsetZ` | This can be used to apply z offset to spawned particles | 0 |
+| `particleSize` | Used to scale up or down the size of particles, currently only works with the redstone particle in 1.13+ | 1 |
+| `disappearWithOriginEntity` | Should this effect stop playing if the origin entity becomes invalid? | false |
+| `disappearWithTargetEntity` | Should this effect stop playing if the target entity becomes invalid? | false |
 
 All effectlib particle names with more information regarding them can be found at https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/util/ParticleEffect.java.
 
@@ -463,13 +462,13 @@ sphere:
 
 **Configuration:**
 
-| **Option** |                                                         **Description**                                                         | **Default Value** |
-|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `flicker` | Whether the firework should flicker |         no        |
-|  `trail` | Should the firework have a trail? |         no        |
-|   `colors`  | a list of hexadecimal colors for the explosion (example: `ffffff,000000`) |         FF0000         |
-|   `fade-colors`  | a list of hexadecimal colors for the after fading of the explosion (example: `ffffff,000000`) |         FF0000        |  
-|   `flight`  | How long should the firework fly before exploding |         0        |  
+| **Option** | **Description** | **Default Value** |
+| ---------- | --------------- | ----------------- |
+| `flicker` | Whether the firework should flicker | no |
+| `trail` | Should the firework have a trail? | no |
+| `colors` | a list of hexadecimal colors for the explosion (example: `ffffff,000000`) | FF0000 |
+| `fade-colors` | a list of hexadecimal colors for the after fading of the explosion (example: `ffffff,000000`) | FF0000 |
+| `flight` | How long should the firework fly before exploding | 0 |
 
 **Example:**
 ```yaml
@@ -494,13 +493,13 @@ effects:
 
 **Configuration:**
 
-| **Option** |                                                         **Description**                                                         | **Default Value** |
-|:----------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-|  `duration` | How long should the cloud last (in ticks) |         60        |
-|  `radius-per-tick` | How much bigger should the radius get every tick? |         0        |
-|   `particle`  | The particle name to use for the cloud |         EXPLOSION_NORMAL        |
-|   `radius`  | The initial radius for the cloud |         5       |
-|   `y-offset`  | the starting y offset of the effect |         0       |
+| **Option** | **Description** | **Default Value** |
+| ---------- | --------------- | ----------------- |
+| `duration` | How long should the cloud last (in ticks) | 60 |
+| `radius-per-tick` | How much bigger should the radius get every tick? | 0 |
+| `particle` | The particle name to use for the cloud | EXPLOSION_NORMAL |
+| `radius` | The initial radius for the cloud | 5 |
+| `y-offset` | the starting y offset of the effect | 0 |
 
 **Example:**
 ```yaml
@@ -515,7 +514,3 @@ cloud:
             y-offset: 8
 ```
 [Back to Effect Types](#effect-types)
-
-
-
----
