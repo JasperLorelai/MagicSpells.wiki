@@ -101,7 +101,7 @@ The effect types that have a hyperlink include special options that are specific
 * [`nova`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Nova-Effect)
 * [`particles`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particles-Effect)
 * `particlespersonal` **(not documented yet)**
-* [`particlecloud`](#particlecloud)
+* [`particlecloud`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Cloud-Effect)
 * `potion` **(not documented yet)**
 * `smoketrail` **(not documented yet)**
 * `smokeswirl` - Creates an orbiting swirl of smoke, has the `duration` option.
@@ -113,35 +113,3 @@ The effect types that have a hyperlink include special options that are specific
 * [`effectlib`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effectlib-Effect)
 * `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
 * `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
-
-
-
----
-### Particle Cloud:
-**Description:** Creates a 'cloud' of particles.
-
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/ParticleCloudEffect.java)
-
-**Configuration:**
-
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
-| `duration` | How long should the cloud last (in ticks) | 60 |
-| `radius-per-tick` | How much bigger should the radius get every tick? | 0 |
-| `particle` | The particle name to use for the cloud | EXPLOSION_NORMAL |
-| `radius` | The initial radius for the cloud | 5 |
-| `y-offset` | the starting y offset of the effect | 0 |
-
-**Example:**
-```yaml
-cloud:
-    spell-class: .instant.DummySpell
-    effects:
-        '1':
-            position: caster
-            effect: particlecloud
-            duration: 200
-            radius-per-tick: 0.1
-            y-offset: 8
-```
-[Back to Effect Types](#effect-types)
