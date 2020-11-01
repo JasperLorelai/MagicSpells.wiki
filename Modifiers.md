@@ -1,7 +1,6 @@
-# Modifiers
 Modifiers allow an action to take place when a condition is met upon a spell being casted. For example, spells can require a condition to pass in order to cast successfully.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/master/src/com/nisovin/magicspells/castmodifiers)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/4.0/core/src/main/java/com/nisovin/magicspells/castmodifiers)
 
 ## Configuration:
 There are two types of modifier configurations:
@@ -168,6 +167,6 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `variable`                         | If the condition passes, the variable modification specified in **Value** will be done.                             | Format: `[:];[=\|+\|*\|/\|^\|%\|?][-]:]>` (Example: `varName;=10`) |
 | `string`                           | If the condition passes, the string variable specified in **Value** will be set to the value also specified there.  | Format: `stringVar newValue`.                                      |
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/castmodifiers/ModifierType.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
 #### [**Back To Top**](#configuration)
