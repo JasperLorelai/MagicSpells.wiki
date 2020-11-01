@@ -1,6 +1,6 @@
 **Description:** Broadcasts a message
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/BroadcastEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/BroadcastEffect.java)
 
 ### Configuration:
 | **Option** | **Description** | **Default Value** |
