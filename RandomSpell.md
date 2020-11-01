@@ -1,11 +1,11 @@
 Casts a random spell from the specified options.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/RandomSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/RandomSpell.java)
 
 | Option | Description | Default value |
 |---------------|---------------------------------------------------------------------------------------------|---------------|
 | pseudo-random | When enabled, the same option won't be picked in sequence. | true |
-| spells | List of spells to be picked. Must include probability weight (int) greater than 0 seperated by a space. |
+| spells | List of spells to be picked. Must include probability weight (int) greater than 0 separated by a space. |
 
 #### Examples
 
@@ -38,7 +38,7 @@ notSoRandom:
 
 
 
-**Despite weight being 10 on one option, this spell will switch between the two options due to psuedo-random being enabled.**
+**Despite weight being 10 on one option, this spell will switch between the two options due to pseudo-random being enabled.**
 ```yaml
 switch:
     spell-class: ".RandomSpell"
