@@ -4,6 +4,7 @@
 * [Buff Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#buff-spell-configuration)
 * [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
 * [External Command Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell)
+* [Instant Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Instant-Spell)
 * [Location Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LocationSpell)
 * [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell)
 * [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
