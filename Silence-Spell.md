@@ -17,7 +17,7 @@
 | `allowed-spells` | A list of spells allowed to be used while silenced. | String List | null |
 | `disallowed-spells` | A list of blacklisted spells that this silence specifically blocks. | String List | null |
 | `allowed-spell-tags` | Any spell with a tag will be able to be used if that tag is placed in this list. For more information about tags go to [the spell configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#instant-spell-configuration) and scroll up a bit. | String List | null |
-| `disallowed-spell-tags` | Any spell with a tag will not be able to be used if that tag is placed in this list. For more information about tags go to [the spell configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#instant-spell-configuration) and scroll up a bit. | String List | null |
+| `disallowed-spell-tags` | Any spell with a tag will not be able to be used if that tag is placed in this list. For more information about tags go to [the spell configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Configuration) and scroll all the way down to the `tags` description. | String List | null |
 | `str-silenced` | String message sent to any player who is silenced. | String | "You are silenced! |
 
 ### Example:
