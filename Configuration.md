@@ -1,5 +1,3 @@
-# Configuration
-
 ### Links:
 
 * [General Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/General-Configuration)
