@@ -94,7 +94,7 @@ The effect types that have a hyperlink include special options that are specific
 * `ender` - Plays the effect when an eye of ender is broken.
 * `entity` - **(not documented yet)**
 * `explosion` - Creates a small explosion.
-* [`fireworks`](#fireworks)
+* [`fireworks`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Firework-Effect)
 * `itemcooldown` **(not documented yet)**
 * `itemspray` **(not documented yet)**
 * `lightning` - Creates a lightning strike.
@@ -113,37 +113,6 @@ The effect types that have a hyperlink include special options that are specific
 * [`effectlib`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effectlib-Effect)
 * `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
 * `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
-
-
-
----
-### Fireworks:
-**Description:** Plays a firework explosion
-
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/FireworksEffect.java)
-
-**Configuration:**
-
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
-| `flicker` | Whether the firework should flicker | no |
-| `trail` | Should the firework have a trail? | no |
-| `colors` | a list of hexadecimal colors for the explosion (example: `ffffff,000000`) | FF0000 |
-| `fade-colors` | a list of hexadecimal colors for the after fading of the explosion (example: `ffffff,000000`) | FF0000 |
-| `flight` | How long should the firework fly before exploding | 0 |
-
-**Example:**
-```yaml
-effects:
-  0:
-    position: caster
-    effect: fireworks
-    flicker: no
-    trail: no
-    colors: 0700D6
-    fade-colors: 28672
-```
-[Back to Effect Types](#effect-types)
 
 
 
