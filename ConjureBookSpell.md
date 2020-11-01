@@ -1,18 +1,18 @@
 # Conjure Book Spell
 **Description:** Spell conjures a book formated by the configuration.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/instant/ConjureBookSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ConjureBookSpell.java)
 
 ## Configuration:
 | Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
+| ------ | ----------- | ------------- |  
 | pickup-delay | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
 | gravity | Defines whether the dropped item should float. | true |
 | add-to-inventory | Defines if the book should be dropped or spawned in the next free slot. | true |
 | title | Title of the book. | "Book" |
 | author | Author of the book. | "Steve" |
-| pages | String list, supports color codes. | null |
-| lore | Item lore, supports color codes.  | null |
+| pages | String list. Supports color codes. | null |
+| lore | Item lore. Supports color codes.  | null |
 
 # Example:
 ```yml
