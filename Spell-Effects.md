@@ -96,17 +96,17 @@ The effect types that have a hyperlink include special options that are specific
 * `explosion` - Creates a small explosion.
 * [`fireworks`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Firework-Effect)
 * `itemcooldown` **(not documented yet)**
-* `itemspray` **(not documented yet)**
+* `itemspray` - **(not documented yet)**
 * `lightning` - Creates a lightning strike.
 * [`nova`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Nova-Effect)
 * [`particles`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particles-Effect)
-* `particlespersonal` **(not documented yet)**
+* [`particlespersonal`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particles-Effect) - Same as the particles effect, but it is only played to the player targeted by the effect's spell.
 * [`particlecloud`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Cloud-Effect)
-* `potion` **(not documented yet)**
-* `smoketrail` **(not documented yet)**
+* `potion` - **(not documented yet)**
+* `smoketrail` - **(not documented yet)**
 * `smokeswirl` - Creates an orbiting swirl of smoke, has the `duration` option.
 * [`sound`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sound-Effect)
-* `soundpersonal` **(not documented yet)**
+* [`soundpersonal`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sound-Effect) - Same as the sound effect, but it is only played to the player targeted by the effect's spell.
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * `splash` - Plays the effect when a splash potion is thrown.
 * [`title`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Title-Effect)
