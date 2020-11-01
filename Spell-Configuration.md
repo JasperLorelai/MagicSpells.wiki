@@ -1,9 +1,10 @@
 * The section covers all base spell options. For individual spell options visit the [spell list](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List).
 * Spell can be placed in any file which starts with "spell" and ends with ".yml" (a YAML configuration file).
 * Spell files can be placed in the root folder or any folder in root starting with "spells". This does not support subfolders of spell folders.
+* Links to specific spell types:
+    * [Instant spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Instant-Spell)
 * Click on the following to jump to the right section:
     * [**General Spell Options**](#general-spell-options)
-    * [**Instant spell configuration options**](#instant-spell-configuration)
     * [**Targeted spell configuration options**](#targeted-spell-configuration)
     * [**Buff spell configuration options**](#buff-spell-configuration).
 * [**Click Here**](http://magicspells.site.nfoservers.com/forums/discussion/30/cast-arguments-modes-delays-power#latest) for a guide about Subspell arguments.
@@ -85,13 +86,6 @@
 |      `str-modifier-failed`     | String sent to the caster when but a modifier that was specified failed.                                                                                                                                                                                                                                                                                                                                                                                                    |         String        |           null           |
 |             `tags`             | Define a list of strings. Some spells support the feature of spell filters that utilize this feature. E.g. `allowed-spell-tags` on the [Silence spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell).                                                                                                                                                                                                                                                 |      String List      |           null           |
 #### [Back to top](#spell-configuration)
-
-### Instant Spell Configuration:
-|         **Option**        |                             **Description**                             | **Variable Type** | **Default Value** |
-|:---------------------:|:-------------------------------------------------------------------:|:-------------:|:-------------:|
-|  `can-cast-with-item` | Defines if this spell is castable with items.                       |    Boolean    |      true     |
-| `can-cast-by-command` | Defines if this spell is castable with the `/cast (spell)` command. |    Boolean    |      true     |
-#### [Back to top](#configuration)
 
 ### Targeted Spell Configuration:
 |        **Option**       |                                                         **Description**                                                        | **Variable Type** | **Default Value** |
