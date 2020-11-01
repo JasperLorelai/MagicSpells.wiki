@@ -1,7 +1,7 @@
 ## General Spells
 * [Arrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ArrowSpell)
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
-* [Buff Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#buff-spell-configuration)
+* [Buff Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell)
 * [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
 * [External Command Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell)
 * [Instant Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Instant-Spell)
@@ -13,7 +13,7 @@
 * [Permission Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PermissionSpell)
 * [Player Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PlayerMenuSpell)
 * [Random Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RandomSpell)
-* [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#targeted-spell-configuration)
+* [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell)
 * [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
 
 ## Command Spells
