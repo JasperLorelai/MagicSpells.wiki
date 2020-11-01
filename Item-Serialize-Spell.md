@@ -34,6 +34,6 @@ item-serialise:
 
 
 ### Extra Links:
-* [Spell Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spells/command/ItemSerializeSpell.java)
+* [Spell Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/command/ItemSerializeSpell.java)
 * [More info about ItemStack Serialization](https://www.spigotmc.org/wiki/itemstack-serialization/)
 * [Magic Items Wiki](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)
