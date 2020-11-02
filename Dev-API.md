@@ -29,7 +29,7 @@ public class HelloWorldSpell extends InstantSpell {
 
 	@Override
 	public PostCastAction castSpell(LivingEntity caster, SpellCastState state, float power, String[] args) {
-		if (state.equals(SpellCastState.NORMAL)) {
+		if (state == SpellCastState.NORMAL) {
 			caster.sendMessage("Hello World!");
                         // We should always play the correct effects in the spell.
 			playSpellEffects(EffectPosition.CASTER, caster);
@@ -65,7 +65,7 @@ public class HelloWorldSpell extends TargetedSpell implements TargetedEntitySpel
 
 	@Override
 	public PostCastAction castSpell(LivingEntity caster, SpellCastState state, float power, String[] args) {
-		if (state.equals(SpellCastState.NORMAL)) {
+		if (state == SpellCastState.NORMAL) {
 			TargetInfo<LivingEntity> targetInfo = getTargetedEntity(caster, power);
 			if (targetInfo == null) return noTarget(caster);
 			LivingEntity target = targetInfo.getTarget();
@@ -128,7 +128,7 @@ public class RollDiceSpell extends InstantSpell {
 	@Override
 	public PostCastAction castSpell(LivingEntity livingEntity, SpellCastState state, float power, String[] args) {
 		// Here we are dealing with a spell that only works for Player casters.
-		if (state.equals(SpellCastState.NORMAL) && livingEntity instanceof Player) {
+		if (state == SpellCastState.NORMAL && livingEntity instanceof Player) {
 			Player caster = (Player) livingEntity;
 			// We're using Util methods not to create duplicate code.
 			int random = min + Util.getRandomInt(max - min + 1);
