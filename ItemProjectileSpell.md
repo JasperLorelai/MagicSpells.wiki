@@ -36,7 +36,7 @@ itemprojectilepainspell:
     range: 5
     damage: 6
 itemprojectilefailspell:
-    spell-class: ".insant.DummySpell"  
+    spell-class: ".instant.DummySpell"  
 itemprojectilespell:
     spell-class: ".instant.ItemProjectileSpell"
     speed: 1
