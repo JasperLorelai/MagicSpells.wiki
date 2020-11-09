@@ -3,6 +3,7 @@
 * [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
 * [Modifiers](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers)
 * [Spell Effects](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Effects)
+* [Variables](https://github.com/TheComputerGeek2/MagicSpells/wiki/Variables)
 * [Magic Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)
 * [Cast Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items)
 * [Custom Recipes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Custom-Recipes)
