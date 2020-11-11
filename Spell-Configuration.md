@@ -58,8 +58,7 @@
 | `charges` | Defines how many times this spell can be casted before the cooldown is applied. | Integer | 0 |
 | `recharge-sound` | Plays the sound by defined on charges decrement at a constant volume and pitch value of 1. | String | null |
 | `modifiers` | View further documentation on [this page](https://github.com/TheComputerGeek2/MagicSpells/wiki/modifiers). | String List | null |
-| `target-modifiers` | Conditions for the target to consider for the target handler. View further documentation on [this page](https://github.com/TheComputerGeek2/MagicSpells/wiki/modifiers). |  |  |
-| String List | null |  |  |
+| `target-modifiers` | Conditions for the target to consider for the target handler. View further documentation on [this page](https://github.com/TheComputerGeek2/MagicSpells/wiki/modifiers). | String List | null |
 | `location-modifiers` | Conditions for the target location to consider for the target handler. View further documentation on [this page](https://github.com/TheComputerGeek2/MagicSpells/wiki/modifiers). | String List | null |
 | `prerequisites` | A list of spells that the caster is required to already know in order to **learn** this spell. | String List | null |
 | `replaces` | Define a list of spells that this spell would replace upon when it gets learned by the caster. | String List | null |
