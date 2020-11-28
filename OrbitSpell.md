@@ -39,7 +39,7 @@ Astral-Spheres:
         - ORBIT_ASTRAL_SPHERES_1
         - ORBIT_ASTRAL_SPHERES_2
         - ORBIT_ASTRAL_SPHERES_3
-ORBIT_ASTRAL_SPHERES_1:
+ORBIT_ASTRAL_SPHERES_1: &astralSphere
     spell-class: ".targeted.OrbitSpell"
     helper-spell: true
     permission-name: astral_spheres
