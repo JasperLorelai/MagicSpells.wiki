@@ -2,7 +2,7 @@ Instant spell that summons an expanding ring of fire around the player
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
-| tick-speed | Relating to the Charged Wither Skull | 10 |  
+| tick-speed | Measure the diffusion velocity in server ticks | 10 |  
 | burn-tall-grass | Whether the nova should destroy tall grass blocks it encounters while expanding. | true |  
 
 Example:
