@@ -58,7 +58,7 @@ maxhp:
     # /c maxhp (number)
     spell-class: ".ExternalCommandSpell"
     temporary-op: true
-    command-to-execute: ["c modifyvariable meta_max_health %a =%1"]
+    command-to-execute: ["ms variable modify meta_max_health %a =%1"]
 ```
 ```yml
 tpToBed:
