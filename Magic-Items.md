@@ -22,7 +22,7 @@ magic-items:
        # Options
 ```
 
-You can give yourself magic items using the `/c magicitem` command.
+You can give yourself magic items using the `/ms magicitem` command.
 
 ### General Configuration:
 |     Option     |                                                                                                                                                                        Description                                                                                                                                                                        |     Variable Type     |
