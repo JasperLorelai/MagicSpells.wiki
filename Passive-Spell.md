@@ -77,7 +77,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `enterbed` | Fires whenever a player enters a bed. | **True** |
 | `leavebed` | Fires whenever a player leaves a bed. | **True** |
 | `sheepshear` | Fires whenever a player shears a sheep. **TriggerVar** can be used to whitelist [dye color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) of the sheep. | **True** |
-| `offhandswap` | Fires whenever a player swaps their main hand item to the offhand, or reverse - uses the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | **True** |
+| `offhandswap` | Fires whenever a player swaps their main-hand and off-hand items. Use modifiers to check for items. | **True** |
 | `startglide` | Fires whenever a player starts gliding. | **True** |
 | `stopglide` | Fires whenever a player stops gliding. | **True** |
 | `signbook` | Fires whenever a player signs (edits) a book. **TriggerVar** can be used to whitelist this. Only the books that contain a page specified by it would fire. | **False** |
