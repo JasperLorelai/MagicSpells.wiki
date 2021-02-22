@@ -12,7 +12,7 @@ magic-items:
             # This is where the options go.
 ```
 
-Otherwise, if you want to define general magic items the options for it can be found [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#general-configuration) and the configuration would look like this instead:
+Otherwise, if you want to define general magic items the options for it can be found [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#general-configuration-options) and the configuration would look like this instead:
 ```yml
 magic-items:
     <internal name>:
