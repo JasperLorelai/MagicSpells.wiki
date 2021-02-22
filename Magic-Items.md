@@ -31,18 +31,18 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | Option | Description | Variable Type | Default |
 |:------:|:------------|:-------------:|:-------:|
 | `type` | Material name, as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
-| `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell), they will be parsed. Optional. | String | - |
-| `amount` | The amount of the item. Optional. | Integer | 1 |
-| `lore` | This is item lore defined as list of strings. Its capabilities are the same as above. Optional. | List | - |
-| `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. Optional. | List | - |
-| `custom-model-data` | Sets the item's custom model data. Optional. | Integer | 0 |
-| `hide-tooltip` | Defines whether all of the item's flags should be hidden. Optional. | Boolean | false |
-| `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. Optional. | Boolean | false |
-| `repair-cost` | This specifies the item's repair cost. Optional. | Integer | 0 |
-| `unbreakable` | The item will be unbreakable if this is true. Optional. | Boolean | false |
+| `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell), they will be parsed. | String | - |
+| `amount` | The amount of the item. | Integer | 1 |
+| `lore` | This is item lore defined as list of strings. Its capabilities are the same as above. | List | - |
+| `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | List | - |
+| `custom-model-data` | Sets the item's custom model data. | Integer | 0 |
+| `hide-tooltip` | Defines whether all of the item's flags should be hidden. | Boolean | false |
+| `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | false |
+| `repair-cost` | This specifies the item's repair cost. | Integer | 0 |
+| `unbreakable` | The item will be unbreakable if this is true. | Boolean | false |
 | `attributes` | A list of strings representing attributes. Format: `<attribute name> <value> [operation] [slot]`. Attributes are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html). Operations are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html), and are by default `add_number`. Slots are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html), and by default applies the attribute modifier to all slot types. Setting the UUID of the attribute modifier is not currently supported, but can be done using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). | List | - |
-| `ignored-attributes` | As defined [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). Optional. | List | - |
-| `blacklisted-attributes` | As defined [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). Optional. | List | - |
+| `ignored-attributes` | As defined [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). | List | - |
+| `blacklisted-attributes` | As defined [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). | List | - |
 
 #### Ignored Attributes
 Magic items can sometimes be used as item filters, such as in [modifiers conditions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#modifiers) and [passive triggers](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
@@ -87,7 +87,7 @@ Would only match redstone items that do **not** have a custom name, lore or ench
 #### Items with Durability
 | Option | Description | Variable Type | Default |
 |:------:|:------------|:-------------:|:-------:|
-| `durability` | Sets the item's damage; items with full durability have a damage of 0. Optional. | Integer | 0 |
+| `durability` | Sets the item's damage; items with full durability have a damage of 0. | Integer | 0 |
 
 ```yml
 magic-items:
@@ -100,9 +100,9 @@ magic-items:
 #### Potions
 | Option | Description | Variable Type | Default |
 |:------:|:------------|:-------------:|:-------:|
-| `potion-effects` | A string list of status effects from. Format: `<potion effect> (level) [duration] [ambient]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) | List | - |
-| `potion-color` | Color (hex code) of the potion. Optional. | String | - |
-| `potion-data` | Base potion data of the potion. Format: `<type> [extended/upgraded]`. Optional. |String | - |
+| `potion-effects` | A string list of status effects from. Format: `<potion effect type> (level) [duration] [ambient]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List | - |
+| `potion-color` | Color (hex code) of the potion. | String | - |
+| `potion-data` | Base potion data of the potion. Format: `<potion type> [extended/upgraded]`. A list of potion types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html). |String | - |
 
 ```yml
 magic-items:
@@ -118,7 +118,7 @@ magic-items:
 #### Suspicious Stew
 | Option | Description | Variable Type | Default |
 |:------:|:------------|:-------------:|:-------:|
-| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) | List | - |
+| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List | - |
 
 ```yml
 magic-items:
@@ -133,10 +133,10 @@ magic-items:
 |  Option | Description | Variable Type | Default |
 |:-------:|:------------|:-------------:|:-------:|
 | `firework-type` | Type of the firework, as defined [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). | String | - |
-| `trail` | Should the firework have a trail? Optional. | Boolean | false |
-| `flicker` | Should the firework flicker? Optional. | Boolean | false |
+| `trail` | Should the firework have a trail? | Boolean | false |
+| `flicker` | Should the firework flicker? | Boolean | false |
 | `colors` | Colors (hex codes) of the firework, separated by a comma. | String | - |
-| `fade-colors` | Fade colors (hex codes) of the firework, separated by a comma. Optional. | String | - |
+| `fade-colors` | Fade colors (hex codes) of the firework, separated by a comma. | String | - |
 
 ```yml
 magic-items:
@@ -153,7 +153,7 @@ magic-items:
 |  Option | Description | Variable Type | Default |
 |:-------:|:------------|:-------------:|:-------:|
 | `firework-effects` | Firework effects of the rocket. Format: `<type> <trail> <flicker> <colors> [fade-colors]`. | List | - |
-| `power` | Power of the firework rocket (0 - 128). Optional. | Integer | 0 |
+| `power` | Power of the firework rocket (0 - 128). | Integer | 0 |
 
 
 ```yml
@@ -170,7 +170,7 @@ magic-items:
 #### Leather Armor
 | Option | Description | Variable Type | Default |
 |:------:|:------------|:-------------:|:-------:|
-| `color` | Color (hex code) of the leather armor. Optional. | String | - |
+| `color` | Color (hex code) of the leather armor. | String | - |
 
 ```yml
 magic-items:
@@ -185,8 +185,8 @@ magic-items:
 |:------:|:------------|:-------------:|:-------:|
 | `skull-owner` | This specifies the name of the skull owner. Must be defined if `uuid` is not defined for texture to apply. | String | - |
 | `uuid` | This specifies the UUID of the skull owner. Must be defined if `skull-owner` is not defined for texture to apply. | String | - |
-| `texture` | This specifies the skull texture. Optional. | String | - |
-| `signature` | This specifies the skull signature. Optional. | String | - |
+| `texture` | This specifies the skull texture. | String | - |
+| `signature` | This specifies the skull signature. | String | - |
 
 ```yml
 magic-items:
@@ -201,9 +201,9 @@ magic-items:
 #### Written Books
 | Option | Description | Variable Type | Default |
 |:------:|:------------|:-------------:|:-------:|
-| `title` | Book title. Optional. | String | - |
-| `author` | Book author. Optional. | String | - |
-| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`. Supports multi-line strings, a built in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). Optional. | List | - |
+| `title` | Book title. | String | - |
+| `author` | Book author. | String | - |
+| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`. Supports multi-line strings, a built in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | List | - |
 
 
 ```yml
