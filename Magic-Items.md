@@ -33,13 +33,13 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `type` | Material name, as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
 | `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell), they will be parsed. | String | - |
 | `amount` | The amount of the item. | Integer | 1 |
-| `lore` | This is item lore defined as list of strings. Its capabilities are the same as above. | List | - |
+| `lore` | A list of strings representing the item's lore. Its capabilities are the same as above. | List | - |
 | `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | List | - |
 | `custom-model-data` | Sets the item's custom model data. | Integer | 0 |
 | `hide-tooltip` | Defines whether all of the item's flags should be hidden. | Boolean | false |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | false |
-| `repair-cost` | This specifies the item's repair cost. | Integer | 0 |
-| `unbreakable` | The item will be unbreakable if this is true. | Boolean | false |
+| `repair-cost` | The item's repair cost. | Integer | 0 |
+| `unbreakable` | Whether the item is unbreakable. | Boolean | false |
 | `attributes` | A list of strings representing attributes. Format: `<attribute name> <value> [operation] [slot]`. Attributes are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html). Operations are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html), and are by default `add_number`. Slots are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html), and by default applies the attribute modifier to all slot types. Setting the UUID of the attribute modifier is not currently supported, but can be done using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). | List | - |
 | `ignored-attributes` | As defined [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). | List | - |
 | `blacklisted-attributes` | As defined [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). | List | - |
@@ -183,10 +183,10 @@ magic-items:
 #### Skulls
 | Option | Description | Variable Type | Default |
 |:------:|:------------|:-------------:|:-------:|
-| `skull-owner` | This specifies the name of the skull owner. Must be defined if `uuid` is not defined for texture to apply. | String | - |
-| `uuid` | This specifies the UUID of the skull owner. Must be defined if `skull-owner` is not defined for texture to apply. | String | - |
-| `texture` | This specifies the skull texture. | String | - |
-| `signature` | This specifies the skull signature. | String | - |
+| `skull-owner` | The name of the skull's owner. Must be defined if `uuid` is not defined for texture to apply. | String | - |
+| `uuid` | The UUID of the skull owner. Must be defined if `skull-owner` is not defined for texture to apply. | String | - |
+| `texture` | The skull's texture. | String | - |
+| `signature` | The signature for the skull's texture. | String | - |
 
 ```yml
 magic-items:
