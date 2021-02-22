@@ -35,7 +35,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `amount` | The amount of the item. | Integer | 1 |
 | `lore` | A list of strings representing the item's lore. Its capabilities are the same as above. | List | - |
 | `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | List | - |
-| `custom-model-data` | Sets the item's custom model data. | Integer | 0 |
+| `custom-model-data` | The item's custom model data. | Integer | 0 |
 | `hide-tooltip` | Defines whether all of the item's flags should be hidden. | Boolean | false |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | false |
 | `repair-cost` | The item's repair cost. | Integer | 0 |
@@ -87,7 +87,7 @@ Would only match redstone items that do **not** have a custom name, lore or ench
 #### Items with Durability
 | Option | Description | Variable Type | Default |
 |:------:|:------------|:-------------:|:-------:|
-| `durability` | Sets the item's damage; items with full durability have a damage of 0. | Integer | 0 |
+| `durability` | The item's durability damage; items with full durability have a damage of 0. | Integer | 0 |
 
 ```yml
 magic-items:
