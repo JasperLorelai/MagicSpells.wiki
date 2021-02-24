@@ -108,7 +108,6 @@
 * [Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlideSpell)
 * [Grip Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GripSpell)
 * [Heal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HealSpell)
-* Homing Arrow Spell - Deprecated in 4.0
 * [Homing Missile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingMissileSpell)
 * [Homing Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell)
 * [Levitate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Levitate-Spell)
