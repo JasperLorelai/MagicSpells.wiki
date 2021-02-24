@@ -44,13 +44,10 @@
 * [Dowse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DowseSpell)
 * [Enchant Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnchantSpell)
 * [Ender Chest Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderchestSpell)
-* [Firenova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Firenova-Spell) - Deprecated in 4.0
 * [Flight Path Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FlightPathSpell)
 * [Food Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FoodSpell)
 * [Forcepush Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcepushSpell)
-* [Freeze Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FreezeSpell) - Deprecated in 4.0
 * [Gate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GateSpell)
-* Item Bomb Spell - Deprecated in 4.0
 * [Item Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
 * [Leap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LeapSpell)
 * [Magnet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagnetSpell)
@@ -59,7 +56,6 @@
 * [Particle Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Projectile-Spell)
 * [Phase Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PhaseSpell)
 * [Portal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Portal-Spell)
-* [Prayer Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Prayer-Spell) - Deprecated in 4.0
 * [Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Projectile-Spell)
 * [Purge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Purge-Spell)
 * [Recall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Recall-Spell)
@@ -73,7 +69,6 @@
 * [Variable Cast Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/VariableCastSpell)
 * [Velocity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell)
 * [Wall Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wall-Spell)
-* [Wither Skull Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Wither-Skull-Spell) - Deprecated in 4.0
 
 ## Targeted Spells
 ### External
@@ -98,7 +93,6 @@
 * [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
 * [Destroy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Destroy-Spell)
 * [Disarm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disarm-Spell)
-* [Disguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Disguise-Spell) - Deprecated in 4.0
 * [DoT Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dot-Spell)
 * [Drainlife Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Drainlife-Spell)
 * [Entity Edit Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntityEditSpell)
@@ -145,7 +139,6 @@
 * [Skin Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SkinSpell)
 * [Slime Size Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SlimeSizeSpell)
 * [Slot Select Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SlotSelectSpell)
-* [Spawn Monster Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnMonsterSpell) - Deprecated in 4.0
 * [Spawn Entity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnEntitySpell)
 * [Spawn Tnt Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnTntSpell)
 * [Stun Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/StunSpell)
@@ -158,7 +151,6 @@
 * [Totem Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TotemSpell)
 * [Transmute Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TransmuteSpell)
 * [Tree Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TreeSpell)
-* [Undisguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/UndisguiseSpell) - Deprecated in 4.0
 * [Vines Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/VinesSpell)
 * [Volley Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Volley-Spell)
 * [Zap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Zap-Spell)
