@@ -21,12 +21,12 @@
 ### Example:
 ```yaml
 cleanse:
-  spell-class: ".targeted.CleanseSpell"
-  name: cleanse
-  cast-item: stick
-  cooldown: 10
-  target-self: true
-  remove:
-    - fire
-    - slowness
+    spell-class: ".targeted.CleanseSpell"
+    name: cleanse
+    cast-item: stick
+    cooldown: 10
+    target-self: true
+    remove:
+        - fire
+        - slowness
 ```
