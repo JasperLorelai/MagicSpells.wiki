@@ -10,7 +10,7 @@ A targeted spell that replaces the targeted block.
 | `point-blank` | Should it target blocks at the caster's location? | false |
 | `replace-random` | Should it replace blocks with random blocks from replace-with? | true |
 | `power-affects-radius` | Should spell power affect radius? | false |
-| `replace-blocks` | List of block types which can be replaced by other blocks. List "any" to allow all blocks. | null |
+| `replace-blocks` | List of block types which can be replaced by other blocks. List "all" to allow all blocks. | null |
 | `replace-blacklist` | List of block types which are irreplaceable. | null |
 | `replace-with` | List of block types which should replace blocks from replace-blocks list. | null |
 
