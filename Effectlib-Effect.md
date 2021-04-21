@@ -1,6 +1,5 @@
 **Description:** Allows you to use effectlib effects in your spells (Effectlib is an external plugin that allows you to create things like particle spheres easily)
 
-**Effectlib plugin page:** https://dev.bukkit.org/projects/effectlib
 **Plugin Source:** https://github.com/Slikey/EffectLib
 
 ### Configuration:
