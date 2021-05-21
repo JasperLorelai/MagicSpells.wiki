@@ -6,7 +6,7 @@ Parent: InstantSpell
 
 Functionality: A ranged mechanic which shoots in a line that travels instantly to its end destination.
 
-Configuration:
+General Configuration:
 
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
@@ -23,7 +23,12 @@ Configuration:
 | beam-horiz-offset | Starting position horizontally. | 0 |  
 | change-pitch | Whether to change start location's pitch. | true | 
 | stop-on-hit-entity | Should the beam stop itself when it hits an entity? | false |
-| stop-on-hit-ground | Should the beam stop itself when it hits ground? | false |   
+| stop-on-hit-ground | Should the beam stop itself when it hits ground? | false |
+
+Spell Configuration:
+
+| Option | Description | Default Value |  
+| ------------- | ------------- | ------------- |  
 | spell | The spell cast on hit. | "" | 
 | spell-on-end | The spell cast on beam's end position. | "" | 
 | spell-on-travel | The spell cast on each block along the beam's length | "" |
@@ -31,11 +36,41 @@ Configuration:
 
 Example:
 ````yaml
-LightBeam:
+Fire_Beam:
     spell-class: ".instant.BeamSpell"
-    spell: LightBeamHit
+    spell: Fire_Beam_Burn
     beam-width: 2
     y-offset: 0
-    max-distance: 30
+    max-distance: 15
     interval: 1
+    effects:
+      Flame:
+        position: special
+        effect: particles
+        particle-name: flame
+        horiz-spread: 0.5
+        vert-spread: 1
+        speed: 0.05
+        count: 10
+      Smoke:
+        position: special
+        effect: particles
+        particle-name: campfire_cosy_smoke
+        horiz-spread: 0.5
+        vert-spread: 0.5
+        speed: 0.05
+        count: 1
+      Burn_Sound:
+        position: special
+        effect: sound
+        sound: entity.blaze.burn
+        volume: 2
+        pitch: 2
+Fire_Beam_Burn:
+    spell-class: ".targeted.CombustSpell"
+    fire-ticks: 100
+    fire-tick-damage: 1
+    prevent-immunity: true
+    target-players: true
+    check-plugins: true
 ````
