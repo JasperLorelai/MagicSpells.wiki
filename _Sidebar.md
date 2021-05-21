@@ -1,26 +1,28 @@
-# Useful Links
+# General Links
 * [Main Page](https://github.com/TheComputerGeek2/MagicSpells/wiki)
+* [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
 * [Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration)
 * [Commands](https://github.com/TheComputerGeek2/MagicSpells/wiki/Commands)
-* [Spell List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List)
 * [Permissions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions)
-* [MagicSpells Dev API](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dev-API)
-* [The Forums](https://forum.magicspells.dev)
+
+# Useful Links
 * [Discord](https://discord.gg/6bYqnNy)
-* [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)
 * [Plugin Releases](https://github.com/TheComputerGeek2/MagicSpells/releases)
-* [Source Code](https://github.com/TheComputerGeek2/MagicSpells)
+* [Forum Link](https://forum.magicspells.dev/)
+* [MagicSpells Dev API](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dev-API)
+* [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)
 * [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ)
+* [Source Code](https://github.com/TheComputerGeek2/MagicSpells)
 
 # Guides
 ### Starter Guides
 * [Tutorial - Reading the GitHub](https://forum.magicspells.dev/index.php?p=/discussion/11/tutorial-reading-the-github)
 * [Dragons Starter Kit I - The Basics](https://forum.magicspells.dev/index.php?p=/discussion/22/dragons-starter-kit-part-i-the-absolute-basics#latest)
 * [Dragons Starter Kit II - Spell Chaining](https://forum.magicspells.dev/index.php?p=/discussion/23/dragons-starter-kit-part-ii-spell-chaining#latest)
+* [Cast Arguments (Modes/Delays/Power)](https://forum.magicspells.dev/index.php?p=/discussion/30/cast-arguments-modes-delays-power#latest)
 * [Tutorial - Multispells](https://forum.magicspells.dev/index.php?p=/discussion/25/tutorial-multispells#latest)
 * [Tutorial - Debugging](https://forum.magicspells.dev/index.php?p=/discussion/9/tutorial-general-debugging#latest)
 * [Tutorial - Modifiers Introduction](https://forum.magicspells.dev/index.php?p=/discussion/5/tutorial-modifiers-i-introduction#latest)
-* [Tutorial - Particle Projectiles](https://forum.magicspells.dev/index.php?p=/discussion/10/tutorial-particle-projectiles#latest)
 
 ### Intermediate Guides
 * [Tutorial - Variables Introduction](https://forum.magicspells.dev/index.php?p=/discussion/7/tutorial-variables-i-introduction#latest)
