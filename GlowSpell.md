@@ -5,6 +5,7 @@
 ### Description:
 
 Targeted spell. Causes the entity to glow, depending on the options below.
+[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [GlowAPI](https://github.com/metalshark/GlowAPI/) are required for this spell to work.
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
@@ -14,7 +15,6 @@ Targeted spell. Causes the entity to glow, depending on the options below.
 | visible-to-target | Determines if the target can see the glow or not. | false |
 | color | Determines the color of the glow. | white |
 
-[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [GlowAPI](https://github.com/metalshark/GlowAPI/) are required for this spell to work.
 Color names can be found [here](https://papermc.io/javadocs/paper/1.16/org/bukkit/ChatColor.html)!
 
 #### Example:
