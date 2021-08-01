@@ -3,9 +3,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ext/GlowSpell.java)
 
 ### Description:
+[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [GlowAPI](https://github.com/metalshark/GlowAPI/) are required for this spell to work.
 
 Targeted spell. Causes the entity to glow, depending on the options below.
-[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [GlowAPI](https://github.com/metalshark/GlowAPI/) are required for this spell to work.
 
 | Option  | Description | Default Value |
 | ------------- | ------------- | ------------- |
