@@ -24,7 +24,7 @@
 | Option | Description |
 | ------------- | ------------- |
 | prompt-type | Accepts the values regex, fixed-set, or enum. More info [here](https://github.com/TheComputerGeek2/MagicSpells/blob/3.6/MagicSpells%20Config%20Objects.md#conversationfactory). |
-| prompt-text | Accepts a string in quotes. The message that will be sent to the player upon the spell being cast. |
+| prompt-text | Accepts a string. The message that will be sent to the player upon the spell being cast. |
 | variable-name | The variable to save the response to. |
 
 The conversation spell does not (currently) support regular color codes. However, you can use "§" to color code the messages.
