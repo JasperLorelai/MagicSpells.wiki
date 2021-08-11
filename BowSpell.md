@@ -1,20 +1,66 @@
 # Bow Spell
-##### General spell. A spell that defines a bow when the bow shoots a spell activates the bow-name is case sensitive.
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/BowSpell.java)
 
-**Configuration Options**:
+### Description:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| bow-name  | The name of the defined bow  |    |
-| spell  | Spell to cast when the arrow is shot.  |    |
-| use-bow-force  | Whether to use the bow force as the strength of the spell.  |  true  |
+A spell that fires when a player shoots a bow or crossbow. Options exist for casting a spell on shooting, hitting an entity or hitting a block.
 
+### Configuration Options:
 
-The following example is for version beta 5 of magicspells. As of 4/3/2020 the above options have not been updated to include all of them, I just wanted to get this example on the wiki for ease of access. Thank you for your patience!
+| Option | Description | Default Value |
+|:------:|:-----------:|:-------------:|
+| `bindable` | Whether the bow spell can be bound to an item. | false |
+| `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | - |
+| `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | - |
+| `can-trigger` | List of valid entity types that can trigger the bow spell. Can be either a string list or a string with the items separated by a comma. Valid types: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | players |
+| `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | true |
+| `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | true |
+| `deny-offhand` | If `true`, the bow spell will not cast if the arrow is being shot from a bow in the offhand. | false |
+| `disallowed-bow-names` | When defined, any bows with names contained in this list cannot trigger the bow spell. | - |
+| `maximum-force` | Maximum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 1.0 |
+| `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 0.0 |
+| `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | false |
+| `require-bind` | Requires bow spell to be bound to be casted. | false |
+| `spell-on-hit-entity` | Spell casted when the arrow associated with the bow spell hits an entity. | - |
+| `spell-on-hit-ground` | Spell casted when the arrow associated with the bow spell hits a block.| - |
+| `spell` | Spell casted when the bow is initially shot. | - |
+| `use-bow-force` | Uses the bow's force when shot as the power for the spells being casted. 0.0 force translates to 0.0 power; 1.0 force translates to 1.0 power. Spells by default have 1.0 power. | true |
 
-**Example:**
-````yaml
+### Examples:
+
+```yaml
+frost-shot:
+    spell-class: ".BowSpell"
+    name: "FrostShot"
+    bindable: true
+    cancel-shot: false
+    require-bind: true
+    remove-arrow: true
+    cancel-shot-on-fail: false
+    spell-on-hit-entity: frost-shot-slow(mode=full)
+    effects:
+        trail:
+            position: projectile
+            effect: effectlibentity
+            effectlib:
+                class: ParticleEffect
+                particle: snowball
+                particle_count: 2
+                iterations: 50
+                period: 2
+
+frost-shot-slow:
+    spell-class: ".targeted.PotionEffectSpell"
+    helper-spell: true
+    type: slowness
+    strength: 5
+    duration: 100
+    targeted: true
+    str-cast-self: "Your shot has frozen your enemy!"
+```
+
+```yaml
 bow:
     spell-class: ".BowSpell"
     bow-names:
@@ -83,4 +129,4 @@ ARROW_GROUND:
                 radius: 1.25
                 particles: 40
                 visibleRange: 60
-````
+```
