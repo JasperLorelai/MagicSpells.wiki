@@ -49,14 +49,14 @@ Magic items can sometimes be used as item filters, such as in [modifiers conditi
 ```yml
 broken-sword:
     type: "stone_sword"
-    damage: 20
+    durability: 20
 ```
 
 Would match any stone sword with 20 durability damage, ignoring any other attribute. However,
 ```yml
 broken-sword:
     type: "stone_sword"
-    damage: 20
+    durability: 20
     ignored-attributes:
         - DURABILITY
 ```
