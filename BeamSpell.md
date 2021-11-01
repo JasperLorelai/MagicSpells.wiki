@@ -20,7 +20,10 @@ General Configuration:
 | interval | How often it will play the spell's listed effects in ticks. | 1 |
 | rotation | Rotation of the beam over time and distance to the degree given. | 0 |  
 | beam-vert-offset | Starting position vertically. | 0 |
-| beam-horiz-offset | Starting position horizontally. | 0 |  
+| beam-horiz-offset | Starting position horizontally. | 0 |
+| beam-spread | Effectively the opposite of accuracy. A higher number means less accurate. | 0 |
+| beam-vertical-spread | Effectively the opposite of vertical accuracy. A higher number means less accurate. (overrides beam-spread) | 0 |
+| beam-horizontal-spread | Effectively the opposite of horizontal accuracy. A higher number means less accurate. (overrides beam-spread) | 0 |  
 | change-pitch | Whether to change start location's pitch. | true | 
 | stop-on-hit-entity | Should the beam stop itself when it hits an entity? | false |
 | stop-on-hit-ground | Should the beam stop itself when it hits ground? | false |
