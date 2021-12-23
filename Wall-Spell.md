@@ -10,7 +10,7 @@ Spell used to create walls.
 | wall-width | How many blocks wide. | 5 |  
 | wall-depth | How thick the wall is. | 1 |
 | wall-height | Height of the wall. | 3 |  
-| wall-duration | how many seconds wall is activated for. | 15 | 
+| wall-duration | how many ticks wall is activated for. | 15 | 
 | range | How far the wall should be placed from where you cast it. | 3 |  
 | check-plugins | Whether it should check world related plugins. | true | 
 | prevent-drops | Whether it should prevent block drops from the wall. | true | 
