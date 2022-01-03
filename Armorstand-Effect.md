@@ -8,7 +8,7 @@
 | `armorstand` | A configuration section holding [Entity Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Data). | Section | null |
 | `gravity` | Defines the armor stand's gravity state. | Boolean | false |
 | `custom-name` | Defines the armor stand's custom name. | String | "" |
-| `custom-name-visibility` | Defines the armor stand's custom name visibility. | Boolean | false |
+| `custom-name-visible` | Defines the armor stand's custom name visibility. | Boolean | false |
 | `head` | Defines the magic item placed on the armor stand's head. | String | "" |
 | `mainhand` | Defines the magic item placed on the armor stand's main hand. | String | "" |
 | `offhand` | Defines the magic item placed on the armor stand's offhand. | String | "" |
