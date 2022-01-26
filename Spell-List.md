@@ -73,6 +73,7 @@
 ## Targeted Spells
 ### External
 * [PlaceholderAPI Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Placeholder-API-Data-Spell)
+* [Glow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlowSpell)
 ### Internal
 * [Age Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AgeSpell)
 * [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
