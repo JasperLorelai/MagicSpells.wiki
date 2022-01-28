@@ -1,4 +1,7 @@
 # Forcebomb Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ForcebombSpell.java)
+
 #### Targeted spell that causes a knockback effect at the targeted location.
 
 | Option | Description | Default Value |  
