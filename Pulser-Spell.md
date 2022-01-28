@@ -1,4 +1,7 @@
 # Pulser Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/PulserSpell.java)
+
 #### Targeted spell that creates a block at the targeted location, which then casts spells.
 | Option | Description | Default Value |  
 | ------------- | ------------- | ------------- |  
