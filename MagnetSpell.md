@@ -1,4 +1,7 @@
 # Magnet Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/MagnetSpell.java)
+
 ##### Instant spell. A spell that pulls nearby items to you.
 
 **Configuration Options**:
