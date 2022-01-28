@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/HomingProjectileSpell.java)
+
 Targeted spell that shoots a homing missile made of a projectile.
 
 | Option | Description | Default Value |  
