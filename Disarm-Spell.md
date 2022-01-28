@@ -1,4 +1,7 @@
 # Disarm Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/DisarmSpell.java)
+
 ##### Targeted spell that removes the target's held item.
 
 | Option | Description | Default Value |  
