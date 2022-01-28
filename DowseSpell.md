@@ -1,4 +1,7 @@
 # Dowse Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/DowseSpell.java)
+
 ##### Instant spell. Finds blocks or entities in a certain radius
 
 
