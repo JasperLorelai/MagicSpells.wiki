@@ -1,5 +1,7 @@
 # **WindWalkSpell**
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WindWalkSpell.java)
+
 ### Description:
 
 Buff Spell. This spell lets the caster fly through the air, which works the same as creative mode flying.
