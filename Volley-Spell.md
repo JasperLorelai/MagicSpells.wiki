@@ -1,4 +1,7 @@
 # Volley Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/VolleySpell.java)
+
 #### Targeted spell that shoots a large number of arrows at a targeted block.
 
 | Option | Description | Default Value |  
