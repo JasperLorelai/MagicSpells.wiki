@@ -1,4 +1,7 @@
 # Lightning Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/LightningSpell.java)
+
 #### Targeted spell that casts a lightning strike on the targeted block or player.
 
 | Option | Description | Default Value |  
