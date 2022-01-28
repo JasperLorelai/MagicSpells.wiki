@@ -1,4 +1,7 @@
 # Potion Effect Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/PotionEffectSpell.java)
+
 #### Targeted spell that applies a potion effect to a target or the caster.
 
 | Option | Description | Default Value |  
