@@ -1,4 +1,7 @@
 # Flamewalk
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/FlamewalkSpell.java)
+
 #### Buff spell that lights nearby targets on fire.
 
 | Option | Description | Default Value |  
