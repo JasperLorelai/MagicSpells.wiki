@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/LeapSpell.java)
+
 An [instant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#instant-spell-configuration) spell that propels the caster in a certain direction depending on the options set. <br> Compare to [VelocitySpell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell).
 
 **Configuration Options**:
