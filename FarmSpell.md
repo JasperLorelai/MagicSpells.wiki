@@ -1,5 +1,7 @@
 # **FarmSpell**
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/FarmSpell.java)
+
 Targeted Spell. Makes crops grow around the target location.
 
 ### Configuration Options:
