@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/CaptureSpell.java)
+
 Targeted spell that allows the caster to capture a mob and a Mob Egg is dropped in its place
 
 | Option | Description | Default Value |  
