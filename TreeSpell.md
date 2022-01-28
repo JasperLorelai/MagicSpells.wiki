@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/TreeSpell.java)
+
 A targeted spell that makes a tree grow at the targeted location.
 
 | Option | Description | Default Value |  
