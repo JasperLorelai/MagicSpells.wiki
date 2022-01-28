@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/SpawnTntSpell.java)
+
 A targeted spell that spawns tnt at the target location.
 
 | Option | Description | Default Value |  
