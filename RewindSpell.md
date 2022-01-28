@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/RewindSpell.java)
+
 A targeted spell that rewinds the targeted entity in time after a set delay.
 
 | Option | Description | Default Value |  
