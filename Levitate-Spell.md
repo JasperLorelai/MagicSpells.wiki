@@ -1,4 +1,7 @@
 # Levitate Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/LevitateSpell.java)
+
 #### Targeted spell that levitates the targeted player, following your mouse movements. Can be set to pull the target in as well.
 
 | Option | Description | Default Value |  
