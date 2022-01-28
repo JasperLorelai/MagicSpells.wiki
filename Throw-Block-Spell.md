@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ThrowBlockSpell.java)
+
 Instant spell. Throws a block of the given type (anvil by default), which turns into a regular block when it lands.
 
 | Option | Description | Default Value |  
