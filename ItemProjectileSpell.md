@@ -1,5 +1,7 @@
 # Item Projectile Spell
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ItemProjectileSpell.java)
+
 Function: A spell throws an item like a projectile for example, throwing a block of ice as a projectile
 
 #### Configuration:
