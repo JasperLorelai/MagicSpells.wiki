@@ -1,4 +1,7 @@
 # MagicBondSpell Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/MagicBondSpell.java)
+
 #### Targeted spell, creates a bond between the caster and targeted player which makes the target cast the same spells the caster does.
 
 | Option | Description | Default Value |  
