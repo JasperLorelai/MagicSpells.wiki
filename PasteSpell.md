@@ -1,5 +1,7 @@
 # **PasteSpell**
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/PasteSpell.java)
+
 Targeted Spell that pastes a WorldEdit schematic at the target location.
 
 Create a .schem file with WorldEdit and put it into MagicSpells/schematics folder.
