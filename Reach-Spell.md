@@ -1,4 +1,7 @@
 # Reach Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ReachSpell.java)
+
 #### Buff spell that lets you place and (instantly) destroy blocks for a time.
 
 | Option | Description | Default Value |  
