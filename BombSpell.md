@@ -1,4 +1,7 @@
 # Bomb Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/BombSpell.java)
+
 ##### Targeted spell. Spawns a block which disappears after a delay, casting a spell at its location.
 
 **Configuration Options**:
