@@ -1,5 +1,7 @@
 # **ShearSpell**
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ShearSpell.java)
+
 ### Description:
 
 Targeted Spell. Shears the targeted sheep.
