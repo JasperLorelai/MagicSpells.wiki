@@ -72,8 +72,8 @@
 
 ## Targeted Spells
 ### External
-* [PlaceholderAPI Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Placeholder-API-Data-Spell)
 * [Glow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlowSpell)
+* [PlaceholderAPI Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Placeholder-API-Data-Spell)
 ### Internal
 * [Age Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AgeSpell)
 * [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
@@ -132,6 +132,7 @@
 * [Replace Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ReplaceSpell)
 * [Resource Pack Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ResourcePackSpell)
 * [Rewind Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RewindSpell)
+* [Riptide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RiptideSpell)
 * [Rotate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RotateSpell)
 * [Shadowstep Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ShadowstepSpell)
 * [Shear Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ShearSpell)
