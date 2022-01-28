@@ -1,4 +1,7 @@
 # Fireball Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/FireballSpell.java)
+
 #### Targeted spell that launches a fireball from the player.
 
 | Option | Description | Default Value |  
