@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/PurgeSpell.java)
+
 Instant spell that kills all monsters and animals around you.
 
 | Option | Description | Default Value |  
