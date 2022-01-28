@@ -1,4 +1,7 @@
 # Stealth Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/StealthSpell.java)
+
 #### Buff spell that makes you unable to be targeted by mobs.
 This buff spell has no individual options.
 
