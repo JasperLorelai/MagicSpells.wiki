@@ -1,5 +1,7 @@
 # Location Spell
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/LocationSpell.java)
+
 ### Description:
 
 The Location Spell casts another spell at a configured location. Rather than use the caster's position or where they are looking, this spell will **always** cast at the configured location and cannot be redirected.
