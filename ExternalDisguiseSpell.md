@@ -1,4 +1,7 @@
 # Disguise Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ext/DisguiseSpell.java)
+
 #### Buff spell that allows the user to disguise as another entity
 #### LibsDisguises is required for this spell!
 
