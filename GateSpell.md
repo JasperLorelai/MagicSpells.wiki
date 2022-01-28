@@ -1,4 +1,7 @@
 # Gate Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/GateSpell.java)
+
 ##### Instant spell. Teleports you to the existing world and defined coordinates; both world and coordinates are case-sensitive. Use SPAWN for the highest y-value safe location and EXACTSPAWN for the exact spawn coordinates, including y-value.
 
 
