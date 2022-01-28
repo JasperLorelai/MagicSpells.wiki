@@ -1,5 +1,7 @@
 # **ParticleCloudSpell**
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ParticleCloudSpell.java)
+
 Targeted Spell that creates a particle cloud at the target location applying potion effects.
 
 ### Configuration Options:
