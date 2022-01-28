@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LightwalkSpell.java)
+
 Buff spell that Lights your path.
 
 | Option | Description | Default Value |  
