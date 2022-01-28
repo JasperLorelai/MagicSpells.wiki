@@ -1,4 +1,7 @@
 # Offset Location Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/OffsetLocationSpell.java)
+
 #### Targeted spell that casts other targeted spells at an offset.
 
 | Option | Description | Default Value |  
