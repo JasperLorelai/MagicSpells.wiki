@@ -1,4 +1,7 @@
 # Food Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/FoodSpell.java)
+
 ##### Instant spell. Restores Hunger and adds saturation.
 
 
