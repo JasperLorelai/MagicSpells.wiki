@@ -1,5 +1,7 @@
 # **SlimeSizeSpell**
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/SlimeSizeSpell.java)
+
 ### Description:
 
 Targeted Spell. Sets slime's size.
