@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/NovaSpell.java)
+
 Creates an expanding block nova, which casts spells on its path.
 
 ### Configuration Options:
