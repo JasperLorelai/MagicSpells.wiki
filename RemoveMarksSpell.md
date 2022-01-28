@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/RemoveMarksSpell.java)
+
 A targeted spell that removes marks near a targeted location.
 
 | Option | Description | Default Value |  
