@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/RecallSpell.java)
+
 Instant spell that teleports the caster to the location they marked with the Mark Spell.
 
 | Option | Description | Default Value |  
