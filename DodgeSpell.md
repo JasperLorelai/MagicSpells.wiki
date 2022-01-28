@@ -1,4 +1,7 @@
 # Dodge Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/DodgeSpell.java)
+
 #### Buff spell that makes you dodge incoming ParticleProjectileSpells
 
 | Option | Description | Default Value |  
