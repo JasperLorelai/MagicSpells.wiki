@@ -1,5 +1,7 @@
 # **TimeSpell**
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/TimeSpell.java)
+
 ### Description:
 Instant spell. This spell changes the time of the world the caster is in.
 
