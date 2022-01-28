@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/RegrowSpell.java)
+
 A targeted spell that regrows sheep's wool.
 
 | Option | Description | Default Value |  
