@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/PortalSpell.java)
+
 Instant Spell that opens a portal to your marked location for a short time, which can be used multiple times and by other players.
 
 | Option  | Description | Default Value |
