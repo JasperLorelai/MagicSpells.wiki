@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WalkwaySpell.java)
+
 Creates a magical walkway of blocks that always stays ahead of you. This spell can be glitchy. Use the Windwalk Spell as an alternative.
 
 | Option | Description | Default Value |  
