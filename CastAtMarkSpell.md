@@ -1,4 +1,7 @@
 # Cast At Mark Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/CastAtMarkSpell.java)
+
 ##### Instant spell. Casts a spell at your mark.
 
 
