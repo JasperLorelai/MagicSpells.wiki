@@ -1,4 +1,7 @@
 # Lifewalk Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LifewalkSpell.java)
+
 #### Buff spell that causes flowers and shrubbery to grow where you walk.
 
 | Option | Description | Default Value |  
