@@ -1,5 +1,7 @@
 # **RotateSpell**
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/RotateSpell.java)
+
 ### Description:
 
 Targeted Spell. Rotates the target's yaw or pitch by a specified amount. 
