@@ -1,4 +1,7 @@
 # Mount Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/MountSpell.java)
+
 #### Targeted spell that makes you ride your target. 
 
 | Option | Description | Default Value |  
