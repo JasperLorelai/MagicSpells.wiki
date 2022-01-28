@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/TelekinesisSpell.java)
+
 Targeted spell that allows you to manipulate levers, pressure plates and buttons.
 
 | Option | Description | Default Value |  
