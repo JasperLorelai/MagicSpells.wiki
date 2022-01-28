@@ -1,4 +1,7 @@
 # Waterwalk Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WaterwalkSpell.java)
+
 #### Buff spell that causes the caster to hover above the water. It actually activates flying for the player, but prevents them from flying up above the water, and deactivates it if they move over land. 
 
 | Option | Description | Default Value |  
