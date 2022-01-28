@@ -1,4 +1,7 @@
 # Stonevision Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/StonevisionSpell.java)
+
 #### Buff spell that turns nearby blocks into any other block, client side only.
 
 | Option | Description | Default Value |  
