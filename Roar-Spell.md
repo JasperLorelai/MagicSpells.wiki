@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/RoarSpell.java)
+
 Instant Spell that forces nearby enemies to attack you.
 
 | Option | Description | Default Value |  
