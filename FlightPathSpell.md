@@ -1,4 +1,7 @@
 # FlightPathSpell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/FlightPathSpell.java)
+
 ##### Instant spell. A spell that makes the player mount an entity and travels to the specified location.
 
 **Configuration Options**:
