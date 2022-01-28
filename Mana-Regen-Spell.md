@@ -1,4 +1,7 @@
 # Mana Regen Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ManaRegenSpell.java)
+
 #### Buff spell that increases your mana regen rate.
 
 | Option | Description | Default Value |  
