@@ -1,3 +1,5 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/CombustSpell.java)
+
 Targeted spell that sets the target on fire.
 
 Spell Power affects the fire duration (the fire-ticks option).
