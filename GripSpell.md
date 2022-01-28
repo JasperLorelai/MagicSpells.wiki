@@ -1,5 +1,7 @@
 # GripSpell
 
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/GripSpell.java)
+
 **Description:** Targeted spell. Teleports the targeted entity to your location.
 
 ### Configuration:
