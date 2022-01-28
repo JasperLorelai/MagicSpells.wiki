@@ -1,4 +1,7 @@
 # Minion Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/MinionSpell.java)
+
 #### Buff spell that summons a minion bound to the caster.
 
 | Option | Description | Default Value |  
