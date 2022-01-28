@@ -1,4 +1,7 @@
 # Teleport Spell
+
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/TeleportSpell.java)
+
 #### Targeted spell that teleports the caster to the location they're looking at.
 
 | Option | Description | Default Value |  
