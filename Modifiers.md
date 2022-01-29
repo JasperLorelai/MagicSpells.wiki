@@ -111,6 +111,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `receivingredstone` | Checks the targeted location's redstone signal of power using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `richerthan` | Passes if the player is richer than the targeted player. |
 | `riding` | Passes if the entity is riding the entity type specified in **ConditionVar**. |
+| `riptiding` | Passes if the entity is in the Riptide animation. |
 | `roof` | Passes if the entity has a block, that isn't air, above them. You can specify a height to check for in **ConditionVar**, default is 10. |
 | `rotation` | Check's player's yaw (but supports negative degrees) using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `saturation` | Checks the player's saturation level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
