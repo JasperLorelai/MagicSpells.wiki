@@ -33,6 +33,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `buff` | Ensures the buff spells specified in `spells` are always active. | False |
 | `craft` | Fires whenever a player crafts an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `death` | Fires whenever an entity dies. | False |
+| `dismount` | Fires whenever the caster dismounts from an entity. | True |
 | `dropitem` | Fires whenever a player drops an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `enchant` | Fires whenever a player enchants an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `enterbed` | Fires whenever a player enters a bed. | True |
@@ -60,6 +61,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `magicspellsloaded` | Fires whenever the plugin finishes loading. | False |
 | `manachange` | Fires whenever a player's mana changes. **TriggerVar** can be a comma separated list of [mana change reasons](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | True |
 | `missarrow` | Fires whenever an entity misses an arrow shot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | False |
+| `mount` | Fires whenever the caster mounts an entity. | True |
 | `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | True |
 | `pickupitem` | Fires whenever a player picks up an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `playeranimate` | Fires whenever a player's arm animates due performing an action. **TriggerVar** can a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
