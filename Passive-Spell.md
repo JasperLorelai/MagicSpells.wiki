@@ -36,7 +36,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `dropitem` | Fires whenever a player drops an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `enchant` | Fires whenever a player enchants an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `enterbed` | Fires whenever a player enters a bed. | True |
-| `equip/unequip` | Fires whenever a player equips or unequips are their own armor. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | False |
+| `equip/unequip` | Fires whenever a player equips or unequips are their own armor. **TriggerVar** can be a pipe separated list of armor-based [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | False |
 | `fataldamage` | Fires whenever an entity is dealt fatal damage. | True |
 | `fish` | Fires whenever a player is fishing. **TriggerVar** can be a comma separated list of [fishing states](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerFishEvent.State.html) or [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). | True |
 | `foodlevelchange` | Fires whenever a player's food level changes. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
