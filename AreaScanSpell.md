@@ -1,5 +1,7 @@
 # Area Scan Spell
 
+`Only available in Beta-11+`
+
 **Description:** Instant spell that searches for blocks within a given radius. Can be configured to cast a specified spell at the location of each block found and the block type being searched for can be specified.
 
 ## Configuration:
