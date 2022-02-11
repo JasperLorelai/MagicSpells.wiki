@@ -2,6 +2,8 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/RiptideSpell.java)
 
+### **DISCLAIMER:** This spell does not exist in MagicSpells Version 4.0-Beta-10 and requires Version 4.0-Beta-11 or higher to be used.
+
 **Description:** Targeted spell. Causes the entity to play the Riptide animation for a specified duration of time.
 
 ### Configuration:
