@@ -15,6 +15,6 @@ Example:
 Flamewalk:
     spell-class: ".buff.FlamewalkSpell"
     radius: 8
-    fire-ticks: 8
+    fire-ticks: 80
     tick-interval: 100
 ````
