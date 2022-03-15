@@ -109,6 +109,7 @@
 * [Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlideSpell)
 * [Grip Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GripSpell)
 * [Heal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HealSpell)
+* [Hold Right Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HoldRightSpell)
 * [Homing Missile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingMissileSpell)
 * [Homing Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell)
 * [Levitate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Levitate-Spell)
