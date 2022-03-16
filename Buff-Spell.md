@@ -17,5 +17,6 @@
 | `cancel-on-change-world` | Defines whether the buff spell will cancel if the caster switches worlds. | Boolean | false |
 | `cancel-on-spell-cast` | Defines whether the buff spell will cancel if the caster casts a spell. | Boolean | false |
 | `cancel-on-logout` | Defines whether the buff spell will cancel if the caster leaves the game. | Boolean | false |
+| `spell-on-end` | Spell that will be casted whenever the buff spell reaches the end of its duration. | String | null |
 | `spell-on-use-increment` | Spell that will be casted whenever the buff spell has been used. This spell will be casted once even if `num-uses` is set to 0. | String | null |
 | `spell-on-cost` | Spell that will be casted whenever the buff spell tries to charge cost. | String | null |
