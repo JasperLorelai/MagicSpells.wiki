@@ -1,5 +1,7 @@
 # Permission Nodes
 
+Note: Command permissions are documented on this page [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Commands)!
+
 The ability for players to learn and cast spells can be fully configured using the available permission nodes, listed below. You can use any permissions management plugin that supports Bukkit's built-in system.
 
 By default, normal users do not know any spells when they first log in, other than help and list, but they can learn to cast any spell cast-able spell. Server operators **[op]** will already know all spells, and will be able to teach spells to other players using `/c teach <player> '<spell>'` . If you would like to change this on your server, you can use these permission nodes. 
