@@ -2,7 +2,7 @@
 
 ##### What happened to Nisovin?
 
-While Nisovin was the original author of MagicSpells, he has since dropped support of the plugin and gone elsewhere. While we don't really keep track of him anymore, TheComputerGeek2 has become the maintainer of the plugin along with ChronoKeeper. Other admins include Dragon, Niblexis, and Volcanoman whom all maintain both the community and occasionally add to the source code.
+While Nisovin was the original author of MagicSpells, he has since dropped support of the plugin and gone elsewhere. While we don't really keep track of him anymore, TheComputerGeek2 has become the maintainer of the plugin along with ChronoKeeper. Other admins include Dragon, Niblexis, and SublimeZero whom all maintain both the community and occasionally add to the source code.
 
 
 ##### What is Effectlib / Why is it required for older versions?
@@ -11,9 +11,9 @@ While Nisovin was the original author of MagicSpells, he has since dropped suppo
 
 ##### Why don't you support ``1.7.10`` / ``1.8`` / ``1.9``
 
-As for ``1.7.x``, it's simply not reasonable to support that version. The players who do use that version play on Cauldron, Thermos, or some other fork which has been known not to play nice with MagicSpells. ``1.7.x`` is also **5 years** old at this point and we're not going to let it slow down development. This version will not receive support or fixes from this community at all.
+As for ``1.7.x``, it's simply not reasonable to support that version. The players who do use that version play on Cauldron, Thermos, or some other fork which has been known not to play nice with MagicSpells. ``1.7.x`` is also **5 years** old at this point, and we're not going to let it slow down development. This version will not receive support or fixes from this community at all.
 
-As for ``1.8.x`` / ``1.9.x``, once version ``4.0-Snapshot`` came around we decided that cutting down on versions would make it easier for us to develop as give us more freedom in terms of what we can add. When developing for so many versions we'd have to make many handlers to make sure that older versions can be compatible with the current build but it just simply appealing once 1.13 came around and changed so much.
+As for ``1.8.x`` / ``1.9.x``, once version ``4.0-Snapshot`` came around we decided that cutting down on versions would make it easier for us to develop as give us more freedom in terms of what we can add. When developing for so many versions we'd have to make many handlers to make sure that older versions can be compatible with the current build, but it's just simply appealing once 1.13 came around and changed so much.
 
 ##### What can the community do to help?
 
