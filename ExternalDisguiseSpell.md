@@ -2,20 +2,21 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ext/DisguiseSpell.java)
 
-#### Buff spell that allows the user to disguise as another entity
-#### LibsDisguises is required for this spell!
+Buff spell that allows the user to disguise as another entity
+**LibsDisguises is required for this spell!**
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| player-name | player name if the disguise entity is a player | "" |  
-| skin-name | skin name if the disguise entity is a player | player-name |  
-| data | data used for disguises | 0 |  
-| burning | Should the disguised entity burn? | false |  
-| glowing | Should the disguised entity glow? | false |  
-| disguise | EntityData config section, learn more about [EntityData](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#entity-data-configuration) | - |  
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `player-name` | player name if the disguise entity is a player | "" |
+| `skin-name` | skin name if the disguise entity is a player | player-name |
+| `data` | data used for disguises | 0 |
+| `burning` | Should the disguised entity burn? | false |
+| `glowing` | Should the disguised entity glow? | false |
+| `disguise` | EntityData config section, learn more about [EntityData](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#entity-data-configuration) | - |
 
-Example:
-````yaml
+## Example:
+```yaml
 Disguise:
     spell-class: ".buff.ext.DisguiseSpell"
     name: "Disguise"
@@ -25,4 +26,4 @@ Disguise:
         type: clayfish
         color: red
         pattern-color: blue
-````
+```
