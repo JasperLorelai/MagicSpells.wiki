@@ -8,8 +8,8 @@ Jump to section:
 ### Custom Spells:
 * Custom spell classes can be placed in the root folder of the plugin or in any folder in the root starting with "classes".
 * Custom spell classes are loaded by MagicSpells if a spell uses the classified path in its `spell-class` property.
-* All you have to do is to extend either the [Spell](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/Spell.java), [CommandSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/CommandSpell.java), [InstantSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/InstantSpell.java), [TargetedSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/TargetedSpell.java), or [BuffSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/BuffSpell.java) classes.
-* TargetedSpell classes may implement the following interfaces: [TargetedEntitySpell](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntitySpell.java), [TargetedEntityFromLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntityFromLocationSpell.java), or [TargetedLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/TargetedLocationSpell.java).
+* All you have to do is to extend either the [Spell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/Spell.java), [CommandSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/CommandSpell.java), [InstantSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/InstantSpell.java), [TargetedSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedSpell.java), or [BuffSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/BuffSpell.java) classes.
+* TargetedSpell classes may implement the following interfaces: [TargetedEntitySpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntitySpell.java), [TargetedEntityFromLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntityFromLocationSpell.java), or [TargetedLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedLocationSpell.java).
 
 This example displays a basic instant spell.
 ```java
@@ -128,8 +128,7 @@ public class RollDiceSpell extends InstantSpell {
 	@Override
 	public PostCastAction castSpell(LivingEntity livingEntity, SpellCastState state, float power, String[] args) {
 		// Here we are dealing with a spell that only works for Player casters.
-		if (state == SpellCastState.NORMAL && livingEntity instanceof Player) {
-			Player caster = (Player) livingEntity;
+		if (state == SpellCastState.NORMAL && livingEntity instanceof Player caster) {
 			// We're using Util methods not to create duplicate code.
 			int random = min + Util.getRandomInt(max - min + 1);
 			caster.sendMessage(strMessage + random);
