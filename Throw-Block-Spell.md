@@ -1,27 +1,28 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ThrowBlockSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ThrowBlockSpell.java)
 
 Instant spell. Throws a block of the given type (anvil by default), which turns into a regular block when it lands.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| block-type | The type of block to throw. | anvil |
-| velocity | The velocity of the thrown block. | 1.0 |
-| y-offset | The y-offset of the start location. | 0 |
-| vertical-adjustment |	An adjustment to how high the block flies. | 0.5 |
-| rotation-offset | Which direction to throw the block, in degrees. A value of 0 is forward, 180 is backward, etc. | 0 |
-| apply-spell-power-to-velocity | Whether to apply the Spell Power for this spell to the velocity. | false |
-| gravity| Whether gravity should be applied to the thrown block. | true |
-| drop-item | Whether to drop an item if the block is unable to land properly. | false |
-| remove-blocks | If this is true, the thrown blocks will be removed shortly after they have landed. | false |
-| prevent-blocks | Completely prevents blocks from spawning. | false |
-| call-target-event | Whether being hit by a falling block should count as being targeted by this spell. | true |
-| check-plugins | Whether to attempt to alert other plugins that this damage is actually being caused by the casting player. | false |
-| ensure-spell-cast | If this is true, the plugin will constantly monitor the thrown block to make sure the spell goes off. This may have a negative effect on performance, so if you don't need this feature you can turn it off. | true |
-| sticky-blocks | If this is true, it will cause blocks to “stick” to walls, rather than hit them and fall down. | false |
-| spell-on-land | Spell to cast when the block lands. | false |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `block-type` | The type of block to throw. | anvil |
+| `velocity` | The velocity of the thrown block. | 1.0 |
+| `y-offset` | The y-offset of the start location. | 0 |
+| `vertical-adjustment` | An adjustment to how high the block flies. | 0.5 |
+| `rotation-offset` | Which direction to throw the block, in degrees. A value of 0 is forward, 180 is backward, etc. | 0 |
+| `apply-spell-power-to-velocity` | Whether to apply the Spell Power for this spell to the velocity. | false |
+| `gravity` | Whether gravity should be applied to the thrown block. | true |
+| `drop-item` | Whether to drop an item if the block is unable to land properly. | false |
+| `remove-blocks` | If this is true, the thrown blocks will be removed shortly after they have landed. | false |
+| `prevent-blocks` | Completely prevents blocks from spawning. | false |
+| `call-target-event` | Whether being hit by a falling block should count as being targeted by this spell. | true |
+| `check-plugins` | Whether to attempt to alert other plugins that this damage is actually being caused by the casting player. | false |
+| `ensure-spell-cast` | If this is true, the plugin will constantly monitor the thrown block to make sure the spell goes off. This may have a negative effect on performance, so if you don't need this feature you can turn it off. | true |
+| `sticky-blocks` | If this is true, it will cause blocks to “stick” to walls, rather than hit them and fall down. | false |
+| `spell-on-land` | Spell to cast when the block lands. | false |
 
-Example:
-````yaml
+## Example:
+```yaml
 anvil:
     spell-class: ".instant.ThrowBlockSpell"
     name: anvil
@@ -39,4 +40,4 @@ anvil:
         - mana 25
         - anvil 1
     str-cost: 25 mana and 1 anvil
-````
+```
