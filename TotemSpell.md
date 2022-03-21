@@ -1,11 +1,11 @@
 **Description:** Totem spell spawns an armor stand which can pulse spells.
 
-[(Source Code)](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/TotemSpell.java)
+[(Source Code)](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/TotemSpell.java)
 
-#### Configuration:
+### Configuration:
 
 | Option | Description | Default Value |
-|:-----------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------:|
+|---|---|---|
 | `helmet` |  | air |
 | `chestplate` |  | air |
 | `leggings` |  | air |
@@ -22,15 +22,15 @@
 | `gravity` | Should gravity be applied to the armor stand? | false |
 | `visible` | Should the armor stand be visible? | true |
 | `targetable` | Should the armor stand be targetable? | true |
-| `totem-name-visible` | This toggles the visiblity of the custom name - in case the totem is named for targeting purposes (modifiers). | true |
-| `only-count-on-success` | If true, only succesfully casted spells (requiring targets, as an example) will count towards total-pulses. Useful in making trap-style spells. | false |
+| `totem-name-visible` | This toggles the visibility of the custom name - in case the totem is named for targeting purposes (modifiers). | true |
+| `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards total-pulses. Useful in making trap-style spells. | false |
 | `str-at-cap` | String message for if the player has the maximum amount of totems out already. | "You have too many effects at once." |
-| `totem-name` | The entitiy's custom name. Supports variable replacement | "" |
+| `totem-name` | The entity's custom name. Supports variable replacement | "" |
 | `spells` | The spell list to pulse through. | Empty |
 | `spell-on-break` | The spell the totem should cast if it is broken. | null |
 
 ### Example:
-````yaml
+```yaml
 Totem:
     spell-class: ".targeted.TotemSpell"
     range: 3
@@ -65,5 +65,4 @@ DOT_TOTEM:
     damage: 1
     prevent-knockback: true 
     can-target: players,nonplayers
-````
-
+```
