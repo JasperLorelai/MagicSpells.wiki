@@ -2,14 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/BowSpell.java)
 
-### Description:
+## Description:
 
 A spell that fires when a player shoots a bow or crossbow. Options exist for casting a spell on shooting, hitting an entity or hitting a block.
 
-### Configuration Options:
+## Configuration Options:
 
 | Option | Description | Default Value |
-|:------:|:-----------:|:-------------:|
+|---|---|---|
 | `bindable` | Whether the bow spell can be bound to an item. | false |
 | `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | - |
 | `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | - |
@@ -23,11 +23,11 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | false |
 | `require-bind` | Requires bow spell to be bound to be casted. | false |
 | `spell-on-hit-entity` | Spell casted when the arrow associated with the bow spell hits an entity. | - |
-| `spell-on-hit-ground` | Spell casted when the arrow associated with the bow spell hits a block.| - |
+| `spell-on-hit-ground` | Spell casted when the arrow associated with the bow spell hits a block. | - |
 | `spell` | Spell casted when the bow is initially shot. | - |
 | `use-bow-force` | Uses the bow's force when shot as the power for the spells being casted. 0.0 force translates to 0.0 power; 1.0 force translates to 1.0 power. Spells by default have 1.0 power. | true |
 
-### Examples:
+## Examples:
 
 ```yaml
 frost-shot:
