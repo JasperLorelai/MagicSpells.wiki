@@ -3,8 +3,8 @@
 **Plugin Source:** https://github.com/Slikey/EffectLib
 
 ### Configuration:
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
+| Option | Description | Default Value |
+|---|---|---|
 | `effectlib` | Starts a section where you define the effect specific options | null |
 | `class` | Defines the effectlib class | "" |
 | `particle` | The name of the particle that is displayed. (uses different particle names compared to general magicspells) | spell_mob |
