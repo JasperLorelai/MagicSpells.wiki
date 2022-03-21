@@ -2,17 +2,16 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LifewalkSpell.java)
 
-#### Buff spell that causes flowers and shrubbery to grow where you walk.
+Buff spell that causes flowers and shrubbery to grow where you walk.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| tick-interval | How often, in ticks, the spell should update the caster's position to attempt to place more flowers and shrubs. | 15 |
-| blocks | material list with its chance to spawn | null |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `tick-interval` | How often, in ticks, the spell should update the caster's position to attempt to place more flowers and shrubs. | 15 |
+| `blocks` | material list with its chance to spawn | null |
 
-
-
-Example:
-````yaml
+## Example:
+```yaml
 lifewalk:
     spell-class: ".buff.LifewalkSpell"
     name: lifewalk
@@ -33,4 +32,4 @@ lifewalk:
     str-cast-self: Flowers grow in your footsteps!
     str-cast-others: Flowers grow in %a's footsteps!
     str-fade: Flowers no longer grow in your footsteps.
-````
+```
