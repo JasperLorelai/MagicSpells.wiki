@@ -1,6 +1,6 @@
 ### Buff Spell Configuration:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-| ---------- | --------------- | ----------------- | ----------------- |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `can-cast-with-item` | Defines if this spell is castable with items. | Boolean | true |
 | `can-cast-by-command` | Defines if this spell is castable with the `/cast (spell)` command. | Boolean | true |
 | `targeted` | Defines if this spell should become a targeted spell (it will accept [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell) options). For versions below **MS 4.0** this option will not be able to target entities other than players. | Boolean | false |
