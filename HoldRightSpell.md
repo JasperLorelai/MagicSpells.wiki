@@ -1,15 +1,15 @@
 
 # Hold Right Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/HoldRightSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HoldRightSpell.java)
 
 **Description**: Targeted spell. The HoldRightSpell allows for the caster to continuously cast a spell at an entity or block location while holding down right click, even despite targeting and line of sight.
 
 **Note**: For reset-time values under 500, targeting is not maintained and the `spell` does not continuously cast.
 
 ### Configuration:
-| **Option** | **Description** | **Type** | **Default Value** |
-|-|-|-|-|
+| Option | Description | Type | Default Value |
+|---|---|---|---|
 | `spell` | Spell to cast when holding right click. This spell must implement **TargetedEntitySpell** or **TargetedLocationSpell**. | String | `""` |
 | `target-entity` | Whether the `spell` should target an entity. | Boolean | `true` |
 | `target-location` | Whether the `spell` should target a block location. | Boolean | `false` |
