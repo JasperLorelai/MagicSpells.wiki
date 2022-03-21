@@ -1,21 +1,22 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/RewindSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/RewindSpell.java)
 
 A targeted spell that rewinds the targeted entity in time after a set delay.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| tick-interval | Interval between saving location (in ticks). | 4 |
-| start-duration | Duration of saving the locations (in ticks). | 200 |
-| rewind-interval | Interval between rewinding to the locations (in ticks). | 2 |
-| special-effect-interval | Interval between playing special effects. | 5 |
-| delayed-effect-interval | Interval between playing delayed effects. | 5 |
-| rewind-mana | Should the spell rewind mana? | false |
-| rewind-health | Should the spell rewind health? | true |
-| allow-force-rewind | Is the caster allowed to rewind himself faster? | true |
-| spell-on-rewind | Spell to cast once the rewind begins. | "" |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `tick-interval` | Interval between saving location (in ticks). | 4 |
+| `start-duration` | Duration of saving the locations (in ticks). | 200 |
+| `rewind-interval` | Interval between rewinding to the locations (in ticks). | 2 |
+| `special-effect-interval` | Interval between playing special effects. | 5 |
+| `delayed-effect-interval` | Interval between playing delayed effects. | 5 |
+| `rewind-mana` | Should the spell rewind mana? | false |
+| `rewind-health` | Should the spell rewind health? | true |
+| `allow-force-rewind` | Is the caster allowed to rewind himself faster? | true |
+| `spell-on-rewind` | Spell to cast once the rewind begins. | "" |
 
-Example:
-````yaml
+## Example:
+```yaml
 rewind:
     spell-class: ".targeted.RewindSpell"
     target-self: true
@@ -43,4 +44,4 @@ rewind:
             vert-spread: 0.1
             size: 1
             count: 5
-````
+```
