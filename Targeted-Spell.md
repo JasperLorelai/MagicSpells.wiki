@@ -1,6 +1,6 @@
 ### Targeted Spell Configuration:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-| ---------- | --------------- | ----------------- | ----------------- |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `always-activate` | Defines if the spell's reagents will be charged and the cooldown activated even if the spell fails to find a valid target. | Boolean | false |
 | `play-fizzle-sound` | Defines if the spell should play the fire extinguish sound if the spell fails to find a valid target. | Boolean | false |
 | `target-self` | Forces the targeting handler to target the caster instead. | Boolean | false |
