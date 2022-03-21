@@ -2,13 +2,14 @@
 
 Buff spell that Lights your path.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| material | material of the light block | glowstone |
-| allowed-types | material list to allow the light block to spawn | null |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `material` | material of the light block | glowstone |
+| `allowed-types` | material list to allow the light block to spawn | null |
 
-Example:
-````yaml
+## Example:
+```yaml
 lightwalk:
     spell-class: ".buff.LightwalkSpell"
     name: lightwalk
@@ -26,4 +27,4 @@ lightwalk:
     str-cost: 25 mana and 3 torches, plus 1 torch occasionally
     str-cast-self: Light appears at your feet.
     str-fade: The light at your feet goes out.
-````
+```
