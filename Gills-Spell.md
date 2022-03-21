@@ -2,14 +2,14 @@
 
 Buff spell that allows the user to breath underwater
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| head-effect | Should the player get a block placed on their head | true |  
-| head-block | Material name of the head block | glass |  
-| refill-air-bar | Should the player's air bar be refilled? | true |  
+| Option | Description | Default Value |
+|---|---|---|
+| `head-effect` | Should the player get a block placed on their head | true |
+| `head-block` | Material name of the head block | glass |
+| `refill-air-bar` | Should the player's air bar be refilled? | true |
 
 Example:
-````yaml
+```yaml
 gills:
     spell-class: ".buff.GillsSpell"
     name: gills
@@ -28,4 +28,4 @@ gills:
     str-cost: 50 mana and 1 sugar cane, plus 1 sugar cane few seconds
     str-cast-self: You form gills on your neck!
     str-fade: Your gills disappear.
-````
+```
