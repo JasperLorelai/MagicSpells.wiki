@@ -1,22 +1,22 @@
 # Freeze Spell
-##### Instant spell. Sprays snowballs that slow and damage entities
 
+Instant spell. Spray snowballs that slow and damage entities
 
-**Configuration Options**:
+## Configuration Options:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| snowballs  | The amount of snowballs to spary.  |  15  |
-| horizontal-spread  | How much does it spread horizontally.  |  15  |
-| vertical-spread  | How much does it spread vertically.  |  15  |
-| damage  | Damage dealt by snowballs.  |  3  |
-| spell-damage-type  | The spell damage type(soon).  |    |
-| slow-amount  | The strength of the slow.  |  3  |
-| slow-duration  | Duration of the slow in ticks.  |  40  |
-| gravity  | Whether it should have gravity or not.  |  true  |
+| Option | Description | Default Value |
+|---|---|---|
+| `snowballs` | The amount of snowballs to spray. | 15 |
+| `horizontal-spread` | How much does it spread horizontally. | 15 |
+| `vertical-spread` | How much does it spread vertically. | 15 |
+| `damage` | Damage dealt by snowballs. | 3 |
+| `spell-damage-type` | The spell damage type(soon). |  |
+| `slow-amount` | The strength of the slow. | 3 |
+| `slow-duration` | Duration of the slow in ticks. | 40 |
+| `gravity` | Whether it should have gravity or not. | true |
 
-**Example:**
-````yaml
+## Example:
+```yaml
 Freeze:
   spell-class: ".instant.FreezeSpell"
   name: "Freeze"
@@ -33,4 +33,4 @@ Freeze:
   slow-amount: 3
   slow-duration: 40
   gravity: true
-````
+```
