@@ -1,34 +1,35 @@
 # Orbit Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/OrbitSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/OrbitSpell.java)
 
-#### Targeted spell that creates an orbit rotating around the target.
+Targeted spell that creates an orbit rotating around the target.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| can-hit | Target list. | null |
-| max-duration | Max duration of the orbit (in seconds). | 20 |
-| tick-interval | How often to play the particle effect and check hitboxes (in ticks) | 2 |
-| vert-expand-delay | How often to expand the orbit vertically. (in ticks) (requires vert-expand-radius) | 0 |
-| horiz-expand-delay | How often to expand the orbit horizontally. (in ticks) (requires horiz-expand-radius) | 0 |
-| y-offset | Modifies the start height location. | 0.6 |
-| hit-radius | How far from the center of the orbit to look for entities to hit. | 1 |  
-| vertical-hit-radius | How far vertically from the center of the orbit to look for entities to hit. | 1 |
-| orbit-radius | How far from the center of the start location should the orbit be? | 1 |  
-| start-horiz-offset | Modifies the start location by rotating it around the defined angle. | 0 | 
-| vert-expand-radius | How much to expand the orbit radius vertically?. (requires vert-expand-delay) | 0 |
-| horiz-expand-radius | How much to expand the orbit radius horizontally?. (requires horiz-expand-delay) | 0 |
-| seconds-per-revolution | How many seconds does the orbit need to make a full circle? | 3 |
-| stop-on-hit-entity | Should the orbit disappear when it hits an entity? | false |
-| stop-on-hit-ground | Should the orbit disappear when it hits the ground? | false |
-| counter-clockwise | Should the orbit rotate in a reverse way? | false |
-| require-entity-target | Should the orbit rotate around an entity target? | true |
-| spell | Spell to cast at the orbit location. | "" |
-| spell-on-hit-ground | Spell to cast at the orbit location when it hits the ground. | "" |
-| spell-on-hit-entity | Spell to cast at the entity target. | "" |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `can-hit` | Target list. | null |
+| `max-duration` | Max duration of the orbit (in seconds). | 20 |
+| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | 2 |
+| `vert-expand-delay` | How often to expand the orbit vertically. (in ticks) (requires vert-expand-radius) | 0 |
+| `horiz-expand-delay` | How often to expand the orbit horizontally. (in ticks) (requires horiz-expand-radius) | 0 |
+| `y-offset` | Modifies the start height location. | 0.6 |
+| `hit-radius` | How far from the center of the orbit to look for entities to hit. | 1 |
+| `vertical-hit-radius` | How far vertically from the center of the orbit to look for entities to hit. | 1 |
+| `orbit-radius` | How far from the center of the start location should the orbit be? | 1 |
+| `start-horiz-offset` | Modifies the start location by rotating it around the defined angle. | 0 |
+| `vert-expand-radius` | How much to expand the orbit radius vertically?. (requires vert-expand-delay) | 0 |
+| `horiz-expand-radius` | How much to expand the orbit radius horizontally?. (requires horiz-expand-delay) | 0 |
+| `seconds-per-revolution` | How many seconds does the orbit need to make a full circle? | 3 |
+| `stop-on-hit-entity` | Should the orbit disappear when it hits an entity? | false |
+| `stop-on-hit-ground` | Should the orbit disappear when it hits the ground? | false |
+| `counter-clockwise` | Should the orbit rotate in a reverse way? | false |
+| `require-entity-target` | Should the orbit rotate around an entity target? | true |
+| `spell` | Spell to cast at the orbit location. | "" |
+| `spell-on-hit-ground` | Spell to cast at the orbit location when it hits the ground. | "" |
+| `spell-on-hit-entity` | Spell to cast at the entity target. | "" |
 
-Example:
-````yaml
+## Example:
+```yaml
 Astral-Spheres:
     spell-class: ".MultiSpell"
     name: "Astral Spheres"
@@ -188,5 +189,4 @@ DMG_ASTRAL_SPHERES:
             vert-spread: 0.3
             count: 2
             speed: 0
-````
-
+```
