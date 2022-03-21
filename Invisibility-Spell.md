@@ -2,15 +2,16 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/InvisibilitySpell.java)
 
-#### Buff spell that makes you completely invisible to all players and monsters.
+Buff spell that makes you completely invisible to all players and monsters.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| prevent-pickups | Stop the caster from picking up any items while vanished. | true |
-| mob-radius | If any creature is within the radius and targets you, its target is set to null | true |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `prevent-pickups` | Stop the caster from picking up any items while vanished. | true |
+| `mob-radius` | If any creature is within the radius and targets you, its target is set to null | true |
 
-Example:
-````yaml
+## Example:
+```yaml
 Vanish:
     spell-class: ".buff.InvisibilitySpell"
     permission-name: assassin
@@ -30,4 +31,4 @@ Vanish:
     str-cast-self: "You vanish!"
     str-cast-others: "%a vanishes!"
     str-fade: "&7You are visible again."
-````
+```
