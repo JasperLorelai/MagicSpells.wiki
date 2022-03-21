@@ -1,6 +1,6 @@
 # **RotateSpell**
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/RotateSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/RotateSpell.java)
 
 ### Description:
 
@@ -9,8 +9,8 @@ Other options allow the caster to make the target face them and vice versa.
 
 ### Configuration Options:
 
-| Option  | Description | Default Value |
-| ------- | ----------- | ------------- |
+| Option | Description | Default Value |
+|---|---|---|
 | `rotation-yaw` | Amount of degrees the target's yaw rotates in. | 10 |
 | `rotation-pitch` | Amount of degrees the target's pitch rotates in. | 0 |
 | `affect-pitch` | Enables the use of rotation-pitch. | false |
@@ -20,18 +20,18 @@ Other options allow the caster to make the target face them and vice versa.
 
 ### Spell Default:
 
-````yaml
+```yaml
 Rotate: 
     spell-class: ".targeted.RotateSpell"
     name: Rotate
     cast-item: stick
     cooldown: 15
     random: true
-````
+```
 
 ### Charm Spell Example:
 
-````yaml
+```yaml
 variables:
     Charm_Counter:
         type: player
@@ -59,4 +59,4 @@ Charm_Loop:
 Charm: 
     spell-class: ".targeted.RotateSpell"
     face-caster: true
-````
+```
