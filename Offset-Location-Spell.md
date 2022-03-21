@@ -1,18 +1,18 @@
 # Offset Location Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/OffsetLocationSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/OffsetLocationSpell.java)
 
-#### Targeted spell that casts other targeted spells at an offset.
+Targeted spell that casts other targeted spells at an offset.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| relative-offset | The offset to use relative to the player. | 0,0,0 |
-| absolute-offset | A hard offset related to the player's coordinates, not where they're looking. | 0,0,0 |
-| spell | Spell to cast at an offset. | "" |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `relative-offset` | The offset to use relative to the player. | 0,0,0 |
+| `absolute-offset` | A hard offset related to the player's coordinates, not where they're looking. | 0,0,0 |
+| `spell` | Spell to cast at an offset. | "" |
 
-
-Example:
-````yaml
+## Example:
+```yaml
 Meteor:
     spell-class: ".TargetedMultiSpell"
     require-entity-target: false
@@ -28,5 +28,4 @@ MaterializeMagma:
     falling: true
     apply-physics: true
     play-break-effect: true
-````
-
+```
