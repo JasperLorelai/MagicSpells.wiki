@@ -44,7 +44,7 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
    * `stop-on-hit-ground` whether or not to stop when the projectile hits the ground. Defaults `false`
    * `spell-on-hit-ground` spell to cast when hitting the ground.
    * `hit-air-after-duration` whether or not to fire a spell at the end of the duration. Defaults `false`
-   * `spell-after-duration` spell to fire at the end of the missiles life.
+   * `spell-after-duration` spell to fire at the end of the missiles' life.
    * `relative-offset` whether or not to modify the starting location based on relative x,y,z. Defaults `0,0.6,0`
 * ``.targeted.MaterializeSpell`` supports patterns and area generation.
    * `area` A rectangle with a geometrical center of any size Defaults `1x1`
@@ -88,9 +88,9 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
    * `interval` the interval between the velocity push, spells, and effects. Defaults `4`.
    * `cancel-on-collision` whether or not to turn off the spell when collision happens. Defaults `false`.
    * `block-collision-dmg` whether or not to stop damage taken by colliding with blocks. Defaults `true`.
-   * `collision-spell` the spell cast at the players location when colliding with a block. Defaults `null`.
-   * `spell` the spell to cast at the players location whenever the `interval` occurs. Defaults `null`.
-* ``.targeted.ext.PlaceholderAPIDataSpell`` grabs data from PlaceholderAPI which allows MagicSpells to be compatible with many different plugins.
+   * `collision-spell` the spell cast at the players' location when colliding with a block. Defaults `null`.
+   * `spell` the spell to cast at the players' location whenever the `interval` occurs. Defaults `null`.
+* ``.targeted.ext.PlaceholderAPIDataSpell`` grabs data from PlaceholderAPI which allows MagicSpells to be compatible with many plugins.
    * `variable-name` name of the variable to store the requested data in. Defaults `null`.
    * `placeholderapi-template` the placeholder that will be given to PAPI in order to receive data.
 * ``.targeted.EntitySilenceSpell`` allows the caster to silence a targeted entity. They will not make any sounds.
@@ -103,7 +103,7 @@ Since Nisovin left the plugin we've added heaps of modifiers, spells, and more t
 
 ### Modifier Changes
 * `storm` was forked into three modifiers to support the two types of weather individually.
-   * `thundering` will pass if there is currently a thunder storm.
+   * `thundering` will pass if there is currently a thunderstorm.
    * `raining` will pass if it is only raining.
    * `storm` will pass with either of the above true.
 * `behindtarget` is now defined and will work as a modifier.
