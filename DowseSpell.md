@@ -1,23 +1,22 @@
 # Dowse Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/DowseSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/DowseSpell.java)
 
-##### Instant spell. Finds blocks or entities in a certain radius
+Instant spell. Finds blocks or entities in a certain radius
 
+## Configuration Options:
 
-**Configuration Options**:
+| Option | Description | Default Value |
+|---|---|---|
+| `block-type` | The [block type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to find. Overrides entity-type. | "" |
+| `entity-type` | The [entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) to find | "" |
+| `str-not-found` | The message that is displayed when the block is not found. | No dowsing target found. |
+| `radius` | The search radius. Affected by Spell Power | 4 |
+| `set-compass` | Whether to set the compass target to the found block/entity. | true |
+| `rotate-player` | Whether to rotate the player to face the found block/entity. | true |
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| block-type | The [block type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to find. Overrides entity-type. | "" |
-| entity-type  | The [entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) to find | "" |
-| str-not-found | The message that is displayed when the block is not found. | No dowsing target found. |
-| radius | The search radius. Affected by Spell Power | 4 |
-| set-compass | Whether to set the compass target to the found block/entity. | true |
-| rotate-player | Whether to rotate the player to face the found block/entity. | true |
-
-**Examples:**
-````yaml
+## Examples:
+```yaml
 dowse:
     spell-class: ".instant.DowseSpell"
     name: dowse
@@ -35,9 +34,9 @@ dowse:
     str-cost: 35 mana and 2 stone blocks
     str-cast-self: There is iron ore nearby.
     str-not-found: No iron ore found nearby.
-````
+```
 
-````yaml
+```yaml
 mob_dowse:
     spell-class: ".instant.DowseSpell"
     name: mobdowse
@@ -54,4 +53,4 @@ mob_dowse:
     str-cost: 35 mana
     str-cast-self: There is creeper nearby.
     str-not-found: No creeper found nearby.
-````
+```
