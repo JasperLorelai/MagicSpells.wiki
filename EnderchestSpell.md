@@ -1,6 +1,6 @@
 # EnderchestSpell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/EnderchestSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/EnderchestSpell.java)
 
 ### Description:
 The EnderChest spell is an instant spell that Opens the enderchest inventory of the caster.
@@ -9,11 +9,11 @@ If the caster has the `magicspells.advanced.enderchest` permission, they can spe
 
 ## Spell Example
 
-````yaml
+```yaml
 Enderchest:
     spell-class: ".instant.EnderchestSpell"
     name: Enderchest
     cast-item: blaze_rod
     description: Opens your ender chest inventory.
     cooldown: 60
-````
+```
