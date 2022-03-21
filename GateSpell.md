@@ -1,20 +1,19 @@
 # Gate Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/GateSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/GateSpell.java)
 
-##### Instant spell. Teleports you to the existing world and defined coordinates; both world and coordinates are case-sensitive. Use SPAWN for the highest y-value safe location and EXACTSPAWN for the exact spawn coordinates, including y-value.
+Instant spell. Teleports you to the existing world and defined coordinates; both world and coordinates are case-sensitive. Use SPAWN for the highest y-value safe location and EXACTSPAWN for the exact spawn coordinates, including y-value.
 
+## Configuration Options:
 
-**Configuration Options**:
+| Option | Description | Default Value |
+|---|---|---|
+| `world` | Which world you would tp to. | CURRENT |
+| `coordinates` | Coordinates to teleport to. | SPAWN |
+| `str-gate-failed` | What to say when  the teleport fails. | Unable to teleport. |
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| world  | Which world you would tp to.  |  CURRENT  |
-| coordinates  | Coordinates to teleport to.  |  SPAWN  |
-| str-gate-failed  | What to say when  the teleport fails.  |  Unable to teleport.  |
-
-**Examples:**
-````yaml
+## Examples:
+```yaml
 Gate:
   spell-class: ".instant.GateSpell"
   name: Gate
@@ -26,10 +25,10 @@ Gate:
   world: CURRENT
   coordinates: SPAWN
   str-gate-failed: "Unable to teleport."
+```
 
-````
-##### Another Format for it is this just replace the x,y,z with actual numbers same for yaw and pitch but they are optional so you can remove them!.
-````yaml
+Another Format for it is this just replace the x,y,z with actual numbers same for yaw and pitch, but they are optional, so you can remove them!.
+```yaml
 Gate:
   spell-class: ".instant.GateSpell"
   name: Gate
@@ -41,5 +40,4 @@ Gate:
   world: CURRENT
   coordinates: "x,y,z,yaw,pitch"
   str-gate-failed: "Unable to teleport."
-
-````
+```
