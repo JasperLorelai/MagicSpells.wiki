@@ -8,8 +8,8 @@
     * [Buff spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell)
 
 #### General Spell Options:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-| ---------- | --------------- | ----------------- | ----------------- |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `debug` | Enables spell-specific debug mode. | Boolean | false |
 | `name` | String that gets displayed as spell name when scrolling through a spell list. We call it the external spell name because when listing a spell with this option as a subspell, you wouldn't use this name, but the internal spell name. It supports color codes, but when trying to cast the spell using the cast command, you have to specify the spell in quotations, without color codes. | String | null |
 | `aliases` | A list of strings that can act as internal spell names. They cannot be used when specifying the spell as a subspell. | String List | null |
