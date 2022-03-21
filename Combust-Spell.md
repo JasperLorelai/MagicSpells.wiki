@@ -1,18 +1,19 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/CombustSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CombustSpell.java)
 
 Targeted spell that sets the target on fire.
 
 Spell Power affects the fire duration (the fire-ticks option).
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| fire-ticks | How long the target should burn. (in ticks) | 100 |  
-| fire-tick-damage | 	How much damage should be dealt each damage tick. | 1 |  
-| prevent-immunity | If this is true, the temporary damage immunity given to a player upon taken damage will not be given for this spell. | true |  
-| check-plugins | If this is true, the spell will attempt to check other plugins for pvp restrictions. | true |  
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `fire-ticks` | How long the target should burn. (in ticks) | 100 |
+| `fire-tick-damage` | How much damage should be dealt each damage tick. | 1 |
+| `prevent-immunity` | If this is true, the temporary damage immunity given to a player upon taken damage will not be given for this spell. | true |
+| `check-plugins` | If this is true, the spell will attempt to check other plugins for pvp restrictions. | true |
 
-Example:
-````yaml
+# Example:
+```yaml
 combust:
     spell-class: ".targeted.CombustSpell"
     name: combust
@@ -24,4 +25,4 @@ combust:
     target-players: true
     check-plugins: true
     str-no-target: No target found.
-````
+```
