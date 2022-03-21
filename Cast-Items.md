@@ -5,8 +5,9 @@
 The cast-item format is very simple (JSON stringified): `itemType{itemData, itemData,...}`
 
 **What can you type in the place of `itemData`?:**
+
 | Data | Description | Variable Type | Example |
-| ---- | ----------- | ------------- | ------- |
+|---|---|---|---|
 | `name` | Display name of the item. | String | `stone_sword{name:"God Sword"}` |
 | `amount` | Amount of the item. | Integer | `stone_sword{amount:2}` |
 | `durability` | Durability of the item. | Integer | `stone_sword{durability:10}` |
@@ -18,6 +19,7 @@ The cast-item format is very simple (JSON stringified): `itemType{itemData, item
 | `enchants` | Enchants of the item. | String:Integer(,) (enchantName:enchantLevel) | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
 | `lore` | Lore of the item. | String,String(,) | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
 
-### Working Example
-`
-diamond_sword{name:"&aGod Sword", amount:3, enchants:{ fire_aspect:1, smite:2, sharpness:3 }, lore:[Very, Strong, Sword]}`
+## Working Example
+```yaml
+diamond_sword{name:"&aGod Sword", amount:3, enchants:{ fire_aspect:1, smite:2, sharpness:3 }, lore:[Very, Strong, Sword]}
+```
