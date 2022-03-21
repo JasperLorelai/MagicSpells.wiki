@@ -1,12 +1,12 @@
 # Particle Projectile Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ParticleProjectileSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ParticleProjectileSpell.java)
 
 **Description:** Fires a projectile composed of particles
 
 ### Configuration:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-|-|-|-|-|
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `start-forward-offset` | Modifies the start forward offset. (Overrides `start-x-offset`) | Float | `1` |
 | `start-x-offset` | Modifies the start x offset. | Float | `1` |
 | `start-y-offset` | Modifies the start y offset. | Float | `0` |
