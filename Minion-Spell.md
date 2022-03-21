@@ -2,45 +2,45 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/MinionSpell.java)
 
-#### Buff spell that summons a minion bound to the caster.
+Buff spell that summons a minion bound to the caster.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| mob-chances | A list of the possible types of mobs this minion spell should summon. Can include a percentage chance. See example below. | null |
-| potion-effects | A list of potion effects to apply to the summoned minion. | null |
-| attributes | A list of attributes to apply to the summoned minion. See example below for formatting. | null |
-| main-hand | The item to be held in the minion's main hand. | "" |
-| off-hand | The item to be held in the minion's off hand. | "" |
-| helmet | The armor piece to show up in the helmet slot. | "" |
-| chestplate | The armor piece to show up in the chestplate slot. | "" |
-| leggings | The armor piece to show up in the leggings slot. | "" |
-| boots | The armor piece to show up in the boots slot. | "" |
-| minion-targets | A list of things the minion should be able to target. Similar to can-target option. | null |
-| main-hand-drop-chance | The chance to drop the item in the minion's main hand. | 0 |
-| off-hand-drop-chance | The chance to drop the item in the minion's off hand. | 0 |
-| helmet-drop-chance | The chance to drop the minion's helmet. | 0 |
-| chestplate-drop-chance | The chance to drop the minion's chestplate. | 0 |
-| leggings-drop-chance | The chance to drop the minion's leggings. | 0 |
-| boots-drop-chance | The chance to drop the minion's boots. | 0 |
-| spell-on-spawn | The spell to cast when the minion spawns. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location or the mob itself. | "" |
-| spell-on-attack | The spell to cast when the minion lands a hit. This is achieved, code-wise, by having the caster cast a spell at the minion's target. The minion itself is not the one casting the spell. | "" |
-| spell-on-death | The spell to cast when the minion dies. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location. | "" |
-| spawn-offset | The offset to use when spawning a minion. | 1,0,0 |
-| follow-range | The distance the minion should try to be from the caster. | 1.5 |
-| follow-speed | The speed at which the minion will run to the caster when it reaches max-distance. | 1 |
-| max-distance | The maximum distance the minion can be from the caster before running to them. | 30 |
-| power-affects-health | Whether to let spell power influence the health option. | false |
-| power-health-factor | The factor of which to change the mob's health based on spell power. | 1 |
-| max-health | The maximum health the minion is able to have. | 20 |
-| health | The beginning health of the mob on spawning. | 20 |
-| minion-name | The name of the minion. If defined, the nameplate will always display above the mobs head. | "" |
-| gravity | Whether the minion should follow gravity. | true |
-| baby | Whether the minion should be a baby version of the mob being summoned. | false | 
-| prevent-sun-burn | Whether to prevent the minions from taking burn damage in the sun. | true |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `mob-chances` | A list of the possible types of mobs this minion spell should summon. Can include a percentage chance. See example below. | null |
+| `potion-effects` | A list of potion effects to apply to the summoned minion. | null |
+| `attributes` | A list of attributes to apply to the summoned minion. See example below for formatting. | null |
+| `main-hand` | The item to be held in the minion's main hand. | "" |
+| `off-hand` | The item to be held in the minion's off hand. | "" |
+| `helmet` | The armor piece to show up in the helmet slot. | "" |
+| `chestplate` | The armor piece to show up in the chestplate slot. | "" |
+| `leggings` | The armor piece to show up in the leggings slot. | "" |
+| `boots` | The armor piece to show up in the boots slot. | "" |
+| `minion-targets` | A list of things the minion should be able to target. Similar to can-target option. | null |
+| `main-hand-drop-chance` | The chance to drop the item in the minion's main hand. | 0 |
+| `off-hand-drop-chance` | The chance to drop the item in the minion's off hand. | 0 |
+| `helmet-drop-chance` | The chance to drop the minion's helmet. | 0 |
+| `chestplate-drop-chance` | The chance to drop the minion's chestplate. | 0 |
+| `leggings-drop-chance` | The chance to drop the minion's leggings. | 0 |
+| `boots-drop-chance` | The chance to drop the minion's boots. | 0 |
+| `spell-on-spawn` | The spell to cast when the minion spawns. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location or the mob itself. | "" |
+| `spell-on-attack` | The spell to cast when the minion lands a hit. This is achieved, code-wise, by having the caster cast a spell at the minion's target. The minion itself is not the one casting the spell. | "" |
+| `spell-on-death` | The spell to cast when the minion dies. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location. | "" |
+| `spawn-offset` | The offset to use when spawning a minion. | 1,0,0 |
+| `follow-range` | The distance the minion should try to be from the caster. | 1.5 |
+| `follow-speed` | The speed at which the minion will run to the caster when it reaches max-distance. | 1 |
+| `max-distance` | The maximum distance the minion can be from the caster before running to them. | 30 |
+| `power-affects-health` | Whether to let spell power influence the health option. | false |
+| `power-health-factor` | The factor of which to change the mob's health based on spell power. | 1 |
+| `max-health` | The maximum health the minion is able to have. | 20 |
+| `health` | The beginning health of the mob on spawning. | 20 |
+| `minion-name` | The name of the minion. If defined, the nameplate will always display above the mobs head. | "" |
+| `gravity` | Whether the minion should follow gravity. | true |
+| `baby` | Whether the minion should be a baby version of the mob being summoned. | false |
+| `prevent-sun-burn` | Whether to prevent the minions from taking burn damage in the sun. | true |
 
-
-Example:
-````yaml
+## Example:
+```yaml
 HellKnight:
     spell-class: ".buff.MinionSpell"
     permission-name: necromancer
@@ -94,5 +94,4 @@ MinionSpawnEffect:
            2:
             position: target
             effect: lightning
-````
-
+```
