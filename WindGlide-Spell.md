@@ -2,18 +2,19 @@
 
 Elytra flight without visible elytra
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| spell | Spell to be casted | null |  
-| collision-spell | Spell to be casted when the caster collides with a block | null |  
-| block-collision-dmg | Should damage on block collision be disabled? | true |  
-| cancel-on-collision | Should the spell be cancelled on block collision? | false |  
-| velocity | How fast the player moves | 20.0 |  
-| height | Whether or not the player sinks or rises | 0.0 | 
-| interval | How many ticks until the spell and velocity is executed | 4 | 
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `spell` | Spell to be casted | null |
+| `collision-spell` | Spell to be casted when the caster collides with a block | null |
+| `block-collision-dmg` | Should damage on block collision be disabled? | true |
+| `cancel-on-collision` | Should the spell be cancelled on block collision? | false |
+| `velocity` | How fast the player moves | 20.0 |
+| `height` | Whether or not the player sinks or rises | 0.0 |
+| `interval` | How many ticks until the spell and velocity is executed | 4 |
 
-Example:
-````yaml
+## Example:
+```yaml
 Windglide:
     spell-class: ".buff.WindglideSpell"
     duration: 20
@@ -23,4 +24,4 @@ Windglide:
     height: 0
     #spell: targetedspell1
     #collision-spell: targetedspell2
-````
+```
