@@ -1,13 +1,14 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/TelekinesisSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/TelekinesisSpell.java)
 
 Targeted spell that allows you to manipulate levers, pressure plates and buttons.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| check-plugins | Check block related plugins? | true |   
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `check-plugins` | Check block related plugins? | true |
 
-Example:
-````yaml
+## Example:
+```yaml
 telekinesis:
     spell-class: ".targeted.TelekinesisSpell"
     name: telekinesis
@@ -20,4 +21,4 @@ telekinesis:
         - mana 5
     str-cost: 5 mana
     str-no-target: You must target a switch or button.
-````
+```
