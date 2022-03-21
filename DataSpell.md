@@ -1,19 +1,18 @@
 # Data Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/DataSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/DataSpell.java)
 
-##### Targeted spell. Fetches a specific data-element and places it in a variable
+Targeted spell. Fetches a specific data-element and places it in a variable
 
+## Configuration Options:
 
-**Configuration Options**:
+| Option | Description | Default Value |
+|---|---|---|
+| `data-element` | Data elements can be found here [DataLivingEntity](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/util/data/DataLivingEntity.java) Or [DataEntity](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/util/data/DataEntity.java). | uuid |
+| `variable-name` | Which variable to place the data-element in. |  |
 
-| Option  | Description | Default Value |
-| ------- | ----------- | ------------- |
-| data-element  | Data elements can be found here [DataLivingEntity](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/util/data/DataLivingEntity.java) Or [DataEntity](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/util/data/DataEntity.java).  |  uuid  |
-| variable-name  | Which variable to place the data-element in.  |    |
-
-**Example:**
-````yaml
+## Example:
+```yaml
 variables:
   playeruuid:
     type: playerstring
@@ -24,4 +23,4 @@ data:
   variable-name: playeruuid
   data-element: uuid
   str-cast-self: "Your UUID is %var:playeruuid%."
-````
+```
