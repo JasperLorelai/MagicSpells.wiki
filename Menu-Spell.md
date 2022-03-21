@@ -1,11 +1,10 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/MenuSpell.java)
 
-##### A spell that opens a GUI with options
-
+A spell that opens a GUI with options.
 
 ### Configuration:
-| Option  | Description | Default Value |
-| ------- | ----------- | ------------- |
+| Option | Description | Default Value |
+|---|---|---|
 | `title` | The title of the menu. Supports variable replacement. | "Window Title  + (internalName)" |
 | `delay` | Delay the open event by server ticks. You should set this to at least 1 when chaining menu spells. | 0 |
 | `require-entity-target` | If set to true targets entities to cast the spell on. | false |
@@ -15,11 +14,11 @@
 | `filler` | An item to fill slots without items. Uses the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | null |
 | `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | false |
 | `min-rows` | If set to true, a menu with pre-set size will be created and filled. If false, the menu rows will automatically expand depending on if an item is located inside it or not. | false |
-| `options` | It's a section with  multiple [menu option](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell#option-configuration) sections. The key can be named whatever. | |
+| `options` | It's a section with  multiple [menu option](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell#option-configuration) sections. The key can be named whatever. |  |
 
 #### Option configuration:
-| Option  | Description |
-| ------- | ----------- |
+| Option | Description |
+|---|---|
 | `slot` | The slot to put this item in. If two items have the same slot, the latest will override the previous item. Option modifiers can be used to control this and have a specific item appear based on condition. |
 | `slots` | A list of slots to put the item in. The behaviour is the same as above. If both `slot` and `slots` are defined, `slot` will be ignored. |
 | `item` | Magic item to display. Can be in string format using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) or a configuration section using the [Magic Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). Custom name and lore support variable replacement. |
