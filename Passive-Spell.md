@@ -1,17 +1,17 @@
 # **PassiveSpell**
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/PassiveSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/PassiveSpell.java)
 
 ### Description:
-Passive spells are different from the rest of the spells in a way that they cannot be casted by the cast command, by cast items (clicking) or as subspells (by another spell like the Multi spell). Instead Passive spells are considered as main spells, and they only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its subspells listed in `spells`.
+Passive spells are different from the rest of the spells in a way that they cannot be casted by the cast command, by cast items (clicking) or as subspells (by another spell like the Multi spell). Instead, Passive spells are considered as main spells, and they only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its subspells listed in `spells`.
 
 Based on the trigger is specified the subspells casted are able to target entity that have caused them. For instance, a `takedamage` trigger fires whenever the caster is attacked. Attaching a pain spell with this trigger will hurt the attacker.
 
 ### Configuration Options:
 | Option | Description | Default Value |
-| ------ | ----------- | ------------- |
+|---|---|---|
 | `chance` | The likelihood that the passive spell will cast its subspells. | 100 |
-| `delay` | The amount of time in ticks the passive spell will wait before casting spells. The `resourcepack` trigger **requires** this to be 0 or greater - synchronous execution. If this is greater than 0, the event the passive spell is listening to cannot be cancelled.  | -1 |
+| `delay` | The amount of time in ticks the passive spell will wait before casting spells. The `resourcepack` trigger **requires** this to be 0 or greater - synchronous execution. If this is greater than 0, the event the passive spell is listening to cannot be cancelled. | -1 |
 | `can-trigger` | List of valid entity types that can trigger the passive spell. Can be either a string list or a string with the items separated by a comma. Valid types: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | players |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through the use of other plugins, the passive spell's sub-spells will still cast when enabled. | true |
 | `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | false |
@@ -26,8 +26,8 @@ Based on the trigger is specified the subspells casted are able to target entity
 **TriggerVar** references the string after the listener separated by a space. Some listeners have extra data which can be configured here. E.g. `ticks 1`
 
 | Listener | Description | Cancellable |
-| -------- | ----------- | ----------- |
-| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True | 
+|---|---|---|
+| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
 | `blockbreak` | Fires whenever a player breaks a block. **TriggerVar** can be a comma separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | True |
 | `blockplace` | Fires whenever a player places a block. **TriggerVar** can be a comma separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | True |
 | `buff` | Ensures the buff spells specified in `spells` are always active. | False |
@@ -35,7 +35,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `death` | Fires whenever an entity dies. | False |
 | `dismount` | Fires whenever the caster dismounts from an entity. | True |
 | `dropitem` | Fires whenever a player drops an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
-| `enchant` | Fires whenever a player enchants an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+`| True |
+| `enchant` | Fires whenever a player enchants an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
 | `enterbed` | Fires whenever a player enters a bed. | True |
 | `equip/unequip` | Fires whenever a player equips or unequips are their own armor. **TriggerVar** can be a pipe separated list of armor-based [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | False |
 | `fataldamage` | Fires whenever an entity is dealt fatal damage. | True |
@@ -43,7 +43,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `foodlevelchange` | Fires whenever a player's food level changes. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `gamemodechange` | Fires whenever a player's game mode changes. **TriggerVar** can be a comma separated list of [game modes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html). | True |
 | `givedamage` | Fires whenever an entity deals damage to another entity. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) and [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | True |
-| `grindstone` | Fires whenever a player puts an item in a grindstone slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+`| True |
+| `grindstone` | Fires whenever a player puts an item in a grindstone slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
 | `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)). | True |
 | `hotbarselect` | Fires whenever a player selects an item on their hotbar. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)). | True |
@@ -59,7 +59,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `leftclickblocktype` | Fires whenever a player left clicks a block. **TriggerVar** can be a comma separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | True |
 | `leftclickitem` | Fires whenever a player left clicks. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `magicspellsloaded` | Fires whenever the plugin finishes loading. | False |
-| `manachange` | Fires whenever a player's mana changes. **TriggerVar** can be a comma separated list of [mana change reasons](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | True |
+| `manachange` | Fires whenever a player's mana changes. **TriggerVar** can be a comma separated list of [mana change reasons](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | True |
 | `missarrow` | Fires whenever an entity misses an arrow shot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | False |
 | `mount` | Fires whenever the caster mounts an entity. | True |
 | `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | True |
@@ -68,7 +68,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `playermove` | Fires whenever a player moves. **TriggerVar** can be a tolerance value that dictates how big a movement has to be in order to activate the passive trigger. | True |
 | `playermovetoblock` | Fires whenever a player moves from one block location to another. | True |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. **TriggerVar** is of the format `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), `action` is a list of [actions](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html) that caused the change in status of the potion effect and `cause` is the [cause](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | True |
-| `prepareenchant` | Fires whenever a player puts in item in an enchantment table slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+`| True |
+| `prepareenchant` | Fires whenever a player puts in item in an enchantment table slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
 | `quit` | Fires whenever a player logs off the server. | False |
 | `regainhealth` | Fires whenever an entity regenerates health. **TriggerVar** can be a comma separated list of [health regain reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityRegainHealthEvent.RegainReason.html) | True |
 | `resourcepack` | Fires whenever a player's resource pack status changes. **TriggerVar** can be a comma separated list of [resource pack statuses](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/player/PlayerResourcePackStatusEvent.Status.html) | False |
@@ -80,7 +80,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `sheepshear` | Fires whenever a player shears a sheep. **TriggerVar** can be a comma separated list of [dye colors](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). | True |
 | `shoot` | Fires whenever an entity shoots a bow. | True |
 | `signbook` | Fires whenever a player edits a book. **TriggerVar** can be a comma separated list of pages. If specified, trigger will only activate if the book being edited contains a page specified in the **TriggerVar**. | True |
-| `smith` | Fires whenever a player puts an item in a smithing table slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+`| True |
+| `smith` | Fires whenever a player puts an item in a smithing table slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
 | `spellcast` | Fires whenever an entity has started casting a spell. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | True |
 | `spellcasted` | Fires whenever an entity has finished casting a spell. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | False |
 | `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | False |
