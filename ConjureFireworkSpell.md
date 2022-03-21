@@ -1,19 +1,20 @@
 # Conjure Firework Spell
 **Description:** Spell conjures a firework formatted by the configuration.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ConjureFireworkSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ConjureFireworkSpell.java)
 
 ## Configuration:
-| Option | Description | Default Value |  
-| ------ | ----------- | ------------- |  
-| count | Amount of fireworks. | 1 |
-| flight | Flight duration. | 2 |
-| pickup-delay | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
-| gravity | Defines whether the dropped item should float. | true |
-| add-to-inventory | Defines if the firework should be dropped or spawned in the next free slot. | true |
-| firework-name | Name of the firework. | "" |
-| firework-effects | Effects applied to the firework. | null |
-# Example:
+| Option | Description | Default Value |
+|---|---|---|
+| `count` | Amount of fireworks. | 1 |
+| `flight` | Flight duration. | 2 |
+| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
+| `gravity` | Defines whether the dropped item should float. | true |
+| `add-to-inventory` | Defines if the firework should be dropped or spawned in the next free slot. | true |
+| `firework-name` | Name of the firework. | "" |
+| `firework-effects` | Effects applied to the firework. | null |
+
+## Example:
 ```yml
 fireworks:
     spell-class: ".instant.ConjureFireworkSpell"
