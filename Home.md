@@ -9,8 +9,8 @@ Before a player can cast a spell, they must already know it. There are several w
 * Purchased from a shop
 * Having the wildcard permission "*" which will give the player access to all spells
 
-Once a player has learned a spell, they will have the ability to use ``/cast (internal spell name)`` to cast it with a command or they can cast it with the item it is bound to by default. If cast items have multiple spells, players can right click to cycle through all the spells bound to the item and left click to cast the current spell selected.
+Once a player has learned a spell, they will have the ability to use ``/cast (internal spell name)`` to cast it with a command, or they can cast it with the item it is bound to by default. If cast items have multiple spells, players can right click to cycle through all the spells bound to the item and left click to cast the current spell selected.
 
 If the player does not have the required reagents for the spell, or it has been cast recently, it will not be able to be cast until they have the reagents and/or the cooldown is over. 
 
-If mana is enabled, the player can use the ``/mana`` command to see how much mana they currently have. Mana can also be configured so it is displayed on the experience bar.
+If mana is enabled, the player can use the ``/mana`` command to see how much mana they currently have. Mana can also be configured, so it is displayed on the experience bar.
