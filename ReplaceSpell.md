@@ -1,9 +1,10 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ReplaceSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ReplaceSpell.java)
 
 A targeted spell that replaces the targeted block.
 
+## Configuration:
 | Option | Description | Default Value |
-| ------ | ----------- | ------------- |
+|---|---|---|
 | `y-offset` | Modifies the start height location. | 0 |
 | `radius-up` | Radius of the spell up. | 1 |
 | `radius-down` | Radius of the spell down. | 1 |
@@ -16,8 +17,8 @@ A targeted spell that replaces the targeted block.
 | `replace-blacklist` | List of block types which are irreplaceable. | null |
 | `replace-with` | List of block types which should replace blocks from replace-blocks list. | null |
 
-Example:
-````yaml
+## Example:
+```yaml
 replace:
     spell-class: ".targeted.ReplaceSpell"
     point-blank: true
@@ -26,4 +27,4 @@ replace:
         - grass_block
     replace-with:
         - stone
-````
+```
