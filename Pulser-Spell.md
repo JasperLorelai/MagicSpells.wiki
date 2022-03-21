@@ -1,24 +1,26 @@
 # Pulser Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/PulserSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/PulserSpell.java)
 
-#### Targeted spell that creates a block at the targeted location, which then casts spells.
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| block-type | The type of block the pulser will be. | diamond_block |
-| y-offset | The vertical offset to place the pulser block. | 0 |
-| interval | The time in ticks between each spellcast the pulser makes. | 30 |
-| total-pulses | How many times the pulser should attempt to cast its spells before expiring. | 5 |
-| cap-per-player | How many pulsers each player can have at once. | 10 |
-| max-distance | The maximum amount of blocks the player can be from their pulser block before it vanishes. | 30 |
-| unbreakable | Should the pulser block be unbreakable? | false |
-| only-count-on-success | If true, only succesfully casted spells (requiring targets, as an example) will count towards total-pulses. Useful in making trap-style spells. | false |
-| spell-on-break | The spell the pulser should cast if it is broken. | "" |
-| spells | The spells the pulser should cast. Must be able to target a radius or the ground. | null |
-| str-at-cap | String message for if the player has the maximum amount of pulsers out already. | "You have too many effects at once." |
+Targeted spell that creates a block at the targeted location, which then casts spells.
 
-Example:
-````yaml
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `block-type` | The type of block the pulser will be. | diamond_block |
+| `y-offset` | The vertical offset to place the pulser block. | 0 |
+| `interval` | The time in ticks between each spellcast the pulser makes. | 30 |
+| `total-pulses` | How many times the pulser should attempt to cast its spells before expiring. | 5 |
+| `cap-per-player` | How many pulsers each player can have at once. | 10 |
+| `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | 30 |
+| `unbreakable` | Should the pulser block be unbreakable? | false |
+| `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards total-pulses. Useful in making trap-style spells. | false |
+| `spell-on-break` | The spell the pulser should cast if it is broken. | "" |
+| `spells` | The spells the pulser should cast. Must be able to target a radius or the ground. | null |
+| `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | "You have too many effects at once." |
+
+## Example:
+```yaml
 HunterTrap:
     spell-class: ".targeted.PulserSpell"
     cooldown: 12
@@ -47,5 +49,4 @@ trapEntomb:
     can-target: players,nonplayers
     block-type: cobweb
     duration: 30
-````
-
+```
