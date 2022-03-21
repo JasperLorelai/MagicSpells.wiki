@@ -1,12 +1,12 @@
 # Silence Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/SilenceSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SilenceSpell.java)
 
 **Description:** Targeted spell that takes away the target's ability to cast spells.
 
 # Configuration:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-| ---------- | --------------- | ----------------- | ----------------- |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `prevent-cast` | Whether to stop the target from casting spells. | Boolean | `true` |
 | `prevent-chat` | Whether to stop the target from using chat. | allowed-spell-tags | `false` |
 | `prevent-commands` | Whether to stop the target from using commands. | allowed-spell-tags | `false` |
@@ -21,7 +21,7 @@
 | `str-silenced` | String message sent to any player who is silenced. | String | "You are silenced! |
 
 ### Example:
-````yaml
+```yaml
 Silence:
     spell-class: ".targeted.SilenceSpell"
     range: 12
@@ -40,5 +40,4 @@ Silence:
     str-cast-self: "You silence %t."
     str-cast-target: "%a silences you."
     str-silenced: "You are silenced."
-````
-
+```
