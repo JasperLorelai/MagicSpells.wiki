@@ -1,21 +1,22 @@
 # Forcebomb Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ForcebombSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ForcebombSpell.java)
 
-#### Targeted spell that causes a knockback effect at the targeted location.
+Targeted spell that causes a knockback effect at the targeted location.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| pushback-force | The strength of the knockback effect. Can accept negative values which will pull people towards the caster instead. | 30 |
-| additional-vertical-force | The additional knockback to apply vertically, rather than purely horizontal. | 15 |
-| max-vertical-force | The maximum vertical velocity a target can get from this spell. | 20 |
-| radius | The radius of the area to deal knockback in. | 3 |  
-| y-offset | The vertical offset to begin the knockback from. | 0 |
-| call-target-events | Whether the spell should call target events. | true |
-| add-velocity-instead | Change the target's velocity in a similar fashion to how they'd be knocked back, rather than just knocking them away. | false |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `pushback-force` | The strength of the knockback effect. Can accept negative values which will pull people towards the caster instead. | 30 |
+| `additional-vertical-force` | The additional knockback to apply vertically, rather than purely horizontal. | 15 |
+| `max-vertical-force` | The maximum vertical velocity a target can get from this spell. | 20 |
+| `radius` | The radius of the area to deal knockback in. | 3 |
+| `y-offset` | The vertical offset to begin the knockback from. | 0 |
+| `call-target-events` | Whether the spell should call target events. | true |
+| `add-velocity-instead` | Change the target's velocity in a similar fashion to how they'd be knocked back, rather than just knocking them away. | false |
 
-Example:
-````yaml
+## Example:
+```yaml
 forcebomb:
     spell-class: ".targeted.ForcebombSpell"
     name: forcebomb
@@ -44,5 +45,4 @@ forcebomb:
             flicker: false
             colors: FF0000,0000FF
             fade-colors: 0000FF
-````
-
+```
