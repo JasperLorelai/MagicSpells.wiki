@@ -2,21 +2,22 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ArmorSpell.java)
 
-#### Buff spell that summons armor to the caster.
+Buff spell that summons armor to the caster.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| permanent | Whether the armor is permanent, or temporary. If permanent, it will be removable, and if temporary, it will not be able to be taken off for the duration. | false |
-| replace | Whether the conjured armor should replace any armor the caster currently has on. If this is not enabled, and there is ANY armor currently equipped, the spell will not be able to be cast. | false |
-| helmet | The helmet to conjure to the player. Supports [Magic Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) and [Single string magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | "" |
-| chestplate | The chestplate to conjure to the player. | "" |
-| leggings | The leggings to conjure to the player. | "" |
-| boots | The boots to conjure to the player. | "" |
-| str-has-armor | String message to send if the caster already has armor on and replace is not set to true. | "You cannot cast this spell if you are wearing armor." |
+## Configuration options:
+| Option | Description | Default Value |
+|---|---|---|
+| `permanent` | Whether the armor is permanent, or temporary. If permanent, it will be removable, and if temporary, it will not be able to be taken off for the duration. | false |
+| `replace` | Whether the conjured armor should replace any armor the caster currently has on. If this is not enabled, and there is ANY armor currently equipped, the spell will not be able to be cast. | false |
+| `helmet` | The helmet to conjure to the player. Supports [Magic Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) and [Single string magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | "" |
+| `chestplate` | The chestplate to conjure to the player. | "" |
+| `leggings` | The leggings to conjure to the player. | "" |
+| `boots` | The boots to conjure to the player. | "" |
+| `str-has-armor` | String message to send if the caster already has armor on and replace is not set to true. | "You cannot cast this spell if you are wearing armor." |
 
 
-Example:
-````yaml
+## Example:
+```yaml
 BloodyArmor:
     spell-class: ".buff.ArmorSpell"
     toggle: false
@@ -27,5 +28,4 @@ BloodyArmor:
     chestplate: leather_chestplate{name:"&4Bloody Chestplate", color:FF0000, enchants:{ blast_protection:2 }}
     leggings: leather_leggings{name:"&4Bloody Leggings", color:FF0000, enchants:{ blast_protection:2 }}
     boots: leather_boots{name:"&4Bloody Boots", color:FF0000, enchants:{ blast_protection:2 }}
-````
-
+```
