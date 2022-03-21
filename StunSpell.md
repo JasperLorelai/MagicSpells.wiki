@@ -1,12 +1,12 @@
 # StunSpell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/StunSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/StunSpell.java)
 
 **Description:** A targeted spell that stuns the target both from moving and looking around.
 
 ### Configuration:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-| ---------- | --------------- | ----------------- | ----------------- |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `duration` | Duration of the stun defined in server ticks. | Integer | 200 |
 | `interval` | Sets the interval of applying the stun, defined in server ticks. | Integer | 5 |
 | `stun-monitor` | Defines if the stun spell should stun the target's monitor movement. | Boolean | true |
