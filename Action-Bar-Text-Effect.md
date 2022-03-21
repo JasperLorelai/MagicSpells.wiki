@@ -1,15 +1,15 @@
 **Description:** Shows a message on your action bar.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ActionBarTextEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ActionBarTextEffect.java)
 
-### Configuration:
+## Configuration:
 
-|  **Option** |                        **Description**                        | **Default Value** |
-|:-----------:|:-------------------------------------------------------------:|:-----------------:|
-|  `message`  | Text to display. Supports color code and variable replacement.|        null       |
-| `broadcast` | Defines if this message should be broadcasted to all players. |       false       |
+| Option | Description | Default Value |
+|---|---|---|
+| `message` | Text to display. Supports color code and variable replacement. | null |
+| `broadcast` | Defines if this message should be broadcast to all players. | false |
 
-### Example:
+## Example:
 ```yaml
 actionbar:
     spell-class: ".instant.DummySpell"
