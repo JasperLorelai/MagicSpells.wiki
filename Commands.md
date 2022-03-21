@@ -19,7 +19,7 @@
 - **Granted by default to:** OPs
 
 #### /ms resetcd [player/*] [spell/*]
-- **Description:** Reset cooldown of all all players or a player for a spell or all spells.
+- **Description:** Reset cooldown of all players or a player for a spell or all spells.
 - **Permission:** `magicspells.command.resetcd`
 - **Granted by default to:** OPs
 
@@ -65,7 +65,7 @@
 - **Granted by default to:** OPs
 
 #### /ms resetcd [player/*] [spell/*]
-- **Description:** Reset cooldown of all all players or a player for a spell or all spells.
+- **Description:** Reset cooldown of all players or a player for a spell or all spells.
 - **Permission:** `magicspells.command.resetcd`
 - **Granted by default to:** OPs
 
