@@ -1,26 +1,26 @@
 # **FarmSpell**
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/FarmSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/FarmSpell.java)
 
-Targeted Spell. Makes crops grow around the target location.
+Targeted Spell. Make crops grow around the target location.
 
 ### Configuration Options:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| crop-type  | The crop type to grow if the farmland is empty. | wheat |
-| radius | Radius of the growth. | 3 |
-| growth | Growth value. | 1 |
-| targeted | If set to false, the growth location will be set to player's current location. | false |
-| grow-wart | Whether the spell should grow warts. | false |
-| grow-wheat | Whether the spell should grow wheat. | true |
-| grow-carrots | Whether the spell should grow carrots. | true |
-| grow-potatoes | Whether the spell should grow potatoes. | true |
-| grow-beetroot | Whether the spell should grow beetroot. | false |
+| Option | Description | Default Value |
+|---|---|---|
+| `crop-type` | The crop type to grow if the farmland is empty. | wheat |
+| `radius` | Radius of the growth. | 3 |
+| `growth` | Growth value. | 1 |
+| `targeted` | If set to false, the growth location will be set to player's current location. | false |
+| `grow-wart` | Whether the spell should grow warts. | false |
+| `grow-wheat` | Whether the spell should grow wheat. | true |
+| `grow-carrots` | Whether the spell should grow carrots. | true |
+| `grow-potatoes` | Whether the spell should grow potatoes. | true |
+| `grow-beetroot` | Whether the spell should grow beetroot. | false |
 
 ### Spell Default:
 
-````yaml
+```yaml
 farm:
     spell-class: ".targeted.FarmSpell"
     name: farm
@@ -37,4 +37,4 @@ farm:
     str-cost: 75 mana and 2 wheat seeds
     str-cast-self: The crops around you grow quickly.
     str-no-target: There are no crops nearby.
-````
+```
