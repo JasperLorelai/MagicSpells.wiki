@@ -1,21 +1,22 @@
 # Zap Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ZapSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ZapSpell.java)
 
-#### Targeted spell that instantly breaks the block the caster is looking at.
+Targeted spell that instantly breaks the block the caster is looking at.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| allowed-block-types | A list of allowed block types to break. | null |
-| disallowed-block-types | A list of block types not allowed to be broken. | "bedrock, lava, water" |
-| str-cant-zap | Message to send when the caster is unable to zap the targeted block. | "" |
-| drop-block | Whether to drop the block or not. | false |
-| drop-normal | Whether to drop the normal type of that block. | true |
-| check-plugins | Check block related plugins? | true |
-| play-break-effect | Whether to play the block break effect when casted. | true |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `allowed-block-types` | A list of allowed block types to break. | null |
+| `disallowed-block-types` | A list of block types not allowed to be broken. | "bedrock, lava, water" |
+| `str-cant-zap` | Message to send when the caster is unable to zap the targeted block. | "" |
+| `drop-block` | Whether to drop the block or not. | false |
+| `drop-normal` | Whether to drop the normal type of that block. | true |
+| `check-plugins` | Check block related plugins? | true |
+| `play-break-effect` | Whether to play the block break effect when casted. | true |
 
-Example:
-````yaml
+## Example:
+```yaml
 zap:
     spell-class: ".targeted.ZapSpell"
     name: zap
@@ -33,5 +34,4 @@ zap:
     str-cast-self: You zapped a block.
     str-cant-zap: You can't zap that.
     str-no-target: No target found.
-````
-
+```
