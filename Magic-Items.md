@@ -29,14 +29,14 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 
 ### General Configuration Options
 | Option | Description | Variable Type | Default |
-|:------:|:------------|:-------------:|:-------:|
+|---|---|---|---|
 | `type` | Material name, as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
 | `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell), they will be parsed. | String | - |
 | `amount` | The amount of the item. | Integer | 1 |
 | `lore` | A list of strings representing the item's lore. Its capabilities are the same as above. | List | - |
 | `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | List | - |
 | `custom-model-data` | The item's custom model data. | Integer | 0 |
-| `hide-tooltip` | Defines whether all of the item's flags should be hidden. | Boolean | false |
+| `hide-tooltip` | Defines whether all the item's flags should be hidden. | Boolean | false |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | false |
 | `repair-cost` | The item's repair cost. | Integer | 0 |
 | `unbreakable` | Whether the item is unbreakable. | Boolean | false |
@@ -85,9 +85,9 @@ Would only match redstone items that do **not** have a custom name, lore or ench
 ### Specific Configuration Options
 
 #### Items with Durability
-| Option | Description | Variable Type | Default |
-|:------:|:------------|:-------------:|:-------:|
-| `durability` | The item's durability damage; items with full durability have a damage of 0. | Integer | 0 |
+| Option | Description |
+|---|---|
+| `durability` | The item's durability damage; items with full durability have a damage of 0. |
 
 ```yml
 magic-items:
@@ -98,11 +98,11 @@ magic-items:
 ```
 
 #### Potions
-| Option | Description | Variable Type | Default |
-|:------:|:------------|:-------------:|:-------:|
-| `potion-effects` | A string list of status effects from. Format: `<potion effect type> (level) [duration] [ambient]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List | - |
-| `potion-color` | Color (hex code) of the potion. | String | - |
-| `potion-data` | Base potion data of the potion. Format: `<potion type> [extended/upgraded]`. A list of potion types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html). |String | - |
+| Option | Description | Variable Type |
+|---|---|---|
+| `potion-effects` | A string list of status effects from. Format: `<potion effect type> (level) [duration] [ambient]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List |
+| `potion-color` | Color (hex code) of the potion. | String |
+| `potion-data` | Base potion data of the potion. Format: `<potion type> [extended/upgraded]`. A list of potion types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html). | String |
 
 ```yml
 magic-items:
@@ -116,9 +116,9 @@ magic-items:
 ```
 
 #### Suspicious Stew
-| Option | Description | Variable Type | Default |
-|:------:|:------------|:-------------:|:-------:|
-| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List | - |
+| Option | Description | Variable Type |
+|---|---|---|
+| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List |
 
 ```yml
 magic-items:
@@ -130,8 +130,8 @@ magic-items:
 ```
 
 #### Firework Stars
-|  Option | Description | Variable Type | Default |
-|:-------:|:------------|:-------------:|:-------:|
+| Option | Description | Variable Type | Default |
+|---|---|---|---|
 | `firework-type` | Type of the firework, as defined [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). | String | - |
 | `trail` | Should the firework have a trail? | Boolean | false |
 | `flicker` | Should the firework flicker? | Boolean | false |
@@ -150,11 +150,10 @@ magic-items:
 ```
 
 #### Fireworks
-|  Option | Description | Variable Type | Default |
-|:-------:|:------------|:-------------:|:-------:|
+| Option | Description | Variable Type | Default |
+|---|---|---|---|
 | `firework-effects` | Firework effects of the rocket. Format: `<type> <trail> <flicker> <colors> [fade-colors]`. | List | - |
 | `power` | Power of the firework rocket (0 - 128). | Integer | 0 |
-
 
 ```yml
 magic-items:
@@ -168,9 +167,9 @@ magic-items:
 ```
 
 #### Leather Armor
-| Option | Description | Variable Type | Default |
-|:------:|:------------|:-------------:|:-------:|
-| `color` | Color (hex code) of the leather armor. | String | - |
+| Option | Description | Variable Type |
+|---|---|---|
+| `color` | Color (hex code) of the leather armor. | String |
 
 ```yml
 magic-items:
@@ -181,12 +180,12 @@ magic-items:
 ```
 
 #### Skulls
-| Option | Description | Variable Type | Default |
-|:------:|:------------|:-------------:|:-------:|
-| `skull-owner` | The name of the skull's owner. Must be defined if `uuid` is not defined for texture to apply. | String | - |
-| `uuid` | The UUID of the skull owner. Must be defined if `skull-owner` is not defined for texture to apply. | String | - |
-| `texture` | The skull's texture. | String | - |
-| `signature` | The signature for the skull's texture. | String | - |
+| Option | Description |
+|---|---|
+| `skull-owner` | The name of the skull's owner. Must be defined if `uuid` is not defined for texture to apply. |
+| `uuid` | The UUID of the skull owner. Must be defined if `skull-owner` is not defined for texture to apply. |
+| `texture` | The skull's texture. |
+| `signature` | The signature for the skull's texture. |
 
 ```yml
 magic-items:
@@ -199,11 +198,11 @@ magic-items:
 ```
 
 #### Written Books
-| Option | Description | Variable Type | Default |
-|:------:|:------------|:-------------:|:-------:|
-| `title` | Book title. | String | - |
-| `author` | Book author. | String | - |
-| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`. Supports multi-line strings, a built in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | List | - |
+| Option | Description | Variable Type |
+|---|---|---|
+| `title` | Book title. | String |
+| `author` | Book author. | String |
+| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`. Supports multi-line strings, a built in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | List |
 
 
 ```yml
@@ -223,9 +222,9 @@ magic-items:
 ```
 
 #### Banners
-| Option | Description | Variable Type | Default |
-|:------:|:------------|:-------------:|:-------:|
-| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". | List | - |
+| Option | Description |
+|---|---|
+| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". |
 
 
 ```yml
