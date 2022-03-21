@@ -1,21 +1,20 @@
 # Magnet Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/MagnetSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/MagnetSpell.java)
 
-##### Instant spell. A spell that pulls nearby items to you.
+Instant spell. A spell that pulls nearby items to you.
 
-**Configuration Options**:
+## Configuration Options:
+| Option | Description | Default Value |
+|---|---|---|
+| `radius` | Radius of the magnet spell. | 5 |
+| `velocity` | The velocity the items are being pulled at. | 1 |
+| `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | false |
+| `force-pickup` | Whether to force the pickup of the items or not. | false |
+| `remove-item-gravity` | Whether to remove gravity from items or not. | false |
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| radius | Radius of the magnet spell. | 5 |
-| velocity  | The velocity the items are being pulled at. | 1 |
-| teleport-items  | Whether to teleport the items to you or not (ignores velocity). | false |
-| force-pickup  | Whether to force the pickup of the items or not. | false |
-| remove-item-gravity  | Whether to remove gravity from items or not. | false |
-
-**Example:**
-````yaml
+## Example:
+```yaml
 magnet:
   spell-class: ".instant.MagnetSpell"
   name: magnet
@@ -30,5 +29,4 @@ magnet:
   teleport-items: false
   force-pickup: false
   remove-item-gravity: false
-
-````
+```
