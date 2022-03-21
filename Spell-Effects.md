@@ -27,24 +27,24 @@ The map keys `1` and `2` are the names of effects. The name of the effect does n
 ## Configuration
 For a spell effect to load successfully it needs to have at least a defined [`position`](#effect-positions-and-their-options) and [`effect`](#effect-types) with valid values.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
 
 ### General Configuration:
-| **Option**           	| **Description**                                                             	| **Default value**   	|
-|----------------------	|-----------------------------------------------------------------------------	|---------------------	|
-| `delay`              	| Defines delay in ticks before the effect is played.                         	| 0                   	|
-| `chance`             	| Defines chance of the effect playing.                                       	| -1 (basically 100%) 	|
-| `z-offset`           	| Defines offset of the effect location on the Z axis.                        	| 0                   	|
-| `height-offset`      	| Same as above, but for the Y axis.                                          	| 0                   	|
-| `forward-offset`     	| Same as above, but for the X axis.                                          	| 0                   	|
-| `offset`             	| Vector offset instead of the above properties. Format: "x,y,z".             	| "0,0,0"             	|
-| `relative-offset`    	| Same as above, but it's relative.                                           	| "0,0,0"             	|
-| `modifiers`          	| Modifiers which determine whether the spell effect should be played or not. 	|                     	|
-| `location-modifiers` 	| Same as above but the conditions check location.                            	|                     	|
+| Option | Description | Default value |
+|---|---|---|
+| `delay` | Defines delay in ticks before the effect is played. | 0 |
+| `chance` | Defines chance of the effect playing. | -1 (basically 100%) |
+| `z-offset` | Defines offset of the effect location on the Z axis. | 0 |
+| `height-offset` | Same as above, but for the Y axis. | 0 |
+| `forward-offset` | Same as above, but for the X axis. | 0 |
+| `offset` | Vector offset instead of the above properties. Format: "x,y,z". | "0,0,0" |
+| `relative-offset` | Same as above, but it's relative. | "0,0,0" |
+| `modifiers` | Modifiers which determine whether the spell effect should be played or not. |  |
+| `location-modifiers` | Same as above but the conditions check location. |  |
 
 ### Effect Positions (and their options):
-| **The configuration name** | **Description** |
-| -------------------------- | --------------- |
+| The configuration name | Description |
+|---|---|
 | `start` or `startcast` | Plays when the spell starts casting. This position does not wait for `cast-time` to finish. |
 | `pos1`, `position1`, `caster` or `actor` | Plays the effect at the caster's position on the successful cast. |
 | `pos2`, `position2` or `target` | Plays the effect at the target's position or targeted location if either found. |
@@ -57,20 +57,20 @@ For a spell effect to load successfully it needs to have at least a defined [`po
 | `orbit` ([Options](#orbit-position-specific-options)) | Plays the effect at orbit's location until the buff ends. |
 
 #### Line position-specific options:
-| **Options** | **Description** | **Default Value** |
-| ----------- | --------------- | ----------------- |
+| Options | Description | Default Value |
+|---|---|---|
 | `max-distance` | If the distance between the two points is greater than the max distance defined by this option the effect will not play. | 100 (Blocks) |
 | `distance-between` | Defines the distance before the next effect should be played - until the second point is reached. | 1.0 (Block distance, double value) |
 
 #### Buff position-specific options:
-| **Options** | **Description** | **Default Value** |
-| ----------- | --------------- | ----------------- |
+| Options | Description | Default Value |
+|---|---|---|
 | `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends. | 20 |
 | `modifiers` | Conditions for this spell effect to play. (It's in the buff and orbit effect position because it only supports runnable effects - these positions) | null |
 
 #### Orbit position-specific options:
-| **Options** | **Description** | **Default Value** |
-| ----------- | --------------- | ----------------- |
+| Options | Description | Default Value |
+|---|---|---|
 | `orbit-radius` | The starting radius of the orbit. | 1.0 (Block distance) |
 | `orbit-y-offset` | The starting height offset. | 0.0 (Block distance) |
 | `orbit-horiz-offset` | The starting horizontal offset. | 0.0 (Block distance) |
@@ -111,5 +111,5 @@ The effect types that have a hyperlink include special options that are specific
 * `splash` - Plays the effect when a splash potion is thrown.
 * [`title`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Title-Effect)
 * [`effectlib`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effectlib-Effect)
-* `effectlibline` - used instead of [`effectlib`](#effectlib), creates an effectlib line.
-* `effectlibentity` - used instead of [`effectlib`](#effectlib), uses an entity to play the effects while normal plays the effect every tick.
+* `effectlibline` - used instead of the `effectlib` effect. Creates an effectlib line.
+* `effectlibentity` - used instead of the `effectlib` effect. Uses an entity to play the effects while normal plays the effect every tick.
