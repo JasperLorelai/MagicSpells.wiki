@@ -2,16 +2,17 @@
 
 Buff spell that allows the user to reflect spells
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| shield-breakers | List of spells which ignore the spell | null | 
-| delayed-reflection-spells | List of spells | null | 
-| reflected-spell-power-multiplier | Power multiplier for the reflected spell | 1 | 
-| spell-power-affects-reflected-power | Whether spell power should affect reflected spell power | false | 
-| delayed-reflection-spells-use-payload-shield-breaker |  | true | 
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `shield-breakers` | List of spells which ignore the spell | null |
+| `delayed-reflection-spells` | List of spells | null |
+| `reflected-spell-power-multiplier` | Power multiplier for the reflected spell | 1 |
+| `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power | false |
+| `delayed-reflection-spells-use-payload-shield-breaker` |  | true |
 
-Example:
-````yaml
+## Example:
+```yaml
 reflect:
     spell-class: ".buff.ReflectSpell"
     name: reflect
@@ -28,4 +29,4 @@ reflect:
     str-cast-self: You feel a magical barrier surround you.
     str-cast-others: A magical barrier surrounds %a.
     str-fade: Your magical barrier fades.
-````
+```
