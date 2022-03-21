@@ -1,17 +1,18 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/RegrowSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/RegrowSpell.java)
 
 A targeted spell that regrows sheep's wool.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| wool-color | Color of the wool. | "" |
-| force-wool-color | Should it force the wool's color? | false |
-| random-wool-color | Should it make the wool color random? | false |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `wool-color` | Color of the wool. | "" |
+| `force-wool-color` | Should it force the wool's color? | false |
+| `random-wool-color` | Should it make the wool color random? | false |
 
-Example:
-````yaml
+## Example:
+```yaml
 RegrowSpell:
     spell-class: ".targeted.RegrowSpell"
     force-wool-color: true
     wool-color: white
-````
+```
