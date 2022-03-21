@@ -2,15 +2,15 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ManaRegenSpell.java)
 
-#### Buff spell that increases your mana regen rate.
+Buff spell that increases your mana regen rate.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| regen-mod-amt | The amount of additional mana to receive each mana regen "tick". | 3 |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `regen-mod-amt` | The amount of additional mana to receive each mana regen "tick". | 3 |
 
-
-Example:
-````yaml
+## Example:
+```yaml
 ManaRegen:
     spell-class: ".buff.ManaRegenSpell"
     description: Increase mana regeneration for a time.
@@ -19,4 +19,4 @@ ManaRegen:
     regen-mod-amt: 3
     str-cast-self: Your thoughts race and flow with ease!
     str-fade: Your mind returns to normal.
-````
+```
