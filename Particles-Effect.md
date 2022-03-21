@@ -1,10 +1,10 @@
 **Description:** Plays a particle effect.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/ParticlesEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/ParticlesEffect.java)
 
 ### Configuration:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-| ---------- | --------------- | ----------------- | ----------------- |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `particle-name` | the name of the particle that is displayed. | String | "" |
 | `material` | Material to use for the particle - if that particle supports material (block, falling dust, item). | String | "" |
 | `count` | The number of particles that are displayed in the effect. | Integer | 5 |
