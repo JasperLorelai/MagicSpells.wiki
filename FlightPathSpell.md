@@ -1,20 +1,20 @@
 # FlightPathSpell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/FlightPathSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/FlightPathSpell.java)
 
-##### Instant spell. A spell that makes the player mount an entity and travels to the specified location.
+Instant spell. A spell that makes the player mount an entity and travels to the specified location.
 
-**Configuration Options**:
+## Configuration Options:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| speed | The speed you travel at | 1.5 |
-| x | The x position to travel to | 0 |
-| z | The z position to travel to | 0 |
-| interval | Interval between traveling | 5 |
-| cruising-altitude | The height the caster will fly to before flying toward the target position. | 150 |
+| Option | Description | Default Value |
+|---|---|---|
+| `speed` | The speed you travel at | 1.5 |
+| `x` | The x position to travel to | 0 |
+| `z` | The z position to travel to | 0 |
+| `interval` | Interval between traveling | 5 |
+| `cruising-altitude` | The height the caster will fly to before flying toward the target position. | 150 |
 
-## **Example:**
+## Example:
 ```yaml
 flightpath:
     spell-class: ".instant.FlightPathSpell"
