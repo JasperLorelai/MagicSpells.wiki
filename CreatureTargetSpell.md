@@ -1,11 +1,11 @@
 ## Description
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/CreatureTargetSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CreatureTargetSpell.java)
 
 Targeted spell - If the caster is a mob it will cast a spell on the mob's current target.
 
-## Spell Example
-````yaml
+## Spell Example:
+```yaml
 mythicmob-ability1:
     spell-class: ".targeted.CreatureTargetSpell"
     spell: combust
@@ -17,4 +17,4 @@ combust:
     fire-tick-damage: 1
     prevent-immunity: true
     target-players: true
-````
+```
