@@ -2,17 +2,17 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ResistSpell.java)
 
-#### Buff spell that reduces the amount of damage taken from specified sources.
+Buff spell that reduces the amount of damage taken from specified sources.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| spell-damage-types | A list of the types of damage to reduce, specifically from spells. | null |
-| normal-damage-types | A general list of damage types to reduce globally. List of damage types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | null |
-| multiplier | How much to reduce the damage taken. Accepts decimal values; use a number below 1 to make it reduce damage. 0.5, for example, will reduce incoming damage by 50%. | 0.5 |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `spell-damage-types` | A list of the types of damage to reduce, specifically from spells. | null |
+| `normal-damage-types` | A general list of damage types to reduce globally. List of damage types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | null |
+| `multiplier` | How much to reduce the damage taken. Accepts decimal values; use a number below 1 to make it reduce damage. 0.5, for example, will reduce incoming damage by 50%. | 0.5 |
 
-
-Example:
-````yaml
+## Example:
+```yaml
 Pavise:
     spell-class: ".buff.ResistSpell"
     duration: 6
@@ -22,4 +22,4 @@ Pavise:
     normal-damage-types:
         - ENTITY_ATTACK
     multiplier: 0.5
-````
+```
