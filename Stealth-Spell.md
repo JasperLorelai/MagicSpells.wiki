@@ -2,11 +2,11 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/StealthSpell.java)
 
-#### Buff spell that makes you unable to be targeted by mobs.
+Buff spell that makes you unable to be targeted by mobs.
 This buff spell has no individual options.
 
 Example:
-````yaml
+```yaml
 stealth:
     spell-class: ".buff.StealthSpell"
     name: stealth
@@ -19,4 +19,4 @@ stealth:
     str-cost: 15 mana
     str-cast-self: You become invisble to monsters.
     str-fade: You are no longer invisible to monsters.
-````
+```
