@@ -1,7 +1,7 @@
 # Modifiers
 Modifiers allow an action to take place when a condition is met upon a spell being casted. For example, spells can require a condition to pass in order to cast successfully.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/4.0/core/src/main/java/com/nisovin/magicspells/castmodifiers)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers)
 
 ## Configuration:
 There are two types of modifier configurations:
@@ -21,16 +21,17 @@ modifiers:
     - day required$$&4It must be &6day &4for this spell to cast successfully.
 ```
 
-If you prepend the character `!` (and surround the modifier string in quotes because YAML will screech at you), the condition outcome would be inverted. Say your modifier is `day require`. An inverted version, a condition that would only pass if it's night time, could be `day deny` and `night require`, but it can also be `"!day require"`.
+If you prepend the character `!` (and surround the modifier string in quotes because YAML will screech at you), the condition outcome would be inverted. Say your modifier is `day require`. An inverted version, a condition that would only pass if it's nighttime, could be `day deny` and `night require`, but it can also be `"!day require"`.
 
 You might ask what the point of this is. There is a modifier action `castinstead (spell)` that will cast a different specified spell if the condition passes. So you could have something like `day castinstead setNight`.
 
-Some conditions do not have a dualistic sibling (e.g. night and day), an inverted version of the condition. Say you configured the modifier `facing` to cast a spell if you're facing west - you would use`facing west castinstead (spell)`. Now, if you want this other spell to only to be cast if the caster is not facing west but some other direction, you can use `"!facing west castinstead (spell)"`.
+Some conditions do not have a dualistic sibling (e.g. night and day), an inverted version of the condition. Say you configured the modifier `facing` to cast a spell if you're facing west - you would use`facing west castinstead (spell)`. Now, if you want this other spell to only be cast if the caster is not facing west but some other direction, you can use `"!facing west castinstead (spell)"`.
 
 ## Conditions:
 Some conditions don't require a condition variable. If they do it will be specified throughout this documentation as  "**ConditionVar**".
-| **Condition** | **Description** |
-|-|-|
+
+| Condition | Description |
+|---|---|
 | `absorption` | **ConditionVar** format: [`[operator]`](#operator)`[number]` |
 | `advancement` | Passes if the entity has the advancement defined in **ConditionVar**. Remember that minecraft advancements must start with `minecraft:` namespace key. |
 | `age` | **ConditionVar** accepts `baby` or `adult` |
@@ -44,7 +45,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. **ConditionVar** format: `world,x,y,z,magicItem`. |
 | `collection` | More information about collections can be found [on this guide](http://magicspells.site.nfoservers.com/forums/discussion/6/tutorial-modifiers-ii-modifier-collections#latest). |
-| `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "__" or you can check it maches the value of an ms string variable value with `%var:stringVar%`. |
+| `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "__" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. |
 | `customnamevisible` | Passes if the entity's custom name is visible. |
 | `day` | Passes if time is greater than `0` and less than `13000`. |
 | `disguised` | Passes if the player is presently disguised using a [Disguise spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DisguiseSpell) which has the internal spell name defined with **ConditionVar**. |
@@ -75,7 +76,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `inregion` | Passes if the entity is inside the WorldGuard region specified in **ConditionVar** with the format: `world:regionName` |
 | `isnpc` | Passes if the target is an NPC. |
 | `lastdamagetype` | Passes if the entity's last [Damage Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) matches the one specified in **ConditionVar**. |
-| `lastlife` | Checks the alive time of the previus life, which is specified in ticks using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
+| `lastlife` | Checks the alive time of the previous life, which is specified in ticks using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `leaping` | Passes if the entity is in air because their velocity was changed by the leap spell specified in **ConditionVar** (the internal name). |
 | `level` | Checks the user's level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `lightlevel` | Checks the entity's light level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
@@ -153,22 +154,22 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 
 
 ## Actions:
-| Action                             | Description                                                                                                         | Value                                                              |
-|------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
-| `required` or `require`            | If the condition fails to pass, the spell will fail.                                                                | Empty.                                                             |
-| `denied` or `deny`                 | If the condition passes, the spell will fail.                                                                       | Empty.                                                             |
-| `power` or `empower` or `multiply` | If the condition passes, the Spell Power will be multiplied by the amount specified in **Value**.                          | Spell Power (Float)                                                |
-| `addpower` or `add`                | If the condition passes, the amount specified in **Value** will be added on the current Spell Power.                | Spell Power (Float)                                                |
-| `cooldown`                         | If the condition passes, the spell's cooldown will be set to the amount specified in **Value**.                     | Cooldown Seconds (Float)                                           |
-| `reagents`                         | If the condition passes, the spell's reagent cost quantity will be multiplied by the amount specified in **Value**. | Multiplier (Float)                                                 |
-| `casttime`                         | If the condition passes, the spell's `cast-time` will be set to the amount specified in **Value**.                  | Cast Time seconds (Float)                                          |
-| `stop`                             | If the condition passes, no other modifiers for the spell will be processed.                                        | Empty.                                                             |
-| `continue`                         | If the condition fails to pass, no other modifiers for the spell will be processed.                                 | Empty.                                                             |
-| `cast`                             | If the condition passes, the spell specified in **Value** will be cast.                                             | Internal Spell Name                                                |
-| `castinstead`                      | If the condition passes, the spell specified in **Value** will be cast instead of this spell.                       | Internal Spell Name                                                |
-| `variable`                         | If the condition passes, the variable modification specified in **Value** will be done.                             | Format: `[:];[=\|+\|*\|/\|^\|%\|?][-]:]>` (Example: `varName;=10`) |
-| `string`                           | If the condition passes, the string variable specified in **Value** will be set to the value also specified there.  | Format: `stringVar newValue`.                                      |
+| Action | Description | Value |
+|---|---|---|
+| `required` or `require` | If the condition fails to pass, the spell will fail. | Empty. |
+| `denied` or `deny` | If the condition passes, the spell will fail. | Empty. |
+| `power` or `empower` or `multiply` | If the condition passes, the Spell Power will be multiplied by the amount specified in **Value**. | Spell Power (Float) |
+| `addpower` or `add` | If the condition passes, the amount specified in **Value** will be added on the current Spell Power. | Spell Power (Float) |
+| `cooldown` | If the condition passes, the spell's cooldown will be set to the amount specified in **Value**. | Cooldown Seconds (Float) |
+| `reagents` | If the condition passes, the spell's reagent cost quantity will be multiplied by the amount specified in **Value**. | Multiplier (Float) |
+| `casttime` | If the condition passes, the spell's `cast-time` will be set to the amount specified in **Value**. | Cast Time seconds (Float) |
+| `stop` | If the condition passes, no other modifiers for the spell will be processed. | Empty. |
+| `continue` | If the condition fails to pass, no other modifiers for the spell will be processed. | Empty. |
+| `cast` | If the condition passes, the spell specified in **Value** will be cast. | Internal Spell Name |
+| `castinstead` | If the condition passes, the spell specified in **Value** will be cast instead of this spell. | Internal Spell Name |
+| `variable` | If the condition passes, the variable modification specified in **Value** will be done. | Format: `[:];[=\|+\|*\|/\|^\|%\|?][-]:]>` (Example: `varName;=10`) |
+| `string` | If the condition passes, the string variable specified in **Value** will be set to the value also specified there. | Format: `stringVar newValue`. |
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
 #### [**Back To Top**](#configuration)
