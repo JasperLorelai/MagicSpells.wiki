@@ -1,14 +1,14 @@
 **Description:** Plays a title on your screen.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/effecttypes/TitleEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/TitleEffect.java)
 
 ### Configuration:
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
+| Option | Description | Default Value |
+|---|---|---|
 | `fade-in` | Time it takes for the title to fade in. | 10 |
 | `stay` | Duration of the title. | 40 |
 | `fade-out` | Time it takes for the title to fade out. | 10 |
-| `broadcast` | Defines if this message should be broadcasted to all players. | false |
+| `broadcast` | Defines if this message should be broadcast to all players. | false |
 
 ### Example:
 ```yaml
