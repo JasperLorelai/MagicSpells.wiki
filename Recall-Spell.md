@@ -1,20 +1,21 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/RecallSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/RecallSpell.java)
 
 Instant spell that teleports the caster to the location they marked with the Mark Spell.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- | 
-| mark-spell | The internal name (the config header key name) of the Mark Spell that this spell is associated with. | mark |
-| max-range | The max range a player can be from their mark to teleport to it. A value of 0 is infinite range. | 0 |
-| use-bed-location | If this is true, the caster will be teleported to their bed location instead of a location marked with the Mark Spell. | false |
-| allow-cross-world | Whether a player can recall to a mark in a different world than the one they are currently in. | true |
-| str-no-mark |	Message that appears if the caster has no mark to teleport to. | You have no mark to recall to. |
-| str-too-far | Message that appears if the max-range is greater than 0 and the player is too far away from their mark. | Your mark is too far away. |
-| str-other-world | Message that appears if allow-cross-world is false and the player is in the wrong world. | Your mark is in another world. |
-| str-recall-failed | Message that appears if the recall fails (generally if it is blocked by another plugin). | Could not recall. |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `mark-spell` | The internal name (the config header key name) of the Mark Spell that this spell is associated with. | mark |
+| `max-range` | The max range a player can be from their mark to teleport to it. A value of 0 is infinite range. | 0 |
+| `use-bed-location` | If this is true, the caster will be teleported to their bed location instead of a location marked with the Mark Spell. | false |
+| `allow-cross-world` | Whether a player can recall to a mark in a different world than the one they are currently in. | true |
+| `str-no-mark` | Message that appears if the caster has no mark to teleport to. | You have no mark to recall to. |
+| `str-too-far` | Message that appears if the max-range is greater than 0 and the player is too far away from their mark. | Your mark is too far away. |
+| `str-other-world` | Message that appears if allow-cross-world is false and the player is in the wrong world. | Your mark is in another world. |
+| `str-recall-failed` | Message that appears if the recall fails (generally if it is blocked by another plugin). | Could not recall. |
 
-Example:
-````yaml
+## Example:
+```yaml
 recall:
     spell-class: ".instant.RecallSpell"
     name: recall
@@ -34,4 +35,4 @@ recall:
     str-other-world: You cannot recall to another world.
     str-too-far: Your marked location is too far away.
     str-cast-others: "%a disappears!"
-````
+```
