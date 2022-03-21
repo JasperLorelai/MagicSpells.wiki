@@ -1,28 +1,29 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/HomingProjectileSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HomingProjectileSpell.java)
 
 Targeted spell that shoots a homing missile made of a projectile.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |
-| projectile-type | The type of projectile. For more information, see below. | arrow | 
-| relative-offset | Relative offset applied at the start location. | "0.5,0.5,0" |
-| target-relative-offset | Relative offset applied at the target location. | "0.5,0.5,0" |
-| tick-interval | How often to play the particle effect and check hitboxes (in ticks) | 1 |  
-| spell-interval | Used with the hit-air-during option, casts the spell-on-hit-air each defined ticks | 20 |  
-| special-effect-interval | How often to play the particle effects (in ticks) | 0 |
-| intermediate-special-effect-locations | How often to play the particle effects between travelled locations (in ticks) | 0 |
-| velocity | The velocity of the missile. | 1 |
-| hit-radius | How far from the center of the missile to look for entities to hit. | 2 |  
-| vertical-hit-radius | How far vertically from the center of the missile to look for entities to hit. | 2 |
-| stop-on-modifier-fail | Whether the missile should disappear if homing-modifiers will fail | true |
-| max-duration | The maximum duration this missile is allowed to exist. (in seconds) | 20 | 
-| spell | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |  
-| spell-on-hit-air | The spell to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires spell-interval) | "" | 
-| projectile-name | Name of the projectile | "" | 
-| spell-on-hit-ground | The spell to cast when the missile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" | 
-| spell-on-modifier-fail | The spell to cast when the missile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires homing-modifiers) | "" |  
-| spell-after-duration | The spell to cast when the missile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
-| homing-modifiers | Modifier list for the missile, if modifier check wont pass, the missile will stop flying. | null | 
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `projectile-type` | The type of projectile. For more information, see below. | arrow |
+| `relative-offset` | Relative offset applied at the start location. | "0.5,0.5,0" |
+| `target-relative-offset` | Relative offset applied at the target location. | "0.5,0.5,0" |
+| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | 1 |
+| `spell-interval` | Used with the hit-air-during option, casts the spell-on-hit-air each defined ticks | 20 |
+| `special-effect-interval` | How often to play the particle effects (in ticks) | 0 |
+| `intermediate-special-effect-locations` | How often to play the particle effects between travelled locations (in ticks) | 0 |
+| `velocity` | The velocity of the missile. | 1 |
+| `hit-radius` | How far from the center of the missile to look for entities to hit. | 2 |
+| `vertical-hit-radius` | How far vertically from the center of the missile to look for entities to hit. | 2 |
+| `stop-on-modifier-fail` | Whether the missile should disappear if homing-modifiers will fail | true |
+| `max-duration` | The maximum duration this missile is allowed to exist. (in seconds) | 20 |
+| `spell` | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |
+| `spell-on-hit-air` | The spell to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires spell-interval) | "" |
+| `projectile-name` | Name of the projectile | "" |
+| `spell-on-hit-ground` | The spell to cast when the missile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
+| `spell-on-modifier-fail` | The spell to cast when the missile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires homing-modifiers) | "" |
+| `spell-after-duration` | The spell to cast when the missile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
+| `homing-modifiers` | Modifier list for the missile, if modifier check wont pass, the missile will stop flying. | null |
 
 **Projectile Types**
 * Arrow
@@ -45,8 +46,8 @@ Targeted spell that shoots a homing missile made of a projectile.
 * Trident
 * Witherskull
 
-Example:
-````yaml
+## Example:
+```yaml
 Homing-Projectile:
     spell-class: ".targeted.HomingProjectileSpell"
     name: "Homing Projectile"
@@ -92,4 +93,4 @@ DMG_HOMING_PROJECTILE:
     ignore-armor: true
     check-plugins: true
     can-target: players,nonplayers
-````
+```
