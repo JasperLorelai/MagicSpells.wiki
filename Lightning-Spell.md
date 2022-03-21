@@ -1,20 +1,21 @@
 # Lightning Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/LightningSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/LightningSpell.java)
 
-#### Targeted spell that casts a lightning strike on the targeted block or player.
+Targeted spell that casts a lightning strike on the targeted block or player.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |
-| additional-damage | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | 0 |
-| zap-pigs | Whether the bolt should be able to turn pigs into zombie pigmen. | true |
-| no-damage | Whether the initial strike should deal damage or not. | false |
-| check-plugins | Whether the spell should check damage related plugins. | true |
-| charge-creepers | Whether the bolt should be able to charge creepers. | true |
-| require-entity-target | Whether to require a target to strike the lightning bolt on, or to target the ground. | false |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | 0 |
+| `zap-pigs` | Whether the bolt should be able to turn pigs into zombie pigmen. | true |
+| `no-damage` | Whether the initial strike should deal damage or not. | false |
+| `check-plugins` | Whether the spell should check damage related plugins. | true |
+| `charge-creepers` | Whether the bolt should be able to charge creepers. | true |
+| `require-entity-target` | Whether to require a target to strike the lightning bolt on, or to target the ground. | false |
 
-Example:
-````yaml
+## Example:
+```yaml
 lightning:
     spell-class: ".targeted.LightningSpell"
     name: lightning
@@ -32,5 +33,4 @@ lightning:
     str-cast-self: You call down lightning.
     str-cast-others: "%a calls down lightning."
     str-no-target: No target found.
-````
-
+```
