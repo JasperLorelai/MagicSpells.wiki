@@ -1,10 +1,10 @@
 **Description:** Creates a 'cloud' of particles.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/master/src/com/nisovin/magicspells/spelleffects/ParticleCloudEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/ParticleCloudEffect.java)
 
 ### Configuration:
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
+| Option | Description | Default Value |
+|---|---|---|
 | `duration` | How long should the cloud last (in ticks) | 60 |
 | `radius-per-tick` | How much bigger should the radius get every tick? | 0 |
 | `particle` | The particle name to use for the cloud | EXPLOSION_NORMAL |
