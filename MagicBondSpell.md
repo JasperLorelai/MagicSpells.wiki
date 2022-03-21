@@ -1,20 +1,21 @@
 # MagicBondSpell Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/MagicBondSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/MagicBondSpell.java)
 
-#### Targeted spell, creates a bond between the caster and targeted player which makes the target cast the same spells the caster does.
+Targeted spell, creates a bond between the caster and targeted player which makes the target cast the same spells the caster does.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |
-| duration | Duration of the spell (in ticks). | 200 |
-| str-duration | Message sent to the caster and targeted player when the bond is over. | "" |
-| spells | Spell list for the targeted player to cast. | none |
-| denied-spells | Denied spell list for the targeted player to cast. | none |
-| spell-tags | Spell tag list for the targeted player to cast. | none  |
-| denied-spell-tags | Denied spell tag list for the targeted player to cast. | none |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `duration` | Duration of the spell (in ticks). | 200 |
+| `str-duration` | Message sent to the caster and targeted player when the bond is over. | "" |
+| `spells` | Spell list for the targeted player to cast. | none |
+| `denied-spells` | Denied spell list for the targeted player to cast. | none |
+| `spell-tags` | Spell tag list for the targeted player to cast. | none |
+| `denied-spell-tags` | Denied spell tag list for the targeted player to cast. | none |
 
-Example:
-````yaml
+## Example:
+```yaml
 Magic-Bond:
     spell-class: ".targeted.MagicBondSpell"
     duration: 200
@@ -29,5 +30,4 @@ Magic-Bond:
             vert-spread: 0.1
             speed: 0.04
             count: 2
-````
-
+```
