@@ -8,19 +8,19 @@ You can find a list of enchantment names [here.](https://hub.spigotmc.org/javado
 
 **Parent:** _InstantSpell_
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/EnchantSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/EnchantSpell.java)
 
-Configuration:
+## Configuration:
 
 | Option | Description | Default Value |
-| ------ | ----------- | ------------- |
-| enchantments | Which enchantments to use for the spell, and what level they are. | null |
-| safe-enchants | Whether to use safe enchants | true |
+|---|---|---|
+| `enchantments` | Which enchantments to use for the spell, and what level they are. | null |
+| `safe-enchants` | Whether to use safe enchants | true |
 
 
-### Spell Example
+## Spell Example:
 
-```
+```yml
 Holy_Sword:
     spell-class: ".instant.EnchantSpell"
     enchantments:
@@ -31,7 +31,7 @@ Holy_Sword:
 
 ### Notes:
 The formatting for the enchantment list is unlike most other spells, which may have you do something like:
-```
+```yaml
 enchantments:
      - "DAMAGE_ALL 5"
 ```
