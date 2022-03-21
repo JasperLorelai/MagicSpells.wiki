@@ -4,8 +4,8 @@
 
 ## Configuration:
 
-| **Option** | **Description** | **Data Type** | **Default Value** |
-|-|-|-|-|
+| Option | Description | Data Type | Default Value |
+|---|---|---|---|
 | `block-type` | Name of the block that the spell will search for. | String | `""` |
 | `radius` | Radius in which the spell will attempt to search for blocks. | Integer | `4` |
 | `max-blocks` | Maximum number of blocks the spell will search for. | Integer | `0` |
@@ -14,7 +14,7 @@
 | `str-not-found` | String sent to caster if no blocks are found. | String | `"No blocks target found"` |
 | `power-affects-radius` | Whether or not Spell Power affects the spell's radius. | Boolean | `true` |
 
-#### Example:
+## Example:
 ```yaml
 variables:
     ironoresfound:
