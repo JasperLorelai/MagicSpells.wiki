@@ -1,6 +1,7 @@
-**This section details the [`general.yml`](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/resources/general.yml) file and all the options within it.**.
-| **Option** | **Description** | **Default Value** |
-| ---------- | --------------- | ----------------- |
+**This section details the [`general.yml`](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/resources/general.yml) file and all the options within it.**
+
+| Option | Description | Default Value |
+|---|---|---|
 | `debug` | Turns on the debug feature. This will print out a lot of extra information in the console when using the plugin. | `false` |
 | `debug-null` | Defines if MagicSpells should debug null throwables. | `true` |
 | `debug-number-format` | Defines if MagicSpells should debug number formatting throwables. | `true` |
@@ -19,7 +20,7 @@
 | `separate-player-spells-per-world` | Whether to create separate spellbooks for a player per world. This would allow you to have different kinds of spell sets per world. | `false` |
 | `allow-cycle-to-no-spell` | The option to let players cycle to "no spell" on any bound item. | `false` |
 | `reverse-bow-cycle-buttons` | Defines if cycling spells while holding a bow should function with reverse buttons - left to cycle, right to cast. | `false` |
-| `bow-cycle-spells-sneaking` | Defines if nows should cycle spells while the player is sneaking instead. | `false` |
+| `bow-cycle-spells-sneaking` | Defines if bows should cycle spells while the player is sneaking instead. | `false` |
 | `always-show-message-on-cycle` | The option to always show str-spell-change when cycling through spells. | `false` |
 | `only-cycle-to-castable-spells` | This option determines whether the player will be able to scroll through all spells bound to that item, or only the ones that they know. | `true` |
 | `spell-icon-slot` | Defines the slot where to display the spell icon on. | `-1` |
@@ -49,7 +50,7 @@
 | `cast-on-animate` | Defines if MagicSpells cast items should activate on arm animation instead of real clicks. | `false` |
 | `use-exp-bar-as-cast-time-bar` | Whether to use the exp bar as a cast time bar. When waiting for a cast time to go through, the bar will slowly move from left to right as if being filled with exp. It will revert to its normal state after the spell has been cast. | `true` |
 | `cooldowns-persist-through-reload` | Whether to force cooldowns to remain as they were through a reload of the plugin. | `true` |
-| `entity-names` | Documented below. | |
+| `entity-names` | Documented below. |  |
 | `sound-on-cooldown` | Defines the sound to be played when a spell fails to be casted because of active cooldown. | "" |
 | `sound-missing-reagents` | Defines the sound to be played when a spell fails to be casted because of missing reagents. | "" |
 | `str-unknown-spell` | The string message sent if a player attempts to cast a spell they don't know. | You do not know a spell with that name. |
@@ -73,7 +74,7 @@
 | `enable-logging` | Defines if the MagicSpells logger should be enabled - the logger writes to log files in root. | `false` |
 
 **The section below is a list of `entity-names`. They are used in strings to represent names of entities by default.**
-````yaml
+```yaml
 entity-names:
     zombie: an ugly zombie
     skeleton: a scary skeleton
@@ -99,4 +100,4 @@ entity-names:
     mushroomcow: a deformed cow
     squid: a slimy squid
     irongolem: a friendly iron golem
-````
+```
