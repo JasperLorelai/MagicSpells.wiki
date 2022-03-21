@@ -6,18 +6,16 @@
 
 The Location Spell casts another spell at a configured location. Rather than use the caster's position or where they are looking, this spell will **always** cast at the configured location and cannot be redirected.
 
+## Configuration Options:
+| Option | Description | Default Value |
+|---|---|---|
+| `location` | The location at which the spell will cast, written as worldname,x,y,z,yaw,pitch. | world,0,0,0 |
+| `spell` | The spell to cast at the configured location. |  |
 
-**Configuration Options**:
-
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| location  | The location at which the spell will cast, written as worldname,x,y,z,yaw,pitch.  |  world,0,0,0  |
-| spell  | The spell to cast at the configured location.  |    |
-
-**Example:**
-````yaml
+## Example:
+```yaml
 location:
   spell-class: ".LocationSpell"
   location: world,0,0,0
   spell: blink
-````
+```
