@@ -1,26 +1,26 @@
 # **GeyserSpell**
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/GeyserSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/GeyserSpell.java)
 
 ### Description:
 Targeted spell. Create a block geyser that shoots your enemy into the air.
 
 ### Configuration Options:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| geyser-type | The block used in the geyser. | water |
-| damage | Damage dealt by the geyser. | 0 |
-| velocity | Velocity applied to the entity. | 10 |
-| geyser-height | Height of the geyser. | 4 |
-| animation-speed | The animated speed of the geyser. | 2 |
-| ignore-armor | Should the spell's damage ignore armor? | false |
-| check-plugins | Should the spell check damage related plugins? | true |
-| avoid-damage-modification | Should the spell avoid damage modification? | false |
+| Option | Description | Default Value |
+|---|---|---|
+| `geyser-type` | The block used in the geyser. | water |
+| `damage` | Damage dealt by the geyser. | 0 |
+| `velocity` | Velocity applied to the entity. | 10 |
+| `geyser-height` | Height of the geyser. | 4 |
+| `animation-speed` | The animated speed of the geyser. | 2 |
+| `ignore-armor` | Should the spell's damage ignore armor? | false |
+| `check-plugins` | Should the spell check damage related plugins? | true |
+| `avoid-damage-modification` | Should the spell avoid damage modification? | false |
 
 ### Spell Default:
 
-````yaml
+```yaml
 geyser:
     spell-class: ".targeted.GeyserSpell"
     name: geyser
@@ -41,4 +41,4 @@ geyser:
     str-cost: 10 mana
     str-cast-self: You create a geyser at your enemy's feet.
     str-no-target: No target found.
-````
+```
