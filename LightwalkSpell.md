@@ -1,7 +1,7 @@
 # LightwalkSpell
 
 ### Description:
-The Lightwalk spell is an buff spell that creates a glowstone below the caster and follows the caster.
+The Lightwalk spell is a buff spell that creates a glowstone below the caster and follows the caster.
 
 ### Configuration Options:
 **N/A**
@@ -10,7 +10,7 @@ The Lightwalk spell is an buff spell that creates a glowstone below the caster a
 
 ## Example
 
-````yaml
+```yaml
 lightwalk:
     spell-class: ".buff.LightwalkSpell"
     name: Lightwalk
@@ -18,4 +18,4 @@ lightwalk:
     str-cast-self: "Lightwalk enabled"
     str-fade: "Lightwalk disabled"
     cancel-on-death: true
-````
+```
