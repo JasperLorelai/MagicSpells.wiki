@@ -1,19 +1,20 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/CarpetSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CarpetSpell.java)
 
 Summon a carpet at your targeted location.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |
-| block | What the platform is made of. | white_carpet |
-| radius | Radius of the platform (in blocks). | 1 |
-| duration | Duration of the platform (int ticks). | 0 |
-| touch-check-interval | How often should it check players touching the carpet? (int ticks) | 3 |
-| circle | Whether the carpets should form a circle. | false |
-| remove-on-touch | Whether the carpets should disappear when someone touches it. | true |
-| spell-on-touch | Internal name of the spell cast when someone touches the carpet. | "" |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `block` | What the platform is made of. | white_carpet |
+| `radius` | Radius of the platform (in blocks). | 1 |
+| `duration` | Duration of the platform (int ticks). | 0 |
+| `touch-check-interval` | How often should it check players touching the carpet? (int ticks) | 3 |
+| `circle` | Whether the carpets should form a circle. | false |
+| `remove-on-touch` | Whether the carpets should disappear when someone touches it. | true |
+| `spell-on-touch` | Internal name of the spell cast when someone touches the carpet. | "" |
 
-Example:
-````yaml
+## Example:
+```yaml
 carpet:
     spell-class: ".targeted.CarpetSpell"
     range: 100
@@ -23,4 +24,4 @@ carpet:
     touch-check-interval: 20
     remove-on-touch: true
     circle: true
-````
+```
