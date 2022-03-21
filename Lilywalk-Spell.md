@@ -5,7 +5,7 @@ Spell Power does not affect this spell.
 This buff spell has no individual options.
 
 Example:
-````yaml
+```yaml
 lilywalk:
     spell-class: ".buff.LilywalkSpell"
     name: lilywalk
@@ -23,4 +23,4 @@ lilywalk:
     str-cast-self: You can now walk on water!
     str-cast-others: "%a can now walk on water!"
     str-fade: You can no longer walk on water.
-````
+```
