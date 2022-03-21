@@ -1,20 +1,21 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/SteedSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/SteedSpell.java)
 
 Instant Spell that summons a rideable entity.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- | 
-| type | Type of the entity. | horse |
-| gravity | Whether gravity should be applied to the entity. | true |
-| has-chest | Whether mobs with chests should spawn with them. | false |
-| jump-strength | Jump strength for horses. | 1 |
-| color | Color of the horse. | "" |
-| style | Style of the horse. | "" |
-| armor | Armor of the horse. | "" |
-| str-already-mounted | Message sent to the caster when he tries to use this spell while riding an entity. | "You are already mounted!" |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `type` | Type of the entity. | horse |
+| `gravity` | Whether gravity should be applied to the entity. | true |
+| `has-chest` | Whether mobs with chests should spawn with them. | false |
+| `jump-strength` | Jump strength for horses. | 1 |
+| `color` | Color of the horse. | "" |
+| `style` | Style of the horse. | "" |
+| `armor` | Armor of the horse. | "" |
+| `str-already-mounted` | Message sent to the caster when he tries to use this spell while riding an entity. | "You are already mounted!" |
 
-Example:
-````yaml
+## Example:
+```yaml
 steed1:
     spell-class: ".instant.SteedSpell"
     gravity: true
@@ -23,4 +24,4 @@ steed1:
     style: none
     has-chest: true
     jump-strength: 0.3
-````
+```
