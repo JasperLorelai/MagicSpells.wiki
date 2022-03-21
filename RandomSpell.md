@@ -1,14 +1,14 @@
 Casts a random spell from the specified options.
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/RandomSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/RandomSpell.java)
 
+## Configuration:
 | Option | Description | Default value |
-|---------------|---------------------------------------------------------------------------------------------|---------------|
-| pseudo-random | When enabled, the same option won't be picked in sequence. | true |
-| spells | List of spells to be picked. Must include probability weight (int) greater than 0 separated by a space. |
+|---|---|---|
+| `pseudo-random` | When enabled, the same option won't be picked in sequence. | true |
+| `spells` | List of spells to be picked. Must include probability weight (int) greater than 0 separated by a space. |  |
 
-#### Examples
-
+## Examples
 **Realistic dice with options that can be picked in sequence.**
 ```yaml
 dice:
@@ -25,7 +25,7 @@ dice:
 
 
 
-**Example with psuedo randomness.**
+**Example with pseudo randomness.**
 ```yaml
 notSoRandom:
     spell-class: ".RandomSpell"
