@@ -1,12 +1,12 @@
 # Drainlife Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/DrainlifeSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/DrainlifeSpell.java)
 
 **Description**: Spell used to drain resources from the target.
 
 ### Configuration:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-| ---------- | --------------- | ----------------- | ----------------- |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `take-type` | Valid values: `health`, `mana`, `hunger`, `experience`. | String | `health` |
 | `give-type` | What should be given to the caster. | String | `health` |
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
