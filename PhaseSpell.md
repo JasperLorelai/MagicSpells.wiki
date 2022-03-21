@@ -1,6 +1,6 @@
 # **PhaseSpell**
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/PhaseSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/PhaseSpell.java)
 
 ### Description:
 
@@ -8,12 +8,12 @@ Targeted Spell. Phase through blocks.
 
 ### Configuration Options:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| phasable-blocks | A list of block types that can be phased through. If this option is empty or left out, all blocks can be phased through. | (empty) |
-| max-distance | The maximum distance the caster can travel through solid matter to reach open air. This includes the distance leading up to the wall (the range). | 15 |
-| range | The maximum distance the caster can be from the wall they are trying to phase through.| 5 | 
-| str-cant-phase | The message that appears if the spell fails. | Unable to find a place to phase to. |
+| Option | Description | Default Value |
+|---|---|---|
+| `phasable-blocks` | A list of block types that can be phased through. If this option is empty or left out, all blocks can be phased through. | (empty) |
+| `max-distance` | The maximum distance the caster can travel through solid matter to reach open air. This includes the distance leading up to the wall (the range). | 15 |
+| `range` | The maximum distance the caster can be from the wall they are trying to phase through. | 5 |
+| `str-cant-phase` | The message that appears if the spell fails. | Unable to find a place to phase to. |
 
 ### Spell Default:
 ````yaml
