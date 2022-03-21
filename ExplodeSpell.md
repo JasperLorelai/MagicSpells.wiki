@@ -1,26 +1,26 @@
 # **ExplodeSpell**
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ExplodeSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ExplodeSpell.java)
 
 Targeted Spell. Creates an explosion at the targeted location.
 
 ### Configuration Options:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| explosion-size | Size of the explosion. | 4 |
-| backfire-chance | Backfire chance. | 0 |
-| damage-multiplier | Damage multiplier. | 0 |
-| add-fire | Whether fire should be added into the explosion. | false |
-| simulate-tnt | Whether the explosion should simulate tnt. | true |
-| ignore-cancelled | Whether a cancelled explosion should be ignored. | false |
-| prevent-block-damage | Whether the explosion should prevent blocks from taking damage. | false |
-| prevent-player-damage | Whether the explosion should prevent players from taking damage. | false |
-| prevent-animal-damage | Whether the explosion should prevent animals from taking damage. | false |
+| Option | Description | Default Value |
+|---|---|---|
+| `explosion-size` | Size of the explosion. | 4 |
+| `backfire-chance` | Backfire chance. | 0 |
+| `damage-multiplier` | Damage multiplier. | 0 |
+| `add-fire` | Whether fire should be added into the explosion. | false |
+| `simulate-tnt` | Whether the explosion should simulate tnt. | true |
+| `ignore-cancelled` | Whether a cancelled explosion should be ignored. | false |
+| `prevent-block-damage` | Whether the explosion should prevent blocks from taking damage. | false |
+| `prevent-player-damage` | Whether the explosion should prevent players from taking damage. | false |
+| `prevent-animal-damage` | Whether the explosion should prevent animals from taking damage. | false |
 
 ### Spell Default:
 
-````yaml
+```yaml
 explode:
     spell-class: ".targeted.ExplodeSpell"
     name: explode
@@ -44,4 +44,4 @@ explode:
     str-no-target: You cannot create an explosion there.
     str-cast-self: Boom!
     str-cast-others: Boom!
-````
+```
