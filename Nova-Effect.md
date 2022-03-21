@@ -1,10 +1,10 @@
 **Description:** Creates an expanding block nova
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/NovaEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/NovaEffect.java)
 
 ### Configuration:
-| **Option** | **Description** | **Variable Type** | **Default Value** |
-| ---------- | --------------- | ----------------- | ----------------- |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
 | `type` | Block type. | String | fire |
 | `types` | Block types that will be randomly appearing. | String List | null |
 | `radius` | Radius of the nova. | Integer | `3` |
