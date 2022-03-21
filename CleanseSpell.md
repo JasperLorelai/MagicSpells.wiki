@@ -1,12 +1,12 @@
 # Cleanse Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/CleanseSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CleanseSpell.java)
 
 **Description:** Targeted spell. Removes debuffs/buffs and Spells like buffs, stuns, etc.
 
-### Configuration:
-| **Option** | **Description** | **Default Value** |
-| -------- | ----------- | ------------- |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
 | `remove` | List of spells or [status effects](https://minecraft.gamepedia.com/Status_effect) to remove. | "fire", "hunger", "poison", "wither" |
 
 * To remove spells use those prefixes:
@@ -18,7 +18,7 @@
   * `levitate:spellName`
 * If you want to remove all spells of a certain type use `*` instead of the spell name.
 
-### Example:
+## Example:
 ```yaml
 cleanse:
     spell-class: ".targeted.CleanseSpell"
