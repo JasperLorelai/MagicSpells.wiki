@@ -2,19 +2,20 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/FlamewalkSpell.java)
 
-#### Buff spell that lights nearby targets on fire.
+Buff spell that lights nearby targets on fire.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| radius | The area of effect to light things on fire from. | 8 |
-| fire-ticks | How long the fire should last, in ticks. | 80 |
-| tick-interval | How often to set new fires. | 100 |
+## Configuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `radius` | The area of effect to light things on fire from. | 8 |
+| `fire-ticks` | How long the fire should last, in ticks. | 80 |
+| `tick-interval` | How often to set new fires. | 100 |
 
-Example:
-````yaml
+## Example:
+```yaml
 Flamewalk:
     spell-class: ".buff.FlamewalkSpell"
     radius: 8
     fire-ticks: 80
     tick-interval: 100
-````
+```
