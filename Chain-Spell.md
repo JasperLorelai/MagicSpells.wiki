@@ -1,16 +1,17 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/targeted/ChainSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ChainSpell.java)
 
 A targeted spell that will bounce from target to target.
 
-| Option | Description | Default Value |  
-| ------------- | ------------- | ------------- |  
-| spell | The spell to cast on each target. | heal |
-| bounces | Number of times this spell should bounce. | 3 |
-| interval | The interval between bounces, in server ticks. | 10 |
-| bounce-range | How far to look for a bounce target. | 8 | 
+## Condifuration:
+| Option | Description | Default Value |
+|---|---|---|
+| `spell` | The spell to cast on each target. | heal |
+| `bounces` | Number of times this spell should bounce. | 3 |
+| `interval` | The interval between bounces, in server ticks. | 10 |
+| `bounce-range` | How far to look for a bounce target. | 8 |
 
-Example:
-````yaml
+## Example:
+```yaml
 firechain:
     spell-class: ".targeted.ChainSpell"
     spell: pain
@@ -28,4 +29,4 @@ firechain:
             vert-spread: 0.1
             color: FF0000
             count: 25
-````
+```
