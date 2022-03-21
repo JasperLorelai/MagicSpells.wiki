@@ -1,18 +1,18 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/instant/ForcepushSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ForcepushSpell.java)
 
 Instant spell. Pushes away nearby entities from the caster.
 
-**Configuration Options**:
+## Configuration Options:
 
-| Option  | Description | Default Value |
-| ------------- | ------------- | ------------- |
-| radius | Radius of the push. | 3 |
-| pushback-force | Force of the push. | 30 |
-| additional-vertical-force | Additional vertical force of the push. | 15 |
-| max-vertical-force | Max vertical force of the push. | 20 |
-| add-velocity-instead | Whether the spell should add velocity instead of setting it. | false |
+| Option | Description | Default Value |
+|---|---|---|
+| `radius` | Radius of the push. | 3 |
+| `pushback-force` | Force of the push. | 30 |
+| `additional-vertical-force` | Additional vertical force of the push. | 15 |
+| `max-vertical-force` | Max vertical force of the push. | 20 |
+| `add-velocity-instead` | Whether the spell should add velocity instead of setting it. | false |
 
-**Example:**
+## Example:
 ```yaml
 forcepush:
     spell-class: ".instant.ForcepushSpell"
