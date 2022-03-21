@@ -14,12 +14,10 @@ magic-items:
 ```
 
 ### Configuration:
-|      Option      |                                Description                                | Variable Type |     Default Value    |
-|:----------------:|:-------------------------------------------------------------------------:|:-------------:|:--------------------:|
-| `serializer-key` | Best leave this on the default value if you don't know what ti is.        |     String    | "`external::spigot`" |
-|   `indentation`  | This is the indentation the ItemStack YAML object will be generated with. |    Integer    |           4          |
-
-
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
+| `serializer-key` | Best leave this on the default value if you don't know what ti is. | String | "`external::spigot`" |
+| `indentation` | This is the indentation the ItemStack YAML object will be generated with. | Integer | 4 |
 
 ### Example:
 ```yml
@@ -31,9 +29,7 @@ item-serialise:
     str-cast-self: "Item serialised."
 ```
 
-
-
 ### Extra Links:
-* [Spell Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/4.0/core/src/main/java/com/nisovin/magicspells/spells/command/ItemSerializeSpell.java)
+* [Spell Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/command/ItemSerializeSpell.java)
 * [More info about ItemStack Serialization](https://www.spigotmc.org/wiki/itemstack-serialization/)
 * [Magic Items Wiki](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)
