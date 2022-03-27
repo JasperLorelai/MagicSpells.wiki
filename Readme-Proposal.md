@@ -24,7 +24,7 @@
 [Spigot]: https://www.spigotmc.org/resources/magicspells.60847/
 [Community Update]: https://forum.magicspells.dev/index.php?p=/discussion/17/community-update
 [DiscordBadge]: https://img.shields.io/badge/Join%20our%20Discord-blue?style=for-the-badge&color=586ff2
-[WelcomeChannel]: https://cdn.discordapp.com/attachments/423551934784339968/957695822122860584/unknown.png
+[WelcomeChannel]: https://media.discordapp.net/attachments/423551934784339968/957725621503541288/unknown.png
 
 MagicSpells is a [Paper](https://papermc.io/) plugin which gives its users the ability to modify their Minecraft servers by configuring existing features without writing Java code.  It provides you with the tools for playing with blocks of logic, bringing other plugins together, playing fantastic special effects, making your own new mechanics, and more.
 
