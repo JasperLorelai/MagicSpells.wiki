@@ -2,7 +2,10 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/InvisibilitySpell.java)
 
-Buff spell that makes you completely invisible to all players and monsters.
+Buff spell that makes the player completely invisible to all entities.
+
+## Uses:
+* Buff spell doesn't have **Uses**.
 
 ## Configuration:
 | Option | Description | Default Value |
