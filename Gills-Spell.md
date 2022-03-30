@@ -1,14 +1,18 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/GillsSpell.java)
 
-Buff spell that allows the user to breath underwater
+Buff spell that allows the entity to breath underwater.
 
+## Uses:
+* Buff spell **Uses** increment on `tick-interval`.
+
+## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
 | `head-effect` | Should the player get a block placed on their head | true |
 | `head-block` | Material name of the head block | glass |
 | `refill-air-bar` | Should the player's air bar be refilled? | true |
 
-Example:
+## Example:
 ```yaml
 gills:
     spell-class: ".buff.GillsSpell"
