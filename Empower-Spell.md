@@ -2,7 +2,10 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/EmpowerSpell.java)
 
-Buff spell that increases spell power by a multiplier.
+Buff spell that increases spell power of spells casted while it's active by a multiplier.
+
+## Uses:
+* Buff spell **Uses** increment whenever a spell's power is modified.
 
 ## Configuration:
 | Option | Description | Default Value |
