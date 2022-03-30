@@ -2,7 +2,10 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/SeeHealthSpell.java)
 
-Buff spell that allows you to see your target's health bar
+Buff spell that allows the entity to see your target's health bar.
+
+## Uses:
+* Buff spell doesn't have **Uses**.
 
 ## Configuration:
 | Option | Description | Default Value |
