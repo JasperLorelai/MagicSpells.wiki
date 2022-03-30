@@ -1,6 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CarpetSpell.java)
 
-Summon a carpet at your targeted location.
+Summon a carpet at the entity's feet.
+
+## Uses:
+* Buff spell **Uses** increment whenever the carpet moves.
 
 ## Configuration:
 | Option | Description | Default Value |
