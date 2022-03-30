@@ -5,6 +5,9 @@
 Buff spell that allows the user to disguise as another entity
 **LibsDisguises is required for this spell!**
 
+## Uses:
+* Buff spell doesn't have **Uses**.
+
 ## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
