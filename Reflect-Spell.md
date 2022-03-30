@@ -1,6 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ReflectSpell.java)
 
-Buff spell that allows the user to reflect spells
+Buff spell that allows the entity to reflect spells.
+
+## Uses:
+* Buff spell **Uses** increment whenever the entity is targeted by a spell.
 
 ## Configuration:
 | Option | Description | Default Value |
