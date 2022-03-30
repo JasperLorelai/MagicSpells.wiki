@@ -1,6 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LightwalkSpell.java)
 
-Buff spell that Lights your path.
+Buff spell that lights up the player's path.
+
+## Uses:
+* Buff spell **Uses** increment whenever the player moves.
 
 ## Configuration:
 | Option | Description | Default Value |
