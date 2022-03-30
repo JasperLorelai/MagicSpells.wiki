@@ -4,6 +4,9 @@
 
 Buff spell that turns nearby blocks into any other block, client side only.
 
+## Uses:
+* Buff spell **Uses** increment whenever the player moves.
+
 ## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
