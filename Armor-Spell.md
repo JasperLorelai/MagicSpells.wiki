@@ -2,9 +2,12 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ArmorSpell.java)
 
-Buff spell that summons armor to the caster.
+Buff spell that summons armor for the entity.
 
-## Configuration options:
+## Uses:
+* Buff spell **Uses** increment whenever the user receives damage while wearing the armor buff.
+
+## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
 | `permanent` | Whether the armor is permanent, or temporary. If permanent, it will be removable, and if temporary, it will not be able to be taken off for the duration. | false |
