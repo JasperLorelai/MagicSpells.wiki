@@ -2,7 +2,10 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ReachSpell.java)
 
-Buff spell that lets you place and (instantly) destroy blocks for a time.
+Buff spell that lets the player place and (instantly) destroy blocks.
+
+## Uses:
+* Buff spell **Uses** increment whenever the player right clicks or left clicks.
 
 ## Configuration:
 | Option | Description | Default Value |
