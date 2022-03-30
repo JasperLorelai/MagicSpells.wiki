@@ -1,6 +1,6 @@
 ### Buff Spell Configuration:
 
-Most buff spells have special events which define when **Uses** are incremented. Some buffs, like DummySpell, don't. Below, `...-use-...` options refer to these **Uses**.
+Most buff spells have special events which define when **Uses** are incremented. Some buffs, like DummySpell, don't. Below, `...-use-...` options refer to these **Uses**. You can use **Uses**, for example, to make the buff last forever (`duration: 0`), but end after it depletes its uses.
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
