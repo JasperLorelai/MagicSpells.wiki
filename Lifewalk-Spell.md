@@ -4,6 +4,9 @@
 
 Buff spell that causes flowers and shrubbery to grow where you walk.
 
+## Uses:
+* Buff spell **Uses** increment on `tick-interval`.
+
 ## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
