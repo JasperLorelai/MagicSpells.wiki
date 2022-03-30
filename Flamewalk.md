@@ -4,6 +4,9 @@
 
 Buff spell that lights nearby targets on fire.
 
+## Uses:
+* Buff spell **Uses** increment on `tick-interval`.
+
 ## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
