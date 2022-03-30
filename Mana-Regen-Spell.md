@@ -2,7 +2,10 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ManaRegenSpell.java)
 
-Buff spell that increases your mana regen rate.
+Buff spell that increases the player's mana regen rate.
+
+## Uses:
+* Buff spell **Uses** increment on mana regen event.
 
 ## Configuration:
 | Option | Description | Default Value |
