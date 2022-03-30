@@ -2,9 +2,12 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ClaritySpell.java)
 
-Buff spell that modifies the reagent cost of spells.
+Buff spell that modifies the reagent cost of spells casted while it's active.
 
-## Configuration
+## Uses:
+* Buff spell **Uses** increment whenever a spell is cast with the buff active.
+
+## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
 | `multiplier` | A number to multiply spell costs by. If you want to reduce spell costs, this number should be less than 1. | 0.5 |
