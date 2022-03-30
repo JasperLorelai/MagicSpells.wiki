@@ -1,10 +1,15 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LilywalkSpell.java)
 
-Buff spell. This spell allows you to walk across water by spawning lily pads beneath your feet.
+This spell allows the entity to walk across water by spawning lily pads beneath their feet.
 Spell Power does not affect this spell.
+
+## Uses:
+* Buff spell **Uses** increment whenever the entity moves.
+
+## Configuration:
 This buff spell has no individual options.
 
-Example:
+## Example:
 ```yaml
 lilywalk:
     spell-class: ".buff.LilywalkSpell"
