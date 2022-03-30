@@ -1,6 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WindGlideSpell.java)
 
-Elytra flight without visible elytra
+Elytra flight without visible elytra.
+
+## Uses:
+* Buff spell **Uses** increment on `interval`.
 
 ## Configuration:
 | Option | Description | Default Value |
