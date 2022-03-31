@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ReachSpell.java)
 
+## Targeting:
+This spell can only be casted by/on players.
+
+## Description:
 Buff spell that lets the player place and (instantly) destroy blocks.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the player right clicks or left clicks.
+Buff spell **Uses** increment whenever the player right clicks or left clicks.
 
 ## Configuration:
 | Option | Description | Default Value |
