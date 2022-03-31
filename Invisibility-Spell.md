@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/InvisibilitySpell.java)
 
+## Targeting:
+This spell can only be casted by/on players.
+
+## Description:
 Buff spell that makes the player completely invisible to all entities.
 
 ## Uses:
-* Buff spell doesn't have **Uses**.
+Buff spell doesn't have **Uses**.
 
 ## Configuration:
 | Option | Description | Default Value |
