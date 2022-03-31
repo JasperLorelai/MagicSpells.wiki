@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/DodgeSpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
 Buff spell that makes the entity dodge incoming [ParticleProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Projectile-Spell) spells.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the entity dodges a projectile.
+Buff spell **Uses** increment whenever the entity dodges a projectile.
 
 ## Configuration:
 | Option | Description | Default Value |
