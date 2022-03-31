@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/MinionSpell.java)
 
+## Targeting:
+This spell can only be casted by/on players.
+
+## Description:
 Buff spell that summons a minion bound to the player.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the minion changes targets or deals damage.
+Buff spell **Uses** increment whenever the minion changes targets or deals damage.
 
 ## Configuration:
 | Option | Description | Default Value |
