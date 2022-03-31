@@ -1,9 +1,13 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WalkwaySpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
 Creates a magical walkway of blocks that always stays ahead of the entity. This spell can be glitchy - use the Windwalk Spell as an alternative.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the player moves.
+Buff spell **Uses** increment whenever the player moves.
 
 ## Configuration:
 | Option | Description | Default Value |
