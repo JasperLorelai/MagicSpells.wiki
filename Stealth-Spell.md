@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/StealthSpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Desctiption:
 Buff spell that makes the entity unable to be targeted by other entities. This is referring to aggressive entities, not spell targeting.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the entity is targeted by an aggressive entity.
+Buff spell **Uses** increment whenever the entity is targeted by an aggressive entity.
 
 ## Configuration:
 This buff spell has no individual options.
