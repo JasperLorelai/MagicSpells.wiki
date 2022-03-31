@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/HasteSpell.java)
 
-Buff spell that heavily increases the entity's sprint speed.
+## Targeting:
+This spell can only be casted by/on players.
+
+## Description:
+Buff spell that heavily increases the player's sprint speed.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the entity blocks received damage (including spell damage).
+Buff spell **Uses** increment whenever the player activates sprint.
 
 ## Configuration:
 | Option | Description | Default Value |
