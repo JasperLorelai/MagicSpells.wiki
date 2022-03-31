@@ -1,9 +1,13 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WindGlideSpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
 Elytra flight without visible elytra.
 
 ## Uses:
-* Buff spell **Uses** increment on `interval`.
+Buff spell **Uses** increment on `interval`.
 
 ## Configuration:
 | Option | Description | Default Value |
