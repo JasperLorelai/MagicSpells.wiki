@@ -1,9 +1,13 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CarpetSpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
 Summon a carpet at the entity's feet.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the carpet moves.
+Buff spell **Uses** increment whenever the carpet moves.
 
 ## Configuration:
 | Option | Description | Default Value |
