@@ -1,9 +1,13 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/GillsSpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
 Buff spell that allows the entity to breath underwater.
 
 ## Uses:
-* Buff spell **Uses** increment on `tick-interval`.
+Buff spell **Uses** increment on `tick-interval`.
 
 ## Configuration:
 | Option | Description | Default Value |
