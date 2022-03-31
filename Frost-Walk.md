@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/FrostwalkSpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
 Buff spell that turns water source blocks beneath the entity into ice, similar to frost walker enchant, only customizable size.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the entity moves.
+Buff spell **Uses** increment whenever the entity moves.
 
 ## Configuration:
 | Option | Description | Default Value |
