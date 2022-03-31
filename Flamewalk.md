@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/FlamewalkSpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
 Buff spell that lights nearby targets on fire.
 
 ## Uses:
-* Buff spell **Uses** increment on `tick-interval`.
+Buff spell **Uses** increment on `tick-interval`.
 
 ## Configuration:
 | Option | Description | Default Value |
