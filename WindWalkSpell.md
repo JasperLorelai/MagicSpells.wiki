@@ -1,12 +1,15 @@
-# **WindWalkSpell**
+vs# WindWalkSpell
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WindWalkSpell.java)
+
+## Targeting:
+This spell can be casted by/on all living entities.
 
 ### Description:
 This spell lets the caster fly through the air, which works the same as creative mode flying.
 
 ## Uses:
-* Buff spell **Uses** increment every 20 ticks - hardcoded.
+Buff spell **Uses** increment every 20 ticks - hardcoded.
 
 ### Configuration Options:
 | Option | Description | Default Value |
