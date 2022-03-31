@@ -2,11 +2,15 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ext/DisguiseSpell.java)
 
-Buff spell that allows the user to disguise as another entity
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
+This spell disguises the entity disguise as another entity.
 **LibsDisguises is required for this spell!**
 
 ## Uses:
-* Buff spell doesn't have **Uses**.
+Buff spell doesn't have **Uses**.
 
 ## Configuration:
 | Option | Description | Default Value |
