@@ -1,10 +1,14 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LilywalkSpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
 This spell allows the entity to walk across water by spawning lily pads beneath their feet.
 Spell Power does not affect this spell.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the entity moves.
+Buff spell **Uses** increment whenever the entity moves.
 
 ## Configuration:
 This buff spell has no individual options.
