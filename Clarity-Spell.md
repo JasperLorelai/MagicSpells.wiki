@@ -2,10 +2,15 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ClaritySpell.java)
 
+## Targeting:
+This spell can be casted by/on all living entities.
+
+## Description:
+
 Buff spell that modifies the reagent cost of spells casted while it's active.
 
 ## Uses:
-* Buff spell **Uses** increment whenever a spell is cast with the buff active.
+Buff spell **Uses** increment whenever a spell is cast with the buff active.
 
 ## Configuration:
 | Option | Description | Default Value |
