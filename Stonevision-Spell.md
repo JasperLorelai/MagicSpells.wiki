@@ -2,10 +2,14 @@
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/StonevisionSpell.java)
 
+## Targeting:
+This spell can only be casted by/on players.
+
+## Description:
 Buff spell that turns nearby blocks into any other block, client side only.
 
 ## Uses:
-* Buff spell **Uses** increment whenever the player moves.
+Buff spell **Uses** increment whenever the player moves.
 
 ## Configuration:
 | Option | Description | Default Value |
