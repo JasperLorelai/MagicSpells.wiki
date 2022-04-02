@@ -81,7 +81,7 @@
 * [Bomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BombSpell)
 * [Build Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Build-Spell)
 * [Capture Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Capture-Spell)
-* [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
+* [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Carpet-Spell)
 * [Chain Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Chain-Spell)
 * [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
 * [Close Inventory Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Close-Inventory-Spell)
@@ -163,7 +163,7 @@
 * [Disguise Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ExternalDisguiseSpell)
 ### Internal
 * [Armor Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armor-Spell)
-* [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Carpet-Spell)
+* [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Carpet-Spell)
 * [Clarity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Clarity-Spell)
 * [Damage Empower Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Damage-Empower-Spell)
 * [Dodge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DodgeSpell)
