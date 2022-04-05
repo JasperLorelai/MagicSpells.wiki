@@ -2,8 +2,13 @@
 On this page, we will document how to add custom **spells**, modifier **conditions**, passive **listeners**, **variables**, and **spell effects** to MagicSpells.
 
 Jump to section:
+* [Adding the dependency](#adding-the-dependcy)
 * [Custom **spell** classes](#custom-spells)
 * [Custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**](#other-managers)
+
+### Adding the dependency
+MagicSpells uses jitpack.io as its repository-service.  
+You can find guides on how to add MagicSpells as a dependency for your build-environment [here](https://jitpack.io/#TheComputerGeek2/MagicSpells/main-SNAPSHOT).
 
 ### Custom Spells:
 * Custom spell classes can be placed in the root folder of the plugin or in any folder in the root starting with "classes".
