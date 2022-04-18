@@ -4,7 +4,7 @@
 
 **Note**: This spell is only available in `MagicSpells-4.0-Beta-11+`.
 
-**Description**: Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target's location or their own location for some duration of time and a certain amount of iterations. 
+**Description**: Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target, target's location, or their own location for some duration of time and a certain amount of iterations. The LoopSpell can also be used without a target or location if the `targeted` option is set to `false`.
 
 ## Configuration Options:
 
