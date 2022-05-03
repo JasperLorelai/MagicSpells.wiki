@@ -80,6 +80,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `leaping` | Passes if the entity is in air because their velocity was changed by the leap spell specified in **ConditionVar** (the internal name). |
 | `level` | Checks the user's level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `lightlevel` | Checks the entity's light level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
+| `loopactive` | Checks if the target currently has a loop active in the spell specified in the **ConditionVar**. |
 | `lookingatblock` | If the entity is looking at the block type specified in **ConditionVar**. This can be one block or multiple separated by a comma, with no space after. |
 | `mana` | Checks the player's mana using the **ConditionVar** format:  [`[operator]`](#operator)`[number](%)` |
 | `maxmana` | Checks the player's max mana using the **ConditionVar** format:  [`[operator]`](#operator)`[number](%)` |
@@ -100,6 +101,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `outside` | Passes if the entity or location has no blocks above it. |
 | `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `blockType;height`. `blockType` can be multiple block types seperated by a comma, no space after. |
 | `ownedbuffactive` | Passes if the entity has a buff spell active casted by the caster of this modifier. **ConditionVar** accepts an internal name of a buff spell. |
+| `ownedloopactive` | Checks if the target currently has a loop active that was casted by the caster in the spell specified in the **ConditionVar**. |
 | `oxygen` | Check's the entity's oxygen level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `permission` | Passes if the player has the permission specified in **ConditionVar**. This passes anyway if they have the wildcard permission. |
 | `pitch` | Checks the entity's pitch using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
