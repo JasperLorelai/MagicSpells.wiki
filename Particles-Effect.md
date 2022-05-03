@@ -16,6 +16,7 @@
 | `z-spread` | Defines z axis spread. | Double | 0.2 |
 | `size` | Defines particle size (currently only supported by the redstone particle). | Double | 1 |
 | `color` | Defines particle color. | String | #ff0000 |
+| `force` | Whether to send the particle to players within an extended range and encourage their client to render it regardless of settings. | Boolean | False |
 
 All particle names can be found at https://goo.gl/5mnajo.
 
