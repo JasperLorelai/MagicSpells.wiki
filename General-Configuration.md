@@ -9,6 +9,7 @@
 | `tab-complete-internal-names` | Defines if commands should tab-complete internal names or not. | `false` |
 | `enable-error-logging` | This will turn on or off the error logging feature. While on, any errors that occur will generate a file in an errors folder. You may want to turn this off if you run into a spell generating errors at incredibly fast speeds, as it can cause a massive amount of error files to pile up if you don't take care of the issue fast. | `true` |
 | `enable-profiling` | Defines if MagicSpells should run the profiler tasks. | `false` |
+| `error-log-limit` | Defaults to -1. If greater than 0, limits the total size of the errors folder to the specified file limit | `-1` |
 | `text-color` | The default color code for MagicSpells messages. | `3` |
 | `broadcast-range` | The range in blocks that certain string messages in spells should broadcast, such as str-cast-others. | `20` |
 | `ops-have-all-spells` | Whether to give opped players all the spells in the game. | `true` |
