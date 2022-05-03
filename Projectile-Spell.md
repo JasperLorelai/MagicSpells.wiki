@@ -23,6 +23,7 @@ Projectile Spell that shoots a normal entity projectile.
 | `spell` | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |
 | `spell-on-tick` | The spell to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
 | `spell-on-hit-ground` | The spell to cast when the projectile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
+| `spell-on-hit-entity-location` | The spell to cast when the projectile hits an entity, firing at the location the projectile hits the entity. For example, if the projectile hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
 | `spell-on-modifier-fail` | The spell to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires projectile-modifiers) | "" |
 | `spell-after-duration` | The spell to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
 | `projectile-modifiers` | Modifier list for the projectile, if modifier check wont pass, the projectile will stop flying. | null |
