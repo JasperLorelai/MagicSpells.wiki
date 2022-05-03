@@ -23,6 +23,7 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | false |
 | `require-bind` | Requires bow spell to be bound to be casted. | false |
 | `spell-on-hit-entity` | Spell casted when the arrow associated with the bow spell hits an entity. | - |
+| `spell-on-hit-entity-location` | Spell casted when the arrow associated with the bow spell hits an entity, firing at the location the arrow hits the entity. For example, if the arrow hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | - |
 | `spell-on-hit-ground` | Spell casted when the arrow associated with the bow spell hits a block. | - |
 | `spell` | Spell casted when the bow is initially shot. | - |
 | `use-bow-force` | Uses the bow's force when shot as the power for the spells being casted. 0.0 force translates to 0.0 power; 1.0 force translates to 1.0 power. Spells by default have 1.0 power. | true |
