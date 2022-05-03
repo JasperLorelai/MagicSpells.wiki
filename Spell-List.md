@@ -115,6 +115,7 @@
 * [Homing Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell)
 * [Levitate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Levitate-Spell)
 * [Lightning Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Lightning-Spell)
+* [Loop Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LoopSpell)
 * [Magic Bond Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagicBondSpell)
 * [Materialize Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Materialize-Spell)
 * [Modify Cooldown Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modify-Cooldown-Spell)
