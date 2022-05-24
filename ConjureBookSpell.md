@@ -6,13 +6,14 @@
 ## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
-| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
-| `gravity` | Defines whether the dropped item should float. | true |
-| `add-to-inventory` | Defines if the book should be dropped or spawned in the next free slot. | true |
+| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | `0` |
+| `gravity` | Defines whether the dropped item should float. | `true` |
+| `open-instead` | Whether the book should be opened when the spell is casted. If this option is set to `true` , the book will not be added to the caster's inventory or dropped. | `false` |
+| `add-to-inventory` | Defines if the book should be dropped or spawned in the next free slot. | `true` |
 | `title` | Title of the book. | "Book" |
 | `author` | Author of the book. | "Steve" |
-| `pages` | String list. Supports color codes. | null |
-| `lore` | Item lore. Supports color codes. | null |
+| `pages` | String list. Supports color codes. | `null` |
+| `lore` | Item lore. Supports color codes. | `null` |
 
 # Example:
 ```yml
