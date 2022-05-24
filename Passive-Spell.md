@@ -27,7 +27,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 
 | Listener | Description | Cancellable |
 |---|---|---|
-| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
+| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `blockbreak` | Fires whenever a player breaks a block. **TriggerVar** can be a comma separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | True |
 | `blockplace` | Fires whenever a player places a block. **TriggerVar** can be a comma separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | True |
 | `buff` | Ensures the buff spells specified in `spells` are always active. | False |
@@ -35,7 +35,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `death` | Fires whenever an entity dies. | False |
 | `dismount` | Fires whenever the caster dismounts from an entity. | True |
 | `dropitem` | Fires whenever a player drops an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
-| `enchant` | Fires whenever a player enchants an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
+| `enchant` | Fires whenever a player enchants an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `enterbed` | Fires whenever a player enters a bed. | True |
 | `equip/unequip` | Fires whenever a player equips or unequips are their own armor. **TriggerVar** can be a pipe separated list of armor-based [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | False |
 | `fataldamage` | Fires whenever an entity is dealt fatal damage. | True |
@@ -43,7 +43,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `foodlevelchange` | Fires whenever a player's food level changes. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `gamemodechange` | Fires whenever a player's game mode changes. **TriggerVar** can be a comma separated list of [game modes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html). | True |
 | `givedamage` | Fires whenever an entity deals damage to another entity. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) and [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | True |
-| `grindstone` | Fires whenever a player puts an item in a grindstone slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
+| `grindstone` | Fires whenever a player puts an item in a grindstone slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)). | True |
 | `hotbarselect` | Fires whenever a player selects an item on their hotbar. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)). | True |
@@ -68,7 +68,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `playermove` | Fires whenever a player moves. **TriggerVar** can be a tolerance value that dictates how big a movement has to be in order to activate the passive trigger. | True |
 | `playermovetoblock` | Fires whenever a player moves from one block location to another. | True |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. **TriggerVar** is of the format `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), `action` is a list of [actions](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html) that caused the change in status of the potion effect and `cause` is the [cause](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | True |
-| `prepareenchant` | Fires whenever a player puts in item in an enchantment table slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
+| `prepareenchant` | Fires whenever a player puts in item in an enchantment table slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `quit` | Fires whenever a player logs off the server. | False |
 | `regainhealth` | Fires whenever an entity regenerates health. **TriggerVar** can be a comma separated list of [health regain reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityRegainHealthEvent.RegainReason.html) | True |
 | `resourcepack` | Fires whenever a player's resource pack status changes. **TriggerVar** can be a comma separated list of [resource pack statuses](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/player/PlayerResourcePackStatusEvent.Status.html) | False |
