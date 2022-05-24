@@ -12,8 +12,9 @@ Buff spell **Uses** increment whenever the player moves.
 ## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
-| `material` | material of the light block | glowstone |
-| `allowed-types` | material list to allow the light block to spawn | null |
+| `material` | Material of the light block. | glowstone |
+| `allowed-types` | Material list to allow the light block to spawn. Due to default block changes, the only option is `air`. | `null` |
+| `y-offset` | Offset of the light block along the y-axis. | `0` |
 
 ## Example:
 ```yaml
