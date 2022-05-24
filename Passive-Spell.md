@@ -27,7 +27,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 
 | Listener | Description | Cancellable |
 |---|---|---|
-| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
+| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. **TriggerVar** format: `(first) (second) (result)` where arguments can be `any` or a [magic item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `blockbreak` | Fires whenever a player breaks a block. **TriggerVar** can be a comma separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | True |
 | `blockplace` | Fires whenever a player places a block. **TriggerVar** can be a comma separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | True |
 | `buff` | Ensures the buff spells specified in `spells` are always active. | False |
@@ -43,7 +43,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `foodlevelchange` | Fires whenever a player's food level changes. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `gamemodechange` | Fires whenever a player's game mode changes. **TriggerVar** can be a comma separated list of [game modes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html). | True |
 | `givedamage` | Fires whenever an entity deals damage to another entity. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) and [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | True |
-| `grindstone` | Fires whenever a player puts an item in a grindstone slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
+| `grindstone` | Fires whenever a player puts an item in a grindstone slot. **TriggerVar** format: `(upper) (lower) (result)` where arguments can be `any` or a [magic item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)). | True |
 | `hotbarselect` | Fires whenever a player selects an item on their hotbar. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items)). | True |
@@ -80,7 +80,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `sheepshear` | Fires whenever a player shears a sheep. **TriggerVar** can be a comma separated list of [dye colors](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). | True |
 | `shoot` | Fires whenever an entity shoots a bow. | True |
 | `signbook` | Fires whenever a player edits a book. **TriggerVar** can be a comma separated list of pages. If specified, trigger will only activate if the book being edited contains a page specified in the **TriggerVar**. | True |
-| `smith` | Fires whenever a player puts an item in a smithing table slot. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). `Only available in Beta-11+` | True |
+| `smith` | Fires whenever a player puts an item in a smithing table slot. **TriggerVar** format: `(first) (second) (result)` where arguments can be `any` or a [magic item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `spellcast` | Fires whenever an entity has started casting a spell. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | True |
 | `spellcasted` | Fires whenever an entity has finished casting a spell. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | False |
 | `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | False |
