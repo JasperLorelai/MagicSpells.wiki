@@ -18,12 +18,13 @@ Buff spell **Uses** increment whenever the player moves.
 
 ## Example:
 ```yaml
-lightwalk:
+glowstone-walk:
     spell-class: ".buff.LightwalkSpell"
     name: lightwalk
     cast-item: golden_boots
     description: Light your path.
-    material: glowstone
+    block-type: glowstone
+    y-offset: -1
     allowed-types:
         - grass_block
     cost:
@@ -35,4 +36,10 @@ lightwalk:
     str-cost: 25 mana and 3 torches, plus 1 torch occasionally
     str-cast-self: Light appears at your feet.
     str-fade: The light at your feet goes out.
+
+light-walk:
+    spell-class: ".buff.LightwalkSpell"
+    block-type: light[level=15]
+    y-offset: 0
+    allowed-types: [air]
 ```
