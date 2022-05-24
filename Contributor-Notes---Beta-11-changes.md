@@ -8,20 +8,20 @@ This is a list of all user-relevant changes made after the Beta 10 release and l
 * Updated to **1.18.2**. (in changelog)
 * You can use the MiniMessage format in places like `str-` messages, magic items (names, lore, book pages), conjure book, etc. https://docs.adventure.kyori.net/minimessage/
 * Added **Loop** spell - an official replacement for the traditional "multi-loop" concept. (in changelog)
-* Added `loopactive (loopSpell)` and `ownedloopactive (loopSpell)` modifier conditions. (in changelog)
+* Added `loopactive (loopSpell)` and `ownedloopactive (loopSpell)` modifier conditions. (in changelog) **REMOVE**
 * Cleanse spell supports `loop:(loopSpell)` prefix in the `remove` property.
-* Added `spell-on-entity-location` to **Beam**, **Bow**, and **Projectile** spells. (in changelog)
-* Added `targetedblock.x`, `targetedblock.y`, `targetedblock.z` (eye location) data elements to **Data** spell.
-* Added `force` property to particle spell effects. (in changelog)
-* Added `str-on-teach` for spells. (in changelog)
+* Added `spell-on-entity-location` to **Beam**, **Bow**, and **Projectile** spells. (in changelog)**REMOVE**
+* Added `targetedblock.x`, `targetedblock.y`, `targetedblock.z` (eye location) data elements to **Data** spell.**REMOVE**
+* Added `force` property to particle spell effects. (in changelog)**REMOVE**
+* Added `str-on-teach` for spells. (in changelog)**REMOVE**
 * For the **Glow** spell: removed `client-side`, added `visible-to-everyone"` and `visible-to-caster`.
-* Added `error-log-limit` to `general.yml` - defines max number of error files. (in changelog)
-* Added targeted **Riptide** spell, with `duration`. (in changelog)
-* Added `riptiding` modifier condition. (in changelog)
+* Added `error-log-limit` to `general.yml` - defines max number of error files. (in changelog)**REMOVE**
+* Added targeted **Riptide** spell, with `duration`. (in changelog)**REMOVE**
+* Added `riptiding` modifier condition. (in changelog)**REMOVE**
 * Added `required` (bool) and `prompt` (string) to **ResourcePack** spell.
-* Added `open-instead` (bool) to **ConjureBook** spell.
-* Added `world.time` and `world.gametime` data elements. (in changelog)
-* Added cancelable passive triggers: (in changelog)
+* Added `open-instead` (bool) to **ConjureBook** spell.**REMOVE**
+* Added `world.time` and `world.gametime` data elements. (in changelog)**REMOVE**
+* Added cancelable passive triggers: (in changelog)**REMOVE**
   * Each argument here can be a magic item or `any`:
     - `anvil (first) (second) (result)`
     - `grindstone (upper) (lower) (result)`
@@ -31,13 +31,13 @@ This is a list of all user-relevant changes made after the Beta 10 release and l
     - `prepareenchant (magicItem1)|(magicItem2)|...`
 * Optimised entity targeting.
 * Conversation spell and variable scoreboards now support colors.
-* **Replace spell** now supports block data instead of just material names.
-* Changes to **LightWalk** spell:
+* **Replace spell** now supports block data instead of just material names.**REMOVE**
+* Changes to **LightWalk** spell:**REMOVE**
   * Removed `material`
   * Added `block-type` which supports block data (default: `light`)
   * Added `y-offset` (default: `0`)
   * Due to default block changes, `allowed-types` now only contains `air`.
-* The **Velocity** spell, still "instant", now supports targetting - usually as a subspell.
+* The **Velocity** spell, still "instant", now supports targetting - usually as a subspell.**REMOVE**
 * AreaEffectSpell no longer fails when casted as a subspell if `fail-if-no-targets` is set to false.
 * Damage spells now update the "last damage" value of the entity. (fixed `meta_last_damage` when using `ignore-armor`).
 * Fixed durability `cost`.
