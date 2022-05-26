@@ -2,7 +2,7 @@
 
 A targeted spell that will bounce from target to target.
 
-## Condifuration:
+## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
 | `spell` | The spell to cast on each target. | heal |
