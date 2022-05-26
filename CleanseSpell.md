@@ -16,6 +16,7 @@
   * `orbit:spellName`
   * `silence:spellName`
   * `levitate:spellName`
+  * `loop:spellName`
 * If you want to remove all spells of a certain type use `*` instead of the spell name.
 
 ## Example:
