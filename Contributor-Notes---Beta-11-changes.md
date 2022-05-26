@@ -9,7 +9,7 @@ This is a list of all user-relevant changes made after the Beta 10 release and l
 * You can use the MiniMessage format in places like `str-` messages, magic items (names, lore, book pages), conjure book, etc. https://docs.adventure.kyori.net/minimessage/
 * Added **Loop** spell - an official replacement for the traditional "multi-loop" concept. (in changelog) **REMOVE**
 * Added `loopactive (loopSpell)` and `ownedloopactive (loopSpell)` modifier conditions. (in changelog) **REMOVE**
-* Cleanse spell supports `loop:(loopSpell)` prefix in the `remove` property.
+* Cleanse spell supports `loop:(loopSpell)` prefix in the `remove` property. **REMOVE**
 * Added `spell-on-entity-location` to **Beam**, **Bow**, and **Projectile** spells. (in changelog) **REMOVE**
 * Added `targetedblock.x`, `targetedblock.y`, `targetedblock.z` (eye location) data elements to **Data** spell. **REMOVE**
 * Added `force` property to particle spell effects. (in changelog) **REMOVE**
