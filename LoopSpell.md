@@ -40,4 +40,49 @@
 
 ### Example:
 ```yaml
+
+#Strikes targeted entity with lightning for up to 200 ticks (10 seconds)
+#If the entity dies before the duration of the LoopSpell ends, the loop will cancel.
+
+PerpetualLightning:
+    spell-class: ".targeted.LoopSpell"
+    delay: 10
+    duration: 200
+    require-entity-target: true
+    cancel-on-death: true
+    str-fade-self: "The foe has been slain, thus the lightning strikes cease."
+    spells: 
+        - lightning
+```
+
+### Variable Example:
+```yaml
+
+#Increments a variable by 1 each time a loop occurs.
+#When the variable reaches its maximum value, the loop ends.
+
+variables:
+    increasingvar:
+          type: player
+          permanent: false
+          default: 0
+          min: 0
+          max: 10
+
+IncreasingVariableLoop:
+    spell-class: ".targeted.LoopSpell"
+    require-entity-target: false
+    variable-mods-loop: 
+        - increasingvar +1
+    str-fade-self: "The variable has reached its maximum value of %var:increasingvar%"
+    spells:
+        - IncreasingVarDummy(mode=full)
+    loop-modifiers:
+        - variable increasingvar=10 denied
+
+IncreasingVarDummy:
+    spell-class: ".targeted.DummySpell"
+    target-self: true
+    str-cast-self: "The current value of the variable is %var:increasingvar%"
+    helper-spell: true
 ```
