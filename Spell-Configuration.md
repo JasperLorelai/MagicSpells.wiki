@@ -7,6 +7,8 @@
     * [Targeted spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell)
     * [Buff spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell)
 
+* **Note:** `str-` messages such as `str-cast-self`, `str-on-teach`, etc, can now make use of the MiniMessage format. Documentation about the MiniMessage format can be found [here](https://docs.adventure.kyori.net/minimessage/)!
+
 #### General Spell Options:
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
