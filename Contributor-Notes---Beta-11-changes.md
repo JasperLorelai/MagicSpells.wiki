@@ -5,7 +5,7 @@ This is a list of all user-relevant changes made after the Beta 10 release and l
 
 ### Changes:
 
-* You can use the MiniMessage format in places like `str-` messages, magic items (names, lore, book pages), conjure book, etc. https://docs.adventure.kyori.net/minimessage/
-* For the **Glow** spell: removed `client-side`, added `visible-to-everyone"` and `visible-to-caster`.
-* Added `required` (bool) and `prompt` (string) to **ResourcePack** spell.
-* Conversation spell and variable scoreboards now support colors.
+* You can use the MiniMessage format in places like `str-` messages, magic items (names, lore, book pages), conjure book, etc. https://docs.adventure.kyori.net/minimessage/ **REMOVE**
+* For the **Glow** spell: removed `client-side`, added `visible-to-everyone"` and `visible-to-caster`. **REMOVE**
+* Added `required` (bool) and `prompt` (string) to **ResourcePack** spell. **REMOVE**
+* Conversation spell and variable scoreboards now support colors. **REMOVE**
