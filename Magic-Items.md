@@ -27,6 +27,8 @@ Examples: `&c`, `&#66ff00`.
 
 When options specify a format, arguments indicated with angle brackets (`<>`) are required. Optional arguments are indicated with square brackets (`[]`); when specifying an optional argument, all arguments prior to it must be specified.
 
+* **Note:** Magic items (names, lore, book pages) can now make use of the MiniMessage format. Documentation about the MiniMessage format can be found [here](https://docs.adventure.kyori.net/minimessage/)!
+
 ### General Configuration Options
 | Option | Description | Variable Type | Default |
 |---|---|---|---|
