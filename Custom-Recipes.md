@@ -4,7 +4,8 @@ Custom recipes can be defined in the `general.yml` file or any spell file. The m
 ```yml
 recipes:
    randomKey:
-       # (Recipe map)
+       # (Recipe configuration section)
+       # type: 
 ```
 
 ### General configuration
@@ -14,7 +15,7 @@ recipes:
 | `result` | Magic Item |
 | `quantity` | Quantity of the result. |
 | `group` | A string. This can be used to group recipes in the Recipe Book. For example, all dye recipes are grouped. |
-| `namespace-key` | This key is what makes the recipe unique from all other recipes. |
+| `namespace-key` | This key is a string which makes the recipe unique from all other recipes. It has to be lowercase. |
 
 #### Shaped Recipe:
 | Option | Description |
