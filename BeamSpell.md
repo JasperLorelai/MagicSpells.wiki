@@ -32,7 +32,7 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 | `spell-on-end` | The spell cast on beam's end position. | "" |
 | `spell-on-travel` | The spell cast on each block along the beam's length | "" |
 | `spell-on-hit-ground` | The spell cast when the beam hits ground. | "" |
-| `spell-on-hit-entity-location` | The spell to cast when beam hits a target, firing at the location the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
+| `spell-on-entity-location` | The spell to cast when beam hits a target, firing at the location the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
 
 ## Example:
 ```yaml
