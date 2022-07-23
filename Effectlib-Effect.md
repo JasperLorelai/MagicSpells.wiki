@@ -7,7 +7,7 @@
 |---|---|---|
 | `effectlib` | Starts a section where you define the effect-specific options | `null` |
 | `class` | Defines the effectlib class. A list of these classes can be found [[here\|List-of-Effectlib-Classes]]. | `""` |
-| `particle` | The name of the particle that is displayed. Use Spigot particle names. | `spell_mob` |
+| `particle` | The name of the particle that is displayed. Use Spigot particle names which can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | `spell_mob` |
 | `particles` | The number of particles that are displayed | `50` |
 | `color` | The HEX color of the particle. `REDSTONE`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` particles can be colored. | `000000` |
 | `relativeOffset` | The x,y,z offset relative to the caster, will follow where you look | `0,0,0` |
