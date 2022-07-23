@@ -5,7 +5,7 @@
 ### Configuration:
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
-| `particle-name` | the name of the particle that is displayed. | String | "" |
+| `particle-name` | the name of the particle that is displayed. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | String | "" |
 | `material` | Material to use for the particle - if that particle supports material (block, falling dust, item). | String | "" |
 | `count` | The number of particles that are displayed in the effect. | Integer | 5 |
 | `speed` | The speed of the particle | Double | 0.2 |
