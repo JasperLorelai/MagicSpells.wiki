@@ -1,6 +1,6 @@
 # Animated Ball Effect
 
-[Source Code](https://github.com/Slikey/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/AnimatedBallEffect.java)
+[Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/AnimatedBallEffect.java)
 
 **Description:** This effect creates an animated swirl that follows the shape of a sphere.
 
