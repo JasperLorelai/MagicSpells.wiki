@@ -7,7 +7,7 @@
 ## Configuration:
 | Option | Description | Type | Default Value |
 |---|---|---|---|
-| `particle` | The name of the particle that is displayed. (uses different particle names compared to general magicspells) | String |`SPELL_WITCH` |
+| `particle` | The name of the particle that is displayed. (uses different particle names compared to general magicspells). The list of these particles can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | String |`SPELL_WITCH` |
 | `particles` | The number of particles that are displayed. | Integer | `150` |
 | `particlesPerIteration` | The number of particles displayed in one iteration. | Integer | `10` |
 | `size` | The number of particles displayed in one iteration. | Float | `1` |
