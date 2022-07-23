@@ -24,16 +24,16 @@ Spell executes the specified commands. Can be specified to execute as the caster
 
 
 ### Parameters
-The commands can use these parameters to fill in certain values inside them.
+The commands can use these parameters to fill in certain values inside them. The parameters are ordered in the order they are replaced.
 
 | Parameter | Description |
 |---|---|
+| `%arg:(indwx):(defaultValue)%` | This refers to string arguments passed in the cast command `/c (spell) (...args)`. |
+| `%var:(varName):[optionalPrecision]%` | `optionalPrecision` refers to decimal precision, and it is optional. Rounda number with 0 precision. |
+| `%playervar:(username):(varName):(optionalPrecision)%` |  |
+| `%1`, `%2`, ..., `%(argsLength - 1)` | This refers to string arguments passed in the cast command `/c (spell) (...args)`. `argsLength` refers to number of arguments passed. |
 | `%a` | Username of the caster. |
 | `%t` | If `require-player-target` is true, it fills out the targeted player's username. |
-| `%1-%9` | Index parameters. Executing `/c extCmdSpell hi there` will replace %1 in the command with "hi" and %2 with "there". |
-| `%var:varName%` | Requires `do-variable-replacement` set to true. Playerstring variables can only be parsed with this parameter. It fills the `varName` variable's value in the command. Add `:(int)` after the variable name to specify decimal spaces for other types of variables. Let's say `varName`'s value is at `10.51`. If not specified it will parse to "10.51". When set to 1 it will parse "10.5", if at 0 it will only parse "10". If both `require-player-target` and `use-target-variables-instead` is set to true, it will use targeted player's values. |
-| `%playervar:playerName:varName:0%` | Requires `do-variable-replacement` set to true. Similar to the parameter above but it obviously does not support global variables (or playerstring as mentioned above). You can use the last two options on the ExternalCommandSpell to achieve this with the targeted player's username. |
-| `%arg:(index):defaultValue%` |  |
 
 
 
