@@ -1,7 +1,7 @@
 ## Effectlib Classes
 * [Animated Ball](https://github.com/TheComputerGeek2/MagicSpells/wiki/Animated-Ball-Effect)
 * [Arc](https://github.com/TheComputerGeek2/MagicSpells/wiki/Arc-Effect)
-* [Atom]
+* [Atom](https://github.com/TheComputerGeek2/MagicSpells/wiki/Atom-Effect)
 * [Big Bang]
 * [Bleed]
 * [Circle]
