@@ -2,7 +2,7 @@
 * [Animated Ball](https://github.com/TheComputerGeek2/MagicSpells/wiki/Animated-Ball-Effect)
 * [Arc](https://github.com/TheComputerGeek2/MagicSpells/wiki/Arc-Effect)
 * [Atom](https://github.com/TheComputerGeek2/MagicSpells/wiki/Atom-Effect)
-* [Big Bang]
+* [Big Bang](https://github.com/TheComputerGeek2/MagicSpells/wiki/Big-Bang-Effect)
 * [Bleed]
 * [Circle]
 * [Cloud]
