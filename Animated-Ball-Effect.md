@@ -20,6 +20,8 @@
 | `xRotation` | The rotation of the effect along the x axis. | Double | `0` |
 | `yRotation` | The rotation of the effect along the y axis. | Double | `0` |
 | `zRotation` | The rotation of the effect along the z axis. | Double | `0` |
+| `period` | How long to wait, in ticks, between each iteration. | Integer | `1` |
+| `iterations` | Number of times to repeat the effect. | Integer | `500` |
 
 ### Example:
 ```yaml
