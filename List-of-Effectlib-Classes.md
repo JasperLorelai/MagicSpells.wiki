@@ -3,7 +3,7 @@
 * [Arc](https://github.com/TheComputerGeek2/MagicSpells/wiki/Arc-Effect)
 * [Atom](https://github.com/TheComputerGeek2/MagicSpells/wiki/Atom-Effect)
 * [Big Bang](https://github.com/TheComputerGeek2/MagicSpells/wiki/Big-Bang-Effect)
-* [Bleed]
+* [Bleed](https://github.com/TheComputerGeek2/MagicSpells/wiki/Bleed-Effect)
 * [Circle]
 * [Cloud]
 * [Colored Image]
