@@ -4,7 +4,7 @@
 * [Atom](https://github.com/TheComputerGeek2/MagicSpells/wiki/Atom-Effect)
 * [Big Bang](https://github.com/TheComputerGeek2/MagicSpells/wiki/Big-Bang-Effect)
 * [Bleed](https://github.com/TheComputerGeek2/MagicSpells/wiki/Bleed-Effect)
-* [Circle]
+* [Circle](https://github.com/TheComputerGeek2/MagicSpells/wiki/Circle-Effect)
 * [Cloud]
 * [Colored Image]
 * [Cone]
