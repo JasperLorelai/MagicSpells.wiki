@@ -5,7 +5,7 @@
 * [Big Bang](https://github.com/TheComputerGeek2/MagicSpells/wiki/Big-Bang-Effect)
 * [Bleed](https://github.com/TheComputerGeek2/MagicSpells/wiki/Bleed-Effect)
 * [Circle](https://github.com/TheComputerGeek2/MagicSpells/wiki/Circle-Effect)
-* [Cloud]
+* [Cloud](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cloud-Effect)
 * [Colored Image]
 * [Cone]
 * [Cube]
