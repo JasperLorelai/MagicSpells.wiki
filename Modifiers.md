@@ -36,6 +36,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `advancement` | Passes if the entity has the advancement defined in **ConditionVar**. Remember that minecraft advancements must start with `minecraft:` namespace key. |
 | `age` | **ConditionVar** accepts `baby` or `adult` |
 | `alive` | Player's time since last death, specified in ticks. **ConditionVar** format: [`[operator]`](#operator)`[number]` |
+| `always` | Passes always, just like `chance 100`, but without any extra processing and math. These mechanics are useful for when you don't care about the condition, but want to perform a modifier action directly. |
 | `angle` | Passes if the entity's location angle is equal/less/more than the defined value to the other location. **ConditionVar** format: [`[operator]`](#operator)`[number]` |
 | `beneficial` | Passes if the spell was marked as a beneficial spell. |
 | `biome` | Passes if the entity is in the biome. The value can be one biome or multiple separated by a comma, but no space. |
@@ -47,8 +48,8 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `collection` | More information about collections can be found [on this guide](http://magicspells.site.nfoservers.com/forums/discussion/6/tutorial-modifiers-ii-modifier-collections#latest). |
 | `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "__" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. |
 | `customnamevisible` | Passes if the entity's custom name is visible. |
+| `data` | Checks if the specified data element is lesser than, greater than or equal to the value supplied. `__` can be used to substitute for spaces in the value. Supports variable replacement, including targeted variable replacement using `%castervar` and `%targetvar`. |
 | `day` | Passes if time is greater than `0` and less than `13000`. |
-| `disguised` | Passes if the player is presently disguised using a [Disguise spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DisguiseSpell) which has the internal spell name defined with **ConditionVar**. |
 | `displayname` | Passes if the target's display name is equal to **ConditionVar** - case insensitive and it supports color codes. |
 | `distance` | Calculates the block distance between the entity and the targeted entity/location. **ConditionVar** format: [`[operator]`](#operator)`[number]` |
 | `durability` | Valid slots: `helm`, `helmet`, `chestplate`, `leggings`, `boots`, `offhand`, `hand`, `mainhand`. **ConditionVar** format: `[slot]`[`[operator]`](#operator)`[number],[slot]`[`[operator]`](#operator)`[number]...` |
@@ -61,13 +62,15 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `gamemode` | Use [this](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/GameMode.html) for **ConditionVar** reference. |
 | `gliding` | If the entity is gliding (elytra flight can be enabled without them being equipped). |
 | `griefpreventionisowner` | If the claim the player is in recognises them as its owner. |
-| `hasitem` | **ConditionVar** should be an item using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) or multiple, seperated by a comma, no space after. |
+| `hasitem` | **ConditionVar** should be an item using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) or multiple, separated by a comma, no space after. |
 | `hasitemamount` | Checks the entity's item quantity of an item using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) specified in **ConditionVar**. Format: [`[operator]`](#operator)`[number];[magicItem]`. |
 | `hasitemprecise` | If the entity has the [Magic Item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) specified in **ConditionVar** in their inventory. |
 | `hasmark` | If the player has a mark set specified in **ConditionVar** as the mark's internal spell name. |
+| `hasscoreboardtag` | Passes if the entity has the scoreboard tag specified in **ConditionVar** - supports variable replacement. |
+| `hasspell` | Passes if the player has the spell defined by its internal name in **ConditionVar**. |
 | `hastarget` | Passes if the entity has a target. |
 | `health` | Checks the entity's health with **ConditionVar**'s format: [`[operator]`](#operator)`[number](%)`. |
-| `holding` | Passes if the entity is holding the item specified in **ConditionVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). This could be one item or multiple. seperated by a comma, no space after. |
+| `holding` | Passes if the entity is holding the item specified in **ConditionVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). This could be one item or multiple. separated by a comma, no space after. |
 | `holdingprecise` | Passes if the entity is holding the item specified with the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) in **ConditionVar**. |
 | `hoveringwith` | Passes if the entity is hovering with an item using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) specified in **ConditionVar** in an open inventory. |
 | `inblock` | If the entity is inside the block or blocks specified in **ConditionVar**. |
@@ -89,8 +92,9 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `name` | Passes if the player's username or display name is equal to the **ConditionVar**. This does work with other entities and it does not support the space character - use CustomName condition instead. |
 | `namepattern` | Passes if the entity's name, or the player's username or display name matches the regex pattern specified in the **ConditionVar**. |
 | `night` | Passes if time is greater than `13000 ` and less than `23000`. |
-| `offhand` | Passes if the player is holding, in the offhand slot, the item specified in **ConditionVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). This can be one item or multiple seperated by a comma, no space after. |
-| `onblock` | Passes if the entity is standing on the block or blocks specified in **ConditionVar**. This can be one item or multiple seperated by a comma, no space after. |
+| `offhand` | Passes if the entity is holding, in the offhand slot, the item specified in **ConditionVar** using the format: `type:data|name` - where `__` can be used to replace spaces. Multiple items like these can be specified, separated by a comma. |
+| `offhandprecise` | Passes if the entity is holding, in the offhand slot, the item specified in **ConditionVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). This can be one item or multiple separated by a comma, no space after. |
+| `onblock` | Passes if the entity is standing on the block or blocks specified in **ConditionVar**. This can be one item or multiple separated by a comma, no space after. |
 | `oncooldown` | Passes if the player has the spell specified in **ConditionVar** is currently on cooldown. |
 | `onfire` | Passes if the entity is presently on fire. |
 | `onground` | Passes if the entity is on ground. |
@@ -99,7 +103,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `onteam` | Passes if the player is in the scoreboard  team that matches **ConditionVar**. |
 | `openslots` | Check the player's empty inventory slots using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `outside` | Passes if the entity or location has no blocks above it. |
-| `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `blockType;height`. `blockType` can be multiple block types seperated by a comma, no space after. |
+| `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `blockType;height`. `blockType` can be multiple block types separated by a comma, no space after. |
 | `ownedbuffactive` | Passes if the entity has a buff spell active casted by the caster of this modifier. **ConditionVar** accepts an internal name of a buff spell. |
 | `ownedloopactive` | Checks if the target currently has a loop active that was casted by the caster in the spell specified in the **ConditionVar**. |
 | `oxygen` | Check's the entity's oxygen level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
@@ -122,6 +126,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `slotselected` | **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `sneaking` | Passes if the player is sneaking. |
 | `spellcaststate` | Passes if this spell's cast state matches **ConditionVar**. |
+| `spellselected` | Passes if the currently selected spell of the player's cast/bound item passes the filter specified using this format: `<spellName>,tag:<orSpellTag>,!negatedElement`. |
 | `spelltag` | Passes if this spell's tag matches **ConditionVar**. |
 | `sprinting` | Passes if the player is sprinting. |
 | `storm` | Passes if there's a storm at the entity's location or at the targeted location. |
@@ -131,18 +136,18 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `testforblock` | Passes if the location specified has a block, all specified using **ConditionVar**'s format: `world,x,y,z=blockType` |
 | `thundering` | Passes if the weather is currently "thunder" at the entity's location or the targeted location. |
 | `time` | Passes if time at the entity's location or the targeted location is within range specified with **ConditionVar**'s format: `startTime-endTime` |
-| `underblock` | Passes if the entity or location is under a block. **ConditionVar** format: `blockType;height`. `blockType` can be multiple block types seperated by a comma, no space after. |
+| `underblock` | Passes if the entity or location is under a block. **ConditionVar** format: `blockType;height`. `blockType` can be multiple block types separated by a comma, no space after. |
 | `uptime` | Passes if the time in seconds since the server started is greater than the amount specified in **ConditionVar**. |
 | `variable` | Checks the player's variable using the **ConditionVar** format:  `[varName]`[`[operator]`](#operator)`[number/variableName]` |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's variable. The **ConditionVar** must be the variable name. |
 | `variablestringequals` | Passes if the player's string variable value matches the one specified. **ConditionVar** format: `varName:value` . Value must be a string, with no space character. Value can be "null" to check for empty values. |
-| `wearing` | Passes if the player has any of the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) specified in **ConditionVar** in the wearable slots.  Can be multiple item types seperated by a comma, no space after. |
+| `wearing` | Passes if the player has any of the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) specified in **ConditionVar** in the wearable slots.  Can be multiple item types separated by a comma, no space after. |
 | `wearinginslot` | Passes if the player has the item specified in the specific wearable slot. **ConditionVar** format: `slot=itemType`. Valid slot types: `helm` (`hat`, `head`), `chest` (`tunic`), `leg` (`pant`), `boot` (`shoe`, `feet`). |
 | `wearingprecise` | Passes if the player is wearing the item specified in **ConditionVar** using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) in any of their wearable slots. |
 | `world` | Passes if the entity or targeted location is in the world specified in **ConditionVar**. |
-| `worldguardbooleanflag` | **Broken, for the moment.** |
-| `worldguardmembership` | **Broken, for the moment.** |
-| `worldguardstateflag` | **Broken, for the moment.** |
+| `worldguardbooleanflag` | Passes if the top-level region the player is standing in has the **boolean** flag specified in **ConditionVar** set to **TRUE**. |
+| `worldguardmembership` | Passes if the player has membership status in the top-level region the player is standing in. Type of membership must be specified in **ConditionVar** as one of: `owner`, `member`, or `member_only`. |
+| `worldguardstateflag` | Passes if the top-level region the player is standing in has the **state** flag specified in **ConditionVar** set to **ALLOW**. |
 | `yaw` | Checks the entity's yaw value using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 
 #### [**Back To Top**](#configuration)
