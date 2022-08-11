@@ -1,16 +1,16 @@
 # Gate Spell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/GateSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/GateSpell.java)
 
-Instant spell. Teleports you to the existing world and defined coordinates; both world and coordinates are case-sensitive. Use SPAWN for the highest y-value safe location and EXACTSPAWN for the exact spawn coordinates, including y-value.
+Instant spell. Teleports you to the existing world and defined coordinates; both world and coordinates are case-sensitive. Use `SPAWN` instead of coordinates for the highest y-value safe location or `EXACTSPAWN` for the exact spawn coordinates, including y-value, or `CURRENT`.
 
 ## Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
-| `world` | Which world you would tp to. | CURRENT |
-| `coordinates` | Coordinates to teleport to. | SPAWN |
-| `str-gate-failed` | What to say when  the teleport fails. | Unable to teleport. |
+| `world` | Specify which world you would tp to. | `CURRENT` |
+| `coordinates` | Coordinates to teleport to. | `SPAWN` |
+| `str-gate-failed` | What to say when the teleport fails. | Unable to teleport. |
 
 ## Examples:
 ```yaml
