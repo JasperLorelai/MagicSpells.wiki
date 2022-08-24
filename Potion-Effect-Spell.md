@@ -22,7 +22,7 @@ Potion:
     type: speed
     duration: 80
     strength: 1
-    targeted: false
+    can-target: caster
     ambient: false
     hidden: true
 ```
