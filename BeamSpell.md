@@ -39,7 +39,6 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 Fire_Beam:
     spell-class: ".instant.BeamSpell"
     spell: Fire_Beam_Burn
-    beam-width: 2
     y-offset: 0
     max-distance: 15
     interval: 1
