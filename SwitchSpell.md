@@ -12,6 +12,5 @@
 ```yaml
 switchspell:
     spell-class: ".targeted.SwitchSpell"
-    helper-spell: true
     switch-back: 0
 ```
