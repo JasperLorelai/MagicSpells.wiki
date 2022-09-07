@@ -1,6 +1,6 @@
 # WindWalkSpell
 
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WindWalkSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WindwalkSpell.java)
 
 ## Targeting:
 This spell can be casted by/on all living entities.
@@ -33,5 +33,5 @@ Windwalk:
     cancel-on-land: false
     cancel-on-logout: true
     cancel-on-teleport: true
-    duration: 120
+    duration: 10
 ```
