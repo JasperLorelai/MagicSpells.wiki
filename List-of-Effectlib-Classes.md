@@ -7,7 +7,7 @@
 * [Circle](https://github.com/TheComputerGeek2/MagicSpells/wiki/Circle-Effect)
 * [Cloud](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cloud-Effect)
 * [Colored Image]
-* [Cone]
+* [Cone](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cone-Effect)
 * [Cube]
 * [Cuboid]
 * [Cylinder]
