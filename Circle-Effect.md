@@ -44,11 +44,7 @@ CircleExample:
             xRotation: 0
             yRotation: 0
             zRotation: 0
-            angularVelocityX: 0.01571
-            angularVelocityY: 0.01848
-            angularVelocityZ: 0.02027
             radius: 0.4
-            maxAngle: 6.28319
             resetCircle: false
             xSubtract: 0
             ySubtract: 0
