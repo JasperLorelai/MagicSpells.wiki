@@ -2,7 +2,7 @@
 
 [Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/CircleEffect.java)
 
-**Description:** This effect creates an animated swirl that follows the shape of a sphere.
+**Description:** This effect creates a 2D circle.
 
 ## Configuration:
 | Option | Description | Type | Default Value |
