@@ -11,7 +11,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | Option | Description | Default Value |
 |---|---|---|
 | `chance` | The likelihood that the passive spell will cast its subspells. | 100 |
-| `delay` | The amount of time in ticks the passive spell will wait before casting spells. The `resourcepack` trigger **requires** this to be 0 or greater - synchronous execution. If this is greater than 0, the event the passive spell is listening to cannot be cancelled. | -1 |
+| `delay` | The amount of time in ticks the passive spell will wait before casting spells. | -1 |
 | `can-trigger` | List of valid entity types that can trigger the passive spell. Can be either a string list or a string with the items separated by a comma. Valid types: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | players |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through the use of other plugins, the passive spell's sub-spells will still cast when enabled. | true |
 | `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | false |
