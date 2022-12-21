@@ -2,7 +2,7 @@
 On this page, we will document how to add custom **spells**, modifier **conditions**, passive **listeners**, **variables**, and **spell effects** to MagicSpells.
 
 Jump to section:
-* [Adding the dependency](#adding-the-dependcy)
+* [Adding the dependency](#adding-the-dependency)
 * [Custom **spell** classes](#custom-spells)
 * [Custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**](#other-managers)
 
