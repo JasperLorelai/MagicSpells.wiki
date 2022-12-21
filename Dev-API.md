@@ -8,7 +8,17 @@ Jump to section:
 
 ### Adding the dependency
 MagicSpells uses jitpack.io as its repository-service.  
-You can find guides on how to add MagicSpells as a dependency for your build-environment [here](https://jitpack.io/#TheComputerGeek2/MagicSpells/main-SNAPSHOT).
+You can find guides on how to add MagicSpells as a dependency for your build-environment [here](https://jitpack.io/#TheComputerGeek2/MagicSpells/main-SNAPSHOT).  
+Or use the example below:
+```gradle
+repositories {
+    maven {url "https://jitpack.io"}
+}
+
+dependencies {
+    implementation "com.github.TheComputerGeek2.MagicSpells:core:main-SNAPSHOT:dev-all"
+}
+```
 
 ### Custom Spells:
 * Custom spell classes can be placed in the root folder of the plugin or in any folder in the root starting with "classes".
