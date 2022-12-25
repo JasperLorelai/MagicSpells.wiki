@@ -28,7 +28,7 @@ ConeExample:
         position: caster
         effect: effectlib 
         effectlib:
-            class: CircleEffect
+            class: ConeEffect
             particle: FLAME
             particles: 10
             lengthGrow: 0.05
