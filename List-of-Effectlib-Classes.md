@@ -8,7 +8,7 @@
 * [Cloud](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cloud-Effect)
 * [Colored Image]
 * [Cone](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cone-Effect)
-* [Cube]
+* [Cube](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cube-Effect)
 * [Cuboid]
 * [Cylinder]
 * [Disco Ball]
