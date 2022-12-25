@@ -13,12 +13,15 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `bindable` | Whether the bow spell can be bound to an item. | false |
 | `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | - |
 | `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | - | 
-| `bow-items` | When defined, only a list of magic items to match for bows with names contained in this list can trigger the bow spell. | - | 
+| `bow-items` | When defined, only bows that match one of the listed magic items can trigger the spell. The option takes a list of strings, with the strings being magic items. | - | 
 | `can-trigger` | List of valid entity types that can trigger the bow spell. Can be either a string list or a string with the items separated by a comma. Valid types: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | players |
 | `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | true |
 | `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | true |
 | `deny-offhand` | If `true`, the bow spell will not cast if the arrow is being shot from a bow in the offhand. | false |
 | `disallowed-bow-names` | When defined, any bows with names contained in this list cannot trigger the bow spell. | - |
+| `disallowed-bow-items` | When defined, only bows that do not match one of the list magic items can trigger the spell. This option takes precedence over the option `bow-items`. | - |
+| `ammo-items` | When defined, only ammo (items used to fire a projectile) that match one of the listed magic items can trigger the spell. The option takes a list of strings, with the strings being magic items. | - | 
+| `disallowed-ammo-items` | When defined, only ammo (items used to fire a projectile) that do not match one of the list magic items can trigger the spell. This option takes precedence over the option `ammo-items`. | - | 
 | `maximum-force` | Maximum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 1.0 |
 | `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 0.0 |
 | `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | false |
