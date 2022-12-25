@@ -12,7 +12,8 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 |---|---|---|
 | `bindable` | Whether the bow spell can be bound to an item. | false |
 | `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | - |
-| `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | - |
+| `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | - | 
+| `bow-items` | When defined, only a list of magic items to match for bows with names contained in this list can trigger the bow spell. | - | 
 | `can-trigger` | List of valid entity types that can trigger the bow spell. Can be either a string list or a string with the items separated by a comma. Valid types: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | players |
 | `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | true |
 | `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | true |
