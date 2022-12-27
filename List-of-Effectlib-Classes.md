@@ -18,7 +18,7 @@
 * [Earth]
 * [Equation]
 * [Explode]
-* [Flame]
+* [Flame](https://github.com/TheComputerGeek2/MagicSpells/wiki/Flame-Effect)
 * [Fountain]
 * [Grid]
 * [Heart]
