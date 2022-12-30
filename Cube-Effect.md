@@ -11,8 +11,8 @@
 | `particles` | The number of particles displayed in each row. | Integer | `8` |
 | `edgeLength` | Length of the edges of the cube. | Float | `3` |
 | `angularVelocityX` | Turns the cube by this angle each iteration around the x-axis. | Double | `0.015708` |
-| `angularVelocityY` | Turns the cube by this angle each iteration around the y-axis. | Double | `0.015708` |
-| `angularVelocityZ` | Turns the cube by this angle each iteration around the z-axis. | Double | `0.015708` |
+| `angularVelocityY` | Turns the cube by this angle each iteration around the y-axis. | Double | `0.018480` |
+| `angularVelocityZ` | Turns the cube by this angle each iteration around the z-axis. | Double | `0.020268` |
 | `enableRotation` | Whether or not the cube should rotate. | Boolean | `true` |
 | `outlineOnly` | Whether only the outline of the cubes are drawn. | Boolean | `true` |
 | `orient` | Whether the effect should orient pitch and yaw. | Boolean | `false` |
