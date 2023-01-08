@@ -38,7 +38,7 @@
 * [Sky Rocket]
 * [Smoke]
 * [Sound]
-* [Sphere]
+* [Sphere](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sphere-Effect)
 * [Square]
 * [Star]
 * [Text]
