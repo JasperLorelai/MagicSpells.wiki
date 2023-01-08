@@ -10,6 +10,7 @@
 * [Plugin Releases](https://github.com/TheComputerGeek2/MagicSpells/releases)
 * [Forum Link](https://forum.magicspells.dev/)
 * [MagicSpells Dev API](https://github.com/TheComputerGeek2/MagicSpells/wiki/Dev-API)
+* [JasperLorelai's Soundboard](https://jasperlorelai.eu/soundboard)
 * [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)
 * [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ)
 * [Source Code](https://github.com/TheComputerGeek2/MagicSpells)
