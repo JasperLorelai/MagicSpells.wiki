@@ -10,7 +10,7 @@
 * [Cone](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cone-Effect)
 * [Cube](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cube-Effect)
 * [Cuboid]
-* [Cylinder]
+* [Cylinder](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cylinder-Effect)
 * [Disco Ball]
 * [Dna]
 * [Donut]
