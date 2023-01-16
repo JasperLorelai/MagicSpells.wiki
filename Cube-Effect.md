@@ -34,8 +34,8 @@ CubeExample:
             particles: 8
             edgeLength: 3
             angularVelocityX: 0.015708
-            angularVelocityY: 0.015708
-            angularVelocityZ: 0.015708
+            angularVelocityY: 0.018480
+            angularVelocityZ: 0.020268
             type: REPEATING
             period: 5
             iterations: 200
