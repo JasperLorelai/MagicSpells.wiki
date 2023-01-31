@@ -18,7 +18,7 @@ be casted on entities through the use of other targeted spells.
 ### Example:
 ```yaml
 velocity:
-  spell-class: ".instant.VelocitySpell"
-  speed: 40
-  cancel-damage: false
+    spell-class: ".instant.VelocitySpell"
+    speed: 40
+    cancel-damage: false
 ```
