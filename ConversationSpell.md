@@ -28,9 +28,6 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 | `prompt-text` | Accepts a string. The message that will be sent to the player upon the spell being cast. |
 | `variable-name` | The variable to save the response to. |
 
-~~The conversation spell does not (currently) support regular color codes. However, you can use "§" to color code the messages.~~
-
-The ConversationSpell now supports regular color codes. However, you can still use "§" to color code the messages.
 
 
 ## Example:
