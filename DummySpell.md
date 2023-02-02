@@ -5,8 +5,8 @@ For example, using the "instantdummyspell" to change a [variable](http://magicsp
 Variable Example:
 ```yaml
 variablechangedummyspell:
-  spell-class: ".instant.DummySpell"
-  variable-mods-cast:
+    spell-class: ".instant.DummySpell"
+    variable-mods-cast:
         - variable +1
 ```
 This is handy because it changes the variable and has no other effects on the player or it's surroundings, a nifty way to optimise your spell!
@@ -14,14 +14,15 @@ This is handy because it changes the variable and has no other effects on the pl
 Type Examples:
 ```yaml
 instantdummyspell:
-  spell-class: ".instant.DummySpell"
+    spell-class: ".instant.DummySpell"
 ```
 ```yaml
 buffdummyspell:
-  spell-class: ".buff.DummySpell"
-  duration: 20
+    spell-class: ".buff.DummySpell"
+    duration: 20
+    toggle: false
 ```
 ```yaml
 targeteddummyspell1:
-  spell-class: ".targeted.DummySpell"
+    spell-class: ".targeted.DummySpell"
 ```
