@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    implementation "com.github.TheComputerGeek2.MagicSpells:core:main-SNAPSHOT:dev-all"
+    implementation "com.github.TheComputerGeek2.MagicSpells:core:main-SNAPSHOT"
 }
 ```
 
