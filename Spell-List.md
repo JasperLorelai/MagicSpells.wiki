@@ -33,7 +33,7 @@
 * UnbindSpell
 
 ## Instant Spells
-* [Area Scan Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaScanSpell)
+* [[Area Scan Spell]]
 * [Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell)
 * [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
 * [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
