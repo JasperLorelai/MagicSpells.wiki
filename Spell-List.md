@@ -1,5 +1,4 @@
 ## General Spells
-* [Arrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ArrowSpell)
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
 * [Buff Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell)
 * [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
