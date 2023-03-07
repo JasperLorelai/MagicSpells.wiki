@@ -7,11 +7,13 @@
 | `debug-number-format` | Defines if MagicSpells should debug number formatting throwables. | `true` |
 | `debug-level` | This determines how much debug information should be printed. This is the scale of 1 to 4, with 1 being only the most basic debug info, and 4 being absolutely everything. | `3` |
 | `tab-complete-internal-names` | Defines if commands should tab-complete internal names or not. | `false` |
+| `terminate-effectlib-instances` | Whether it should terminate all effectlib effect instances when the `effectlib-instance-limit` is reached, otherwise it just won't play further effectlib effects. | `true` |
 | `enable-error-logging` | This will turn on or off the error logging feature. While on, any errors that occur will generate a file in an errors folder. You may want to turn this off if you run into a spell generating errors at incredibly fast speeds, as it can cause a massive amount of error files to pile up if you don't take care of the issue fast. | `true` |
 | `enable-profiling` | Defines if MagicSpells should run the profiler tasks. | `false` |
 | `error-log-limit` | Defaults to -1. If greater than 0, limits the total size of the errors folder to the specified file limit | `-1` |
 | `text-color` | The default color code for MagicSpells messages. | `3` |
 | `broadcast-range` | The range in blocks that certain string messages in spells should broadcast, such as str-cast-others. | `20` |
+| `effectlib-instance-limit` | It's the limit for effectlib effect instances. | `20000` |
 | `ops-have-all-spells` | Whether to give opped players all the spells in the game. | `true` |
 | `default-all-perms-false` | Whether to negate all permissions by default so that you can set which ones you'd like to have given to all players yourself. | `false` |
 | `ignore-grant-perms` | Defines if MagicSpells should ignore grant permissions while checking if a player's spellbook has a spell. | `false` |
@@ -21,6 +23,7 @@
 | `separate-player-spells-per-world` | Whether to create separate spellbooks for a player per world. This would allow you to have different kinds of spell sets per world. | `false` |
 | `allow-cycle-to-no-spell` | The option to let players cycle to "no spell" on any bound item. | `false` |
 | `reverse-bow-cycle-buttons` | Defines if cycling spells while holding a bow should function with reverse buttons - left to cycle, right to cast. | `false` |
+| `cast-bound-bow-spells-from-offhand` | Disables casting triggered by shooting a bow in the offhand. | `false` |
 | `bow-cycle-spells-sneaking` | Defines if bows should cycle spells while the player is sneaking instead. | `false` |
 | `always-show-message-on-cycle` | The option to always show str-spell-change when cycling through spells. | `false` |
 | `only-cycle-to-castable-spells` | This option determines whether the player will be able to scroll through all spells bound to that item, or only the ones that they know. | `true` |
