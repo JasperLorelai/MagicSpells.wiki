@@ -41,7 +41,7 @@
 | `ignore-cast-item-author` | Whether to ignore the book author of cast items. | `true` |
 | `ignore-cast-item-lore` | Whether to ignore the lore of cast items. | `true` |
 | `ignore-cast-item-custom-model-data` | Whether to ignore the custom model data of cast items. | `true` |
-| `ignore-cast-item-durability` | A list of items to ignore durability on when looking at cast items. | The list includes all items with durability. (currently in 1.16.2) |
+| `ignore-cast-item-durability` | A list of items to ignore durability on when looking at cast items. | |
 | `check-world-pvp-flag` | Whether to check if PVP is enabled in a world before harming another player. | `true` |
 | `check-scoreboard-teams` | Defines if MagicSpells should check for scoreboard teams friendly fire before while looking for a target. | `false` |
 | `show-str-cost-on-missing-reagents` | Defines if MagicSpells should send info of missing reagents. | `true` |
