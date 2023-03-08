@@ -15,5 +15,8 @@ Buff spell **Uses** increment whenever the entity is targeted.
 | Option | Description | Default Value |
 |---|---|---|
 | `variable-name` | Name of the variable | "" |
-| `spells` | Spell list (filter) | null |
+| `spells` | A list of spells to record. If left blank, this will record all spells. | null |
+| `denied-spells` | A list of spells to exclude from recording. | null |
+| `spell-tags` | Any spell with a tag in this list will be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration) | null |
+| `denied-spell-tags` | Any spell with a tag in this list will not be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration) | null |
 | `record-cancelled` | Whether the record should be cancelled | false |
