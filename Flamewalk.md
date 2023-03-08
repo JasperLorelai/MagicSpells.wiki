@@ -17,6 +17,8 @@ Buff spell **Uses** increment on `tick-interval`.
 | `radius` | The area of effect to light things on fire from. | 8 |
 | `fire-ticks` | How long the fire should last, in ticks. | 80 |
 | `tick-interval` | How often to set new fires. | 100 |
+| `check-plugins` | Self-explanatory. | true |
+| `power-affects-fire-ticks` | Self-explanatory. | true |
 
 ## Example:
 ```yaml
