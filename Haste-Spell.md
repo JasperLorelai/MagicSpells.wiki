@@ -21,6 +21,7 @@ Buff spell **Uses** increment whenever the player activates sprint.
 | `acceleration-increase` | Speed increase per acceleration. | 0 |
 | `acceleration-interval` | Interval before each acceleration. | 0 |
 | `hidden` | Toggles particle visibility. | false |
+| `power-affects-strength` | Self explanatory. | true |
 
 ## Example:
 ```yaml
