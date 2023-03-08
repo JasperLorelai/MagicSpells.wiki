@@ -7,6 +7,8 @@ Casts a random spell from the specified options.
 |---|---|---|
 | `pseudo-random` | When enabled, the same option won't be picked in sequence. | true |
 | `spells` | List of spells to be picked. Must include probability weight (int) greater than 0 separated by a space. |  |
+| `check-individual-cooldowns` |  | true |
+| `check-individual-modifiers` |  | true |
 
 ## Examples
 **Realistic dice with options that can be picked in sequence.**
