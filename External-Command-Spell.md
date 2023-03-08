@@ -5,21 +5,20 @@ Spell executes the specified commands. Can be specified to execute as the caster
 ### Spell Options
 | Option | Description | Default value |
 |---|---|---|
-| `can-cast-with-item` | Self-explanatory. | true |
-| `can-cast-by-command` | Self-explanatory. | true |
-| `command-to-execute` | List of commands to be executed. You leave out the first forward slash. Supports parameters specified [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell#parameters). |  |
-| `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. For some reason, the `%var` and `%playervar` parameters don't work with this option. |  |
-| `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 |
+| `command-to-block` | d. | List of commands to be blocked. Leave out the first forward slash. The command is blocked if it starts with a listed item. |
+| `command-to-execute` | List of commands to be executed. Leave out the first forward slash. Supports parameters specified [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell#parameters). |  |
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |  |
+| `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 |
 | `temporary-op` | Self-explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped. | false |
-| `require-player-target` | Self-explanatory. | false |
 | `block-chat-output` | Set to true to block chat output of specified commands. | false |
-| `str-blocked-output` | A custom string you can set to be sent to the player if `bloc-chat-output` is set to true. |  |
-| `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | false |
-| `execute-on-console-instead` | Self explanatory. | false |
-| `str-cant-use-command` | String that gets sent when the player doesn't have permissions to execute specified commands. | &4You don't have permission to do that. |
+| `require-player-target` | Self-explanatory. | false |
 | `do-variable-replacement` | Lets you use `%var` and `%playervar` parameters in commands. | false |
+| `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | false |
+| `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. For some reason, the `%var` and `%playervar` parameters don't work with this option. |  |
+| `execute-on-console-instead` | Self explanatory. | false |
 | `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` is set to true, it will parse targeted player's variable values for the `%var` parameter. | false |
+| `str-blocked-output` | A custom string you can set to be sent to the player if `bloc-chat-output` is set to true. |  |
+| `str-cant-use-command` | String that gets sent when the player doesn't have permissions to execute specified commands. | &4You don't have permission to do that. |
 
 
 
