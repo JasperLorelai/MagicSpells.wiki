@@ -36,6 +36,7 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `dismount` | Fires whenever the caster dismounts from an entity. | True |
 | `dropitem` | Fires whenever a player drops an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
 | `enchant` | Fires whenever a player enchants an item. **TriggerVar** can be a pipe separated list of [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
+| `entitytarget` | Fires when an entity targets another entity. Has the format `entitytarget <targetReasons>`, where `<targetReasons>` is a pipe separated list of [target reasons](https://papermc.io/javadocs/paper/1.18/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html). | True |
 | `enterbed` | Fires whenever a player enters a bed. | True |
 | `equip/unequip` | Fires whenever a player equips or unequips are their own armor. **TriggerVar** can be a pipe separated list of armor-based [magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | False |
 | `fataldamage` | Fires whenever an entity is dealt fatal damage. | True |
