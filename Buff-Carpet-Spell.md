@@ -10,8 +10,9 @@ Summon a carpet at the entity's feet. It will follow entity as it moves. If it j
 Buff spell **Uses** increment whenever the carpet moves.
 
 ## Configuration:
+
 | Option | Description | Default Value |
-$|---|---|---|
+|---|---|---|
 | `platform-block` | What the platform is made of. | glass |
 | `size` |  | 2 |
 
