@@ -5,7 +5,7 @@ Spell executes the specified commands. Can be specified to execute as the caster
 ### Spell Options
 | Option | Description | Default value |
 |---|---|---|
-| `command-to-block` | d. | List of commands to be blocked. Leave out the first forward slash. The command is blocked if it starts with a listed item. |
+| `command-to-block` | List of commands to be blocked. Leave out the first forward slash. The command is blocked if it starts with a listed item. |  |
 | `command-to-execute` | List of commands to be executed. Leave out the first forward slash. Supports parameters specified [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell#parameters). |  |
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |  |
 | `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 |
