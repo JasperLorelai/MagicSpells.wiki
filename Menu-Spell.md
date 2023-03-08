@@ -31,7 +31,7 @@ A spell that opens a GUI with options.
 | `spell-sneak-left` | Spell casted if item is left clicked while sneaking. |
 | `spell-sneak-right` | Spell casted if item is right clicked while sneaking. |
 | `power` | The spell power of the clicked spell. |
-| `stay-open` | Determines whether the menu should stay open when an item is clicked. Menu is reopened (refreshed) if the item clicked casted a spell which was casted successfully. If it didn't cast successfully, it doesn't close the menu. |
+| `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. Menu is reopened (refreshed) if the item clicked casted a spell which was casted successfully. If it didn't cast successfully, it doesn't close the menu. |
 
 ### Examples:
 ```yaml
