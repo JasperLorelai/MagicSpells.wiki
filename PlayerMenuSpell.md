@@ -15,7 +15,7 @@ This spell opens a menu with player heads of the currently online players. Spell
 | `stay-open` | When a player is selected in the menu, this defines if the menu should close. | false |
 | `skull-name` | Supports color codes, variable replacement, replaces %a with caster's name, and %t with target's name. |  |
 | `skull-lore` | String list. Supports the above. |  |
-| `skull-name-range` | Skull name displayed if the player is out of range, if range is used. |  |
+| `skull-name-radius` | Skull name displayed if the player is outside of the radius if `radius` is used. |  |
 | `skull-name-offline` | Supports the above, except `%t` replacement. |  |
 | `spell-offline` | Spell casted if selected player is offline. |  |
 | `spell-range` | Spell casted if selected player is out of range. |  |
