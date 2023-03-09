@@ -10,6 +10,8 @@ Targeted spell that prevents the target from moving. It's a potion effect spell 
 | `portal-cooldown-ticks` | The number of ticks to set the target entity's portal cooldown to. This will not be used if it is less than the target's existing portal cooldown. | 100 |
 | `use-slowness-effect` | When set to true, the target will receive a slowness effect. | true |
 | `apply-portal-cooldown` | When set to true, this spell will set the portal cooldown field of the target, if the duration of the new cooldown is longer than the existing cooldown. | false |
+| `power-affects-duration` | Self-explanatory. | true |
+| `power-affects-portal-cooldown` | Self-explanatory. | true |
 
 
 ## Example:
