@@ -12,6 +12,7 @@ Summon a carpet at the targeted block.
 | `touch-check-interval` | How often should it check players touching the carpet? (int ticks) | 3 |
 | `circle` | Whether the carpets should form a circle. | false |
 | `remove-on-touch` | Whether the carpets should disappear when someone touches it. | true |
+| `power-affects-radius` | Self-explanatory. | true |
 | `spell-on-touch` | Internal name of the spell cast when someone touches the carpet. | "" |
 
 ## Example:
