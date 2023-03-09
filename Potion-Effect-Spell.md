@@ -12,6 +12,8 @@ Targeted spell that applies a potion effect to a target or the caster.
 | `strength` | The level of potion to apply. This starts at 0, meaning `strength: 0` will give a level 1 potion effect. `strength: 1` will apply level 2, and so on. | 0 |
 | `hidden` | Makes the potion swirls invisible if turned on. | false |
 | `ambient` | Makes the potion swirls more translucent if turned on. | false |
+| `targeted` | By default this spell targets the caster. Set to true to make it target the targeted entity. | false |
+| `override` | Override existing effect type. | false |
 | `spell-power-affects-duration` | Whether spell power should affect the duration. | true |
 | `spell-power-affects-strength` | Whether spell power should affect the potion strength. | true |
 
