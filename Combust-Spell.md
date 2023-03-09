@@ -11,6 +11,8 @@ Spell Power affects the fire duration (the fire-ticks option).
 | `fire-tick-damage` | How much damage should be dealt each damage tick. | 1 |
 | `prevent-immunity` | If this is true, the temporary damage immunity given to a player upon taken damage will not be given for this spell. | true |
 | `check-plugins` | If this is true, the spell will attempt to check other plugins for pvp restrictions. | true |
+| `power-affects-fire-ticks` | Self-explanatory. | true |
+| `power-affects-fire-tick-damage` | Self-explanatory. | true |
 
 # Example:
 ```yaml
