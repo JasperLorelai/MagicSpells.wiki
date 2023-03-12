@@ -11,7 +11,6 @@ A targeted spell that sets player's flying state.
 ```yaml
 fly:
     spell-class: ".targeted.FlySpell"
-    range: 20
     target-state: toggle
-    can-target: players
+    target-self: true
 ```
