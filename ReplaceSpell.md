@@ -11,6 +11,7 @@ A targeted spell that replaces the targeted block.
 | `radius-horiz` | Horizontal radius of the spell. | 1 |
 | `duration` | Duration of the block replace. | 0 |
 | `point-blank` | Should it target blocks at the caster's location? | false |
+| `check-plugins` | Let plugins recognise the modification of this block by the player. | true |
 | `replace-random` | Should it replace blocks with random blocks from replace-with? | true |
 | `power-affects-radius` | Should spell power affect radius? | false |
 | `replace-blocks` | List of block types which can be replaced by other blocks. List "all" to allow all blocks. Now supports block data instead of just material names. | null |
