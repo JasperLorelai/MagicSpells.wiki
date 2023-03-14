@@ -9,10 +9,7 @@ Targeted spell, creates a bond between the caster and targeted player which make
 |---|---|---|
 | `duration` | Duration of the spell (in ticks). | 200 |
 | `str-duration` | Message sent to the caster and targeted player when the bond is over. | "" |
-| `spells` | Spell list for the targeted player to cast. | none |
-| `denied-spells` | Denied spell list for the targeted player to cast. | none |
-| `spell-tags` | Spell tag list for the targeted player to cast. | none |
-| `denied-spell-tags` | Denied spell tag list for the targeted player to cast. | none |
+|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
 
 ## Example:
 ```yaml
