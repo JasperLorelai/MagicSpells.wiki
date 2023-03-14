@@ -16,10 +16,7 @@ Buff spell that changes cooldown and cast times.
 | --- | --- | --- |
 | `cast-time-mod-amt` | The amount to change the cast time by, as a percentage. A negative number reduces the cast time, while a positive number will increase it. | -25 |
 | `cooldown-mod-amt` | The amount to change the cooldown by, as a percentage. A negative number reduces the cooldown, while a positive number will increase it. | -25 |
-| `spells` | A list of spells to apply this buff to. | null |
-| `denied-spells` | A list of spells to make this buff not apply to. | null |
-| `spell-tags` | Any spell with a tag in this list will be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration). | null |
-| `denied-spell-tags` | Any spell with a tag in this list will not be affected by this spell. For more information about tags, check [the general configuration page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration). | null |
+|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
 
 ## Example:
 ```yaml
