@@ -7,10 +7,9 @@
 | `type` | Valid zone types: [`cuboid`](#cuboid), [`worldguard`](#world-guard) or [`residence`](#residence). Check the further configuration of specific zones types by clicking on the specific zone type. | String | null |
 | `priority` | The priority of the zone is considered when multiple zones are overlapping. Scroll below for more info about [Zone Processing](#zone-processing). | Integer | 0 |
 | `message` | String sent to the caster if the spell failed due to the caster being in this zone. | String | "You are in a no-magic zone." |
-| `allowed-spells` | String list of internal spell names. These will be spells that will be allowed in this zone. Scroll below for more info about [Zone Processing](#zone-processing). | String List | null |
-| `disallowed-spells` | String list of internal spell names. These will be spells that won't be allowed in this zone. Scroll below for more info about [Zone Processing](#zone-processing). | String List | null |
 | `allow-all` | Defines whether all spells should be allowed in the zone. Scroll below for more info about [Zone Processing](#zone-processing). | Boolean | false |
 | `disallow-all` | Defines whether all spells should be disallowed in the zone. Scroll below for more info about [Zone Processing](#zone-processing). | Boolean | true |
+|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
 
 ### Zone Type-Specific Configuration:
 #### Cuboid:
@@ -33,9 +32,9 @@
 
 ### Zone Processing:
 When a spell is cast the no magic zones are processed in the order based on defined `priority`. Higher priority means the zone will be processed first. When a zone is processed, it performs the following checks:
-- If `disallowed-spells` is defined and the spell is in that list, then the spell will be disallowed and zone processing will stop.
-- If `allowed-spells` is defined and the spell is in that list, then the spell will be allowed and zone processing will stop.
-- If `disallow-all` is true and `disallowed-spells` is not set, then the spell will be disallowed and zone processing will stop.
-- If `allow-all` is true and `allowed-spells` is not set, then the spell will be allowed and zone processing will stop.
-- If none of the above checks succeeds, then zone processing will continue to the next zone.
-- If there are no more zones to check, then the spell will be allowed.
+  1. If `denied-spells` or `denied-spell-tags` is defined and the spell is in that list, then the spell will be disallowed and zone processing will stop.
+  2. If `spells` or `spell-tags` is defined and the spell is in that list, then the spell will be allowed and zone processing will stop.
+  3. If `disallow-all` is true and **1.** is not set, then the spell will be disallowed and zone processing will stop.
+  4. If `allow-all` is true and **2.** is not set, then the spell will be allowed and zone processing will stop.
+  5. If none of the above checks succeeds, then zone processing will continue to the next zone.
+  6. If there are no more zones to check, then the spell will be allowed.
