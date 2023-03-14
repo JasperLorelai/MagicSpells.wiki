@@ -13,13 +13,10 @@ Targeted spell that levitates the targeted player, following your mouse movement
 | `min-distance` | The minimum distance the target can be. Mostly used to counterbalance distance-change. | 1 |
 | `max-distance` | The maximum distance the target can be. | 200 |
 | `distance-change` | How many blocks to pull the target towards the caster. | 0 |
-| `cancel-on-spell-cast` | Whether to cancel the levitation if you cast another spell (see below). | false |
 | `cancel-on-item-switch` | Whether to cancel the levitation if you switch items. | true |
 | `cancel-on-take-damage` | Whether to cancel the levitation if you take damage. | true |
-| `spells` | Spell list, used for cancel-on-spell-cast. | null |
-| `denied-spells` | Spell list, used for cancel-on-spell-cast. | null |
-| `spell-tags` | Spell tag list, used for cancel-on-spell-cast. | null |
-| `denied-spell-tags` | Spell tag list, used for cancel-on-spell-cast. | null |
+| `cancel-on-spell-cast` | Whether to cancel the levitation if you cast another spell (see below). | false |
+|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
 
 ## Example:
 ```yaml
