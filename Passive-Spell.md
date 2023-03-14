@@ -82,11 +82,11 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `shoot` | Fires whenever an entity shoots a bow. | True |
 | `signbook` | Fires whenever a player edits a book. **TriggerVar** can be a comma separated list of pages. If specified, trigger will only activate if the book being edited contains a page specified in the **TriggerVar**. | True |
 | `smith` | Fires whenever a player puts an item in a smithing table slot. **TriggerVar** format: `(first) (second) (result)` where arguments can be `any` or a [magic item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). | True |
-| `spellcast` | Fires whenever an entity has started casting a spell. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | True |
-| `spellcasted` | Fires whenever an entity has finished casting a spell. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | False |
-| `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | False |
-| `spelltarget` | Fires whenever an entity has targeted another entity with a spell. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | True |
-| `spelltargeted` | Fires whenever an entity has been targeted by another another entity with a spell. **TriggerVar** can be a comma separated filter for spells and spell tags. Prepend `tag:` to a value to treat it as tag, and prepend `!` to a value to blacklist instead of whitelist. | True |
+| `spellcast` | Fires whenever an entity has started casting a spell. **TriggerVar** follows the string-based [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#string-based-filter). |
+| `spellcasted` | Fires whenever an entity has finished casting a spell. **TriggerVar** follows the string-based [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#string-based-filter). |
+| `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. **TriggerVar** follows the string-based [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#string-based-filter). |
+| `spelltarget` | Fires whenever an entity has targeted another entity with a spell. **TriggerVar** follows the string-based [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#string-based-filter). |
+| `spelltargeted` | Fires whenever an entity has been targeted by another entity with a spell. **TriggerVar** follows the string-based [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#string-based-filter). |
 | `startfly` | Fires whenever a player starts flying. | True |
 | `startglide` | Fires whenever an entity starts gliding. | True |
 | `startsneak` | Fires whenever a player starts sneaking. | True |
