@@ -84,4 +84,4 @@
 | `str-interrupted` | String sent to the caster if `cast-time` has been interrupted. | String | null |
 | `str-modifier-failed` | String sent to the caster when but a modifier that was specified failed. | String | null |
 | `str-on-teach` | When a spell with this option set is taught with a TeachSpell, The `str-on-teach` is sent instead of the TeachSpell's str-cast-target. | String | null |
-| `tags` | Define a list of strings. Some spells support the feature of spell filters that utilize this feature. E.g. `allowed-spell-tags` on the [Silence spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell). | String List | null |
+| `tags` | This is a list of strings which some spells support to refer to a group of spells that are tagged with a specific tag. This is most commonly used in a [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) which some spells like the [Silence spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Silence-Spell) or [No Magic Zones](https://github.com/TheComputerGeek2/MagicSpells/wiki/No-Magic-Zones) use. | String List | null |
