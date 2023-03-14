@@ -6,7 +6,7 @@
 This spell can be casted by/on all living entities.
 
 ## Description:
-While active, the spell saves the internal spell name of spells that the entity gets targeted by in a variable.
+While active, the spell saves the internal spell name of spells that the entity gets targeted by in a string variable.
 
 ## Uses:
 Buff spell **Uses** increment whenever the entity is targeted.
@@ -16,4 +16,18 @@ Buff spell **Uses** increment whenever the entity is targeted.
 |---|---|---|
 | `variable-name` | Name of the variable | "" |
 | `record-cancelled` | Whether the record should be cancelled | false |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options **defined under a `filter` configuration section**. ||
+
+```yml
+variables:
+    recordedSpell:
+        type: playerstring
+
+record:
+    spell-class: ".buff.ImpactRecordSpell"
+    duration: 100
+    variable-name: recordedSpell
+    filter:
+        denied-spell-tags:
+            - NotRecordable
+```
