@@ -49,18 +49,20 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 #### Ignored Attributes
 Magic items can sometimes be used as item filters, such as in [modifiers conditions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#modifiers) and [passive triggers](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
 ```yml
-broken-sword:
-    type: "stone_sword"
-    durability: 20
+magic-items:
+    broken-sword:
+        type: "stone_sword"
+        durability: 20
 ```
 
 Would match any stone sword with 20 durability damage, ignoring any other attribute. However,
 ```yml
-broken-sword:
-    type: "stone_sword"
-    durability: 20
-    ignored-attributes:
-        - DURABILITY
+magic-items:
+    broken-sword:
+        type: "stone_sword"
+        durability: 20
+        ignored-attributes:
+            - DURABILITY
 ```
 
 Would match any stone sword, regardless of durability damage.
@@ -68,18 +70,20 @@ Would match any stone sword, regardless of durability damage.
 #### Blacklisted Attributes
 Similar to `ignored-attributes`, except that any option defined in `blacklisted-attributes` is not allowed to exist on an item when it is compared to a magic item. For example:
 ```yml
-redstone-cost:
-    type: "redstone"
+magic-items:
+    redstone-cost:
+        type: "redstone"
 ```
 
 Would match any redstone item, regardless of name, lore or enchantments. However,
 ```yml
-redstone-cost:
-    type: "redstone"
-    blacklisted-attributes:
-        - name
-        - lore
-        - enchants
+magic-items:
+    redstone-cost:
+        type: "redstone"
+        blacklisted-attributes:
+            - name
+            - lore
+            - enchants
 ```
 
 Would only match redstone items that do **not** have a custom name, lore or enchantments.
