@@ -102,6 +102,18 @@ Based on the trigger is specified the subspells casted are able to target entity
 | `ticks` | Fires on a tick interval defined in **TriggerVar**. | False |
 | `worldchange` | Fires whenever a player teleports to another world. **TriggerVar** can be a comma separated list of world names. | True |
 
+### Event Priority:
+An event priority can be appended to your TriggerVar. This will let your server know in which order of priority to handle all event listeners (not just PassiveSpells, but events from other sources too).  E.g. `dismount_highestpriority`
+
+| Priority | Description |
+|---|---|
+| `highpriority` | Event call is of high importance. |
+| `highestpriority` | Event call is critical and must have the final say in what happens to the event. |
+| `lowpriority` | Event call is of low importance. |
+| `lowestpriority` | Event call is of very low importance and should be run first, to allow other plugins to further customise the outcome. |
+| `monitorpriority` | Event is listened to purely for monitoring the outcome of an event. |
+| `normalpriority` | Event call is neither important nor unimportant, and may be run normally. |
+
 ### Example:
 ```yml
 darkcloak:
