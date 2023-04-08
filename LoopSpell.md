@@ -16,7 +16,7 @@
 | `targeted` | If `true`, depending on `require-entity-target` and `point-blank`, the loop will target an entity or location. If `false`, spells will be casted without an entity or location target. | Boolean | `true` |
 | `point-blank` | If `true` and `require-entity-target`, the loop will target the initial location of the caster. | Boolean | `false` |
 | `stop-on-fail` | If `true`, if a spell fails to cast, the loop will stop. | Boolean | `false` |
-| `pass-targeting `| If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` |
+| `pass-targeting`| If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` |
 | `cancel-on-death` | If `true`, dying will cancel the loop. Will always cancel if targeting a non-player entity. | Boolean | `false` |
 | `require-entity-target` | If `true`, targets an entity for the loop. | Boolean | `false` |
 | `cast-random-spell-instead` | If `true`, loop will instead randomly cast one spell in spells each iteration. | Boolean | `false` |
