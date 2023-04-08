@@ -28,3 +28,21 @@ Potion:
     ambient: false
     hidden: true
 ```
+
+## Different formats for the potion effects.
+```yaml
+test:
+  spell-class: ".targeted.PotionEffectSpell"
+  potion-effects:
+    # <effect> <duration> <strength> <ambient> <hidden> <icon>
+    - speed 100 4 false false true
+    # Flow style section
+    - {type: speed, duration: 100, strength: 4, ambient: false, hidden: false, icon: true}
+    # Block style section
+    - type: speed
+      duration: 100
+      strength: 4
+      ambient: false
+      hidden: false
+      icon: true
+```
