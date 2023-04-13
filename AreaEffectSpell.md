@@ -10,11 +10,10 @@
 |---|---|---|---|
 | `spells` | List of spells to cast. | String List | null |
 | `max-targets` | Max targets for the AOE. | Integer | `0` |
-| `circle-shape` | Whether the hitbox of the AOE should be a circle. | Boolean | `false` |
+| `circle-shape` | Whether the hitbox of the AOE should be a circle. If set to false, the AOE will form a rectangle, if set to true, the AOE will form a circle.  | Boolean | `false` |
 | `cone` | If point-blank is set to true, which it is by default, this will make the AOE a cone instead of it being 360 degrees around the caster. Best way to explain it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | `0` |
 | `vertical-radius` | Vertical hit radius for the AOE. | Double | `5` |
 | `horizontal-radius` | Horizontal hit radius for the AOE. | Double | `10` |
-| `circle-shape` | If set to false, the AOE will form a rectangle, if set to true, the AOE will form a circle. | Boolean | `false` |
 | `use-proximity` | Defines if the AOE should select targets by proximity. This is only useful if you have defined `max-targets`. | Boolean | `false` |
 | `reverse-proximity` | Defines reverse proximity, if `use-proximity` is enabled. This makes the AOE look for further away targets instead. | Boolean | `false` |
 | `point-blank` | While set to true, when casted the start location of the AOE will be the caster's location. When it's set to false, the AOE center will be the block the caster was pointing at while casting the spell. | Boolean | `true` |
