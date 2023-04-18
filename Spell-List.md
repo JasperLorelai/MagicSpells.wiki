@@ -104,7 +104,7 @@
 * [Farm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FarmSpell)
 * [[Fireball Spell]]
 * [[Fly Spell]]
-* [Force Bomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Forcebomb-Spell)
+* [Forcebomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Forcebomb-Spell)
 * [Force Toss Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcetossSpell)
 * [Geyser Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GeyserSpell)
 * [Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlideSpell)
