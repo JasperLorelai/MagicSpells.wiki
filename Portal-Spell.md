@@ -10,7 +10,7 @@ Instant Spell that opens a portal to your marked location for a short time, whic
 | `teleport-cost` | Cost of each teleportation (reagent list). | empty |
 | `duration` | Duration of the portal (in ticks). | 400 |
 | `min-distance` | Minimum distance between the marks. | 10 |
-| `max-duration` | Maximum distance between the marks. | 0 |
+| `max-distance` | Maximum distance between the marks. | 0 |
 | `effect-interval` | Interval between playing effects at the portal's location (in ticks). | 10 |
 | `teleport-cooldown` | Cooldown before each teleportation (in seconds). | 5 |
 | `vert-radius` | Vertical radius of the portal. | 1 |
