@@ -31,7 +31,7 @@
 * [Love]
 * [Modified]
 * [Music]
-* [Particle]
+* [Particle](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Effect)
 * [Plot]
 * [Pyramid]
 * [Shield]
