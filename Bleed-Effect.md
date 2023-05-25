@@ -13,3 +13,21 @@
 | `material` | The type of material to use for the effect. Supports block data. | String | `REDSTONE_BLOCK`|
 | `period` | How long to wait, in ticks, between each iteration. | Integer | `4` |
 | `iterations` | Number of times to repeat the effect. | Integer | `25` |
+
+### Example:
+```yaml
+BleedExample:
+    spell-class: ".instant.DummySpell"
+    effects:
+      Effect1:
+        position: caster
+        effect: effectlib 
+        effectlib:
+            class: BleedEffect
+            material: REDSTONE_BLOCK
+            hurt: true
+            height: 1.75
+            type: REPEATING
+            period: 4
+            iterations: 25
+```
