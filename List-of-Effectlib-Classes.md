@@ -36,7 +36,7 @@
 * [Pyramid]
 * [Shield]
 * [Sky Rocket]
-* [Smoke]
+* [Smoke](https://github.com/TheComputerGeek2/MagicSpells/wiki/Smoke-Effect)
 * [Sound]
 * [Sphere](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sphere-Effect)
 * [Square](https://github.com/TheComputerGeek2/MagicSpells/wiki/Square-Effect)
