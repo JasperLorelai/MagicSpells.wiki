@@ -39,7 +39,7 @@
 * [Smoke]
 * [Sound]
 * [Sphere](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sphere-Effect)
-* [Square]
+* [Square](https://github.com/TheComputerGeek2/MagicSpells/wiki/Square-Effect)
 * [Star]
 * [Text]
 * [Tornado]
