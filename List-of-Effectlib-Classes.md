@@ -28,7 +28,7 @@
 * [Image]
 * [Jump]
 * [Line]
-* [Love]
+* [Love](https://github.com/TheComputerGeek2/MagicSpells/wiki/Love-Effect)
 * [Modified]
 * [Music]
 * [Particle](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Effect)
