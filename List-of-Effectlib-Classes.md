@@ -24,7 +24,7 @@
 * [Heart]
 * [Helix]
 * [Hill]
-* [Icon]
+* [Icon](https://github.com/TheComputerGeek2/MagicSpells/wiki/Icon-Effect)
 * [Image]
 * [Jump]
 * [Line]
