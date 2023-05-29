@@ -13,7 +13,7 @@
 * [Cylinder](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cylinder-Effect)
 * [Disco Ball]
 * [Dna]
-* [Donut]
+* [Donut](https://github.com/TheComputerGeek2/MagicSpells/wiki/Donut-Effect)
 * [Dragon]
 * [Earth]
 * [Equation]
