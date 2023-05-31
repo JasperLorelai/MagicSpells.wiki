@@ -43,7 +43,7 @@
 * [Star]
 * [Text]
 * [Tornado]
-* [Trace]
+* [Trace](https://github.com/TheComputerGeek2/MagicSpells/wiki/Trace-Effect)
 * [Turn]
 * [Vortex]
 * [Warp]
