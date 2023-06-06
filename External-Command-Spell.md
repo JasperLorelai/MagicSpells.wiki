@@ -10,14 +10,14 @@ Spell executes the specified commands. Can be specified to execute as the caster
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |  |
 | `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 |
 | `temporary-op` | Self-explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped. | false |
-| `block-chat-output` | Set to true to block chat output of specified commands. | false |
+| `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken in 1.19 and will be fixed in the Beta 13 release.* | false |
+| `str-blocked-output` | A custom message. The option above describes when this message will be sent. Due to a limitation, it has to be sent even if it's an empty line. | "" |
 | `require-player-target` | Self-explanatory. | false |
 | `do-variable-replacement` | Lets you use `%var` and `%playervar` parameters in commands. | false |
 | `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | false |
 | `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. For some reason, the `%var` and `%playervar` parameters don't work with this option. |  |
 | `execute-on-console-instead` | Self explanatory. | false |
 | `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` is set to true, it will parse targeted player's variable values for the `%var` parameter. | false |
-| `str-blocked-output` | A custom string you can set to be sent to the player if `bloc-chat-output` is set to true. |  |
 | `str-cant-use-command` | String that gets sent when the player doesn't have permissions to execute specified commands. | &4You don't have permission to do that. |
 
 
