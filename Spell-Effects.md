@@ -110,6 +110,6 @@ The effect types that have a hyperlink include special options that are specific
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * `splash` - Plays the effect when a splash potion is thrown.
 * [`title`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Title-Effect)
-* [`effectlib`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effectlib-Effect)
-* `effectlibline` - used instead of the `effectlib` effect. Creates an effectlib line.
-* `effectlibentity` - used instead of the `effectlib` effect. Uses an entity to play the effects while normal plays the effect every tick.
+* [`effectlib`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effectlib-Effect) - Plays the effect on ˙position` like normal.
+* `effectlibline` - Use this when you're using `position: line`.
+* `effectlibentity` - Use this effect when you want the effect to follow the entity while playing.
