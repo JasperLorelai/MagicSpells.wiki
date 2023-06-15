@@ -28,7 +28,7 @@
 | `particleSize` | Used to scale up or down the size of particles. | `1` |
 | `disappearWithOriginEntity` | Should this effect stop playing if the origin entity becomes invalid? | `false` |
 | `disappearWithTargetEntity` | Should this effect stop playing if the target entity becomes invalid? | `false` |
-| `type`| The type of effect used (not to be confused with the `class` option). The three types of effects are `DELAYED`, `INSTANT`, and `REPEATING`. `DELAYED` effects are delayed once based on the interval of time specified in the `delay` option. `INSTANT` effects are played once instantly. `REPEATING` effects are played instantly several times based on the interval of time specified in the `period` option.| `Varies`|
+| `type`| The type of effect used (not to be confused with the `class` option). The three types of effects are `DELAYED`, `INSTANT`, and `REPEATING`. `DELAYED` effects are delayed once based on the interval of time specified in the `delay` option. `INSTANT` effects are played once instantly. `REPEATING` effects are played instantly several times based on the interval of time specified in the `period` option and the number of times specified in the `iterations` option.| `Varies`|
 
 A list of classes and their specific options can be found at http://reference.elmakers.com/#effectlib.
 
