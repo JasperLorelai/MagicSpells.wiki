@@ -19,6 +19,7 @@
 | `rotation` | The rotation around the Y-axis. | Double | `0` |
 | `orient` | Whether or not to orient the direction of the source location. | Boolean | `false` |
 | `angularVelocity` | Velocity of the orbitals. | Double | `0.0393` |
+| `type` | The type of effect used. The three types are `DELAYED`, `INSTANT`, and `REPEATING`. | String | `REPEATING` |
 | `period` | How long to wait, in ticks, between each iteration. | Integer | `2` |
 | `iterations` | Number of times to repeat the effect. | Integer | `200` |
 
