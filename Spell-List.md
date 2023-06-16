@@ -170,7 +170,7 @@
 * [[Damage Empower Spell]]
 * [Dodge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DodgeSpell)
 * [[Empower Spell]]
-* [Flamewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Flamewalk)
+* [Flamewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FlamewalkSpell)
 * [Frostwalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Frost-Walk)
 * [[Gills Spell]]
 * [[Haste Spell]]
