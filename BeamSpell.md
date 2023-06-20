@@ -38,33 +38,43 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 ```yaml
 Fire_Beam:
     spell-class: ".instant.BeamSpell"
+    name: "&cFire &6Beam&e"
     spell: Fire_Beam_Burn
     y-offset: 0
     max-distance: 15
-    interval: 1
+    interval: 0.5
     effects:
-      Flame:
-        position: special
-        effect: particles
-        particle-name: flame
-        horiz-spread: 0.5
-        vert-spread: 1
-        speed: 0.05
-        count: 10
-      Smoke:
-        position: special
-        effect: particles
-        particle-name: campfire_cosy_smoke
-        horiz-spread: 0.5
-        vert-spread: 0.5
-        speed: 0.05
-        count: 1
-      Burn_Sound:
-        position: special
-        effect: sound
-        sound: entity.blaze.burn
-        volume: 2
-        pitch: 2
+        1:
+            position: special
+            effect: particles
+            particle-name: redstone
+            color: F0EA2D
+            horiz-spread: 0.25
+            vert-spread: 0.25           
+            count: 20 
+        2:
+            position: special
+            effect: particles
+            particle-name: redstone
+            color: F0B52D
+            horiz-spread: 0.5
+            vert-spread: 0.5
+            count: 20 
+        3:
+            position: special
+            effect: particles
+            particle-name: redstone
+            color: F0452D
+            horiz-spread: 1
+            vert-spread: 1
+            count: 20 
+        4:
+            position: caster
+            effect: sound
+            sound: item.firecharge.use
+            volume: 5
+            pitch: 1.5
+            
 Fire_Beam_Burn:
     spell-class: ".targeted.CombustSpell"
     fire-ticks: 100
@@ -72,4 +82,23 @@ Fire_Beam_Burn:
     prevent-immunity: true
     target-players: true
     check-plugins: true
+    effects:
+        1:
+            position: target
+            effect: particles
+            particle-name: SMOKE_LARGE
+            height-offset: 1
+            horiz-spread: 0.25
+            vert-spread: 0.25          
+            count: 20 
+            speed: 0.1
+        2:
+            position: target
+            effect: particles
+            particle-name: FLAME
+            height-offset: 1
+            horiz-spread: 0.1
+            vert-spread: 0.1          
+            count: 20 
+            speed: 0.1
 ```
