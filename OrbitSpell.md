@@ -28,7 +28,7 @@ Targeted spell that creates an orbit rotating around the target.
 | `spell-on-hit-ground` | Spell to cast at the orbit location when it hits the ground. | "" |
 | `spell-on-hit-entity` | Spell to cast at the entity target. | "" |
 
-## Example:
+## Example 1:
 ```yaml
 Astral-Spheres:
     spell-class: ".MultiSpell"
@@ -189,4 +189,29 @@ DMG_ASTRAL_SPHERES:
             vert-spread: 0.3
             count: 2
             speed: 0
+```
+
+## Example 2:
+```yaml
+GrandSaviorOrbit1:
+    spell-class: ".targeted.OrbitSpell"
+    target-self: true
+    hit-radius: 1
+    seconds-per-revolution: 5
+    orbit-radius: 2
+    tick-interval: 1
+    max-duration: 10
+    y-offset: 0.25
+    stop-on-hit-entity: false
+    stop-on-hit-ground: false
+    start-horiz-offset: 0
+    effects:
+        eff1:
+            position: projectile
+            effect: armorstand
+            armorstand:
+                mainhand: golden_sword
+                right-arm-angle: 1.4,-0.2,0
+                visible: false
+                gravity: false
 ```
