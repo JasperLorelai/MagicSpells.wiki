@@ -1,8 +1,10 @@
+## Description:
+
 Instant spell. Marks the caster's location, used with other spells.
 
 While not officially a targeted spell, MarkSpell implements "TargetedLocationSpell" and can be cast in other targeted spells.
 
-##Configuration Options:
+## Configuration Options:
 | Option | Description | Default Value |
 |---|---|---|
 | `permanent-marks` | Whether the marks are permanent. | true |
