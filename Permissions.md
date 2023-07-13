@@ -1,6 +1,7 @@
-# Permission Nodes
+# Command permissions:
+They are documented on [this page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Commands)!
 
-Note: Command permissions are documented on this page [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Commands)!
+# Other permissions:
 
 The ability for players to learn and cast spells can be fully configured using the available permission nodes, listed below. You can use any permissions management plugin that supports Bukkit's built-in system.
 
