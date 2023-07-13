@@ -16,9 +16,9 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 |---|---|---|
 | `prefix` | Accepts a string (**in quotes**), must be within the conversation section. | String |
 | `local-echo` | Whether or not to let the player see their responses in chat. | Boolean (True/False) |
-| `first-prompt` | Starts a section with a number of options. Will fail if not defined. | String |
 | `timeout-seconds` | The amount of time until the conversation automatically closes. | Int |
 | `escape-sequence` | The string (**in quotes**) the player can send to exit the conversation spell. | String |
+| `first-prompt` | Starts a section with a number of options. Will fail if not defined. | [Prompt Options](#prompt-options) |
 
 ### Prompt Options:
 
