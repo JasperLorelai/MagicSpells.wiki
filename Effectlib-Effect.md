@@ -48,7 +48,7 @@
 | `disappearWithTargetEntity` | Should this effect stop playing if the target entity becomes invalid? | `false` |
 
 A list of classes and their specific options can be found here:
-* On [[our wiki\List-of-Effectlib-Classes]]
+* On [[our wiki\|List-of-Effectlib-Classes]]
 * On the [EffectLib's official wiki](http://reference.elmakers.com/#effectlib)
 
 ### Example:
