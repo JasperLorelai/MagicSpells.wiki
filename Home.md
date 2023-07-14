@@ -1,16 +1,12 @@
-# Welcome to the MagicSpells wiki!   
-> Warning, this page is still in development! Anyone can edit the wiki so if you feel like you need to edit or add something or if you find some spelling mistakes, please do help us out because we would appreciate it.
+# Welcome to the MagicSpells wiki! 
 
-Before a player can cast a spell, they must already know it. There are several ways a player can learn a spell:  
-* Taught with the ``/c teach``
-* Learned from a spellbook  
-* Learned from a tome  
-* Gained from a grant permission  
-* Purchased from a shop
-* Having the wildcard permission "*" which will give the player access to all spells
+> Anyone can edit the wiki so if you feel like you need to edit or add something or if you find some spelling mistakes, please do help us out because we would appreciate it.
 
-Once a player has learned a spell, they will have the ability to use ``/cast (internal spell name)`` to cast it with a command, or they can cast it with the item it is bound to by default. If cast items have multiple spells, players can right click to cycle through all the spells bound to the item and left click to cast the current spell selected.
+MagicSpells only works with [PaperMC](https://papermc.io/) or its forks. Join our [Discord server](https://discord.magicspells.dev/) for help!
 
-If the player does not have the required reagents for the spell, or it has been cast recently, it will not be able to be cast until they have the reagents and/or the cooldown is over. 
-
-If mana is enabled, the player can use the ``/mana`` command to see how much mana they currently have. Mana can also be configured, so it is displayed on the experience bar.
+## Where to start:
+- MagicSpells is configured in [[YAML\|YAML-Guide]].
+- Spell files are files in the MagicSpells that start with `spell` and end with `.yml`. You can make your own spell files named like that or edit the default spells that are created when you first install MagicSpells - the ones saved in `spells-regular.yml`.
+- You can follow the [[Configuration]] guide to find out how to configure spells and what options spells support.
+- Reload the server using the `/ms reload` [[command\|Commands]].
+- Read the rest of our documentation on the Sidebar to the right.
