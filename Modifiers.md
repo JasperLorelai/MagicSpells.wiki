@@ -8,7 +8,7 @@ There are two types of modifier configurations:
 * Single - Action done based on one condition.
 * Modifier collections - Action to do based on multiple conditions. A pass condition can be specified where you can decide if the collection passes when ALL conditions pass or if ANY of the listed conditions passing is enough for the whole collection to pass. XOR defines that the collection can pass only if one of the listed conditions passes.
 
-You can take a closer look in modifier collections [**on this guide**](http://magicspells.site.nfoservers.com/forums/discussion/6/tutorial-modifiers-ii-modifier-collections#latest), but on this page, we will only cover modifiers that are paired with a condition and an action for the condition.
+You can take a closer look at modifier collections [[on this guide\|Modifier Collections]], but on this page, we will only cover modifiers that are paired with a condition and an action for the condition.
 
 Modifiers are a general spell option that contains a list of strings. Each of these strings contains a modifier, a pair with one condition and one action. The format for a modifier can be seen below. What's specified in round brackets is always required, what's specified in square brackets is only required if the condition or action expects a `var` value - more about these variables will be covered on the Modifier Conditions and Modifier Actions pages.
 ### ([condition](#conditions)) [condition var] ([action](#actions)) [action var]
