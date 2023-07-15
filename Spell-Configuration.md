@@ -10,8 +10,9 @@
 * **Note:** `str-` messages such as `str-cast-self`, `str-on-teach`, etc, can now make use of the MiniMessage format. Documentation about the MiniMessage format can be found [here](https://docs.adventure.kyori.net/minimessage/)!
 
 #### General Spell Options:
+
 | Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+|--------|-------------|---------------|---------------|
 | `debug` | Enables spell-specific debug mode. | Boolean | false |
 | `name` | String that gets displayed as spell name when scrolling through a spell list. We call it the external spell name because when listing a spell with this option as a subspell, you wouldn't use this name, but the internal spell name. It supports color codes, but when trying to cast the spell using the cast command, you have to specify the spell in quotations, without color codes. | String | null |
 | `aliases` | A list of strings that can act as internal spell names. They cannot be used when specifying the spell as a subspell. | String List | null |
@@ -66,9 +67,9 @@
 | `replaces` | Define a list of spells that this spell would replace upon when it gets learned by the caster. | String List | null |
 | `precludes` | A list of spells the player can no longer **learn** if they know this spell. | String List | null |
 | `restrict-to-worlds` | List of worlds this spell would be restricted to. It would not be castable in any other world. | String List | null |
-| `variable-mods-cast` | Define a list of variable names and value modification methods separated by a space. The variables are modified even if the spell fails to cast - use the option below instead to avoid that. Operations: `=` (set), `+`, `-`, `/`, `*`, `^` (power), `%` (modulo), `?` (randomiser, bounds from 0 to the argument). The value after, not separated by anything, should be the value it gets modified by. Example: `variable-mods-cast: [varName =10]` If operation is not specified, it will assume the operation of `add`. | String List | null |
-| `variable-mods-casted` | Same as above but it only modifies the caster's variable values on the successful cast. | String List | null |
-| `variable-mods-target` | Same as above but it modifies the target's variable values if the targeted spell successfully found a target. | String List | null |
+| `variable-mods-cast` | Variables are modified for the caster whether the spell failed to cast or not. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List | null |
+| `variable-mods-casted` | Variables are modified only if the spell is casted successfully. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List | null |
+| `variable-mods-target` | Can be used in targeted spells to change variable values of targets. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List | null |
 | `sound-on-cooldown` | Plays the sound by defined if the spell is currently on cooldown, at a constant volume and pitch value of 1. | String | Defined in `general.yml` |
 | `sound-missing-reagents` | Plays the sound by defined if the caster is missing the reagents required, at a constant volume and pitch value of 1. | String | Defined in `general.yml` |
 | `str-cost` | String that gets displayed under Cost on the Help spell. | String | null |
