@@ -2,7 +2,7 @@
 
 | Option | Description | Default Value |
 |---|---|---|
-| `enable-mana-system` | Whether to use the native mana system. At more advanced levels of the plugin, you may consider replacing this with a custom variable system. To learn more about variables, check [here](http://magicspells.site.nfoservers.com/forums/discussion/7/tutorial-variables-i-introduction#latest). | true |
+| `enable-mana-system` | Whether to use the native mana system. At more advanced levels of the plugin, you may consider replacing this with a custom [[variable system\|Variables]]. | true |
 | `default-prefix` | The prefix to use for the chat-based mana bar. | "Mana:" |
 | `default-symbol` | The symbol to use for the chat-based mana bar. | '=' |
 | `default-size` | The number of characters to use in chat to represent the mana bar. | 35 |
