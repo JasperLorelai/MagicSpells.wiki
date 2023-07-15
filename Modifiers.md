@@ -45,8 +45,8 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `canpickupitems` | If the target can pick up items. |
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. **ConditionVar** format: `world,x,y,z,magicItem`. |
-| `collection` | More information about collections can be found [on this guide](http://magicspells.site.nfoservers.com/forums/discussion/6/tutorial-modifiers-ii-modifier-collections#latest). |
-| `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "__" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. |
+| `collection` | **ConditionVar** should be the [[modifier collection\|Modifier Collections]] name. |
+| `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "\_\_" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. |
 | `customnamevisible` | Passes if the entity's custom name is visible. |
 | `data` | Checks if the specified data element is lesser than, greater than or equal to the value supplied. `__` can be used to substitute for spaces in the value. Supports variable replacement, including targeted variable replacement using `%castervar` and `%targetvar`. |
 | `day` | Passes if time is greater than `0` and less than `13000`. |
@@ -161,6 +161,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 
 
 ## Actions:
+
 | Action | Description | Value |
 |---|---|---|
 | `required` or `require` | If the condition fails to pass, the spell will fail. | Empty. |
