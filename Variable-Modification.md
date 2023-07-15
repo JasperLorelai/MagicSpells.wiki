@@ -13,6 +13,7 @@ size: *2
 
 ## `variable-mods-<type>`
 * These options are documented in [base spell configuration](Spell-Configuration#general-spell-options).
+* `type` can be `cast`, `caster`, and `target` (modifies target's variables).
 * The format:
 ```yml
 variable-mods-<type>:
