@@ -1,5 +1,12 @@
 **Description:** In MagicSpells, you can use variables to store information. Variables are defined by their name and the type of information they contain.
 
+Variables can be defined in the `general.yml` file or any spell file. The main configuration looks like this:
+```yml
+variables:
+   varName:
+       # (Variable configuration)
+```
+
 ### General Configuration:
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
