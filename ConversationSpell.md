@@ -1,5 +1,3 @@
-# Conversation Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ConversationSpell.java)
 
 ## Description:
@@ -8,12 +6,13 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 ## Configuration:
 
 | Option | Description |
-|---|---|
+|--------|-------------|
 | `conversation` | Starts a section with a number of options. Will fail if not defined. |
 
 ### Conversation Options:
+
 | Option | Description | Data Type |
-|---|---|---|
+|--------|-------------|-----------|
 | `prefix` | Accepts a string (**in quotes**), must be within the conversation section. | String |
 | `local-echo` | Whether or not to let the player see their responses in chat. | Boolean (True/False) |
 | `timeout-seconds` | The amount of time until the conversation automatically closes. | Int |
@@ -23,7 +22,7 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 ### Prompt Options:
 
 | Option | Description |
-|---|---|
+|--------|-------------|
 | `prompt-type` | Accepts the values regex, fixed-set, or enum. More info [here](https://github.com/TheComputerGeek2/MagicSpells/blob/3.6/MagicSpells%20Config%20Objects.md#conversationfactory). |
 | `prompt-text` | Accepts a string. The message that will be sent to the player upon the spell being cast. |
 | `variable-name` | The variable to save the response to. |
@@ -56,5 +55,3 @@ Conversation:
         timeout-seconds: 6
         escape-sequence: "Exit"
 ```
-
-Alternatively, here's a [link to a detailed guide.](http://magicspells.site.nfoservers.com/forums/discussion/29/conversation-spell)
