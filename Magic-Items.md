@@ -1,5 +1,14 @@
 Magic Items can be defined in any spell file, but they can also be defined in `general.yml`. This lets you use the same item in multiple places throughout the plugin's configuration without having to define the full [Cast Item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) format every time.
 
+If you want to define general magic items, the options for it can be found [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#general-configuration-options). You can define it under the `magic-items` configuration section in `general.yml` or any spell file.
+```yml
+magic-items:
+    <internal name>:
+        # This is where the options go.
+```
+
+You can give yourself magic items using the `/ms magicitem` command.
+
 ### Spigot's ItemStack Serialization Format
 If you want to use Spigot's ItemStack serialization then the specification can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can also generate magic items as ItemStack objects from hand held items using the [Item Serialize Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Item-Serialize-Spell).
 
@@ -12,15 +21,6 @@ magic-items:
             # This is where the options go.
 ```
 
-Otherwise, if you want to define general magic items the options for it can be found [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#general-configuration-options) and the configuration would look like this instead:
-```yml
-magic-items:
-    <internal name>:
-        # This is where the options go.
-```
-
-You can give yourself magic items using the `/ms magicitem` command.
-
 ### Formatting
 Certain options support formatting codes, using the format `&<formatting code>`. The formatting codes can be found [here](https://minecraft.gamepedia.com/Formatting_codes). Hex color codes are also supported, by substituting `#RRGGBB` for `<formatting code>`.
 Examples: `&c`, `&#66ff00`.
@@ -30,6 +30,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 * **Note:** Magic items (names, lore, book pages) can now make use of the MiniMessage format. Documentation about the MiniMessage format can be found [here](https://docs.adventure.kyori.net/minimessage/)!
 
 ### General Configuration Options
+
 | Option | Description | Variable Type | Default |
 |---|---|---|---|
 | `type` | Material name, as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
