@@ -164,19 +164,19 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 
 | Action | Description | Value |
 |---|---|---|
-| `required` or `require` | If the condition fails to pass, the spell will fail. | Empty. |
-| `denied` or `deny` | If the condition passes, the spell will fail. | Empty. |
+| `required` or `require` | If the condition fails to pass, the spell will fail. | None |
+| `denied` or `deny` | If the condition passes, the spell will fail. | None |
 | `power` or `empower` or `multiply` | If the condition passes, the Spell Power will be multiplied by the amount specified in **Value**. | Spell Power (Float) |
 | `addpower` or `add` | If the condition passes, the amount specified in **Value** will be added on the current Spell Power. | Spell Power (Float) |
 | `cooldown` | If the condition passes, the spell's cooldown will be set to the amount specified in **Value**. | Cooldown Seconds (Float) |
 | `reagents` | If the condition passes, the spell's reagent cost quantity will be multiplied by the amount specified in **Value**. | Multiplier (Float) |
 | `casttime` | If the condition passes, the spell's `cast-time` will be set to the amount specified in **Value**. | Cast Time seconds (Float) |
-| `stop` | If the condition passes, no other modifiers for the spell will be processed. | Empty. |
-| `continue` | If the condition fails to pass, no other modifiers for the spell will be processed. | Empty. |
+| `stop` | If the condition passes, no other modifiers for the spell will be processed. | None |
+| `continue` | If the condition fails to pass, no other modifiers for the spell will be processed. | None |
 | `cast` | If the condition passes, the spell specified in **Value** will be cast. | Internal Spell Name |
 | `castinstead` | If the condition passes, the spell specified in **Value** will be cast instead of this spell. | Internal Spell Name |
-| `variable` | If the condition passes, the variable modification specified in **Value** will be done. | Format: `[:];[=\|+\|*\|/\|^\|%\|?][-]:]>` (Example: `varName;=10`) |
-| `string` | If the condition passes, the string variable specified in **Value** will be set to the value also specified there. | Format: `stringVar newValue`. |
+| `variable` | If the condition passes, the variable modification specified in **Value** will be done. | [[VarMod\|Variable-Modification#variable-modifier-action]] |
+| `string` | If the condition passes, the string variable specified in **Value** will be set to the value also specified there. This action is a shorthand for: `variable stringVar;=newValue` | Format: `stringVar newValue`. |
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
