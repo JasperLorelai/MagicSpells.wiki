@@ -8,6 +8,7 @@ Passive spells are different from the rest of the spells in a way that they cann
 Based on the trigger specified the subspells casted are able to target entities that have caused them. For instance, a `takedamage` trigger fires whenever the caster is attacked. Attaching a pain spell with this trigger will hurt the attacker.
 
 ### Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `chance` | The likelihood that the passive spell will cast its subspells. | 100 |
@@ -20,7 +21,7 @@ Based on the trigger specified the subspells casted are able to target entities 
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its subspells. | false |
 | `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | false |
 | `triggers` | A list of triggers that the passive spell will attach itself to. | Empty |
-| `spells` | A list of spells to cast, in order. **DELAY** cannot be specified like in the [MultiSpell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell), but you can use [cast arguments](https://forum.magicspells.dev/index.php?p=/discussion/30/cast-arguments-modes-delays-power). | Empty |
+| `spells` | A list of spells to cast, in order. **DELAY** cannot be specified like in the [[MultiSpell]], but you can use [[Cast Arguments]]. | Empty |
 
 ### Triggers:
 **TriggerVar** references the string after the listener is separated by a space. Some listeners have extra data which can be configured there (e.g. `ticks 1`).
@@ -111,7 +112,7 @@ triggers:
 | `worldchange` | Fires whenever a player teleports to another world. **TriggerVar** can be a comma-separated list of world names. | True |
 
 ### Event Priority:
-An event priority can be appended to your TriggerVar. This will let your server know in which order of priority to handle all event listeners (not just PassiveSpells, but events from other sources too).  E.g. `dismount_highestpriority`
+An event priority can be appended to your TriggerVar. This will let your server know in which order of priority to handle all event listeners (not just PassiveSpells, but events from other sources too). E.g. `dismount_highestpriority`
 
 | Priority | Description |
 |---|---|
