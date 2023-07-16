@@ -21,7 +21,7 @@
 - **Granted by default to:** OPs
 
 #### /ms taskinfo
-- **Description:** 
+- **Description:** Displays information about how many MagicSpells and EffectLib Bukkit tasks are active. This is helpful for monitoring performance.
 - **Permission:** `magicspells.command.taskinfo`
 - **Granted by default to:** OPs
 
