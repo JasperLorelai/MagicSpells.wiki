@@ -1,7 +1,7 @@
 * The section covers all base spell options. For individual spell options visit the [spell list](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List).
 * Spell can be placed in any file which starts with "spell" and ends with ".yml" (a YAML configuration file).
 * Spell files can be placed in the root folder or any folder in root starting with "spells". This does not support subfolders of spell folders.
-* [**Click Here**](http://magicspells.site.nfoservers.com/forums/discussion/30/cast-arguments-modes-delays-power#latest) for a guide about Subspell arguments.
+* [**Click Here**](Spell arguments) for a guide about Subspell arguments.
 * Links to specific spell types:
     * [Instant spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Instant-Spell)
     * [Targeted spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell)
@@ -16,7 +16,7 @@
 | `debug` | Enables spell-specific debug mode. | Boolean | false |
 | `name` | String that gets displayed as spell name when scrolling through a spell list. We call it the external spell name because when listing a spell with this option as a subspell, you wouldn't use this name, but the internal spell name. It supports color codes, but when trying to cast the spell using the cast command, you have to specify the spell in quotations, without color codes. | String | null |
 | `aliases` | A list of strings that can act as internal spell names. They cannot be used when specifying the spell as a subspell. | String List | null |
-| `helper-spell` | When enabled it changes the way the spell loads in the plugin by disabling some features and hiding the spell from the spell list. The feature should only be used on spells that are casted as subspells, not on spells that cast directly as main spells - spells with `cast-item`, Passive spells, etc. That way only the main spells require permission options, any subspell that the main spells cast with this option enabled will skip further permission checking. | Boolean | false |
+| `helper-spell` | When enabled, it changes the way the spell is loaded to the plugin by disabling some features to make it load faster. The feature should only be used on spells that are casted as subspells, not on spells that cast directly as main spells - spells with `cast-item`, Passive spells, etc. Helper spells cannot be: listed in list spells, bound, taught (with Teach spell), or granted with permissions. They also don't load 5 permissions (`grant`, `learn`, `cast`, `teach`, and `tempgrant`) which take a toll on plugin load time, which is useful because you only need to do permission checks on the main spell. | Boolean | false |
 | `always-granted` | If enabled, all players will be taught this spell. For more about permissions check [this page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions) of our wiki. | Boolean | false |
 | `permission-name` | It defaults to the internal spell name, but it can be changed to any string. Multiple spells can have the same `permission-name`. For more about permissions visit [this page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Permissions). | String | Internal spell name |
 | `incantations` | A list of strings that would cast the spell when sent in chat by a player. | String list | null |
