@@ -6,8 +6,14 @@ variables:
    varName:
        # (Variable configuration)
 ```
+The variable name (`varName`) should follow a naming convention:
+- The name should be meaningful in indicating its use.
+- It should not start with numbers or symbols, but a letter.
+- It should not contain certain special characters to avoid systems processing the variable name assuming that the special character is some sort of operation. For instance, if the name contains `-`, something might assume that you're trying to do subtraction.
+- It should follow `lowerCamelCase`, `UpperCamelCase` or `snake_case` format. (Example: `meta_location_x`)
 
 ### General Configuration:
+
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `type` | Defines the information the variable can contain. Valid types: [`global`](#global-type), [`player`](#player-type), [`globalstring`](#globalstring-type), [`playerstring`](#playerstring-type), [`distancetolocation`](#distancetolocation-type), and [`squareddistancetolocation`](#squareddistancetolocation-type). | String | global |
@@ -17,7 +23,8 @@ variables:
 | `exp-bar` | Defines whether to display this variable on the experience bar. This does not modify the real experience. The feature only works for `global` and `player` variable types. | Boolean | `false` |
 | `boss-bar` | If anything is defined here, the variable value will be displayed as the progress of a boss bar. This can be a boss bar title (string), or a [**BossBar**](#bossbar-configuration) configuration section (map). | String or Section | null |
 
-#### BossBar configuration
+#### BossBar configuration:
+
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `title` | Defines the title of the boss bar. | String | "" |
