@@ -1,7 +1,7 @@
 * The section covers all base spell options. For individual spell options visit the [spell list](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-List).
 * Spell can be placed in any file which starts with "spell" and ends with ".yml" (a YAML configuration file).
 * Spell files can be placed in the root folder or any folder in root starting with "spells". This does not support subfolders of spell folders.
-* [**Click Here**](Spell arguments) for a guide about Subspell arguments.
+* [[Click Here\|Cast-Arguments]] for a guide about Subspell arguments.
 * Links to specific spell types:
     * [Instant spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Instant-Spell)
     * [Targeted spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell)
