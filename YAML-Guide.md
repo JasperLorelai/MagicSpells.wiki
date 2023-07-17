@@ -132,23 +132,6 @@ map:
         key: value
 ```
 
-#### Mix:
-You can also do the following:
-```yml
-# Here's a map of lists:
-map:
-    list1:
-        - item1
-    list2:
-        - item1
-# Here's a list of maps.
-list:
-    - key1: one
-      key2: two
-    - key1: three
-      key2: four
-```
-
 
 
 # JSON format:
@@ -165,6 +148,20 @@ mapNormal:
    key1: value
    key2: value
 mapCompact: {key1: value, key2: value}
+```
+
+You can also do the following:
+```yml
+# Here's a map of lists:
+map:
+    list1:
+        - item1
+    list2: [item1]
+# Here's a list of maps.
+list:
+    - key1: one
+      key2: two
+    - {key1: three, key2: four}
 ```
 
 
