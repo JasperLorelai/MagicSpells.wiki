@@ -2,7 +2,8 @@
 
 A spell that opens a GUI with options.
 
-### Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `title` | The title of the menu. Supports variable replacement. | "Window Title  + (internalName)" |
@@ -16,7 +17,8 @@ A spell that opens a GUI with options.
 | `min-rows` | If set to true, a menu with pre-set size will be created and filled. If false, the menu rows will automatically expand depending on if an item is located inside it or not. | false |
 | `options` | It's a section with  multiple [menu option](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell#option-configuration) sections. The key can be named whatever. |  |
 
-#### Option configuration:
+## Option configuration:
+
 | Option | Description |
 |---|---|
 | `slot` | The slot to put this item in. If two items have the same slot, the latest will override the previous item. Option modifiers can be used to control this and have a specific item appear based on condition. |
@@ -25,15 +27,15 @@ A spell that opens a GUI with options.
 | `items` | List of magic items, using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items), to pick one random item from. If this is defined, it will ignore `item`. |
 | `quantity` | Quantity of the specified `item`. This can be a variable name. |
 | `modifiers` | Option modifiers which determine whether the item is displayed in the slot. |
-| `spell` | Spell casted if item is left clicked. |
-| `spell-right` | Spell casted if item is right clicked. |
-| `spell-middle` | Spell casted if item is middle mouse clicked. |
-| `spell-sneak-left` | Spell casted if item is left clicked while sneaking. |
-| `spell-sneak-right` | Spell casted if item is right clicked while sneaking. |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) casted if item is left clicked. |
+| `spell-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked. |
+| `spell-middle` | [Sub-spell](Spell-chaining#sub-spells) casted if item is middle mouse clicked. |
+| `spell-sneak-left` | [Sub-spell](Spell-chaining#sub-spells) casted if item is left clicked while sneaking. |
+| `spell-sneak-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked while sneaking. |
 | `power` | The spell power of the clicked spell. |
 | `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. Menu is reopened (refreshed) if the item clicked casted a spell which was casted successfully. If it didn't cast successfully, it doesn't close the menu. |
 
-### Examples:
+# Examples:
 ```yaml
 Menu:
     spell-class: ".MenuSpell"
