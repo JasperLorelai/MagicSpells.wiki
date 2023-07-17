@@ -1,18 +1,17 @@
-# Location Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/LocationSpell.java)
 
-### Description:
+# Description:
 
 The Location Spell casts another spell at a configured location. Rather than use the caster's position or where they are looking, this spell will **always** cast at the configured location and cannot be redirected.
 
-## Configuration Options:
+# Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
-| `location` | The location at which the spell will cast, written as worldname,x,y,z,yaw,pitch. | world,0,0,0 |
-| `spell` | The spell to cast at the configured location. |  |
+| `location` | The location at which the spell will cast, written as `worldname,x,y,z,yaw,pitch`. | `world,0,0,0` |
+| `spell` | The [sub-spell](Spell-chaining#sub-spells) to cast at the configured location. |  |
 
-## Example:
+# Example:
 ```yaml
 location:
   spell-class: ".LocationSpell"
