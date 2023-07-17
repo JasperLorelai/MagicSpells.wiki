@@ -5,6 +5,7 @@
 * [[Configuration]]
 * [[Commands]]
 * [[Permissions]]
+* [[Cast arguments]]
 
 # Useful Links
 * [Discord](http://discord.magicspells.dev/)
