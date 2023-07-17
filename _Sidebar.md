@@ -5,6 +5,7 @@
 * [[Configuration]]
 * [[Commands]]
 * [[Permissions]]
+* [[Spell chaining]]
 * [[Cast arguments]]
 
 # Useful Links
