@@ -1,12 +1,10 @@
-# Bow Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/BowSpell.java)
 
-## Description:
+# Description:
 
 A spell that fires when a player shoots a bow or crossbow. Options exist for casting a spell on shooting, hitting an entity or hitting a block.
 
-## Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -17,7 +15,7 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `can-trigger` | List of valid entity types that can trigger the bow spell. Can be either a string list or a string with the items separated by a comma. Valid types: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | players |
 | `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | true |
 | `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | true |
-| `deny-offhand` | If `true`, the bow spell will not cast if the arrow is being shot from a bow in the offhand. | false |
+| `deny-offhand` | If `true`, the bow spell will not be cast if the arrow is being shot from a bow in the offhand. | false |
 | `disallowed-bow-names` | When defined, any bows with names contained in this list cannot trigger the bow spell. | - |
 | `disallowed-bow-items` | When defined, only bows that do not match one of the list magic items can trigger the spell. This option takes precedence over the option `bow-items`. | - |
 | `ammo-items` | When defined, only ammo (items used to fire a projectile) that match one of the listed magic items can trigger the spell. The option takes a list of strings, with the strings being magic items. | - | 
@@ -25,14 +23,14 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `maximum-force` | Maximum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 1.0 |
 | `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 0.0 |
 | `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | false |
-| `require-bind` | Requires bow spell to be bound to be casted. | false |
-| `spell-on-hit-entity` | Spell casted when the arrow associated with the bow spell hits an entity. | - |
-| `spell-on-hit-entity-location` | Spell casted when the arrow associated with the bow spell hits an entity, firing at the location the arrow hits the entity. For example, if the arrow hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | - |
-| `spell-on-hit-ground` | Spell casted when the arrow associated with the bow spell hits a block. | - |
-| `spell` | Spell casted when the bow is initially shot. | - |
-| `use-bow-force` | Uses the bow's force when shot as the power for the spells being casted. 0.0 force translates to 0.0 power; 1.0 force translates to 1.0 power. Spells by default have 1.0 power. | true |
+| `require-bind` | Requires bow spell to be bound to be cast. | false |
+| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits an entity. | - |
+| `spell-on-hit-entity-location` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits an entity, firing at the location the arrow hits the entity. For example, if the arrow hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | - |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits a block. | - |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) casted when the bow is initially shot. | - |
+| `use-bow-force` | Uses the bow's force when shot as the power for the spells being cast. 0.0 force translates to 0.0 power; 1.0 force translates to 1.0 power. Spells by default have 1.0 power. | true |
 
-## Examples:
+# Examples:
 
 ```yaml
 frost-shot:
