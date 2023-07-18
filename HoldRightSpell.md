@@ -1,23 +1,23 @@
-
-# Hold Right Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HoldRightSpell.java)
 
-**Description**: Targeted spell. The HoldRightSpell allows for the caster to continuously cast a spell at an entity or block location while holding down right click, even despite targeting and line of sight.
+# Description:
 
-**Note**: For reset-time values under 500, targeting is not maintained and the `spell` does not continuously cast.
+Targeted spell. The `HoldRightSpell` allows for the caster to continuously cast a spell at an entity or block location while holding down right click, even despite targeting and line of sight.
 
-### Configuration:
+**Note**: For `reset-time` values under 500, targeting is not maintained and the `spell` does not continuously cast.
+
+# Configuration:
+
 | Option | Description | Type | Default Value |
 |---|---|---|---|
-| `spell` | Spell to cast when holding right click. This spell must implement **TargetedEntitySpell** or **TargetedLocationSpell**. | String | `""` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast when holding right click. This spell must implement **TargetedEntitySpell** or **TargetedLocationSpell**. | String | `""` |
 | `target-entity` | Whether the `spell` should target an entity. | Boolean | `true` |
 | `target-location` | Whether the `spell` should target a block location. | Boolean | `false` |
 | `reset-time` | Time it takes in milliseconds for the caster to be able to target another entity or location with the `spell` after releasing right click. | Integer | `250` |
 | `max-duration` | Maximum duration that the `spell` can target an entity or location in seconds. | Float | `0` |
 | `max-distance` | Maximum distance the caster can be from the target while holding down right click for `spell` to cast. | Float | `0` |
 
-### Example:
+# Example:
 ```yaml
 #Strikes targeted entity with lightning for up to 5 seconds while holding down right click
 #as long as the caster remains within 10 blocks of the target.
