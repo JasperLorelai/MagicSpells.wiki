@@ -1,13 +1,11 @@
-# **PassiveSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/PassiveSpell.java)
 
-### Description:
-Passive spells are different from the rest of the spells in a way that they cannot be casted by the cast command, by cast items (clicking) or as subspells (by another spell like the Multi spell). Instead, Passive spells are considered as main spells, and they are only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its subspells listed in `spells`.
+# Description:
+Passive spells are different from the rest of the spells in a way that they cannot be casted by the cast command, by cast items (clicking) or as subspells (by another spell like the Multi spell). Instead, Passive spells are considered as [main spells](Spell-chaining#main-spells) and they are only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its subspells listed in `spells`.
 
 Based on the trigger specified the subspells casted are able to target entities that have caused them. For instance, a `takedamage` trigger fires whenever the caster is attacked. Attaching a pain spell with this trigger will hurt the attacker.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -21,9 +19,9 @@ Based on the trigger specified the subspells casted are able to target entities 
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its subspells. | false |
 | `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | false |
 | `triggers` | A list of triggers that the passive spell will attach itself to. | Empty |
-| `spells` | A list of spells to cast, in order. **DELAY** cannot be specified like in the [[MultiSpell]], but you can use [[Cast Arguments]]. | Empty |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. | Empty |
 
-### Triggers:
+## Triggers:
 **TriggerVar** references the string after the listener is separated by a space. Some listeners have extra data which can be configured there (e.g. `ticks 1`).
 ```yml
 triggers:
@@ -111,7 +109,7 @@ triggers:
 | `ticks` | Fires on a tick interval defined in **TriggerVar**. | False |
 | `worldchange` | Fires whenever a player teleports to another world. **TriggerVar** can be a comma-separated list of world names. | True |
 
-### Event Priority:
+## Event Priority:
 An event priority can be appended to your TriggerVar. This will let your server know in which order of priority to handle all event listeners (not just PassiveSpells, but events from other sources too). E.g. `dismount_highestpriority`
 
 | Priority | Description |
@@ -123,7 +121,7 @@ An event priority can be appended to your TriggerVar. This will let your server 
 | `monitorpriority` | Event is listened to purely for monitoring the outcome of an event. |
 | `normalpriority` | Event call is neither important nor unimportant, and maybe run normally. |
 
-### Example:
+# Example:
 ```yml
 darkcloak:
     spell-class: ".PassiveSpell"
