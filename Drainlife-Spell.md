@@ -1,10 +1,11 @@
-# Drainlife Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/DrainlifeSpell.java)
 
-**Description**: Spell used to drain resources from the target.
+# Description:
 
-### Configuration:
+Spell used to drain resources from the target.
+
+# Configuration:
+
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `take-type` | Valid values: `health`, `mana`, `hunger`, `experience`. | String | `health` |
@@ -18,10 +19,10 @@
 | `check-plugins` | Whether to attempt to check other plugins for PvP restrictions. | Boolean | `true` |
 | `show-spell-effect` | Whether to show the animated smoke moving from target to caster. | Boolean | `true` |
 | `avoid-damage-modification` | Whether the damage of this spell shouldn't be modified by any spells. | Boolean | `true` |
-| `spell-on-animation` | Spell to cast when the animation reaches the caster. | String | Empty |
+| `spell-on-animation` | [Sub-spell](Spell-chaining#sub-spells) to cast when the animation reaches the caster. | String | Empty |
 | `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
 
-### Example:
+# Example:
 ```yaml
 drainlife:
     spell-class: ".targeted.DrainlifeSpell"
