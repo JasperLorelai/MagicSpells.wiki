@@ -1,17 +1,16 @@
-# Offset Location Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/OffsetLocationSpell.java)
 
 Targeted spell that casts other targeted spells at an offset.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `relative-offset` | The offset to use relative to the player. | 0,0,0 |
 | `absolute-offset` | A hard offset related to the player's coordinates, not where they're looking. | 0,0,0 |
-| `spell` | Spell to cast at an offset. | "" |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at an offset. | "" |
 
-## Example:
+# Example:
 ```yaml
 Meteor:
     spell-class: ".TargetedMultiSpell"
