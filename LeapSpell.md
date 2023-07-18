@@ -1,8 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/LeapSpell.java)
 
-An [instant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#instant-spell-configuration) spell that propels the caster in a certain direction depending on the options set. <br> Compare to [VelocitySpell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell).
+An [instant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#instant-spell-configuration) spell that propels the caster in a certain direction depending on the options set. Compare this to to the [VelocitySpell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Velocity-Spell).
 
-## Configuration Options:
+# Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `rotation` | Changes the direction of forward-velocity in degrees (Right: 90, left: -90, back: 180, etc.) | 0 |
@@ -11,9 +12,9 @@ An [instant](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#
 | `client-only` | Whether to use packets or not. | false |
 | `cancel-damage` | Whether or not the player should ignore the next instance of fall damage when using this spell. | true |
 | `add-velocity-instead` | Whether velocity should be added instead of set. | false |
-| `land-spell` | Spell to cast upon landing. (Only works if you take fall damage). | "" |
+| `land-spell` | [Sub-spell](Spell-chaining#sub-spells) to cast upon landing. (Only works if you take fall damage). | "" |
 
-## Example:
+# Example:
 ```yaml
 leap:
     spell-class: ".instant.LeapSpell"
