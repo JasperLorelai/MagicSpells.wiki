@@ -2,7 +2,8 @@
 
 This is a special type of [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell) that only works with targeted spells. It works with any spell that can target an entity or the ground. The difference with this spell is that it maintains the initial target, even if the caster moves or looks around, unlike the normal Multi Spell.
 
-## Configuration Options:
+# Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `require-entity-target` | Whether this spell requires the caster to target an entity. | false |
@@ -10,11 +11,12 @@ This is a special type of [Multi Spell](https://github.com/TheComputerGeek2/Magi
 | `y-offset` | Modifies the height of the targeted location | 0 |
 | `cast-random-spell-instead` | Casts a random spell from the list instead of casting all the spells. | false |
 | `stop-on-fail` | If this is true, the spell will stop executing spells if one of them fails. | true |
-| `spells` | A list of spells to cast, in order. You can also use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast, in order. You can also use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty |
 
-**Delays:** You can add a delay between spells by using the special “DELAY #” fake spell, where # is a number of server ticks to delay (1 second = 20 ticks). Please keep in mind that this simply delays the cast of the spells and does not maintain any state when the targeted multispell was cast. If the player moves or turns, the delayed spell will target whatever they are looking at when it fires, not what they were looking at when they first cast the spell.
+## Delays:
+You can add a delay between spells by using the special “DELAY #” fake spell, where # is a number of server ticks to delay (1 second = 20 ticks). Please keep in mind that this simply delays the cast of the spells and does not maintain any state when the targeted multispell was cast. If the player moves or turns, the delayed spell will target whatever they are looking at when it fires, not what they were looking at when they first cast the spell.
 
-## Example:
+# Example:
 ```yaml
 smite:
     spell-class: ".TargetedMultiSpell"
