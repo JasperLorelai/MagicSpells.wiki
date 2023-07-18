@@ -1,10 +1,9 @@
-# Orbit Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/OrbitSpell.java)
 
 Targeted spell that creates an orbit rotating around the target.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `can-hit` | Target list. | null |
@@ -24,9 +23,11 @@ Targeted spell that creates an orbit rotating around the target.
 | `stop-on-hit-ground` | Should the orbit disappear when it hits the ground? | false |
 | `counter-clockwise` | Should the orbit rotate in a reverse way? | false |
 | `require-entity-target` | Should the orbit rotate around an entity target? | true |
-| `spell` | Spell to cast at the orbit location. | "" |
-| `spell-on-hit-ground` | Spell to cast at the orbit location when it hits the ground. | "" |
-| `spell-on-hit-entity` | Spell to cast at the entity target. | "" |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location. | "" |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location when it hits the ground. | "" |
+| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast at the entity target. | "" |
+
+# Examples:
 
 ## Example 1:
 ```yaml
