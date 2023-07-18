@@ -2,15 +2,17 @@ Casts a random spell from the specified options.
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/RandomSpell.java)
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default value |
 |---|---|---|
 | `pseudo-random` | When enabled, the same option won't be picked in sequence. | true |
-| `spells` | List of spells to be picked. Must include probability weight (int) greater than 0 separated by a space. |  |
+| `spells` | List of [sub-spells](Spell-chaining#sub-spells) to be picked. Must include probability weight (int) greater than 0 separated by a space. |  |
 | `check-individual-cooldowns` |  | true |
 | `check-individual-modifiers` |  | true |
 
-## Examples
+# Examples:
+
 **Realistic dice with options that can be picked in sequence.**
 ```yaml
 dice:
@@ -25,8 +27,6 @@ dice:
       - say6 1
 ```
 
-
-
 **Example with pseudo randomness.**
 ```yaml
 notSoRandom:
@@ -37,8 +37,6 @@ notSoRandom:
       - say2 1
       - say3 1
 ```
-
-
 
 **Despite weight being 10 on one option, this spell will switch between the two options due to pseudo-random being enabled.**
 ```yaml
