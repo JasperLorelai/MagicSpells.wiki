@@ -2,7 +2,7 @@
 
 Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination.
 
-## General Configuration:
+# General Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -24,17 +24,17 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 | `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | false |
 | `stop-on-hit-ground` | Should the beam stop itself when it hits ground? | false |
 
-## Spell Configuration:
+# Spell Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
-| `spell` | The spell cast on hit. | "" |
-| `spell-on-end` | The spell cast on beam's end position. | "" |
-| `spell-on-travel` | The spell cast on each block along the beam's length | "" |
-| `spell-on-hit-ground` | The spell cast when the beam hits ground. | "" |
-| `spell-on-entity-location` | The spell to cast when beam hits a target, firing at the location the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | "" |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | "" |
+| `spell-on-travel` | [Sub-spell](Spell-chaining#sub-spells) cast on each block along the beam's length | "" |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits ground. | "" |
+| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when beam hits a target, firing at the location the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
 
-## Example:
+# Example:
 ```yaml
 Fire_Beam:
     spell-class: ".instant.BeamSpell"
