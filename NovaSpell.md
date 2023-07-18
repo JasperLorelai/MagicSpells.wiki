@@ -2,15 +2,15 @@
 
 Creates an expanding block nova, which casts spells on its path.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option  | Description | Default Value |
 | ------- | ----------- | ------------- |
 | `type` | Block type and its [block data](https://minecraft.fandom.com/wiki/Block_states). Format: `quartz_stairs[waterlogged=true]` | |
 | `relative-offset`| Relative offset applied at the start location. | `0,0,0` |
 | `spell-on-end` | Spell to cast when all block waves disappear. (requires remove-previous-blocks set to false) | `""` |
-| `spell` | Spell to cast at each block, when a new wave forms. | "" |
-| `spell-on-wave-remove` | Spell to cast when the previous wave is removed. (requires remove-previous-blocks set to true) | `""` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at each block, when a new wave forms. | "" |
+| `spell-on-wave-remove` | [Sub-spell](Spell-chaining#sub-spells) to cast when the previous wave is removed. (requires remove-previous-blocks set to true) | `""` |
 | `radius` | Radius of the nova. | `3` |
 | `start-radius` | Start radius of the nova. | `0` |
 | `height-per-tick` | Height per new wave. | `0` |
@@ -21,8 +21,7 @@ Creates an expanding block nova, which casts spells on its path.
 | `circle-shape` | If set to `true`, nova will form a circle, if set to false, a square. | `false` |
 | `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | `true` |
 
-
-### Example:
+# Example:
 
 ```yaml
 Fire-Nova:
