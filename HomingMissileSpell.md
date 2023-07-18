@@ -2,7 +2,8 @@
 
 Targeted spell that shoots a homing missile made of particles.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `homing-modifiers` | Modifier list for the missile, if modifier check wont pass, the missile will stop flying. | null |
@@ -10,27 +11,27 @@ Targeted spell that shoots a homing missile made of particles.
 | `target-relative-offset` | Relative offset applied at the target location. | "0,0.6,0" |
 | `hit-ground` | Whether the missile should trigger the spell upon running into the ground. | false |
 | `hit-air-during` | Whether the missile should trigger the spell all the way it travels. | false |
-| `stop-on-hit-ground` | Whether the missile should stop upon hitting the ground. If this is false, it will pass through the ground and will not stop unless max-duration is set. | false |
-| `stop-on-modifier-fail` | Whether the missile should disappear if homing-modifiers will fail | true |
-| `hit-air-after-duration` | Whether the missile should trigger the spell if it reaches max-duration without hitting anything. | false |
-| `spell` | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |
-| `spell-on-hit-air` | The spell to cast during the missile flight duration. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires hit-air-during and spell-interval) | "" |
-| `spell-on-hit-ground` | The spell to cast when the missile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires hit-ground) | "" |
-| `spell-on-modifier-fail` | The spell to cast when the missile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires homing-modifiers) | "" |
-| `spell-on-entity-location` | The spell to cast when the missile hits a target. Must be a targeted spell that can hit the ground. | "" |
-| `spell-after-duration` | The spell to cast when the missile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires hit-air-after-duration) | "" |
+| `stop-on-hit-ground` | Whether the missile should stop upon hitting the ground. If this is false, it will pass through the ground and will not stop unless `max-duration` is set. | false |
+| `stop-on-modifier-fail` | Whether the missile should disappear if `homing-modifiers` will fail | true |
+| `hit-air-after-duration` | Whether the missile should trigger the spell if it reaches `max-duration` without hitting anything. | false |
+| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |
+| `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast during the missile flight duration. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-air-during` and `spell-interval`) | "" |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-ground`) | "" |
+| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `homing-modifiers`) | "" |
+| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile hits a target. Must be a targeted spell that can hit the ground. | "" |
+| `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile reaches its `max-duration`. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-after-duration`) | "" |
 | `max-duration` | The maximum duration this missile is allowed to exist. (in seconds) | 20 |
-| `y-offset` | Modifies the start y offset. (overrides relative-offset) | 0.6 |
+| `y-offset` | Modifies the start y offset. (overrides `relative-offset`) | 0.6 |
 | `hit-radius` | How far from the center of the missile to look for entities to hit. | 1.5 |
 | `vertical-hit-radius` | How far vertically from the center of the missile to look for entities to hit. | 1.5 |
 | `projectile-inertia` | Missile's inertia. | 1.5 |
 | `projectile-velocity` | How fast the missile moves, roughly in blocks per second. | 5 |
 | `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | 2 |
-| `spell-interval` | Used with the hit-air-during option, casts the spell-on-hit-air each defined ticks | 20 |
+| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-hit-air` each defined ticks | 20 |
 | `special-effect-interval` | How often to play the particle effects (in ticks) | 2 |
 | `intermediate-special-effect-locations` | How often to play the particle effects between travelled locations (in ticks) | 0 |
 
-## Example:
+# Example:
 ```yaml
 Homing-Missile:
     spell-class: ".targeted.HomingMissileSpell"
