@@ -4,7 +4,8 @@
 
 Function: A spell throws an item like a projectile for example, throwing a block of ice as a projectile
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `item` | Type of the item. Supports [Magic Items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items) and [Single string magic items](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) | iron_sword |
@@ -25,12 +26,12 @@ Function: A spell throws an item like a projectile for example, throwing a block
 | `gravity` | Whether or not the item eventually falls to the ground. | true |
 | `relative-offset` | Relative offset applied at the start location. | "0,0,0" |
 | `item-name` | Name of the item. | "" |
-| `spell-on-tick` | Spell to cast when the projectile continues flying. | "" |
-| `spell-on-delay` | Spell to cast after a delay. | "" |
-| `spell-on-hit-entity` | Spell to cast when the projectile hits an entity. | "" |
-| `spell-on-hit-ground` | Spell to cast when the projectile hits ground. | "" |
+| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile continues flying. | "" |
+| `spell-on-delay` | [Sub-spell](Spell-chaining#sub-spells) to cast after a delay. | "" |
+| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits an entity. | "" |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits ground. | "" |
  
-## Example:
+# Example:
 ```yaml
 itemprojectilepainspell:
     spell-class: ".targeted.PainSpell"
