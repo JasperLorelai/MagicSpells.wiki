@@ -1,16 +1,14 @@
-# **SpawnEntitySpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SpawnEntitySpell.java)
 
-### Description:
+# Description:
 
 Targeted Spell. Spawns an entity at the targeted location.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
-| `entity` | EntityData config section, learn more about [EntityData](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#entity-data-configuration) | - |
+| `entity` | [[Entity Data]] config section. | - |
 | `main-hand` | Item in main hand. | air |
 | `off-hand` | Item in off hand. | air |
 | `helmet` | Helmet. | air |
@@ -39,11 +37,11 @@ Targeted Spell. Spawns an entity at the targeted location.
 | `add-look-at-player-ai` | Should the mob look at players? | false |
 | `allow-spawn-in-midair` | Can the mob spawn in midair? | false |
 | `nameplate-formatting` | Allow nameplate formatting? | false |
-| `attack-spell` | Name of the spell which is casted when the mob attacks. | "" |
+| `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | "" |
 | `attributes` | Attribute list for the mob. | null |
 | `potion-effects` | Potion effect list for the mob | null |
 
-### Spell Example:
+# Example:
 
 ```yaml
 Summon-Wolf:
