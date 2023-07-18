@@ -1,10 +1,9 @@
-# Pulser Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/PulserSpell.java)
 
 Targeted spell that creates a block at the targeted location, which then casts spells.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `block-type` | The type of block the pulser will be. | diamond_block |
@@ -15,11 +14,11 @@ Targeted spell that creates a block at the targeted location, which then casts s
 | `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | 30 |
 | `unbreakable` | Should the pulser block be unbreakable? | false |
 | `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards total-pulses. Useful in making trap-style spells. | false |
-| `spell-on-break` | The spell the pulser should cast if it is broken. | "" |
-| `spells` | The spells the pulser should cast. Must be able to target a radius or the ground. | null |
+| `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | "" |
+| `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | null |
 | `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | "You have too many effects at once." |
 
-## Example:
+# Example:
 ```yaml
 HunterTrap:
     spell-class: ".targeted.PulserSpell"
