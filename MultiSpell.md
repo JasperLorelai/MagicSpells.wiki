@@ -2,16 +2,19 @@
 
 MultiSpells can be used to combine spells to form new spells, to cast more than one spell at once, or to randomly cast one of several spells.
 
-## Configuration Options:
+# Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `cast-random-spell-instead` | Whether to cast a random spell from the list instead of casting all the spells. | false |
 | `enable-custom-spell-cast-chance` | Whether to use custom spell weighting indicated next to a spell (ex: `Fireball:2`) instead of weighting each spell equally in the random selection. | false |
 | `enable-individual-chances` | If this is true, each spell will be handled individually, meaning its random chance will be calculated separately, and it will be possible for each spell to be cast. If this is false, the spells will be handled together, so only one of the spells will be cast. | false |
-| `spells` | A list of spells the MultiSpell should cast. By default, spells will all be cast at the same time, but you can use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) the MultiSpell should cast. By default, spells will all be cast at the same time, but you can use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty |
 
-**Delays:**<br>
+## Delays:
 You can add a delay between spells by using the special “DELAY #” fake spell, where # is a number of server ticks to delay (1 second = 20 ticks). Please keep in mind that this simply delays the cast of the spells and does not maintain any state from when the multispell was cast. If the player moves or turns, a delayed spell will target whatever they are looking at when it actually fires, not what they were looking at when they first cast the spell.
+
+# Examples:
 
 ## Example 1:
 With `DELAY`:
