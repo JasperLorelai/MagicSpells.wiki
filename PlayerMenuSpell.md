@@ -1,12 +1,11 @@
 
-# **Player Menu Spell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/PlayerMenuSpell.java)
 
-### Description:
+# Description:
 This spell opens a menu with player heads of the currently online players. Spells can be casted targeting selected players. Most options are "optional", as in they aren't required. For instance you can specifically use the function of the spell to store the clicked player's name in a variable. You can limit who shows up in the menu using special modifiers or range.
 
-### Configuration Options:
+# Configuration Options:
+
 | Options | Description | Default Value |
 |---|---|---|
 | `title` | Supports color codes, variable replacement, and replaces `%a` with caster's username. |  |
@@ -18,8 +17,8 @@ This spell opens a menu with player heads of the currently online players. Spell
 | `skull-name-radius` | Skull name displayed if the player is outside of the radius if `radius` is used. |  |
 | `skull-name-offline` | Supports the above, except `%t` replacement. |  |
 | `spell-offline` | Spell casted if selected player is offline. |  |
-| `spell-range` | Spell casted if selected player is out of range. |  |
-| `spell-on-left` | Casted when skull is left clicked. If they are targeted spells, they will target the selected player. Otherwise, they'll be casted normally. |  |
+| `spell-range` | [Sub-spell](Spell-chaining#sub-spells) casted if selected player is out of range. |  |
+| `spell-on-left` | [Sub-spell](Spell-chaining#sub-spells) casted when skull is left clicked. If they are targeted spells, they will target the selected player. Otherwise, they'll be casted normally. |  |
 | `spell-on-right` | Same as above, but for right click. |  |
 | `spell-on-middle` | Same as above, but for middle click. |  |
 | `spell-on-sneak-left` | Same as above, but for sneak left click. |  |
@@ -27,7 +26,7 @@ This spell opens a menu with player heads of the currently online players. Spell
 | `player-modifiers` | If these modifiers don't pass, the player won't be shown in the menu. |  |
 | `variable-target` | Stores the selected player's username in this variable. |  |
 
-### Examples:
+# Examples:
 ```yml
 damagePlayerMenu:
     spell-class: ".PlayerMenuSpell"
