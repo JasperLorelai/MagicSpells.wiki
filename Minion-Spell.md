@@ -1,17 +1,19 @@
-# Minion Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/MinionSpell.java)
 
-## Targeting:
+# Targeting:
+
 This spell can only be casted by/on players.
 
-## Description:
+# Description:
+
 Buff spell that summons a minion bound to the player.
 
-## Uses:
+# Uses:
+
 Buff spell **Uses** increment whenever the minion changes targets or deals damage.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `mob-chances` | A list of the possible types of mobs this minion spell should summon. Can include a percentage chance. See example below. | null |
@@ -30,9 +32,9 @@ Buff spell **Uses** increment whenever the minion changes targets or deals damag
 | `chestplate-drop-chance` | The chance to drop the minion's chestplate. | 0 |
 | `leggings-drop-chance` | The chance to drop the minion's leggings. | 0 |
 | `boots-drop-chance` | The chance to drop the minion's boots. | 0 |
-| `spell-on-spawn` | The spell to cast when the minion spawns. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location or the mob itself. | "" |
-| `spell-on-attack` | The spell to cast when the minion lands a hit. This is achieved, code-wise, by having the caster cast a spell at the minion's target. The minion itself is not the one casting the spell. | "" |
-| `spell-on-death` | The spell to cast when the minion dies. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location. | "" |
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) to cast when the minion spawns. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location or the mob itself. | "" |
+| `spell-on-attack` | [Sub-spell](Spell-chaining#sub-spells) to cast when the minion lands a hit. This is achieved, code-wise, by having the caster cast a spell at the minion's target. The minion itself is not the one casting the spell. | "" |
+| `spell-on-death` | [Sub-spell](Spell-chaining#sub-spells) to cast when the minion dies. This is achieved, code-wise, by having the caster cast a spell at the minion's location. The minion itself is not the one casting the spell. Must be able to target location. | "" |
 | `spawn-offset` | The offset to use when spawning a minion. | 1,0,0 |
 | `follow-range` | The distance the minion should try to be from the caster. | 1.5 |
 | `follow-speed` | The speed at which the minion will run to the caster when it reaches max-distance. | 1 |
@@ -46,7 +48,7 @@ Buff spell **Uses** increment whenever the minion changes targets or deals damag
 | `baby` | Whether the minion should be a baby version of the mob being summoned. | false |
 | `prevent-sun-burn` | Whether to prevent the minions from taking burn damage in the sun. | true |
 
-## Example:
+# Example:
 ```yaml
 HellKnight:
     spell-class: ".buff.MinionSpell"
