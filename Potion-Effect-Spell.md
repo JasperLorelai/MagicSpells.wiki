@@ -1,10 +1,9 @@
-# Potion Effect Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/PotionEffectSpell.java)
 
 Targeted spell that applies a potion effect to a target or the caster.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `type` | The type of potion to use. List of potion effects can be found [here](https://minecraft.gamepedia.com/Status_effect) | speed |
@@ -17,7 +16,7 @@ Targeted spell that applies a potion effect to a target or the caster.
 | `spell-power-affects-duration` | Whether spell power should affect the duration. | true |
 | `spell-power-affects-strength` | Whether spell power should affect the potion strength. | true |
 
-## Example:
+# Example:
 ```yaml
 Potion:
     spell-class: ".targeted.PotionEffectSpell"
