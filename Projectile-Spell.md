@@ -2,7 +2,8 @@
 
 Projectile Spell that shoots a normal entity projectile.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `projectile-type` | The type of projectile. For more information, see below. | arrow |
@@ -20,13 +21,13 @@ Projectile Spell that shoots a normal entity projectile.
 | `charged` | Should the wither skull be charged? | false |
 | `stop-on-modifier-fail` | Whether the projectile should disappear if projectile-modifiers will fail | true |
 | `max-duration` | The maximum duration this projectile is allowed to exist. | 10 |
-| `spell` | The default spell to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |
-| `spell-on-tick` | The spell to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
-| `spell-on-hit-ground` | The spell to cast when the projectile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
-| `spell-on-hit-entity-location` | The spell to cast when the projectile hits an entity, firing at the location the projectile hits the entity. For example, if the projectile hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
-| `spell-on-modifier-fail` | The spell to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires projectile-modifiers) | "" |
-| `spell-after-duration` | The spell to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
-| `projectile-modifiers` | Modifier list for the projectile, if modifier check wont pass, the projectile will stop flying. | null |
+| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |
+| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
+| `spell-on-hit-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits an entity, firing at the location the projectile hits the entity. For example, if the projectile hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
+| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires projectile-modifiers) | "" |
+| `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
+| `projectile-modifiers` | [[Modifiers]] for the projectile, if modifier check wont pass, the projectile will stop flying. | null |
 
 **Projectile Types**
 * Arrow
@@ -49,7 +50,7 @@ Projectile Spell that shoots a normal entity projectile.
 * Trident
 * Witherskull
 
-## Example:
+# Example:
 ```yaml
 explosivearrow:
     spell-class: ".instant.ProjectileSpell"
