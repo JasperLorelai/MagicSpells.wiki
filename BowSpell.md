@@ -24,10 +24,10 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0.0 to 1.0 | 0.0 |
 | `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | false |
 | `require-bind` | Requires bow spell to be bound to be cast. | false |
-| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits an entity. | - |
-| `spell-on-hit-entity-location` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits an entity, firing at the location the arrow hits the entity. For example, if the arrow hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | - |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits a block. | - |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) casted when the bow is initially shot. | - |
+| `spell-on-hit-entity` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits an entity. | - |
+| `spell-on-hit-entity-location` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits an entity, firing at the location the arrow hits the entity. For example, if the arrow hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | - |
+| `spell-on-hit-ground` | [[Sub-spell\|Spell-chaining#sub-spells]] cast when the arrow associated with the bow spell hits a block. | - |
+| `spell` | [[Sub-spell\|Spell-chaining#sub-spells]] casted when the bow is initially shot. | - |
 | `use-bow-force` | Uses the bow's force when shot as the power for the spells being cast. 0.0 force translates to 0.0 power; 1.0 force translates to 1.0 power. Spells by default have 1.0 power. | true |
 
 # Examples:
