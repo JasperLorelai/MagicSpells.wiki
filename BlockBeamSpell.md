@@ -2,7 +2,7 @@
 
 Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination, using a block effect.  
 
-## Configuration:
+# Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -28,11 +28,11 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 | `change-pitch` | Whether to change start location's pitch. | true |
 | `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | false |
 | `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | false |
-| `spell` | The spell cast on hit. | "" |
-| `spell-on-end` | The spell cast on beam's end position. | "" |
-| `spell-on-hit-ground` | The spell cast when the beam hits the ground. | "" |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | "" |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | "" |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits the ground. | "" |
 
-## Example:
+# Example:
 ```yml
 Tree_Beam:
     spell-class: ".MultiSpell"
