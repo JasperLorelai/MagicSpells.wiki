@@ -2,15 +2,16 @@
 
 A targeted spell that will bounce from target to target.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
-| `spell` | The spell to cast on each target. | heal |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast on each target. | heal |
 | `bounces` | Number of times this spell should bounce. | 3 |
 | `interval` | The interval between bounces, in server ticks. | 10 |
 | `bounce-range` | How far to look for a bounce target. | 8 |
 
-## Example:
+# Example:
 ```yaml
 firechain:
     spell-class: ".targeted.ChainSpell"
