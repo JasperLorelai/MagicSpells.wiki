@@ -2,12 +2,13 @@
 
 Spell used to create walls.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `wall-types` | List of block types the wall is made of. | null |
 | `str-no-target` | Message sent to the caster when its unable to create a wall. | Unable to create a wall. |
-| `spell-on-break` | Internal name of the spell which is casted at the broken wall block. | "" |
+| `spell-on-break` | [[Sub-spell\|Spell-chaining#sub-spells]] which is casted at the broken wall block. | "" |
 | `y-offset` | Start height location | -1 |
 | `distance` | Distance of the wall. | 3 |
 | `wall-width` | How many blocks wide. | 5 |
@@ -21,7 +22,7 @@ Spell used to create walls.
 | `prevent-breaking` | Whether the wall is unable to break. | false |
 | `check-plugins-per-block` | Whether it should check world related plugins. | true |
 
-## Example:
+# Example:
 ```yaml
 wall:
     spell-class: ".instant.WallSpell"
