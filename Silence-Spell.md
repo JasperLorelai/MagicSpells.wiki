@@ -1,23 +1,24 @@
-# Silence Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SilenceSpell.java)
 
-**Description:** Targeted spell that takes away the target's ability to cast spells.
+# Description:
+
+Targeted spell that takes away the target's ability to cast spells.
 
 # Configuration:
+
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `prevent-cast` | Whether to stop the target from casting spells. | Boolean | `true` |
 | `prevent-chat` | Whether to stop the target from using chat. | allowed-spell-tags | `false` |
 | `prevent-commands` | Whether to stop the target from using commands. | allowed-spell-tags | `false` |
-| `spell-on-denied-cast` | Spell to cast whenever the target's spell was silenced. | String | null |
-| `spell-on-denied-chat` | Spell to cast whenever the target's chat was silenced. | String | null |
-| `spell-on-denied-command` | Spell to cast whenever the target's command was silenced. | String | null |
+| `spell-on-denied-cast` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's spell was silenced. | String | null |
+| `spell-on-denied-chat` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's chat was silenced. | String | null |
+| `spell-on-denied-command` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's command was silenced. | String | null |
 | `duration` | How long, in ticks, the silence spell lasts. | Integer | `200` |
 | `str-silenced` | String message sent to any player who is silenced. | String | "You are silenced! |
 || This spell depends on the [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
 
-### Example:
+# Example:
 ```yaml
 Silence:
     spell-class: ".targeted.SilenceSpell"
