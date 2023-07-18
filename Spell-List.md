@@ -97,7 +97,7 @@
 * [[Disarm Spell]]
 * [[DoT Spell]]
 * [[Drainlife Spell]]
-* [Entity Edit Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntityEditSpell)
+* [[Entity Edit Spell]]
 * [Entity Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntitySilenceSpell)
 * [Entomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntombSpell)
 * [Explode Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ExplodeSpell)
