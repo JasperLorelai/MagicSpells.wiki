@@ -1,26 +1,30 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WindGlideSpell.java)
 
-## Targeting:
+# Targeting:
+
 This spell can be casted by/on all living entities.
 
-## Description:
+# Description:
+
 Elytra flight without visible elytra.
 
-## Uses:
+# Uses:
+
 Buff spell **Uses** increment on `interval`.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
-| `spell` | Spell to be casted | null |
-| `collision-spell` | Spell to be casted when the caster collides with a block | null |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to be casted | null |
+| `collision-spell` | [Sub-spell](Spell-chaining#sub-spells) to be casted when the caster collides with a block | null |
 | `block-collision-dmg` | Should damage on block collision be disabled? | true |
 | `cancel-on-collision` | Should the spell be cancelled on block collision? | false |
 | `velocity` | How fast the player moves | 20.0 |
 | `height` | Whether or not the player sinks or rises | 0.0 |
 | `interval` | How many ticks until the spell and velocity is executed | 4 |
 
-## Example:
+# Example:
 ```yaml
 Windglide:
     spell-class: ".buff.WindglideSpell"
