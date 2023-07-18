@@ -2,7 +2,8 @@
 
 A targeted spell that rewinds the targeted entity in time after a set delay.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `tick-interval` | Interval between saving location (in ticks). | 4 |
@@ -13,9 +14,9 @@ A targeted spell that rewinds the targeted entity in time after a set delay.
 | `rewind-mana` | Should the spell rewind mana? | false |
 | `rewind-health` | Should the spell rewind health? | true |
 | `allow-force-rewind` | Is the caster allowed to rewind himself faster? | true |
-| `spell-on-rewind` | Spell to cast once the rewind begins. | "" |
+| `spell-on-rewind` | [Sub-spell](Spell-chaining#sub-spells) to cast once the rewind begins. | "" |
 
-## Example:
+# Example:
 ```yaml
 rewind:
     spell-class: ".targeted.RewindSpell"
