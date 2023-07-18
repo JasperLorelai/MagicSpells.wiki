@@ -1,8 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SpawnTntSpell.java)
 
-A targeted spell that spawns tnt at the target location.
+A targeted spell that spawns TNT at the target location.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `fuse` | Fuse time (in ticks). | 20 |
@@ -11,9 +12,9 @@ A targeted spell that spawns tnt at the target location.
 | `cancel-gravity` | Should the tnt cancel gravity? | false |
 | `cancel-explosion` | Should the tnt cancel its explosion? | false |
 | `prevent-block-damage` | Prevent block damage? | false |
-| `spell` | Spell to cast at the tnt's explode location. | "" |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the TNT's explode location. | "" |
 
-## Example:
+# Example:
 ```yaml
 tnt:
     spell-class: ".targeted.SpawnTntSpell"
