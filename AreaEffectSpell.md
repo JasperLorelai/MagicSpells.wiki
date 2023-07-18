@@ -1,14 +1,14 @@
-
-# Area Effect Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/AreaEffectSpell.java)
 
-**Description:** The 'Area of Effect' spell is used for converting or applying, all spells listed in its string to an area, of which is defined and limited by its configuration options.
+# Description:
 
-## Configuration:
+The 'Area of Effect' spell is used for converting or applying, all spells listed in its string to an area, which is defined and limited by its configuration options.
+
+# Configuration:
+
 | Option | Description | Type | Default Value |
 |---|---|---|---|
-| `spells` | List of spells to cast. | String List | null |
+| `spells` | List of [sub-spells](Spell-chaining#sub-spells) to cast. | String List | null |
 | `max-targets` | Max targets for the AOE. | Integer | `0` |
 | `circle-shape` | Whether the horizontal radius of the AOE should be circular.  | Boolean | `false` |
 | `cone` | If point-blank is set to true, which it is by default, this will make the AOE a cone instead of it being 360 degrees around the caster. Best way to explain it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | `0` |
@@ -18,9 +18,9 @@
 | `reverse-proximity` | Defines reverse proximity, if `use-proximity` is enabled. This makes the AOE look for further away targets instead. | Boolean | `false` |
 | `point-blank` | While set to true, when casted the start location of the AOE will be the caster's location. When it's set to false, the AOE center will be the block the caster was pointing at while casting the spell. | Boolean | `true` |
 | `fail-if-no-targets` | If set to false, if the AOE fails to find targets, it won't play any effects specified on it. | Boolean | `true` |
-| `spell-source-in-center` | If point-blank is set to false and this to true, it will attempt to make the source of all targeted spells the center of the AOE. For example, if the AOE casts a HomingMissileSpell, the missile will spawn in the center of the AOE. | Boolean | `false` |
+| `spell-source-in-center` | If `point-blank` is set to false and this to true, it will attempt to make the source of all targeted spells the center of the AOE. For example, if the AOE casts a HomingMissileSpell, the missile will spawn in the center of the AOE. | Boolean | `false` |
 
-## Examples:
+# Examples:
 ```yaml
 sweep:
     spell-class: ".targeted.AreaEffectSpell"
