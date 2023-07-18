@@ -1,10 +1,10 @@
-# Loop Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/LoopSpell.java)
 
-**Description**: Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target, target's location, or their own location for some duration of time and a certain amount of iterations. The LoopSpell can also be used without a target or location if the `targeted` option is set to `false`.
+# Description:
 
-## Configuration Options:
+Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target, target's location, or their own location for some duration of time and a certain amount of iterations. The `LoopSpell` can also be used without a target or location if the `targeted` option is set to `false`.
+
+# Configuration Options:
 
 | Option | Description | Type | Default Value |
 |---|---|---|---|
@@ -28,15 +28,15 @@
 | `skip-first-variable-mods-target-loop` | If `true`, skip `variable-mods-target-loop` on the first iteration of the loop. Uses the value of `skip-first` as its default. | Boolean | `skipFirst` |
 | `str-fade-self` | Message sent to the caster when the loop ends. | String | `""` |
 | `str-fade-target` | Message sent to the target when the loop ends. | String | `""` |
-| `spell-on-end` | Spell casted when the loop ends. | String | `null` |
-| `spells` | List of spells casted on each iteration of the loop. | String List | `null` |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) casted when the loop ends. | String | `null` |
+| `spells` | List of [sub-spells](Spell-chaining#sub-spells) casted on each iteration of the loop. | String List | `null` |
 | `variable-mods-loop` | List of variable modifications performed on the caster on each iteration of the loop. Performed before `loop-modifiers` and `loop-target-modifiers` are checked. | String List | `null` |
 | `variable-mods-target-loop` | List of variable modifications performed on the target on each iteration of the loop. Performed before `loop-modifiers` and `loop-target-modifiers` are checked. | String List | `null` |
 | `loop-modifiers` | List of modifiers checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 | `loop-target-modifiers` | List of target modifiers checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 | `loop-location-modifiers` | List of location modifiers checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 
-### Example:
+# Example:
 ```yaml
 
 #Strikes targeted entity with lightning for up to 200 ticks (10 seconds)
