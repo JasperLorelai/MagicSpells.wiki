@@ -1,19 +1,17 @@
-# Bomb Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/BombSpell.java)
 
 Targeted spell. Spawns a block which disappears after a delay, casting a spell at its location.
 
-## Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `block` | Material of the block. | stone |
 | `fuse` | Delay before the block disappears | 100 |
 | `interval` | Interval between playing effects | 20 |
-| `spell` | Internal name of the spell to cast after the block disappears | "" |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast after the block disappears | "" |
 
-## Example:
+# Example:
 ```yaml
 Smoke-Bomb:
     spell-class: ".targeted.BombSpell"
