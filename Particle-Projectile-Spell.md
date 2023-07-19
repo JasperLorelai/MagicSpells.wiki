@@ -1,13 +1,13 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ParticleProjectileSpell.java)
 
 # Description:
-Fires a projectile composed of particles.
+Fires a projectile that aims to hit a target with spells. You can configure it to have effects.
 
 # Configuration:
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
-| `start-forward-offset` | Modifies the start forward offset. (Overrides `start-x-offset`) | Float | `1` |
+| `start-forward-offset` | Modifies the forward offset. (Overrides `start-x-offset`) | Float | `1` |
 | `start-x-offset` | Modifies the start x offset. | Float | `1` |
 | `start-y-offset` | Modifies the start y offset. | Float | `0` |
 | `start-z-offset` | Modifies the start z offset. | Float | `0` |
@@ -23,9 +23,9 @@ Fires a projectile composed of particles.
 | `projectile-gravity` | How fast the projectile falls, roughly in blocks per second. | Float | `0` |
 | `projectile-vert-gravity` | How fast the projectile falls, roughly in blocks per second. (overrides `projectile-gravity`) | Float | `0` |
 | `projectile-horiz-gravity` | Applies gravity affecting its horizontal rotation (forms a spiral) | Float | `0` |
-| `projectile-spread` | Effectively the opposite of accuracy. A higher number means less accurate. | Float | `0` |
-| `projectile-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accurate. (overrides `projectile-spread`) | Float | `0` |
-| `projectile-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accurate. (overrides `projectile-spread`) | Float | `0` |
+| `projectile-spread` | Effectively the opposite of accuracy. A higher number means less accuracy. | Float | `0` |
+| `projectile-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. (overrides `projectile-spread`) | Float | `0` |
+| `projectile-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides `projectile-spread`) | Float | `0` |
 | `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | Integer | `2` |
 | `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-tick` each defined ticks | Integer | `20` |
 | `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` |
@@ -37,11 +37,11 @@ Fires a projectile composed of particles.
 | `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `1.5` |
 | `ground-hit-radius` | How far from the center of the particle to look for ground blocks. | Float | `0` |
 | `ground-vertical-hit-radius` | How far vertically from the center of the particle to look for ground blocks. | Float | `0` |
-| `ground-materials` | A list of block materials, defined ground blocks for the projectile. | String List | null (pathable blocks by default) |
-| `disallowed-ground-materials` | The ground blocks the projectile should ignore. You can use this to override some blocks in the default pathable list. | String List | null |
+| `ground-materials` | A list of block materials, defined ground blocks for the projectile. | String List | null (path-able blocks by default) |
+| `disallowed-ground-materials` | The ground blocks the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List | null |
 | `tick-spell-limit` | How many times can the `spell-on-tick` be casted? Works only if the value is more than 0 | Integer | `0` |
 | `max-entities-hit` | How many targets can it hit before it disappears. | Integer | `0` |
-| `height-from-surface` | If hug-surface is true, this controls how high off the ground the projectile is. | Float | `0.6` |
+| `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | Float | `0.6` |
 | `hug-surface` | Whether this projectile should hug the surface rather than follow an arc. If this is true, the `projectile-gravity` will be ignored. | Boolean | `false` |
 | `controllable` | If set to true, the projectile will follow your cursor's direction | Boolean | `false` |
 | `change-pitch` | If set to false, the projectile's start location will set its pitch to 0 | Boolean | `true` |
@@ -58,7 +58,7 @@ Fires a projectile composed of particles.
 | `allow-caster-interact` | Whether the caster can create interactions without other players | Boolean | `true` |
 | `power-affects-velocity` | Whether the spell power affects the velocity of the projectile. | Boolean | `true` |
 | `can-target` | Target list for the projectile. (overrides `hit-self`, `hit-players`, `hit-non-players`) | String List | null |
-| `projectile-modifiers` | Modifier list for the projectile, if modifier check won't pass, the projectile will stop flying. | String List | null |
+| `projectile-modifiers` | [[Modifiers]] for the projectile, if modifier check won't pass, the projectile will stop flying. | String List | null |
 | `interactions` | Interaction list (- projectileToCollideWith spellOnCollision) | String List | null |
 | `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String | Empty |
 | `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-air-at-end`) | String | Empty |
