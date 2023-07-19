@@ -1,23 +1,35 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/CarpetSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
 
-## Description:
-Summon a carpet at the entity's feet. It will follow entity as it moves. If it jumps, it will move up. If the entity is a player, they can sneak to make it move downwards.
+This spell can be cast by/on all living entities.
 
-## Uses:
+
+
+# Description:
+
+Summon a carpet at the entity's feet. It will follow the entity as it moves. If it jumps, it will move up. If the entity is a player, they can sneak to make it move downwards.
+
+
+
+# Uses:
+
 Buff spell **Uses** increment whenever the carpet moves.
 
-## Configuration:
+
+
+# Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
-| `platform-block` | What the platform is made of. | glass |
-| `size` |  | 2 |
+| `platform-block` | What [material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the platform is made of. | `glass` |
+| `size` |  | `2` |
 
-## Example:
-```yaml
+
+
+# Example:
+
+```yml
 carpet:
     spell-class: ".buff.CarpetSpell"
     size: 2
