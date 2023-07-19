@@ -6,16 +6,16 @@ Creates an expanding block nova, which casts spells on its path.
 
 | Option  | Description | Default Value |
 | ------- | ----------- | ------------- |
-| `type` | Block type and its [block data](https://minecraft.fandom.com/wiki/Block_states). Format: `quartz_stairs[waterlogged=true]` | |
+| `type` | [Block data](Other-Data-Types#block-data) | `water` |
 | `relative-offset`| Relative offset applied at the start location. | `0,0,0` |
 | `spell-on-end` | Spell to cast when all block waves disappear. (requires remove-previous-blocks set to false) | `""` |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at each block, when a new wave forms. | "" |
-| `spell-on-wave-remove` | [Sub-spell](Spell-chaining#sub-spells) to cast when the previous wave is removed. (requires remove-previous-blocks set to true) | `""` |
+| `spell-on-wave-remove` | [Sub-spell](Spell-chaining#sub-spells) to cast when the previous wave is removed. (requires `remove-previous-blocks` set to true) | `""` |
 | `radius` | Radius of the nova. | `3` |
 | `start-radius` | Start radius of the nova. | `0` |
 | `height-per-tick` | Height per new wave. | `0` |
 | `expand-interval` | Interval between forming a new wave. | `5` |
-| `expanding-radius-change` | How big should each wave be, in blocks. | `1` |
+| `expanding-radius-change` | Defines how big should each wave be, in blocks. | `1` |
 | `visible-range` | Visible range of the nova. | `20` |
 | `point-blank` | If set to `true`, the start location will be set to the caster's current location. | `true` |
 | `circle-shape` | If set to `true`, nova will form a circle, if set to false, a square. | `false` |
