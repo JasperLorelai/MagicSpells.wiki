@@ -3,14 +3,14 @@
 * They are defined in the `modifiers` configuration section in `general.yml` or in any spell file.
 ```yml
 modifiers:
-    collectionName:
-        checks:
-            - <condition> <conditionVar> <action> <actionVar>
-        pass-condition: ALL
+    collectionName:
+        checks:
+            - <condition> <conditionVar> <action> <actionVar>
+        pass-condition: ALL
 ```
 * The `checks` list is a list of [[Modifiers]]. You should use `stop` or `continue` modifier actions in Modifier Collections.
 * `pass-condition` defines the number of listed conditions that must pass for the collection to pass:
-    - `ALL` 
+    - `ALL`
     - `NONE`
     - `ANY` - at least one listed
     - `XOR` - only one listed
