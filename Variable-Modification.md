@@ -8,12 +8,14 @@ size: "*2"
 ```
 * That spell, however, is the only exception at the moment. So, in the rest of this page, we'll only cover formats where the same variable is the base and storage location.
 
+
+
 # Formats:
-* `varMod` will refer to the [modification itself](#varmod).
 
 ## `variable-mods-<type>`
 * These options are documented in [base spell configuration](Spell-Configuration#general-spell-options).
 * `type` can be `cast`, `caster`, and `target` (modifies target's variables).
+* `varMod` refers to [modification itself](#varmod).
 * The format:
 ```yml
 variable-mods-<type>:
@@ -22,10 +24,18 @@ variable-mods-<type>:
     . . .
 ```
 
+
+
 ## /ms variable modify
+
+* `varMod` refers to [modification itself](#varmod).
 * Format: `/ms variable modify <variable> <player> <varMod>`
 
+
+
 ## `variable` Modifier Action
+
+* `varMod` refers to [modification itself](#varmod).
 * For this example we'll use the `always` condition, which passes always because in this case, we don't need a condition.
 ```yml
 # The following two are the same because the default variable owner is "caster".
