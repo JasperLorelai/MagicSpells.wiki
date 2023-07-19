@@ -7,11 +7,11 @@
 | Option | Description | Type | Default Value |
 |---|---|---|---|
 || This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
-| `cone` | If `point-blank` is set to true, which it is by default, this will make the aoe a cone instead of it being 360 degrees around the caster. Best way to explain it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | 0 |
+| `cone` | If `point-blank` is set to true, which it is by default, this will make the AOE a cone instead of it being 360 degrees around the caster. Best way to explain it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | 0 |
 | `vertical-radius` | Vertical hit radius for the spell. | Double | 5 |
 | `horizontal-radius` | Horizontal hit radius for the spell. | Double | 10 |
 | `max-targets` | Max targets for the spell. | Integer | 0 |
-| `point-blank` | While set to true, when casted the start location of the spell will be the caster's location. When it's set to false, the spell center will be the block the caster was pointing at while casting the spell. | Boolean | true |
+| `point-blank` | While set to true, when cast the start location of the spell will be the caster's location. When it's set to false, the spell center will be the block the caster was pointing at while casting the spell. | Boolean | true |
 | `claim-projectiles` | Should only the projectiles owned by the caster be used? | Boolean | false |
 | `projectile-velocity` | Modifies the velocity (its current velocity is multiplied by the set amount). | Float | 1 |
 | `projectile-acceleration` | Modifies `projectile-acceleration`. | Integer | 0 |
