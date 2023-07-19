@@ -2,15 +2,15 @@
 
 # Description:
 
-Targeted spell that takes away the target's ability to cast spells.
+A targeted spell that takes away the target's ability to cast spells.
 
 # Configuration:
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `prevent-cast` | Whether to stop the target from casting spells. | Boolean | `true` |
-| `prevent-chat` | Whether to stop the target from using chat. | allowed-spell-tags | `false` |
-| `prevent-commands` | Whether to stop the target from using commands. | allowed-spell-tags | `false` |
+| `prevent-chat` | Whether to stop the target from using chat. | Boolean | `false` |
+| `prevent-commands` | Whether to stop the target from using commands. | Boolean | `false` |
 | `spell-on-denied-cast` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's spell was silenced. | String | null |
 | `spell-on-denied-chat` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's chat was silenced. | String | null |
 | `spell-on-denied-command` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's command was silenced. | String | null |
