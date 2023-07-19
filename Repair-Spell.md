@@ -2,17 +2,23 @@
 
 Instant Spell that repairs durability on items and armor.
 
+
+
 ## Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `repair-amount` | How much to repair. | 300 |
-| `to-repair` | A list of inventory slots to repair. See example for the list of options. |  |
-| `ignore-items` | A list of item types to ignore. |  |
-| `allowed-items` | A list of item types to repair. |  |
+| `to-repair` | A list of inventory slots to repair. See the example for the list of options. |  |
+| `ignore-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to ignore. |  |
+| `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to repair. |  |
 | `str-nothing-to-repair` | The message that appears when there is nothing to repair. | Nothing to repair. |
 
+
+
 ## Example:
-```yaml
+
+```yml
 repair:
     spell-class: ".instant.RepairSpell"
     name: repair
