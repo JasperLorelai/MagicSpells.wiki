@@ -4,15 +4,15 @@ A spell system is multiple spells chained together. There's always one or multip
 
 # Main spells:
 
-- Main spells are the entry point of a spell chain like: Passive spells, spells with `cast-item-<type>`, spells casted by commands, etc.
-- They are casted with the `full` [cast mode](Cast-arguments#list-of-cast-arguments) - full processing.
+- Main spells are the entry point of a spell chain like Passive spells, spells with `cast-item-<type>`, spells cast by commands, etc.
+- They are cast with the `full` [cast mode](Cast-arguments#mode) - full processing.
 - If spells are configured as [helper spells](#helper-spells) (with `helper-spell: true`), then you only need to grant (teach or give `grant` permissions) for the main spell, not its sub-spells.
 
 # Sub-spells:
 
-- All sub-spells are casted with the `partial` [cast mode](Cast-arguments#list-of-cast-arguments). As per that page, they are casted without setting cooldown, removing reagents (`cost`), adding experience, displaying cast time, or sending `str-<type>` messages. Spells casted with the cast mode `full` do process these, and they are usually main spells, but you can force a sub-spell to be casted in that mode by configuring it like so: `subSpell(mode=full)`. If you're interested, the linked page covers other [[cast arguments]].
+- All sub-spells are cast with the `partial` [cast mode](Cast-arguments#mode). As per that page, they are cast without setting cooldown, removing reagents (`cost`), adding experience, displaying cast time, or sending `str-<type>` messages. Spells cast with the cast mode `full` do process these, and they are usually main spells, but you can force a sub-spell to be cast in that mode by configuring it like so: `subSpell(mode=full)`. If you're interested, the linked page covers other [[cast arguments]].
 - Usually, all spells generate [5 different permissions](Permissions) per spell (`grant`, `learn`, `cast`, `teach`, and `tempgrant`), which takes a toll on plugin load time. For that reason, it is recommended that all sub-spells (non-entry-point spells) should be configured as [helper spells](#helper-spells).
-- If you rely on the permission granting system, the [main spells](#main-spells) should have a `permission-name`. But also, if you don't want to use helper spells for whatever reason, you can make sub spells have the same `permission-name` instead.
+- If you rely on the permission granting system, the [main spells](#main-spells) should have a `permission-name`. But also, if you don't want to use helper spells for whatever reason, you can make sub-spells have the same `permission-name` instead.
 
 ## Helper spells:
 
