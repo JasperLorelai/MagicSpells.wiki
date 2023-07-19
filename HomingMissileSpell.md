@@ -6,7 +6,7 @@ A targeted spell that shoots a homing missile made of particles.
 
 | Option | Description | Default Value |
 |---|---|---|
-| `homing-modifiers` | [Modifiers] for the missile, if the modifier checks won't pass, the missile will stop flying. | null |
+| `homing-modifiers` | [[Modifiers]] for the missile, if the modifier checks won't pass, the missile will stop flying. | null |
 | `relative-offset` | Relative offset applied at the start location. | "0,0.6,0" |
 | `target-relative-offset` | Relative offset applied at the target location. | "0,0.6,0" |
 | `hit-ground` | Whether the missile should trigger the spell upon running into the ground. | false |
