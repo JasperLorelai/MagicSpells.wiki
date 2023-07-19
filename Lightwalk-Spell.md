@@ -1,18 +1,19 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LightwalkSpell.java)
 
 ## Targeting:
-This spell can only be casted by/on players.
+This spell can only be cast by/on players.
 
 ## Description:
-Buff spell that lights up the player's path.
+A buff spell that lights up the player's path.
 
 ## Uses:
 Buff spell **Uses** increment whenever the player moves.
 
 ## Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
-| `block-type` | Type of block used as the light source. Supports block data. | `light` |
+| `block-type` | [Block](Other-Data-Types#block-data) used as the light source. | `light` |
 | `allowed-types` | Material list to allow the light block to spawn. Due to default block changes, the only option is `air`. | `null` |
 | `y-offset` | Offset of the light block along the y-axis. | `0` |
 
@@ -20,7 +21,6 @@ Buff spell **Uses** increment whenever the player moves.
 ```yaml
 glowstone-walk:
     spell-class: ".buff.LightwalkSpell"
-    name: lightwalk
     cast-item: golden_boots
     description: Light your path.
     block-type: glowstone
