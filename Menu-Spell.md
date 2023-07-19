@@ -6,34 +6,35 @@ A spell that opens a GUI with options.
 
 | Option | Description | Default Value |
 |---|---|---|
-| `title` | The title of the menu. Supports variable replacement. | "Window Title  + (internalName)" |
+| `title` | The title of the menu. Supports variable replacement. | "Window Title \<spellName\>" |
 | `delay` | Delay the open event by server ticks. You should set this to at least 1 when chaining menu spells. | 0 |
 | `require-entity-target` | If set to true targets entities to cast the spell on. | false |
 | `require-location-target` | If set to true targets locations to cast the spell at. | false |
-| `target-opens-menu-instead` | If set to true opens the GUI for the targeted entity if `require-entity-target` is true. | false |
+| `target-opens-menu-instead` | If set to true, open the GUI for the targeted entity if `require-entity-target` is true. | false |
+| `bypass-normal-cast` | If set to false, all sub-spells in all options will not be be cast as a [sub-spell](Spell-chaining#sub-spells), but as a [main spell](Spell-chaining#main-spells). By default, sub-spells are cast in [partial mode](Cast-arguments#mode), ignoring cooldowns and other things listed. Using this spell option ignores all other [cast arguments](Cast-arguments), and it is the equivalent of configuring all sub-spells to be cast in [full mode](Cast-arguments#mode). | true |
 | `bypass-normal-cast` | If set to false it will check for Reagents/Modifiers/Messages/Cooldowns. | true |
-| `filler` | An item to fill slots without items. Uses the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items). | null |
+| `filler` | An item to fill slots without items. Uses the [[Cast Items]] format. | null |
 | `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | false |
 | `min-rows` | If set to true, a menu with pre-set size will be created and filled. If false, the menu rows will automatically expand depending on if an item is located inside it or not. | false |
-| `options` | It's a section with  multiple [menu option](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell#option-configuration) sections. The key can be named whatever. |  |
+| `options` | It's a section with  multiple [menu option](#option-configuration) sections. The key can be named whatever. |  |
 
 ## Option configuration:
 
 | Option | Description |
 |---|---|
-| `slot` | The slot to put this item in. If two items have the same slot, the latest will override the previous item. Option modifiers can be used to control this and have a specific item appear based on condition. |
+| `slot` | The slot to put this item in. If two items have the same slot, the latest will override the previous item. Option modifiers can be used to control this and have a specific item appear based on the condition. |
 | `slots` | A list of slots to put the item in. The behaviour is the same as above. If both `slot` and `slots` are defined, `slot` will be ignored. |
-| `item` | Magic item to display. Can be in string format using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) or a configuration section using the [Magic Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items). Custom name and lore support variable replacement. |
-| `items` | List of magic items, using the [Cast Item format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items), to pick one random item from. If this is defined, it will ignore `item`. |
+| `item` | Magic item to display. Can be in string format using the [[Cast Items]] format or a configuration section using the [[Magic Items]] format. Custom name and lore support variable replacement. |
+| `items` | List of magic items, using the [[Cast Items]] format, to pick one random item from. If this is defined, it will ignore `item`. |
 | `quantity` | Quantity of the specified `item`. This can be a variable name. |
-| `modifiers` | Option modifiers which determine whether the item is displayed in the slot. |
+| `modifiers` | [[Modifiers]] which determine whether the item is displayed in the slot. |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) casted if item is left clicked. |
 | `spell-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked. |
 | `spell-middle` | [Sub-spell](Spell-chaining#sub-spells) casted if item is middle mouse clicked. |
 | `spell-sneak-left` | [Sub-spell](Spell-chaining#sub-spells) casted if item is left clicked while sneaking. |
 | `spell-sneak-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked while sneaking. |
 | `power` | The spell power of the clicked spell. |
-| `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. Menu is reopened (refreshed) if the item clicked casted a spell which was casted successfully. If it didn't cast successfully, it doesn't close the menu. |
+| `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item clicked cast a spell which was cast successfully. If it didn't cast successfully, it doesn't close the menu. |
 
 # Examples:
 ```yaml
@@ -54,7 +55,7 @@ Menu:
             stay-open: true # Leave the menu open if you select this
 ```
 ```yml
-CoordsMenu: # A simple example yet great way to use variable replacement in a MenuSpell
+CoordsMenu: # A simple example yet a great way to use variable replacement in a MenuSpell
     spell-class: ".MenuSpell"
     cast-item: compass
     title: "&4This GUI shows your coordinates!"
