@@ -1,20 +1,28 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/DestroySpell.java)
 
+# Description:
+
 Targeted spell. This spell causes major destruction at the target location by throwing blocks into the air. If you are concerned about players destroying your world, do NOT use this spell. This spell does NOT obey plugin restrictions such as WorldGuard. Again, this spell is VERY, VERY DESTRUCTIVE. Use at your own risk.
 
-## Configuration:
+
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
-| `vert-radius` | Vertical radius | 3 |
-| `horiz-radius` | Horizontal radius | 3 |
-| `falling-block-damage` | The amount of damage caused when a falling block lands on a player. | 0 |
-| `velocity` | Velocity | 0 |
-| `velocity-type` | Options: up, random, randomup, down, toward, away, none | none |
-| `prevent-landing-blocks` | If this is true, blocks will disappear rather than land on the ground. | false |
-| `block-types-to-throw` | A list of block materials to throw. If this is not defined, it will throw all solid blocks except bedrock. | null |
-| `block-types-to-remove` | A list of block materials to remove completely. If this is not defined, it will remove all non-solid blocks. | null |
+| `vert-radius` | Vertical radius | `3` |
+| `horiz-radius` | Horizontal radius | `3` |
+| `falling-block-damage` | The amount of damage caused when a falling block lands on a player. | `0` |
+| `velocity` | Velocity | `0` |
+| `velocity-type` | Options: `up`, `random`, `randomup`, `down`, `toward`, `away`, `none` | `none` |
+| `prevent-landing-blocks` | If this is true, blocks will disappear rather than land on the ground. | `false` |
+| `block-types-to-throw` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to throw. If this is not defined, it will throw all solid blocks except bedrock. | `null` |
+| `block-types-to-remove` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to remove completely. If this is not defined, it will remove all non-solid blocks. | `null` |
 
-## Example:
+
+
+# Example:
+
 ```yaml
 destroy:
     spell-class: ".targeted.DestroySpell"
