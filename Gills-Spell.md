@@ -1,27 +1,40 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/GillsSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
 
-## Description:
-Buff spell that allows the entity to breath underwater.
+This spell can be cast by/on all living entities.
 
-## Uses:
+
+
+# Description:
+
+A buff spell that allows the entity to breathe underwater.
+
+
+
+# Uses:
+
 Buff spell **Uses** increment on `tick-interval`.
 
-## Configuration:
+
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `head-effect` | Should the player get a block placed on their head | true |
-| `head-block` | Material name of the head block | glass |
+| `head-block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) name of the head block | glass |
 | `refill-air-bar` | Should the player's air bar be refilled? | true |
 
+
+
 ## Example:
-```yaml
+
+```yml
 gills:
     spell-class: ".buff.GillsSpell"
     name: gills
-    description: Allows you to breath underwater.
+    description: Allows you to breathe underwater.
     cast-item: book
     head-effect: true
     cooldown: 60
