@@ -2,11 +2,13 @@
 
 Instant spell. Throws a block of the given type (anvil by default), which turns into a regular block when it lands.
 
+
+
 # Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
-| `block-type` | The type of block to throw. | anvil |
+| `block-type` | The [type of block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to throw. | anvil |
 | `velocity` | The velocity of the thrown block. | 1.0 |
 | `y-offset` | The y-offset of the start location. | 0 |
 | `vertical-adjustment` | An adjustment to how high the block flies. | 0.5 |
@@ -22,8 +24,11 @@ Instant spell. Throws a block of the given type (anvil by default), which turns 
 | `sticky-blocks` | If this is true, it will cause blocks to “stick” to walls, rather than hit them and fall down. | false |
 | `spell-on-land` | [Sub-spell](Spell-chaining#sub-spells) to cast when the block lands. | false |
 
+
+
 # Example:
-```yaml
+
+```yml
 anvil:
     spell-class: ".instant.ThrowBlockSpell"
     name: anvil
