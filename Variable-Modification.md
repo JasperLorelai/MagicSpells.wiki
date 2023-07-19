@@ -4,7 +4,7 @@
 * Like in the [[SlimeSizeSpell]], the `size` option supports this method, while the base value is the targeted slime's current size.
 ```yml
 # Multiply size by 2
-size: *2
+size: "*2"
 ```
 * That spell, however, is the only exception at the moment. So, in the rest of this page, we'll only cover formats where the same variable is the base and storage location.
 
