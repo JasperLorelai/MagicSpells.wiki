@@ -1,21 +1,25 @@
-# Zap Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ZapSpell.java)
 
-Targeted spell that instantly breaks the block the caster is looking at.
+A targeted spell that instantly breaks the block the caster is looking at.
 
-## Configuration:
+
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
-| `allowed-block-types` | A list of allowed block types to break. | null |
-| `disallowed-block-types` | A list of block types not allowed to be broken. | "bedrock, lava, water" |
+| `allowed-block-types` | A list of allowed [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to break. | null |
+| `disallowed-block-types` | A list of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) not allowed to be broken. | "bedrock, lava, water" |
 | `str-cant-zap` | Message to send when the caster is unable to zap the targeted block. | "" |
 | `drop-block` | Whether to drop the block or not. | false |
 | `drop-normal` | Whether to drop the normal type of that block. | true |
-| `check-plugins` | Check block related plugins? | true |
-| `play-break-effect` | Whether to play the block break effect when casted. | true |
+| `check-plugins` | Check block-related plugins? | true |
+| `play-break-effect` | Whether to play the block break effect when cast. | true |
 
-## Example:
+
+
+# Example:
+
 ```yaml
 zap:
     spell-class: ".targeted.ZapSpell"
