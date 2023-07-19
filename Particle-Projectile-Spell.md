@@ -3,6 +3,8 @@
 # Description:
 Fires a projectile that aims to hit a target with spells. You can configure it to have effects.
 
+
+
 # Configuration:
 
 | Option | Description | Variable Type | Default Value |
@@ -37,8 +39,8 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `1.5` |
 | `ground-hit-radius` | How far from the center of the particle to look for ground blocks. | Float | `0` |
 | `ground-vertical-hit-radius` | How far vertically from the center of the particle to look for ground blocks. | Float | `0` |
-| `ground-materials` | A list of block materials, defined ground blocks for the projectile. | String List | null (path-able blocks by default) |
-| `disallowed-ground-materials` | The ground blocks the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List | null |
+| `ground-materials` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), defined ground blocks for the projectile. | String List | null (path-able blocks by default) |
+| `disallowed-ground-materials` | The ground [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List | null |
 | `tick-spell-limit` | How many times can the `spell-on-tick` be casted? Works only if the value is more than 0 | Integer | `0` |
 | `max-entities-hit` | How many targets can it hit before it disappears. | Integer | `0` |
 | `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | Float | `0.6` |
@@ -70,8 +72,11 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | String | Empty |
 | `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. Must be a targeted spell that can hit the ground. | String | Empty |
 
+
+
 # Example:
-```yaml
+
+```yml
 proj_test:
     spell-class: ".instant.ParticleProjectileSpell"
     change-pitch: true
