@@ -5,8 +5,8 @@ A targeted spell that sets the targeted block to another material.
 ## Configuration:
 | Option | Description | Default Value |
 |---|---|---|
-| `transmute-type` | What block should it change to? | gold_block |
-| `transmutable-types` | List of blocks which this spell can target. | null |
+| `transmute-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should it change to? | gold_block |
+| `transmutable-types` | List of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) which this spell can target. | null |
 
 ## Example:
 ```yaml
