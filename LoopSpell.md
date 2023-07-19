@@ -2,24 +2,26 @@
 
 # Description:
 
-Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target, target's location, or their own location for some duration of time and a certain amount of iterations. The `LoopSpell` can also be used without a target or location if the `targeted` option is set to `false`.
+Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target, the target's location or their own location for some duration of time and a certain amount of iterations. The `LoopSpell` can also be used without a target or location if the `targeted` option is set to `false`.
+
+
 
 # Configuration Options:
 
 | Option | Description | Type | Default Value |
 |---|---|---|---|
-| `delay` | How long, in ticks, before the loop starts. | Long | `0` |
-| `duration` | How long, in ticks, the loop will last. If less than or equal to 0, the loop will last indefinitely unless `iterations` is specified. | Long | `0` |
-| `interval` | How long, in ticks, the interval between casting the `spells`. | Long | `20` |
-| `iterations` | How many total iterations the loop will do. If less than or equal to 0, the loop will last indefinitely unless duration is specified. | Integer | `0` |
+| `delay` | Defines how long, in ticks, before the loop starts. | Long | `0` |
+| `duration` | Defines how long, in ticks, the loop will last. If less than or equal to 0, the loop will last indefinitely unless `iterations` is specified. | Long | `0` |
+| `interval` | Defines how long, in ticks, the interval between casting the `spells`. | Long | `20` |
+| `iterations` | Defines how many total iterations the loop will do. If less than or equal to 0, the loop will last indefinitely unless duration is specified. | Integer | `0` |
 | `y-offset` | Vertical offset when casting at a location | Double | `0` |
-| `targeted` | If `true`, depending on `require-entity-target` and `point-blank`, the loop will target an entity or location. If `false`, spells will be casted without an entity or location target. | Boolean | `true` |
+| `targeted` | If `true`, depending on `require-entity-target` and `point-blank`, the loop will target an entity or location. If `false`, spells will be cast without an entity or location target. | Boolean | `true` |
 | `point-blank` | If `true` and `require-entity-target`, the loop will target the initial location of the caster. | Boolean | `false` |
 | `stop-on-fail` | If `true`, if a spell fails to cast, the loop will stop. | Boolean | `false` |
 | `pass-targeting`| If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` |
 | `cancel-on-death` | If `true`, dying will cancel the loop. Will always cancel if targeting a non-player entity. | Boolean | `false` |
 | `require-entity-target` | If `true`, targets an entity for the loop. | Boolean | `false` |
-| `cast-random-spell-instead` | If `true`, loop will instead randomly cast one spell in spells each iteration. | Boolean | `false` |
+| `cast-random-spell-instead` | If `true`, the loop will instead randomly cast one spell in spells each iteration. | Boolean | `false` |
 | `skip-first` | If `true`, skips `loop-modifiers`, `variable-mods-loop`, `loop-target-modifiers`, `loop-location-modifiers` and `variable-mods-target-loop` on the first iteration of the loop. | Boolean | `false` |
 | `skip-first-loop-modifiers` | If `true`, skip `loop-modifiers` on the first iteration of the loop. Uses the value of `skip-first` as its default. | Boolean | `skipFirst` |
 | `skip-first-variable-mods-loop` | If `true`, skip `variable-mods-loop` on the first iteration of the loop. Uses the value of `skip-first` as its default. | Boolean | `skipFirst` |
@@ -30,18 +32,19 @@ Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at
 | `str-fade-target` | Message sent to the target when the loop ends. | String | `""` |
 | `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) casted when the loop ends. | String | `null` |
 | `spells` | List of [sub-spells](Spell-chaining#sub-spells) casted on each iteration of the loop. | String List | `null` |
-| `variable-mods-loop` | List of variable modifications performed on the caster on each iteration of the loop. Performed before `loop-modifiers` and `loop-target-modifiers` are checked. | String List | `null` |
-| `variable-mods-target-loop` | List of variable modifications performed on the target on each iteration of the loop. Performed before `loop-modifiers` and `loop-target-modifiers` are checked. | String List | `null` |
+| `variable-mods-loop` | List of [variable modifications](Variable-Modification#variable-mods-type) performed on the caster on each iteration of the loop. Performed before `loop-modifiers` and `loop-target-modifiers` are checked. | String List | `null` |
+| `variable-mods-target-loop` | List of [variable modifications](Variable-Modification#variable-mods-type) performed on the target on each iteration of the loop. Performed before `loop-modifiers` and `loop-target-modifiers` are checked. | String List | `null` |
 | `loop-modifiers` | List of modifiers checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 | `loop-target-modifiers` | List of target modifiers checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 | `loop-location-modifiers` | List of location modifiers checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 
-# Example:
-```yaml
 
+
+# Example:
+
+```yaml
 #Strikes targeted entity with lightning for up to 200 ticks (10 seconds)
 #If the entity dies before the duration of the LoopSpell ends, the loop will cancel.
-
 PerpetualLightning:
     spell-class: ".targeted.LoopSpell"
     delay: 10
@@ -53,12 +56,11 @@ PerpetualLightning:
         - lightning
 ```
 
-### Variable Example:
-```yaml
+## Variable Example:
 
+```yaml
 #Increments a variable by 1 each time a loop occurs.
 #When the variable reaches its maximum value, the loop ends.
-
 variables:
     increasingvar:
           type: player
