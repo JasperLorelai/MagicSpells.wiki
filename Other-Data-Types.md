@@ -12,3 +12,29 @@ block: "stone"
 # with state
 block: "quartz_stairs[waterlogged=true]"
 ```
+
+
+
+---
+# Projectile types:
+
+One of:
+- `arrow`
+- `dragonfireball`
+- `egg`
+- `enderpearl`
+- `fireball`
+- `fishhook`
+- `largefireball`
+- `lingeringpotion`
+- `llamaspit`
+- `shulkerbullet`
+- `smallfireball`
+- `snowball`
+- `spectralarrow`
+- `splashpotion`
+- `thrownexpbottle`
+- `thrownpotion`
+- `tippedarrow`
+- `trident`
+- `witherskull`
