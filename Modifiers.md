@@ -51,7 +51,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `buffactive` | Passes if an entity has an active buff spell. **ConditionVar** accepts the internal name of a buff spell. |
 | `canpickupitems` | If the target can pick up items. |
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. |
-| `chestcontains` | Passes if the chest at the defined location contains the defined magic item. **ConditionVar** format: `world,x,y,z,magicItem`. |
+| `chestcontains` | Passes if the chest at the defined location contains the defined magic item. **ConditionVar** format: `world,x,y,z,itme`. `item` should be written using the [[Cast Items]] format. |
 | `collection` | **ConditionVar** should be the [[modifier collection\|Modifier Collections]] name. |
 | `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "\_\_" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. |
 | `customnamevisible` | Passes if the entity's custom name is visible. |
@@ -69,7 +69,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `gamemode` | Use [this](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/GameMode.html) for **ConditionVar** reference. |
 | `gliding` | If the entity is gliding (elytra flight can be enabled without them being equipped). |
 | `griefpreventionisowner` | If the claim the player is in recognises them as its owner. |
-| `hasitem` | Passes if the entity is holding the item specified in **ConditionVar**. Format: `material:durability|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
+| `hasitem` | Passes if the entity is holding the item specified in **ConditionVar**. Format: `material:durability\|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
 | `hasitemamount` | Checks the entity's item quantity of an item using the [[Cast Items]] format specified in **ConditionVar**. Format: [`[operator]`](#operator)`[number];[magicItem]`. |
 | `hasitemprecise` | If the entity has the [[Cast Items]] specified in **ConditionVar** in their inventory. |
 | `hasmark` | If the player has a mark set specified in **ConditionVar** as the mark's internal spell name. |
@@ -77,7 +77,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `hasspell` | Passes if the player has the spell defined by its internal name in **ConditionVar**. |
 | `hastarget` | Passes if the entity has a target. |
 | `health` | Checks the entity's health with **ConditionVar**'s format: [`[operator]`](#operator)`[number](%)`. |
-| `holding` | Passes if the entity is holding the items specified in **ConditionVar**. **ConditionVar**'s format `itemFormat,itemFormat,...`, where `itemFormat` follows format: `material:durability|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
+| `holding` | Passes if the entity is holding the items specified in **ConditionVar**. **ConditionVar**'s format `itemFormat,itemFormat,...`, where `itemFormat` follows format: `material:durability\|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
 | `holdingprecise` | Passes if the entity is holding the item specified with the [[Cast Items]] format in **ConditionVar**. |
 | `hoveringwith` | Passes if the entity is hovering with an item using the [[Cast Items]] format specified in **ConditionVar** in an open inventory. |
 | `inblock` | If the entity is inside the [block or blocks](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one or multiple blocks, separated by a comma, with no space after. |
@@ -99,7 +99,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `name` | Passes if the player's username or display name is equal to the **ConditionVar**. This does work with other entities and it does not support the space character - use the `customname` condition instead. |
 | `namepattern` | Passes if the entity's name, or the player's username or display name matches the regex pattern specified in the **ConditionVar**. |
 | `night` | Passes if time is greater than `13000 ` and less than `23000`. |
-| `offhand` | Passes if the entity is holding, in the offhand slot, the item specified in **ConditionVar** using the format: `type:durability|name` - where `__` can be used to replace spaces. Multiple items like these can be specified, separated by a comma. |
+| `offhand` | Passes if the entity is holding, in the offhand slot, the item specified in **ConditionVar** using the format: `type:durability\|name` - where `__` can be used to replace spaces. Multiple items like these can be specified, separated by a comma. |
 | `offhandprecise` | Passes if the entity is holding, in the offhand slot, the item specified in **ConditionVar** using the [[Cast Items]] format. This can be one item or multiple separated by a comma, with no space after. |
 | `onblock` | Passes if the entity is standing on the [block or blocks](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one item or multiple separated by a comma, with no space after. |
 | `oncooldown` | Passes if the player has the spell specified in **ConditionVar** is currently on cooldown. |
@@ -148,7 +148,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `variable` | Checks the player's variable using the **ConditionVar** format:  `[varName]`[`[operator]`](#operator)`[number/variableName]` |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's variable. The **ConditionVar** must be the variable name. |
 | `variablestringequals` | Passes if the player's string variable value matches the one specified. **ConditionVar** format: `varName:value` . The value must be a string, with no space character. Value can be "null" to check for empty values. |
-| `wearing` | Passes if the player has any of the items specified in **ConditionVar** in any wearable slots. **ConditionVar**'s format `itemFormat,itemFormat,...`, where `itemFormat` follows format: `material:durability|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
+| `wearing` | Passes if the player has any of the items specified in **ConditionVar** in any wearable slots. **ConditionVar**'s format `itemFormat,itemFormat,...`, where `itemFormat` follows format: `material:durability\|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
 | `wearinginslot` | Passes if the player has the item specified in the specific wearable slot. **ConditionVar** format: `slot=itemType`. Valid slot types: `helm` (`hat`, `head`), `chest` (`tunic`), `leg` (`pant`), `boot` (`shoe`, `feet`). `itemType` refers to [material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html). |
 | `wearingprecise` | Passes if the player is wearing the item specified in **ConditionVar** using the [[Cast Items]] format in any of their wearable slots. |
 | `world` | Passes if the entity or targeted location is in the world specified in **ConditionVar**. |
