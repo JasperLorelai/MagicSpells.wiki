@@ -2,11 +2,13 @@
 
 A targeted spell that shoots a homing missile made of a projectile.
 
+
+
 # Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
-| `projectile-type` | The type of projectile. For more information, see below. | arrow |
+| `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | arrow |
 | `relative-offset` | Relative offset applied at the start location. | "0.5,0.5,0" |
 | `target-relative-offset` | Relative offset applied at the target location. | "0.5,0.5,0" |
 | `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | 1 |
@@ -26,29 +28,11 @@ A targeted spell that shoots a homing missile made of a projectile.
 | `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
 | `homing-modifiers` | [[Modifiers]] for the missile, if the modifier check won't pass, the missile will stop flying. | null |
 
-**Projectile Types**
-* Arrow
-* Dragonfireball
-* Egg
-* Enderpearl
-* Fireball
-* Fishhook
-* Largefireball
-* Lingeringpotion
-* Llamaspit
-* Shulkerbullet
-* Smallfireball
-* Snowball
-* Spectralarrow
-* Splashpotion
-* Thrownexpbottle
-* Thrownpotion
-* Tippedarrow
-* Trident
-* Witherskull
+
 
 # Example:
-```yaml
+
+```yml
 Homing-Projectile:
     spell-class: ".targeted.HomingProjectileSpell"
     name: "Homing Projectile"
