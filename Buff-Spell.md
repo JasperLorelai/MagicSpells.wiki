@@ -4,8 +4,6 @@ Most buff spells have special events which define when **Uses** are incremented.
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
-| `can-cast-with-item` | Defines if this spell is castable with items. | Boolean | true |
-| `can-cast-by-command` | Defines if this spell is castable with the `/cast (spell)` command. | Boolean | true |
 | `targeted` | Defines if this spell should become a targeted spell (it will accept [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell) options). For versions below **MS 4.0** this option will not be able to target entities other than players. | Boolean | false |
 | `toggle` | Defines whether the spell can be deactivated while it's still active. It will only apply cooldown when its duration fades. | Boolean | true |
 | `use-cost` | A string list of reagent costs (check general spell configuration for `costs`) required for the buff to remain active. The cost will be charged only when the buff spell's **Uses** is incremented. | String List | null |
