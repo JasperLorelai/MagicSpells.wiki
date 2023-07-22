@@ -11,7 +11,7 @@ Targeted entity spell: You can edit the entity's attributes using this spell.
 | Option | Description | Default Value |
 |--------|-------------|---------------|
 | `attributes` | A list of strings representing attributes. Format: `<attribute> <value> [operation]`. Attributes can be any case, and are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html). Operations can also be any case, are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html), and are by default `add_number`. | `null` |
-| `toggle` | a | `false` |
+| `toggle` | Toggles the applied modification. | `false` |
 
 
 
