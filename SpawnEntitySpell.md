@@ -9,14 +9,14 @@ Targeted Spell. Spawns an entity at the targeted location.
 | Option | Description | Default Value |
 |---|---|---|
 | `entity` | [[Entity Data]] config section. | - |
-| `main-hand` | Item in main hand. | air |
-| `off-hand` | Item in off hand. | air |
+| `main-hand` | Item in the main hand. | air |
+| `off-hand` | Item in off-hand. | air |
 | `helmet` | Helmet. | air |
 | `chestplate` | Chestplate. | air |
 | `leggings` | Leggings. | air |
 | `boots` | Boots. | air |
-| `main-hand-drop-chance` | Chance of dropping item in main hand. | 0 |
-| `off-hand-drop-chance` | Chance of dropping item in off hand. | 0 |
+| `main-hand-drop-chance` | Chance of dropping an item in the main hand. | 0 |
+| `off-hand-drop-chance` | Chance of dropping an item in off-hand. | 0 |
 | `helmet-drop-chance` | Chance of dropping helmet. | 0 |
 | `chestplate-drop-chance` | Chance of dropping chestplate. | 0 |
 | `leggings-drop-chance` | Chance of dropping leggings. | 0 |
@@ -27,18 +27,18 @@ Targeted Spell. Spawns an entity at the targeted location.
 | `target-interval` | Interval between targeting. | -1 |
 | `target-range` | Target range. | 20 |
 | `retarget-range` | Retarget range. | 50 |
-| `location` | Location where the mob should be spawned (focus, target, caster, random, casteroffset:y), random will spawn the mob in randomly in a radius (radius determined by spell power) | target |
+| `location` | Location where the mob should be spawned (`focus`, `target`, `caster`, `random`, `casteroffset:y`), random will spawn the mob randomly in a radius (radius determined by spell power) | target |
 | `nameplate-text` | Name above the mob | "" |
 | `no-ai` | Should the mob spawn with no ai? | false |
 | `gravity` | Should the mob use gravity? | true |
 | `remove-ai` | Should the mob's ai be removed on spawn? | false |
-| `remove-mob` | Removes some of the mob's mechanic when it dies (set it to true if you don't know what you're doing) | true |
-| `use-caster-name` | Should the mob use caster's name? | false |
+| `remove-mob` | Removes some of the mob's mechanics when it dies (set it to true if you don't know what you're doing) | true |
+| `use-caster-name` | Should the mob use the caster's name? | false |
 | `add-look-at-player-ai` | Should the mob look at players? | false |
 | `allow-spawn-in-midair` | Can the mob spawn in midair? | false |
 | `nameplate-formatting` | Allow nameplate formatting? | false |
 | `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | "" |
-| `attributes` | Attribute list for the mob. | null |
+| `attributes` | [Attribute list](Other-Data-Types#attributes) for the mob. | null |
 | `potion-effects` | Potion effect list for the mob | null |
 
 # Example:
