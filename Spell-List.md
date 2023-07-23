@@ -1,9 +1,17 @@
-## General Spells
+# Table Of Contents:
+* [General spells](#general-spells)
+* [Command spells](#command-spells)
+* [Instant spells](#instant-spells)
+* [Targeted spells](#targeted-spells)
+* [Buff spells](#buff-spells)
+
+
+
+---
+# General Spells:
 * [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
-* [Buff Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell)
 * [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
 * [[External Command Spell]]
-* [[Instant Spell]]
 * [Location Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LocationSpell)
 * [[Menu Spell]]
 * [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
@@ -12,10 +20,14 @@
 * [Permission Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PermissionSpell)
 * [Player Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PlayerMenuSpell)
 * [Random Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RandomSpell)
-* [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell)
 * [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
 
-## Command Spells
+#### [**Back To Top**](#table-of-contents)
+
+
+
+---
+# Command Spells:
 * [[Admin Teach Spell]]
 * [[Bind Spell]]
 * [[Forget Spell]]
@@ -32,7 +44,12 @@
 * [[Tome Spell]]
 * [[Unbind Spell]]
 
-## Instant Spells
+#### [**Back To Top**](#table-of-contents)
+
+
+
+---
+# [Instant Spells:](Instant-Spell)
 * [Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell)
 * [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
 * [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
@@ -70,11 +87,18 @@
 * [[Velocity Spell]]
 * [[Wall Spell]]
 
-## Targeted Spells
-### External
+#### [**Back To Top**](#table-of-contents)
+
+
+
+---
+# [Targeted Spells:](Targeted-Spell)
+
+## External:
 * [Glow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlowSpell)
 * [PlaceholderAPI Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Placeholder-API-Data-Spell)
-### Internal
+
+## Internal:
 * [Age Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AgeSpell)
 * [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
 * [[Area Scan Spell]]
@@ -159,11 +183,17 @@
 * [[Volley Spell]]
 * [[Zap Spell]]
 
-## Buff Spells
-* [All Buff Spells](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell)
-### External
+#### [**Back To Top**](#table-of-contents)
+
+
+
+---
+# [Buff Spells:](Buff-Spell)
+
+## External:
 * [[Disguise Spell]]
-### Internal
+
+## Internal:
 * [[Armor Spell]]
 * [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Carpet-Spell)
 * [[Clarity Spell]]
