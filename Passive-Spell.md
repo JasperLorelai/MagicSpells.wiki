@@ -14,7 +14,7 @@ Based on the trigger specified the sub-spells cast are able to target entities t
 | `can-trigger` | List of valid entity types that can trigger the passive spell. It can be either a string list or a string with the items separated by a comma. Valid types: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | players |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | true |
 | `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | false |
-| `send-failure-messages` | If the casting failed, a message along with a reason will be sent to the caster. | false |
+| `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | false |
 | `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | false |
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | false |
 | `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | false |
@@ -130,5 +130,5 @@ darkcloak:
     spells:
         - darkcloak_invis
     modifiers:
-        - lightlevelbelow 7 required
+        - lightlevel <7 required
 ```
