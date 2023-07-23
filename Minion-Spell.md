@@ -16,18 +16,18 @@ Buff spell **Uses** increment whenever the minion changes targets or deals damag
 
 | Option | Description | Default Value |
 |---|---|---|
-| `mob-chances` | A list of the possible types of mobs this minion spell should summon. Can include a percentage chance. See example below. | null |
+| `mob-chances` | A list of the possible types of mobs this minion spell should summon. Can include a percentage chance. See the example below. | null |
 | `potion-effects` | A list of potion effects to apply to the summoned minion. | null |
-| `attributes` | A list of attributes to apply to the summoned minion. See example below for formatting. | null |
+| `attributes` | [Attribute list](Other-Data-Types#attributes) to apply to the summoned minion. | null |
 | `main-hand` | The item to be held in the minion's main hand. | "" |
-| `off-hand` | The item to be held in the minion's off hand. | "" |
+| `off-hand` | The item to be held in the minion's off-hand. | "" |
 | `helmet` | The armor piece to show up in the helmet slot. | "" |
 | `chestplate` | The armor piece to show up in the chestplate slot. | "" |
 | `leggings` | The armor piece to show up in the leggings slot. | "" |
 | `boots` | The armor piece to show up in the boots slot. | "" |
-| `minion-targets` | A list of things the minion should be able to target. Similar to can-target option. | null |
+| `minion-targets` | A list of things the minion should be able to target. Similar to `can-target` option. | null |
 | `main-hand-drop-chance` | The chance to drop the item in the minion's main hand. | 0 |
-| `off-hand-drop-chance` | The chance to drop the item in the minion's off hand. | 0 |
+| `off-hand-drop-chance` | The chance to drop the item in the minion's off-hand. | 0 |
 | `helmet-drop-chance` | The chance to drop the minion's helmet. | 0 |
 | `chestplate-drop-chance` | The chance to drop the minion's chestplate. | 0 |
 | `leggings-drop-chance` | The chance to drop the minion's leggings. | 0 |
@@ -43,7 +43,7 @@ Buff spell **Uses** increment whenever the minion changes targets or deals damag
 | `power-health-factor` | The factor of which to change the mob's health based on spell power. | 1 |
 | `max-health` | The maximum health the minion is able to have. | 20 |
 | `health` | The beginning health of the mob on spawning. | 20 |
-| `minion-name` | The name of the minion. If defined, the nameplate will always display above the mobs head. | "" |
+| `minion-name` | The name of the minion. If defined, the nameplate will always display above the mob's head. | "" |
 | `gravity` | Whether the minion should follow gravity. | true |
 | `baby` | Whether the minion should be a baby version of the mob being summoned. | false |
 | `prevent-sun-burn` | Whether to prevent the minions from taking burn damage in the sun. | true |
