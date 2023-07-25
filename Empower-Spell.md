@@ -1,17 +1,16 @@
-# Empower Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/EmpowerSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Description:
-Buff spell that increases spell power of spells casted while it's active by a multiplier.
+# Description:
+A buff spell that increases the spell power of spells cast while it's active by a multiplier.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever a spell's power is modified.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `power-multiplier` | The amount to multiply spell power by. 1 means the spell power stays the same. | 1.5 |
@@ -19,7 +18,7 @@ Buff spell **Uses** increment whenever a spell's power is modified.
 | `power-affects-multiplier` | Self-explanatory. | true |
 || This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
 
-## Example:
+# Example:
 ```yaml
 Empower:
     spell-class: ".buff.EmpowerSpell"
