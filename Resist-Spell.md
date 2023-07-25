@@ -1,17 +1,16 @@
-# Resist Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ResistSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Description:
-Buff spell that reduces the amount of damage taken from specified sources.
+# Description:
+A buff spell that reduces the amount of damage taken from specified sources.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity resists a spell.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `multiplier` | How much to reduce the damage taken. Accepts decimal values; use a number below 1 to make it reduce damage. 0.5, for example, will reduce incoming damage by 50%. | 0.5 |
@@ -19,7 +18,7 @@ Buff spell **Uses** increment whenever the entity resists a spell.
 | `spell-damage-types` | A list of the types of damage to reduce, specifically from spells. | null |
 | `normal-damage-types` | A general list of damage types to reduce globally. List of damage types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | null |
 
-## Example:
+# Example:
 ```yaml
 Pavise:
     spell-class: ".buff.ResistSpell"
