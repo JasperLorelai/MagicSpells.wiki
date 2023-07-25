@@ -25,7 +25,7 @@ Buff spell **Uses** increment whenever the minion changes targets or deals damag
 | `chestplate` | The armor piece to show up in the chestplate slot. | "" |
 | `leggings` | The armor piece to show up in the leggings slot. | "" |
 | `boots` | The armor piece to show up in the boots slot. | "" |
-| `minion-targets` | A list of things the minion should be able to target. Similar to `can-target` option. | null |
+| `minion-targets` | [Target list](Valid-Target-List#list-based) | null |
 | `main-hand-drop-chance` | The chance to drop the item in the minion's main hand. | 0 |
 | `off-hand-drop-chance` | The chance to drop the item in the minion's off-hand. | 0 |
 | `helmet-drop-chance` | The chance to drop the minion's helmet. | 0 |
