@@ -1,23 +1,22 @@
-# Waterwalk Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WaterwalkSpell.java)
 
-## Targeting:
-This spell can only be casted by/on players.
+# Targeting:
+This spell can only be cast by/on players.
 
-## Description:
-Buff spell that causes the player to hover above the water. It actually activates flying for the player, but prevents them from flying up above the water, and deactivates it if they move over land.
+# Description:
+A buff spell that causes the player to hover above the water. It activates flying for the player but prevents them from flying above the water, and deactivates it if they move over land.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever every 20 ticks - hardcoded.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `speed` | The speed at which the player walks on water. | 0.05 |
 
 ## Example:
-```yaml
+```yml
 Waterwalk:
     spell-class: ".buff.WaterwalkSpell"
     speed: 0.05
