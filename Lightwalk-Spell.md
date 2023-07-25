@@ -1,32 +1,21 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LightwalkSpell.java)
 
 # Targeting:
-
 This spell can only be cast by/on players.
 
-
-
 # Description:
-
 A buff spell that lights up the player's path.
 
-
-
-# Uses:
-
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player moves.
 
-
-
-## Configuration:
+# Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `block-type` | [Block](Other-Data-Types#block-data) used as the light source. | `light` |
 | `allowed-types` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) list to allow the light block to spawn. Due to default block changes, the only option is `air`. | `null` |
 | `y-offset` | Offset of the light block along the y-axis. | `0` |
-
-
 
 # Example:
 ```yml
