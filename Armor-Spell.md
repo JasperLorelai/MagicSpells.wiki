@@ -1,17 +1,16 @@
-# Armor Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ArmorSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Description:
-Buff spell that summons armor for the entity.
+# Description:
+A buff spell that summons armor for the entity.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity receives damage while wearing the armor buff.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `permanent` | Whether the armor is permanent, or temporary. If permanent, it will be removable, and if temporary, it will not be able to be taken off for the duration. | false |
@@ -22,8 +21,7 @@ Buff spell **Uses** increment whenever the entity receives damage while wearing 
 | `boots` | The boots to conjure to the player. | "" |
 | `str-has-armor` | String message to send if the caster already has armor on and replace is not set to true. | "You cannot cast this spell if you are wearing armor." |
 
-
-## Example:
+# Example:
 ```yaml
 BloodyArmor:
     spell-class: ".buff.ArmorSpell"
