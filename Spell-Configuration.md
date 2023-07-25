@@ -77,9 +77,9 @@ You can also make something called "mini spell config", but it's highly restrict
 | `min-range` | Minimal range required for the targeting handler defined in block distance. | Integer | 0 |
 | `range` | Same as above but it defines the maximal range. | Integer | 20 |
 | `obey-los` | Defines whether the target handler should obey caster's line of sight. | Boolean | true |
-| `can-target` | Restrict the target handler with a valid target list either as a string list or a string with the items separated by a comma. Valid targets: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type (this link may include entities from versions above yours)](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | String List or String | null |
-| `target-players` | Defines if the target handler should target players. | Boolean | true |
-| `target-non-players` | Same as above for entities that aren't players. | Boolean | true |
+| `can-target` | Overrides `target-players` and `target-non-players`. Follows [valid target list](Valid-Target-List#mixed) format. | String List or String | null |
+| `target-players` | Overriden by `can-target`. Defines if the target handler should target players. | Boolean | true |
+| `target-non-players` | Overriden by `can-target`. Same as above for entities that aren't players. | Boolean | true |
 | `beneficial` | Defines if this spell is beneficial to the scoreboard team the caster is in. If this is true, then the caster won't be able to target team members. | Boolean | false |
 | `target-damage-cause` | Damage type string for fake damage cause that wouldn't actually be applied to the target. This option and the one below only exists to create a fake damage event for compatibility for other plugins. | String | null |
 | `target-damage-amount` | The amount of fake damage to apply. See option above for more info. | Integer | 0 |
