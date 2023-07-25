@@ -1,23 +1,21 @@
-# Lifewalk Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/LifewalkSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Description:
-Buff spell that causes flowers and shrubbery to grow where you walk.
+# Description:
+A buff spell that causes flowers and shrubbery to grow where you walk.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment on `tick-interval`.
 
-## Configuration:
+# Configuration:
 | Option | Description | Default Value |
 |---|---|---|
 | `tick-interval` | How often, in ticks, the spell should update the caster's position to attempt to place more flowers and shrubs. | 15 |
 | `blocks` | material list with its chance to spawn | null |
 
-## Example:
+# Example:
 ```yaml
 lifewalk:
     spell-class: ".buff.LifewalkSpell"
