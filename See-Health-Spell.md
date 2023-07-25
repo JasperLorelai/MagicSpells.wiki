@@ -1,24 +1,22 @@
-# See Health Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/SeeHealthSpell.java)
 
-## Targeting:
-This spell can only be casted by/on players.
+# Targeting:
+This spell can only be cast by/on players.
 
-## Description:
-Buff spell that allows players to see their target's health bar.
+# Description:
+A buff spell that allows players to see their target's health bar.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 * Buff spell doesn't have **Uses**.
 
-## Configuration:
+# Configuration:
 | Option | Description | Default Value |
 |---|---|---|
 | `bar-size` | Size of the health bar | 20 |
 | `update-interval` | The interval between the bar update | 5 |
 | `symbol` | Symbol used to create the bar | "=" |
 
-## Example:
+# Example:
 ```yaml
 SeeHealth:
     spell-class: ".buff.SeeHealthSpell"
