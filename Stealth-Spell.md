@@ -1,20 +1,18 @@
-# Stealth Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/StealthSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Desctiption:
-Buff spell that makes the entity unable to be targeted by other entities. This is referring to aggressive entities, not spell targeting.
+# Description:
+A buff spell that prevents the entity from being targeted by other entities. This refers to aggressive entities, not spell targeting.
 
-## Uses:
-Buff spell **Uses** increment whenever the entity is targeted by an aggressive entity.
+# [Buff Uses:](Buff-Spell#uses)
+Buff spell **Uses** increment whenever an aggressive entity targets the entity.
 
-## Configuration:
+# Configuration:
 This buff spell has no individual options.
 
-## Example:
+# Example:
 ```yaml
 stealth:
     spell-class: ".buff.StealthSpell"
@@ -26,6 +24,6 @@ stealth:
     cost:
         - mana 15
     str-cost: 15 mana
-    str-cast-self: You become invisble to monsters.
+    str-cast-self: You become invisible to monsters.
     str-fade: You are no longer invisible to monsters.
 ```
