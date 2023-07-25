@@ -1,16 +1,13 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ReflectSpell.java)
 
 # Targeting:
-
 This spell can be cast by/on all living entities.
 
 # Description:
-
 A buff spell that allows the entity to reflect spells.
 
-# Uses:
-
-Buff spell **Uses** increment whenever the entity is targeted by a spell.
+# [Buff Uses:](Buff-Spell#uses)
+Buff spell **Uses** increment whenever a spell targets the entity.
 
 # Configuration:
 
@@ -22,8 +19,7 @@ Buff spell **Uses** increment whenever the entity is targeted by a spell.
 | `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power | false |
 | `delayed-reflection-spells-use-payload-shield-breaker` |  | true |
 
-## Example:
-
+# Example:
 ```yaml
 reflect:
     spell-class: ".buff.ReflectSpell"
