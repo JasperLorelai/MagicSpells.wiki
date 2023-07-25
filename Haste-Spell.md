@@ -1,17 +1,16 @@
-# Haste Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/HasteSpell.java)
 
-## Targeting:
-This spell can only be casted by/on players.
+# Targeting:
+This spell can only be cast by/on players.
 
-## Description:
-Buff spell that heavily increases the player's sprint speed.
+# Description:
+A buff spell that heavily increases the player's sprint speed.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player activates sprint.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `effect-strength` | How strong the speed granted is. | 3 |
@@ -23,7 +22,7 @@ Buff spell **Uses** increment whenever the player activates sprint.
 | `hidden` | Toggles particle visibility. | false |
 | `power-affects-strength` | Self explanatory. | true |
 
-## Example:
+# Example:
 ```yaml
 haste:
     spell-class: ".buff.HasteSpell"
