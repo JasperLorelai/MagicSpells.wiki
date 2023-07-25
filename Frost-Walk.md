@@ -1,23 +1,22 @@
-# Frostwalk spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/FrostwalkSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Description:
-Buff spell that turns water source blocks beneath the entity into ice, similar to frost walker enchant, only customizable size.
+# Description:
+A buff spell that turns water source blocks beneath the entity into ice, similar to frost walker enchants, only customizable size.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity moves.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `size` | The size of the circle that freezes. | 2 |
 | `leave-frozen` | Whether to make the ice the caster creates permanent. | false |
 
-## Example:
+# Example:
 ```yaml
 Frostwalker:
     spell-class: ".buff.FrostwalkSpell"
