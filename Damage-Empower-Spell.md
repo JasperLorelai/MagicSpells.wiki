@@ -1,25 +1,22 @@
-# Damage Empower Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/DamageEmpowerSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Description:
-Buff spell that modifies the damage of spells.
+# Description:
+A buff spell that modifies the damage of spells.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever a damage spell is cast with the buff active.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `damage-multiplier` | A number to multiply spell damage by. If you want to reduce spell damage, this number should be less than 1. | 1.5 |
 || This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
 
-
-
-## Example:
+# Example:
 ```yaml
 Damage-Empower:
     spell-class: ".buff.DamageEmpowerSpell"
