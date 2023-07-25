@@ -1,38 +1,24 @@
-# Stonevision Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/StonevisionSpell.java)
 
-## Targeting:
-
+# Targeting:
 This spell can only be cast by/on players.
 
+# Description:
+A buff spell that turns nearby blocks into any other block, client-side only.
 
-
-## Description:
-
-Buff spell that turns nearby blocks into any other block, client-side only.
-
-
-
-## Uses:
-
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player moves.
 
-
-
-## Configuration:
+# Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `radius` | The radius that blocks get turned into glass. | 4 |
-| `unobfuscate` | If you are running a plugin that obfuscates ore, you will need to set this to true if you want the player to see the real ores when using this spell. If you don't use such a plugin, you should leave this false to save system resources. | false |
+| `unobfuscate` | If you are running a plugin that obfuscates ore, you will need to set this to true if you want the player to see the real ores when using this spell. You should leave this false to save system resources if you don't use such a plugin. | false |
 | `transparent-types` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to turn into a new block. | null |
 | `material` | [Block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to show the `transparent-types` as. | barrier |
 
-
-
 # Example:
-
 ```yml
 stonevision:
     spell-class: ".buff.StonevisionSpell"
