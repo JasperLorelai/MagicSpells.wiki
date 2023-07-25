@@ -11,7 +11,7 @@ Based on the trigger specified the sub-spells cast are able to target entities t
 |---|---|---|
 | `chance` | The likelihood that the passive spell will cast its sub-spells. | 100 |
 | `delay` | The amount of time in ticks the passive spell will wait before casting spells. | -1 |
-| `can-trigger` | List of valid entity types that can trigger the passive spell. It can be either a string list or a string with the items separated by a comma. Valid types: `self` or `caster`, `player` or `players`, `invisible` or `invisibles`, `nonplayer` or `nonplayers`, `monster` or `monsters`, `animal` or `animals`, [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Entity.html). | players |
+| `can-trigger` | [Target list](Valid-Target-List#list-based) | players |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | true |
 | `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | false |
 | `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | false |
