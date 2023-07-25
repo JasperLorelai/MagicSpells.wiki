@@ -1,17 +1,16 @@
-# Flamewalk
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/FlamewalkSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Description:
-Buff spell that lights nearby targets on fire.
+# Description:
+A buff spell that lights nearby targets on fire.
 
-## Uses:
+# Uses:
 Buff spell **Uses** increment on `tick-interval`.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `radius` | The area of effect to light things on fire from. | 8 |
@@ -20,7 +19,7 @@ Buff spell **Uses** increment on `tick-interval`.
 | `check-plugins` | Self-explanatory. | true |
 | `power-affects-fire-ticks` | Self-explanatory. | true |
 
-## Example:
+# Example:
 ```yaml
 Flamewalk:
     spell-class: ".buff.FlamewalkSpell"
