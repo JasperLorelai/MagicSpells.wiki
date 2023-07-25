@@ -1,22 +1,13 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ReachSpell.java)
 
 # Targeting:
-
 This spell can only be cast by/on players.
 
-
-
 # Description:
-
 A buff spell that lets the player place and (instantly) destroy blocks.
 
-
-
-# Uses:
-
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player right clicks or left clicks.
-
-
 
 # Configuration:
 
@@ -27,8 +18,6 @@ Buff spell **Uses** increment whenever the player right clicks or left clicks.
 | `drop-blocks` | Whether broken blocks should drop as items. | true |
 | `disallowed-break-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be broken by this spell. | null |
 | `disallowed-place-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be placed by this spell. | null |
-
-
 
 # Example:
 ```yml
