@@ -1,22 +1,21 @@
-# Mana Regen Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ManaRegenSpell.java)
 
-## Targeting:
-This spell can only be casted by/on players.
+# Targeting:
+This spell can only be cast by/on players.
 
-## Description:
-Buff spell that increases the player's mana regen rate.
+# Description:
+A buff spell that increases the player's mana regen rate.
 
-## Uses:
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment on mana regen event.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `regen-mod-amt` | The amount of additional mana to receive each mana regen "tick". | 3 |
 
-## Example:
+# Example:
 ```yaml
 ManaRegen:
     spell-class: ".buff.ManaRegenSpell"
