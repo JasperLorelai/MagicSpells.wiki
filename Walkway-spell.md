@@ -1,22 +1,13 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/WalkwaySpell.java)
 
 # Targeting:
-
 This spell can be cast by/on all living entities.
 
-
-
 # Description:
-
 Creates a magical walkway of blocks that always stays ahead of the entity. This spell can be glitchy - use the Windwalk Spell as an alternative.
 
-
-
-# Uses:
-
+# [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the player moves.
-
-
 
 # Configuration:
 
@@ -25,10 +16,7 @@ Buff spell **Uses** increment whenever the player moves.
 | `platform-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should the platform be made of | `oak_wood` |
 | `size` | How big the platform is | `6` |
 
-
-
 # Example:
-
 ```yml
 walkway:
     spell-class: ".buff.WalkwaySpell"
