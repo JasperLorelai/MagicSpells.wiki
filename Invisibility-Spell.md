@@ -1,23 +1,21 @@
-# Invisibility Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/InvisibilitySpell.java)
 
-## Targeting:
-This spell can only be casted by/on players.
+# Targeting:
+This spell can only be cast by/on players.
 
-## Description:
-Buff spell that makes the player completely invisible to all entities.
+# Description:
+A buff spell that makes the player completely invisible to all entities.
 
-## Uses:
-Buff spell doesn't have **Uses**.
+# [Buff Uses:](Buff-Spell#uses)
+The buff spell doesn't have **Uses**.
 
-## Configuration:
+# Configuration:
 | Option | Description | Default Value |
 |---|---|---|
-| `prevent-pickups` | Stop the caster from picking up any items while vanished. | true |
+| `prevent-pickups` | Stop the caster from picking up any items while vanishing. | true |
 | `mob-radius` | If any creature is within the radius and targets you, its target is set to null | true |
 
-## Example:
+# Example:
 ```yaml
 Vanish:
     spell-class: ".buff.InvisibilitySpell"
