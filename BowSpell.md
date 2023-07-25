@@ -12,7 +12,7 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | - |
 | `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | - | 
 | `bow-items` | When defined, only bows that match one of the listed items (using the [[Cast Items]] format) can trigger the spell. | - | 
-| `can-trigger` | [Target list](Valid-Target-List#list-based) | players |
+| `can-trigger` | [Target list](Valid-Target-List#mixed) | players |
 | `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | true |
 | `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | true |
 | `deny-offhand` | If `true`, the bow spell will not be cast if the arrow is being shot from a bow in the offhand. | false |
