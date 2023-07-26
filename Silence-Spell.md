@@ -16,7 +16,7 @@ A targeted spell that takes away the target's ability to cast spells.
 | `spell-on-denied-command` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's command was silenced. | String | null |
 | `duration` | How long, in ticks, the silence spell lasts. | Integer | `200` |
 | `str-silenced` | String message sent to any player who is silenced. | String | "You are silenced! |
-|| This spell depends on the [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell depends on the [[Spell Filter]] options. ||
 
 # Example:
 ```yaml
