@@ -2,7 +2,7 @@
 
 | Option | Description | Variable Type | Default |
 |--------|-------------|---------------|---------|
-| `targeted` | Defines if this spell should become a targeted spell (it will accept [Targeted Spell Configuration](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Spell) options). For versions below **MS 4.0** this option will not be able to target entities other than players. | Boolean | false |
+| `targeted` | Defines if this spell should become a targeted spell (it will accept [[Targeted Spell]] Configuration options). For versions below **MS 4.0** this option will not be able to target entities other than players. | Boolean | false |
 | `toggle` | Defines whether the spell can be deactivated while it's still active. It will only apply cooldown when its duration fades. | Boolean | true |
 | `duration` | Buff spell duration specified in seconds before the buff expires. Set to 0 do define an infinite duration. | Float | 0 |
 | `power-affects-duration` | Defines whether Spell Power can affect the duration of the spell. | Boolean | true |
