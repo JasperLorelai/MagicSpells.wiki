@@ -16,7 +16,7 @@ Targeted spell that levitates the targeted player, following your mouse movement
 | `cancel-on-item-switch` | Whether to cancel the levitation if you switch items. | true |
 | `cancel-on-take-damage` | Whether to cancel the levitation if you take damage. | true |
 | `cancel-on-spell-cast` | Whether to cancel the levitation if you cast another spell (see below). | false |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell supports [[Spell Filter]] options. ||
 
 ## Example:
 ```yaml
