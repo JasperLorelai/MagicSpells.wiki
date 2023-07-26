@@ -1,6 +1,6 @@
-Magic Items can be defined in any spell file, but they can also be defined in `general.yml`. This lets you use the same item in multiple places throughout the plugin's configuration without having to define the full [Cast Item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) format every time.
+Magic Items can be defined in any spell file, but they can also be defined in `general.yml`. This lets you use the same item in multiple places throughout the plugin's configuration without having to define the full [[Cast Items]] format every time.
 
-If you want to define general magic items, the options for it can be found [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#general-configuration-options). You can define it under the `magic-items` configuration section in `general.yml` or any spell file.
+If you want to define general magic items, the options for it can be found [here](Magic-Items#general-configuration-options). You can define it under the `magic-items` configuration section in `general.yml` or any spell file.
 ```yml
 magic-items:
     <internal name>:
@@ -10,7 +10,7 @@ magic-items:
 You can give yourself magic items using the `/ms magicitem` command.
 
 ### Spigot's ItemStack Serialization Format
-If you want to use Spigot's ItemStack serialization then the specification can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can also generate magic items as ItemStack objects from hand held items using the [Item Serialize Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Item-Serialize-Spell).
+If you want to use Spigot's ItemStack serialization then the specification can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can also generate magic items as ItemStack objects from hand held items using the [[Item Serialize Spell]].
 
 The configuration will go like this:
 ```yml
@@ -34,7 +34,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | Option | Description | Variable Type | Default |
 |---|---|---|---|
 | `type` | Material name, as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
-| `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Menu-Spell), they will be parsed. | String | - |
+| `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [[Menu Spell]], they will be parsed. | String | - |
 | `amount` | The amount of the item. | Integer | 1 |
 | `lore` | A list of strings representing the item's lore. Its capabilities are the same as above. | List | - |
 | `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | List | - |
@@ -44,11 +44,11 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `repair-cost` | The item's repair cost. | Integer | 0 |
 | `unbreakable` | Whether the item is unbreakable. | Boolean | false |
 | `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | List | - |
-| `ignored-attributes` | As defined [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). | List | - |
-| `blacklisted-attributes` | As defined [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#spigots-itemstack-serialization-format). | List | - |
+| `ignored-attributes` | As defined [here](Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
+| `blacklisted-attributes` | As defined [here](Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
 
 #### Ignored Attributes
-Magic items can sometimes be used as item filters, such as in [modifiers conditions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#modifiers) and [passive triggers](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
+Magic items can sometimes be used as item filters, such as in [modifiers conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
 ```yml
 magic-items:
     broken-sword:
@@ -260,7 +260,7 @@ magic-items:
 
 ### Uses
 
-In most cases where magic items can be specified, usage of the inline [Cast Item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-Items) format is also supported. Some major uses of magic items are shown below.
+In most cases where magic items can be specified, usage of the inline [[Cast Items]] format is also supported. Some major uses of magic items are shown below.
 
 #### Reagent Costs
 
@@ -285,7 +285,7 @@ heal:
 
 #### Modifiers
 
-Certain [modifiers conditions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Modifiers#conditions) take magic items as arguments.
+Certain [modifiers conditions](Modifiers#conditions) take magic items as arguments.
 
 ```yml
 magic-items:
@@ -306,7 +306,7 @@ lift:
 
 #### Passive Triggers
 
-Certain [passive triggers](https://github.com/TheComputerGeek2/MagicSpells/wiki/Passive-Spell#triggers) take magic items as arguments.
+Certain [passive triggers](Passive-Spell#triggers) take magic items as arguments.
 ```yml
 magic-items:
     heavy-sword:
