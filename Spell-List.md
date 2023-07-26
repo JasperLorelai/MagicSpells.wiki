@@ -9,18 +9,18 @@
 
 ---
 # General Spells:
-* [Bow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BowSpell)
-* [Dummy Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DummySpell)
+* [Bow Spell](BowSpell)
+* [Dummy Spell](DummySpell)
 * [[External Command Spell]]
-* [Location Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LocationSpell)
+* [Location Spell](LocationSpell)
 * [[Menu Spell]]
-* [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell)
-* [Offhand Cooldown Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/OffhandCooldownSpell)
+* [Multi Spell](MultiSpell)
+* [Offhand Cooldown Spell](OffhandCooldownSpell)
 * [[Passive Spell]]
-* [Permission Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PermissionSpell)
-* [Player Menu Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PlayerMenuSpell)
-* [Random Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RandomSpell)
-* [Targeted Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TargetedMultiSpell)
+* [Permission Spell](PermissionSpell)
+* [Player Menu Spell](PlayerMenuSpell)
+* [Random Spell](RandomSpell)
+* [Targeted Multi Spell](TargetedMultiSpell)
 
 #### [**Back To Top**](#table-of-contents)
 
@@ -50,28 +50,28 @@
 
 ---
 # [Instant Spells:](Instant-Spell)
-* [Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell)
-* [Block Beam Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell)
-* [Cast At Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CastAtMarkSpell)
-* [Confusion Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConfusionSpell)
-* [Conjure Book Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureBookSpell)
-* [Conjure Firework Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureFireworkSpell)
-* [Conjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConjureSpell)
-* [Craft Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CraftSpell)
-* [Dowse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DowseSpell)
-* [Enchant Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnchantSpell)
-* [Ender Chest Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EnderchestSpell)
-* [Flight Path Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FlightPathSpell)
-* [Food Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FoodSpell)
-* [Forcepush Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcepushSpell)
-* [Gate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GateSpell)
-* [Item Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell)
-* [Leap Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LeapSpell)
-* [Magnet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagnetSpell)
-* [Mana Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ManaSpell)
-* [Mark Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MarkSpell)
+* [Beam Spell](BeamSpell)
+* [Block Beam Spell](BlockBeamSpell)
+* [Cast At Mark Spell](CastAtMarkSpell)
+* [Confusion Spell](ConfusionSpell)
+* [Conjure Book Spell](ConjureBookSpell)
+* [Conjure Firework Spell](ConjureFireworkSpell)
+* [Conjure Spell](ConjureSpell)
+* [Craft Spell](CraftSpell)
+* [Dowse Spell](DowseSpell)
+* [Enchant Spell](EnchantSpell)
+* [Ender Chest Spell](EnderchestSpell)
+* [Flight Path Spell](FlightPathSpell)
+* [Food Spell](FoodSpell)
+* [Forcepush Spell](ForcepushSpell)
+* [Gate Spell](GateSpell)
+* [Item Projectile Spell](ItemProjectileSpell)
+* [Leap Spell](LeapSpell)
+* [Magnet Spell](MagnetSpell)
+* [Mana Spell](ManaSpell)
+* [Mark Spell](MarkSpell)
 * [[Particle Projectile Spell]]
-* [Phase Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PhaseSpell)
+* [Phase Spell](PhaseSpell)
 * [[Portal Spell]]
 * [[Projectile Spell]]
 * [[Purge Spell]]
@@ -81,9 +81,9 @@
 * [[Roar Spell]]
 * [[Steed Spell]]
 * [[Throw Block Spell]]
-* [Time Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TimeSpell)
-* [Unconjure Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/UnconjureSpell)
-* [Variable Cast Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/VariableCastSpell)
+* [Time Spell](TimeSpell)
+* [Unconjure Spell](UnconjureSpell)
+* [Variable Cast Spell](VariableCastSpell)
 * [[Velocity Spell]]
 * [[Wall Spell]]
 
@@ -95,91 +95,91 @@
 # [Targeted Spells:](Targeted-Spell)
 
 ## External:
-* [Glow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlowSpell)
-* [PlaceholderAPI Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Placeholder-API-Data-Spell)
+* [Glow Spell](GlowSpell)
+* [[Placeholder API Data Spell]]
 
 ## Internal:
-* [Age Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AgeSpell)
-* [Area Effect Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell)
+* [Age Spell](AgeSpell)
+* [Area Effect Spell](AreaEffectSpell)
 * [[Area Scan Spell]]
-* [Blink Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlinkSpell)
-* [Bomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/BombSpell)
+* [Blink Spell](BlinkSpell)
+* [Bomb Spell](BombSpell)
 * [[Build Spell]]
 * [[Capture Spell]]
-* [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Targeted-Carpet-Spell)
+* [Carpet Spell](Targeted-Carpet-Spell)
 * [[Chain Spell]]
-* [Cleanse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CleanseSpell)
+* [Cleanse Spell](CleanseSpell)
 * [[Close Inventory Spell]]
-* [Collision Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CollisionSpell)
+* [Collision Spell](CollisionSpell)
 * [[Combust Spell]]
-* [Conversation Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ConversationSpell)
+* [Conversation Spell](ConversationSpell)
 * [[Cripple Spell]]
-* [Creature Target Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CreatureTargetSpell)
-* [Custom Name Visibility Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/CustomNameVisibilitySpell)
-* [Data Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DataSpell)
+* [Creature Target Spell](CreatureTargetSpell)
+* [Custom Name Visibility Spell](CustomNameVisibilitySpell)
+* [Data Spell](DataSpell)
 * [[Destroy Spell]]
 * [[Disarm Spell]]
 * [[DoT Spell]]
 * [[Drainlife Spell]]
 * [[Entity Edit Spell]]
-* [Entity Silence Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntitySilenceSpell)
-* [Entomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/EntombSpell)
-* [Explode Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ExplodeSpell)
-* [Farm Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FarmSpell)
+* [Entity Silence Spell](EntitySilenceSpell)
+* [Entomb Spell](EntombSpell)
+* [Explode Spell](ExplodeSpell)
+* [Farm Spell](FarmSpell)
 * [[Fireball Spell]]
 * [[Fly Spell]]
-* [Forcebomb Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Forcebomb-Spell)
-* [Force Toss Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ForcetossSpell)
-* [Geyser Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GeyserSpell)
-* [Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlideSpell)
-* [Grip Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/GripSpell)
-* [Heal Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HealSpell)
-* [Hold Right Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HoldRightSpell)
-* [Homing Missile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingMissileSpell)
-* [Homing Projectile Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell)
+* [Forcebomb Spell](Forcebomb-Spell)
+* [Force Toss Spell](ForcetossSpell)
+* [Geyser Spell](GeyserSpell)
+* [Glide Spell](GlideSpell)
+* [Grip Spell](GripSpell)
+* [Heal Spell](HealSpell)
+* [Hold Right Spell](HoldRightSpell)
+* [Homing Missile Spell](HomingMissileSpell)
+* [Homing Projectile Spell](HomingProjectileSpell)
 * [[Levitate Spell]]
 * [[Lightning Spell]]
-* [Loop Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/LoopSpell)
-* [Magic Bond Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MagicBondSpell)
+* [Loop Spell](LoopSpell)
+* [Magic Bond Spell](MagicBondSpell)
 * [[Materialize Spell]]
 * [[Modify Cooldown Spell]]
-* [Mount Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MountSpell)
-* [Nova Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/NovaSpell)
+* [Mount Spell](MountSpell)
+* [Nova Spell](NovaSpell)
 * [[Offset Location Spell]]
-* [Orbit Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/OrbitSpell)
+* [Orbit Spell](OrbitSpell)
 * [[Pain Spell]]
-* [Parse Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ParseSpell)
-* [Particle Cloud Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ParticleCloudSpell)
-* [Paste Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/PasteSpell)
+* [Parse Spell](ParseSpell)
+* [Particle Cloud Spell](ParticleCloudSpell)
+* [Paste Spell](PasteSpell)
 * [[Potion Effect Spell]]
-* [Projectile Modify Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ProjectileModifySpell)
+* [Projectile Modify Spell](ProjectileModifySpell)
 * [[Pulser Spell]]
-* [Regrow Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RegrowSpell)
-* [Remove Marks Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RemoveMarksSpell)
-* [Replace Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ReplaceSpell)
-* [Resource Pack Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ResourcePackSpell)
-* [Rewind Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RewindSpell)
-* [Riptide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RiptideSpell)
-* [Rotate Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/RotateSpell)
-* [Shadowstep Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ShadowstepSpell)
-* [Shear Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/ShearSpell)
+* [Regrow Spell](RegrowSpell)
+* [Remove Marks Spell](RemoveMarksSpell)
+* [Replace Spell](ReplaceSpell)
+* [Resource Pack Spell](ResourcePackSpell)
+* [Rewind Spell](RewindSpell)
+* [Riptide Spell](RiptideSpell)
+* [Rotate Spell](RotateSpell)
+* [Shadowstep Spell](ShadowstepSpell)
+* [Shear Spell](ShearSpell)
 * [[Silence Spell]]
-* [Skin Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SkinSpell)
-* [Slime Size Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SlimeSizeSpell)
-* [Slot Select Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SlotSelectSpell)
-* [Spawn Entity Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnEntitySpell)
-* [Spawn Tnt Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SpawnTntSpell)
-* [Stun Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/StunSpell)
-* [Summon Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SummonSpell)
+* [Skin Spell](SkinSpell)
+* [Slime Size Spell](SlimeSizeSpell)
+* [Slot Select Spell](SlotSelectSpell)
+* [Spawn Entity Spell](SpawnEntitySpell)
+* [Spawn Tnt Spell](SpawnTntSpell)
+* [Stun Spell](StunSpell)
+* [Summon Spell](SummonSpell)
 * [[Switch Health Spell]]
-* [Switch Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/SwitchSpell)
+* [Switch Spell](SwitchSpell)
 * [[Tag Entity Spell]]
-* [Telekinesis Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TelekinesisSpell)
+* [Telekinesis Spell](TelekinesisSpell)
 * [[Teleport Spell]]
-* [Totem Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TotemSpell)
-* [Transmute Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TransmuteSpell)
-* [Tree Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TreeSpell)
-* [Vines Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/VinesSpell)
+* [Totem Spell](TotemSpell)
+* [Transmute Spell](TransmuteSpell)
+* [Tree Spell](TreeSpell)
+* [Vines Spell](VinesSpell)
 * [[Volley Spell]]
 * [[Zap Spell]]
 
@@ -195,13 +195,13 @@
 
 ## Internal:
 * [[Armor Spell]]
-* [Carpet Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Carpet-Spell)
+* [Carpet Spell](Buff-Carpet-Spell)
 * [[Clarity Spell]]
 * [[Damage Empower Spell]]
-* [Dodge Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/DodgeSpell)
+* [Dodge Spell](DodgeSpell)
 * [[Empower Spell]]
-* [Flamewalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/FlamewalkSpell)
-* [Frostwalk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Frost-Walk)
+* [Flamewalk Spell](FlamewalkSpell)
+* [Frostwalk Spell](Frost-Walk)
 * [[Gills Spell]]
 * [[Haste Spell]]
 * [[Impact Record Spell]]
@@ -218,8 +218,8 @@
 * [[See Health Spell]]
 * [[Spell Haste Spell]]
 * [[Stealth Spell]]
-* [Stone Vision Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Stonevision-Spell)
+* [Stone Vision Spell](Stonevision-Spell)
 * [[Walkway Spell]]
-* [Water Walk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Waterwalk-Spell)
-* [Wind Glide Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/WindGlide-Spell)
-* [Wind Walk Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/WindWalkSpell)
+* [Water Walk Spell](Waterwalk-Spell)
+* [Wind Glide Spell](WindGlide-Spell)
+* [Wind Walk Spell](WindWalkSpell)
