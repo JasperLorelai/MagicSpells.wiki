@@ -14,7 +14,7 @@ A buff spell that changes cooldown and cast times.
 | --- | --- | --- |
 | `cast-time-mod-amt` | As a percentage, the amount to change the cast time. A negative number reduces the cast time, while a positive number will increase it. | -25 |
 | `cooldown-mod-amt` | The amount to change the cooldown by, as a percentage. A negative number reduces the cooldown, while a positive number will increase it. | -25 |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell supports [[Spell Filter]] options. ||
 
 # Example:
 ```yaml
