@@ -1,12 +1,15 @@
-Spell executes the specified commands. Can be specified to execute as the caster, targeted player, or as the console. Supports up to 10 custom parameters that can be used in commands.
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/ExternalCommandSpell.java)
 
-### Spell Options
+# Description:
+
+Spell executes the specified commands. Can be specified to execute as the caster, targeted player, or as the console. Supports up to 10 custom parameters that can be used in commands.
+
+# Spell Options:
+
 | Option | Description | Default value |
 |---|---|---|
 | `command-to-block` | List of commands to be blocked. Leave out the first forward slash. The command is blocked if it starts with a listed item. |  |
-| `command-to-execute` | List of commands to be executed. Leave out the first forward slash. Supports parameters specified [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/External-Command-Spell#parameters). |  |
+| `command-to-execute` | List of commands to be executed. Leave out the first forward slash. Supports parameters specified [here](#parameters). |  |
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |  |
 | `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 |
 | `temporary-op` | Self-explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped. | false |
@@ -22,7 +25,8 @@ Spell executes the specified commands. Can be specified to execute as the caster
 
 
 
-### Parameters
+## Parameters:
+
 The commands can use these parameters to fill in certain values inside them. The parameters are ordered in the order they are replaced.
 
 | Parameter | Description |
@@ -36,7 +40,7 @@ The commands can use these parameters to fill in certain values inside them. The
 
 
 
-### Example
+# Example:
 ```yaml
 console:
     spell-class: ".ExternalCommandSpell"
