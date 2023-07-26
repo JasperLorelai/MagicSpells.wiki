@@ -15,7 +15,7 @@ Buff spell **Uses** increment whenever a spell is cast with the buff active.
 |---|---|---|
 | `multiplier` | A number to multiply spell costs by. If you want to reduce spell costs, this number should be less than 1. | 0.5 |
 | `power-affects-multiplier` | Self-explanatory. | true |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell supports [[Spell Filter]] options. ||
 
 # Example:
 ```yaml
