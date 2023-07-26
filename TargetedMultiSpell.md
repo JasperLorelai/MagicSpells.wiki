@@ -1,6 +1,6 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedMultiSpell.java)
 
-This is a special type of [Multi Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/MultiSpell) that only works with targeted spells. It works with any spell that can target an entity or the ground. The difference with this spell is that it maintains the initial target, even if the caster moves or looks around, unlike the normal Multi Spell.
+This is a special type of [Multi Spell](MultiSpell) that only works with targeted spells. It works with any spell that can target an entity or the ground. The difference with this spell is that it maintains the initial target, even if the caster moves or looks around, unlike the normal Multi Spell.
 
 # Configuration Options:
 
