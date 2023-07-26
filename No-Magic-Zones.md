@@ -9,7 +9,7 @@
 | `message` | String sent to the caster if the spell failed due to the caster being in this zone. | String | "You are in a no-magic zone." |
 | `allow-all` | Defines whether all spells should be allowed in the zone. Scroll below for more info about [Zone Processing](#zone-processing). | Boolean | false |
 | `disallow-all` | Defines whether all spells should be disallowed in the zone. Scroll below for more info about [Zone Processing](#zone-processing). | Boolean | true |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell supports [[Spell Filter]] options. ||
 
 ### Zone Type-Specific Configuration:
 #### Cuboid:
