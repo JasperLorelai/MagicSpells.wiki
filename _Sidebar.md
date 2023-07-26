@@ -30,5 +30,5 @@
 * [[Dev API]]
 * [JasperLorelai's Soundboard](https://jasperlorelai.eu/soundboard)
 * [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)
-* [Frequently Asked Questions](https://github.com/TheComputerGeek2/MagicSpells/wiki/FAQ)
+* [Frequently Asked Questions](FAQ)
 * [Source Code](https://github.com/TheComputerGeek2/MagicSpells)
