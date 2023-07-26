@@ -1,5 +1,5 @@
 # Command permissions:
-They are documented on [this page](https://github.com/TheComputerGeek2/MagicSpells/wiki/Commands)!
+They are documented on [this page](Commands)!
 
 # Other permissions:
 
