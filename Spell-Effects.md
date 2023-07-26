@@ -1,4 +1,4 @@
-## Description
+# Description
 Spell effects can be played at selected positions to make the effect play at the start, during or after a spell is cast. For example, you could make lightning strike you when you cast a particle projectile, you could make it cast at the position of the projectile all throughout its flight at a set interval, you could make it strike where the projectile lands, etc.
 
 You can define spell effects in the spell option `effects`. This is not where the effect options go, but the effect name section which includes all of the effect options.
@@ -24,12 +24,12 @@ The map keys `1` and `2` are the names of the effects. The name of the effect do
 
 
 
-## Configuration
+# Configuration
 For a spell effect to load successfully, it needs to have at least a defined [`position`](#effect-positions-and-their-options) and [`effect`](#effect-types) with valid values.
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
 
-### General Configuration:
+## General Configuration:
 
 | Option | Description | Default value |
 |---|---|---|
@@ -43,7 +43,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `modifiers` | [[Modifiers]] which determine whether the spell effect should be played or not. |  |
 | `location-modifiers` | Same as above but the conditions check location. |  |
 
-### Effect Positions (and their options):
+## Effect Positions (and their options):
 
 | The configuration name | Description |
 |---|---|
@@ -52,26 +52,26 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `pos2`, `position2` or `target` | Plays the effect at the target's position or targeted location if either found. |
 | `line` or `trail` ([Options](#line-position-specific-options)) | If a target or targeted location is present, this position plays the effect as a trail between the caster and the target (or targeted location) in that order. |
 | `reverse_line`, `reverseline` or `rline` ([Options](#line-position-specific-options)) | A reverse version of the above. |
-| `disabled` | Plays when: a [Beam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell) or [BlockBeam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell) spell hits a non-transparent block, a Buff spell fades, the entity has an active [Haste spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Haste-Spell) and they stop sprinting, the entity dismounts from a [Steed spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Steed-Spell), a [Totem spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/TotemSpell) ends (at it's location), etc. |
+| `disabled` | Plays when: a [Beam](BeamSpell) or [BlockBeam](BlockBeamSpell) spell hits a non-transparent block, a Buff spell fades, the entity has an active [Haste spell](Haste-Spell) and they stop sprinting, the entity dismounts from a [Steed spell](Steed-Spell), a [Totem spell](TotemSpell) ends (at it's location), etc. |
 | `delayed` | Plays when a spell ends at the location - when projectiles land or hit something when pulsers or totem spells end, etc. |
-| `special` | Plays the effect instantly at the center of an [AreaEffect spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/AreaEffectSpell).  It can also play at the location of these spells: *[Beam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BeamSpell), [BlockBeam](https://github.com/TheComputerGeek2/MagicSpells/wiki/BlockBeamSpell), [Bomb](https://github.com/TheComputerGeek2/MagicSpells/wiki/BombSpell), [HomingMissile](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingMissileSpell), [HomingProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/HomingProjectileSpell), [ItemProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/ItemProjectileSpell), [Orbit](https://github.com/TheComputerGeek2/MagicSpells/wiki/OrbitSpell), [ParticleProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Projectile-Spell), [Projectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/Projectile-Spell)* - on the interval defined by the specific spell option on these spells, until they land or hit something.  Or it can play at the location of entities created by the types of conjure spells until they are picked up or despawned. The interval is also specified by their specific spell options. |
+| `special` | Plays the effect instantly at the center of an [AreaEffect spell](AreaEffectSpell).  It can also play at the location of these spells: *[Beam](BeamSpell), [BlockBeam](BlockBeamSpell), [Bomb](BombSpell), [HomingMissile](HomingMissileSpell), [HomingProjectile](HomingProjectileSpell), [ItemProjectile](ItemProjectileSpell), [Orbit](OrbitSpell), [ParticleProjectile](Particle-Projectile-Spell), [Projectile](Projectile-Spell)* - on the interval defined by the specific spell option on these spells, until they land or hit something.  Or it can play at the location of entities created by the types of conjure spells until they are picked up or despawned. The interval is also specified by their specific spell options. |
 | `buff` or `active`([Options](#buff-position-specific-options)) | Plays the effect at the affected entity until the buff ends. |
 | `orbit` ([Options](#orbit-position-specific-options)) | Plays the effect at the orbit's location until the buff ends. |
 
-#### Line position-specific options:
+### Line position-specific options:
 
 | Options | Description | Default Value |
 |---|---|---|
 | `max-distance` | If the distance between the two points is greater than the max distance defined by this option the effect will not play. | 100 (Blocks) |
 | `distance-between` | Defines the distance before the next effect should be played - until the second point is reached. | 1.0 (Block distance, double value) |
 
-#### Buff position-specific options:
+### Buff position-specific options:
 
 | Options | Description | Default Value |
 |---|---|---|
 | `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends. | 20 |
 
-#### Orbit position-specific options:
+### Orbit position-specific options:
 
 | Options | Description | Default Value |
 |---|---|---|
@@ -85,35 +85,35 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `orbit-seconds-per-revolution` | Duration of one full cycle of the orbit defined in seconds. | 3.0s |
 | `orbit-tick-interval` | The interval in ticks for the orbit effect task. | 0 ticks |
 
-### Effect Types:
+## Effect Types:
 The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
 
 **Types:**
-* [`armorstand`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Armorstand-Effect)
-* [`actionbartext`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Action-Bar-Text-Effect)
-* [`bossbar`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Boss-Bar-Effect)
-* [`broadcast`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Broadcast-Effect)
+* [`armorstand`](Armorstand-Effect)
+* [`actionbartext`](Action-Bar-Text-Effect)
+* [`bossbar`](Boss-Bar-Effect)
+* [`broadcast`](Broadcast-Effect)
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
 * `dragondeath` - Creates the visual of an ender dragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
-* [`entity`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Effect)
+* [`entity`](Entity-Effect)
 * `explosion` - Creates a small explosion.
-* [`fireworks`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Firework-Effect)
+* [`fireworks`](Firework-Effect)
 * `itemcooldown` - Displays item cooldown (like the ender pearl cooldown) for the set `duration` on the set `item` material type.
-* [`itemspray`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Item-Spray-Effect)
+* [`itemspray`](Item-Spray-Effect)
 * `lightning` - Creates a lightning strike.
-* [`nova`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Nova-Effect)
-* [`particles`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particles-Effect)
-* [`particlespersonal`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particles-Effect) - Same as the particles effect, but it is only played to the player targeted by the effect's spell.
-* [`particlecloud`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Cloud-Effect)
+* [`nova`](Nova-Effect)
+* [`particles`](Particles-Effect)
+* [`particlespersonal`](Particles-Effect) - Same as the `particles` effect, but it is only played to the player targeted by the effect's spell.
+* [`particlecloud`](Particle-Cloud-Effect)
 * `potion` - Creats a potion effect particles. Has `duration` in ticks and `color` - hex format.
 * `smoketrail` - Creates a trail of smoke. Has the `duration` and `interval` options.
 * `smokeswirl` - Creates an orbiting swirl of smoke. Has the `duration` option.
-* [`sound`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sound-Effect)
-* [`soundpersonal`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Sound-Effect) - Same as the sound effect, but it is only played to the player targeted by the effect's spell.
+* [`sound`](Sound-Effect)
+* [`soundpersonal`](Sound-Effect) - Same as the sound effect, but it is only played to the player targeted by the effect's spell.
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * `splash` - Plays the effect when a splash potion is thrown.
-* [`title`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Title-Effect)
-* [`effectlib`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Effectlib-Effect) - Plays the effect on `position` like normal.
+* [`title`](Title-Effect)
+* [`effectlib`](Effectlib-Effect) - Plays the effect on `position` like normal.
 * `effectlibline` - Use this when you're using `position: line`.
 * `effectlibentity` - Use this effect when you want the effect to follow the entity while playing.
