@@ -4,7 +4,7 @@
 This spell can be cast by/on all living entities.
 
 # Description:
-A buff spell that makes the entity dodge incoming [ParticleProjectile](https://github.com/TheComputerGeek2/MagicSpells/wiki/Particle-Projectile-Spell) spells.
+A buff spell that makes the entity dodge an incoming [[Particle Projectile Spell]].
 
 # [Buff Uses:](Buff-Spell#uses)
 Buff spell **Uses** increment whenever the entity dodges a projectile.
@@ -16,7 +16,7 @@ Buff spell **Uses** increment whenever the entity dodges a projectile.
 | `distance` | Distance away from the projectile where the player will be teleported. | 2 |
 | `spell-before-dodge` | [Sub-spell](Spell-chaining#sub-spells) to be cast at the caster location before the dodge. | "" |
 | `spell-after-dodge` | [Sub-spell](Spell-chaining#sub-spells) to be cast at the caster location after the dodge. | "" |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell supports [[Spell Filter]] options. ||
 
 # Example:
 ```yaml
