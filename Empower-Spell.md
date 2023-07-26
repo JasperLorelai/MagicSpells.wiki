@@ -16,7 +16,7 @@ Buff spell **Uses** increment whenever a spell's power is modified.
 | `power-multiplier` | The amount to multiply spell power by. 1 means the spell power stays the same. | 1.5 |
 | `max-power-multiplier` | The maximum you can multiply your spell power to. Useful to prevent stacking. | 1.5 |
 | `power-affects-multiplier` | Self-explanatory. | true |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell supports [[Spell Filter]] options. ||
 
 # Example:
 ```yaml
