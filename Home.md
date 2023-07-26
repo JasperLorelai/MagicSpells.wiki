@@ -1,8 +1,6 @@
 # Welcome to the MagicSpells wiki! 
 
-> Anyone can edit the wiki so if you feel like you need to edit or add something or if you find some spelling mistakes, please do help us out because we would appreciate it.
-
-MagicSpells only works with [PaperMC](https://papermc.io/) or its forks. Join our [Discord server](https://discord.magicspells.dev/) for help!
+> MagicSpells only works with [PaperMC](https://papermc.io/) or its forks. Join our [Discord server](https://discord.magicspells.dev/) for help!
 
 ## Where to start:
 - MagicSpells is configured in [[YAML\|YAML-Guide]].
