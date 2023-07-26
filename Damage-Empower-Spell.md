@@ -14,7 +14,7 @@ Buff spell **Uses** increment whenever a damage spell is cast with the buff acti
 | Option | Description | Default Value |
 |---|---|---|
 | `damage-multiplier` | A number to multiply spell damage by. If you want to reduce spell damage, this number should be less than 1. | 1.5 |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options. ||
+|| This spell supports [[Spell Filter]] options. ||
 
 # Example:
 ```yaml
