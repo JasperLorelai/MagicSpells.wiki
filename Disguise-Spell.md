@@ -20,7 +20,7 @@ Buff spell doesn't have **Uses**.
 | `data` | data used for disguises | 0 |
 | `burning` | Should the disguised entity burn? | false |
 | `glowing` | Should the disguised entity glow? | false |
-| `disguise` | EntityData config section, learn more about [EntityData](https://github.com/TheComputerGeek2/MagicSpells/wiki/Configuration#entity-data-configuration) | - |
+| `disguise` | [[Entity Data]] config section | - |
 
 ## Example:
 ```yaml
