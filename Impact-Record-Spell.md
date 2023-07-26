@@ -15,7 +15,7 @@ Buff spell **Uses** increment whenever the entity is targeted.
 |---|---|---|
 | `variable-name` | Name of the variable | "" |
 | `record-cancelled` | Whether the record should be cancelled | false |
-|| This spell supports [Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter) options **defined under a `filter` configuration section**. ||
+|| This spell supports [[Spell Filter]] options **defined under a `filter` configuration section**. ||
 
 # Example:
 ```yml
