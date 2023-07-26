@@ -36,8 +36,8 @@ You can also make something called "mini spell config", but it's highly restrict
 | `description` | A string that would be sent to chat when using the Help spell. | String | null |
 | `broadcast-range` | Distance that spell messages are broadcast from the casting player to other players nearby. This option overwrites the default range specified in your `general.yml` file. | Integer | Defined in `general.yml` |
 | `effects` | Configuration section for [[Spell Effects]]. | Map |  |
-| `cost` | A string list of reagent costs required for the spell to cast. Follows format `type data`. The `type` list includes: `health`, `mana`, `hunger`, `experience`, `levels`, `variable`, `durability`, and `money` (if Vault plugin is present). `data` for all types should be the quantity required (double value), except for `variable` it should be the variable name before quantity. Instead of that format, you can also require items as cost. The format for that is `item quantity`. `item` should follow [[Cast Items]] format. `quantity` is 1 by default. | String List | null |
-| `cooldown` | Defines in seconds and it is applied post cast. It can be modified using the `cooldown` modifier action and the [[Modify Cooldown spell]]. `general.yml` includes an option that defines whether cooldown is reset on plugin reload. It can also be reset using the command `/c resetcd` | Float | 0 |
+| `cost` | A string list of [reagents](Other-Data-Types#reagents) required for the spell to be cast. | String List | null |
+| `cooldown` | Defines in seconds and it is applied post cast. It can be modified using the `cooldown` modifier action and the [[Modify Cooldown spell]]. `general.yml` includes an option that defines whether the cooldown is reset on plugin reload. It can also be reset using the command `/c resetcd` | Float | 0 |
 | `server-cooldown` | Same as above but the cooldown is applied to everyone on cast. | Float | 0 |
 | `shared-cooldowns` | Applies cooldown to the spell and to all spells defined in this spell list. | String List | null |
 | `modifiers` | View further documentation on [[this page\|Modifiers]]. | String List | null |
