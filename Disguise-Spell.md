@@ -1,18 +1,17 @@
-# Disguise Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ext/DisguiseSpell.java)
 
-## Targeting:
-This spell can be casted by/on all living entities.
+# Targeting:
+This spell can be cast by/on all living entities.
 
-## Description:
+# Description:
 This spell disguises the entity disguise as another entity.
 **LibsDisguises is required for this spell!**
 
-## Uses:
-Buff spell doesn't have **Uses**.
+# [Buff Uses:](Buff-Spell#uses)
+The buff spell doesn't have **Uses**.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `player-name` | player name if the disguise entity is a player | "" |
@@ -22,7 +21,8 @@ Buff spell doesn't have **Uses**.
 | `glowing` | Should the disguised entity glow? | false |
 | `disguise` | [[Entity Data]] config section | - |
 
-## Example:
+# Example:
+
 ```yaml
 Disguise:
     spell-class: ".buff.ext.DisguiseSpell"
