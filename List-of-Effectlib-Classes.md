@@ -38,7 +38,7 @@
 * [[Shield Effect]]
 * [[Sky Rocket Effect]]
 * [[Smoke Effect]]
-* [Effectlib Sound Effect]
+* [[Effectlib Sound Effect]]
 * [[Sphere Effect]]
 * [[Square Effect]]
 * [[Star Effect]]
