@@ -1,6 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/OrbitSpell.java)
 
-Targeted spell that creates an orbit rotating around the target.
+```yml
+spell-class: ".targeted.OrbitSpell"
+```
+
+# Description:
+
+A targeted spell that creates an orbit rotating around the target.
 
 # Configuration:
 
