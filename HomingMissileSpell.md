@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HomingMissileSpell.java)
 
+```yml
+spell-class: ".targeted.HomingMissileSpell"
+```
+
+# Description:
+
 A targeted spell that shoots a homing missile made of particles.
 
 # Configuration:
@@ -32,6 +38,7 @@ A targeted spell that shoots a homing missile made of particles.
 | `intermediate-special-effect-locations` | How often to play the particle effects between travelled locations (in ticks) | 0 |
 
 # Example:
+
 ```yaml
 Homing-Missile:
     spell-class: ".targeted.HomingMissileSpell"
