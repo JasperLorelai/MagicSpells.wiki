@@ -1,11 +1,18 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/TreeSpell.java)
 
+```yml
+spell-class: ".targeted.TreeSpell"
+```
+
+# Description:
+
 A targeted spell that makes a tree grow at the targeted location.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
-| `tree-type` | Type of the tree. (see below) | tree |
+| `tree-type` | [Type of the tree](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/TreeType.html) | tree |
 | `animation-speed` | Speed of the tree grow animation. | 20 |
 
 Tree types:
@@ -27,7 +34,8 @@ Tree types:
   - tall_birch
   - chorus_plant
 
-## Example:
+# Example:
+
 ```yaml
 growtree:
     spell-class: ".targeted.TreeSpell"
