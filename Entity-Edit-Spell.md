@@ -1,10 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/EntityEditSpell.java)
 
+```yml
+spell-class: ".targeted.EntityEditSpell"
+```
+
 # Description:
 
 Targeted entity spell: You can edit the entity's attributes using this spell.
-
-
 
 # Configuration:
 
@@ -12,8 +14,6 @@ Targeted entity spell: You can edit the entity's attributes using this spell.
 |--------|-------------|---------------|
 | `attributes` | [Attribute list](Other-Data-Types#attributes) | |
 | `toggle` | Toggles the applied modification. | `false` |
-
-
 
 # Example:
 
