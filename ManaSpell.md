@@ -1,16 +1,21 @@
-# Mana Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ManaSpell.java)
+
+```yml
+spell-class: ".instant.ManaSpell"
+```
+
+# Description:
 
 Instant spell. A spell that restores mana.
 
-## Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `mana` | How much mana to restore. Negative value takes mana instead. | 25 |
 
-## Example:
+# Example:
+
 ```yaml
 mana:
   spell-class: ".instant.ManaSpell"
