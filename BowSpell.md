@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/BowSpell.java)
 
+```yml
+spell-class: ".BowSpell"
+```
+
 # Description:
 
 A spell that fires when a player shoots a bow or crossbow. Options exist for casting a spell on shooting, hitting an entity or hitting a block.
