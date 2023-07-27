@@ -1,17 +1,25 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SkinSpell.java)
 
+```yml
+spell-class: ".targeted.SkinSpell"
+```
+
+# Description:
+
 A targeted spell that sets the player's skin.
 
 Use [this website](https://mineskin.org) to generate the skin data.
 Options (strings): `texture` & `signature`
 
-##Configuration Options:
+#Configuration Options:
+
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `texture` | The value of the texture. | String | "" |
 | `signature` | The signature of the texture. | String | "" |
 
-## Example:
+# Example:
+
 ```yaml
 SkinReset:
     spell-class: ".targeted.SkinSpell"
