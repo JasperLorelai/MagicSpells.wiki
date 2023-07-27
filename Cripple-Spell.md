@@ -1,8 +1,15 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CrippleSpell.java)
 
-Targeted spell that prevents the target from moving. It's a potion effect spell with fewer lines and specifically for slowness effect
+```yml
+spell-class: ".targeted.CrippleSpell"
+```
 
-## Configuration:
+# Description:
+
+A targeted spell that prevents the target from moving. It's a potion effect spell with fewer lines and specifically for slowness effect
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `effect-strength` | How fast the projectile travels. | 5 |
