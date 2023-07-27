@@ -1,14 +1,22 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/PurgeSpell.java)
 
-Instant spell that kills all monsters and animals around you.
+```yml
+spell-class: ".instant.PurgeSpell"
+```
 
-## Configuration:
+# Description:
+
+An instant spell that kills all monsters and animals around you.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `radius` | Radius of the spell. | 15 |
 | `entities` | Entity list (if null, can target all entities). | null |
 
-## Example:
+# Example:
+
 ```yaml
 purge:
     spell-class: ".instant.PurgeSpell"
