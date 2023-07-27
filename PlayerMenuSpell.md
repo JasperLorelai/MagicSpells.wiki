@@ -1,6 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/PlayerMenuSpell.java)
 
+```yml
+spell-class: ".PlayerMenuSpell"
+```
+
 # Description:
+
 This spell opens a menu with player heads of the current online players. Spells can be cast targeting selected players. Most options are "optional", as in they aren't required. For instance, you can specifically use the function of the spell to store the clicked player's name in a variable. You can limit who shows up in the menu using special modifiers or ranges.
 
 # Configuration Options:
@@ -26,6 +31,7 @@ This spell opens a menu with player heads of the current online players. Spells 
 | `variable-target` | Stores the selected player's username in this variable. |  |
 
 # Examples:
+
 ```yml
 damagePlayerMenu:
     spell-class: ".PlayerMenuSpell"
