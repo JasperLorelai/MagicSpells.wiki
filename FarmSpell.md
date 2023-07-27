@@ -1,10 +1,14 @@
-# **FarmSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/FarmSpell.java)
+
+```yml
+spell-class: ".targeted.FarmSpell"
+```
+
+# Description:
 
 Targeted Spell. Make crops grow around the target location.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -18,7 +22,7 @@ Targeted Spell. Make crops grow around the target location.
 | `grow-potatoes` | Whether the spell should grow potatoes. | true |
 | `grow-beetroot` | Whether the spell should grow beetroot. | false |
 
-### Spell Default:
+# Spell Default:
 
 ```yaml
 farm:
