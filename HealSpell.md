@@ -1,10 +1,15 @@
-# Heal Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HealSpell.java)
 
-**Description:** Targeted Spell that heals the target.
+```yml
+spell-class: ".targeted.HealSpell"
+```
 
-### Configuration:
+# Description:
+
+Targeted Spell that heals the target.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `heal-amount` | Defines the amount of health to heal. | `10` |
@@ -13,7 +18,8 @@
 | `cancel-if-full` | Defines if the spell should heal even if full health. | `true` |
 | `str-max-health` | Defines a message to be sent if the target is at max health. | %t is already at max health. |
 
-### Example:
+# Example:
+
 ```yaml
 heal: 
     spell-class: ".targeted.HealSpell"
