@@ -1,19 +1,22 @@
-**Qualified Name:** com.nisovin.magicspells.spells.instant.VariableCastSpell
-
-**Parent:** InstantSpell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/VariableCastSpell.java)
 
-## Description:
+```yml
+spell-class: ".instant.VariableCastSpell"
+```
+
+# Description:
+
 Casts a spell saved to the variable's name.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `variable-name` | Name of the variable. | null |
 | `str-doesnt-contain-spell` | Message sent to the caster when the variable-name doesn't contain a valid spell. | "You do not have a valid spell in memory" |
 
-#### Example:
+# Example:
+
 ```yaml
 variablecast:
     spell-class: ".instant.VariableCastSpell"
