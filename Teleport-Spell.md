@@ -1,10 +1,15 @@
-# Teleport Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/TeleportSpell.java)
 
-Targeted spell that teleports the caster to the location they're looking at.
+```yml
+spell-class: ".targeted.TeleportSpell"
+```
 
-## Configuration:
+# Description:
+
+A targeted spell that teleports the caster to the location they're looking at.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `relative-offset` | This offset will move the player relative to the location they're targeting with the teleport spell. By default, it moves the player up a tenth of a block to prevent falling through blocks. | 0,0.1,0 |
@@ -12,7 +17,8 @@ Targeted spell that teleports the caster to the location they're looking at.
 | `yaw` | The yaw to set the caster to when teleporting. Does nothing if set to 0. | 0 |
 | `str-cant-teleport` | String message sent if the targeted block cannot be teleported to for some reason. | "" |
 
-## Example:
+# Example:
+
 ```yaml
 Teleport:
     spell-class: ".targeted.TeleportSpell"
