@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SpawnEntitySpell.java)
 
+```yml
+spell-class: ".targeted.SpawnEntitySpell"
+```
+
 # Description:
 
 Targeted Spell. Spawns an entity at the targeted location.
