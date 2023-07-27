@@ -1,12 +1,14 @@
-# **ShadowstepSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ShadowstepSpell.java)
 
-### Description:
+```yml
+spell-class: ".targeted.ShadowstepSpell"
+```
+
+# Description:
 
 Targeted Spell. Teleports the caster to the target.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -16,7 +18,7 @@ Targeted Spell. Teleports the caster to the target.
 | `relative-offset` | Relative offset applied at the target's location. | -1,0,0 |
 | `str-no-landing-spot` | Message sent to the caster when there isn't a safe spot to teleport. | "Cannot shadowstep there." |
 
-### Spell Example:
+# Spell Example:
 
 ```yaml
 Shadowstep: 
