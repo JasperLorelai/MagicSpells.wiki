@@ -1,8 +1,15 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/SteedSpell.java)
 
+```yml
+spell-class: ".instant.SteedSpell"
+```
+
+# Description:
+
 Instant Spell that summons a rideable entity.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `type` | Type of the entity. | horse |
@@ -14,7 +21,8 @@ Instant Spell that summons a rideable entity.
 | `armor` | Armor of the horse. | "" |
 | `str-already-mounted` | Message sent to the caster when he tries to use this spell while riding an entity. | "You are already mounted!" |
 
-## Example:
+# Example:
+
 ```yaml
 steed1:
     spell-class: ".instant.SteedSpell"
