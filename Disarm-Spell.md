@@ -1,10 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/DisarmSpell.java)
 
+```yml
+spell-class: ".targeted.DisarmSpell"
+```
+
 # Description:
 
 Targeted spell that removes the target's held item.
-
-
 
 # Configuration:
 
@@ -15,8 +17,6 @@ Targeted spell that removes the target's held item.
 | `dont-drop` | If true, the item will simply vanish, then reappear in the chosen slot. If false, the item will drop on the ground and have to be picked up again by the target. | false |
 | `prevent-theft` | If true, this will prevent anyone but the targeted player from picking up the dropped item. | true |
 | `str-invalid-item` | String message, sent to the caster if the target's held item cannot be disarmed. | "Your target could not be disarmed." |
-
-
 
 # Example:
 
