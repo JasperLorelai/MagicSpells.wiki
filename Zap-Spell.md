@@ -1,8 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ZapSpell.java)
 
+```yml
+spell-class: ".targeted.ZapSpell"
+```
+
+# Description:
+
 A targeted spell that instantly breaks the block the caster is looking at.
-
-
 
 # Configuration:
 
@@ -15,8 +19,6 @@ A targeted spell that instantly breaks the block the caster is looking at.
 | `drop-normal` | Whether to drop the normal type of that block. | true |
 | `check-plugins` | Check block-related plugins? | true |
 | `play-break-effect` | Whether to play the block break effect when cast. | true |
-
-
 
 # Example:
 
