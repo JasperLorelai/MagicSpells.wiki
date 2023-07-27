@@ -1,13 +1,21 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CustomNameVisibilitySpell.java)
 
+```yml
+spell-class: ".targeted.CustomNameVisibilitySpell"
+```
+
+# Description:
+
 A targeted spell that sets entity's custom name visibility.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `target-state` | Target state (on/off/toggle). | toggle |
 
-## Example:
+# Example:
+
 ```yaml
 customname:
     spell-class: ".targeted.CustomNameVisibilitySpell"
