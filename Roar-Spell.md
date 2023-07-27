@@ -1,15 +1,23 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/RoarSpell.java)
 
+```yml
+spell-class: ".instant.RoarSpell"
+```
+
+# Description:
+
 Instant Spell that forces nearby enemies to attack you.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `radius` | Radius of the spell. | 8 |
 | `str-no-target` | Message sent to the caster when there are no targets. | "No targets found." |
 | `cancel-if-no-targets` | Whether the spell should be cancelled when there are no targets. | true |
 
-## Example:
+# Example:
+
 ```yaml
 roar:
     spell-class: ".instant.RoarSpell"
