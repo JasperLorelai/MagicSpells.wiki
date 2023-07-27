@@ -1,10 +1,15 @@
-# Pain Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/PainSpell.java)
 
-**Description:** Damage spell that deals direct damage to the target.
+```yml
+spell-class: ".targeted.PainSpell"
+```
 
-### Configuration:
+# Description:
+
+Damage spell that deals direct damage to the target.
+
+# Configuration:
+
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
@@ -15,7 +20,8 @@
 | `avoid-damage-modification` | Defines if the spell should avoid damage modification. | Boolean | `true` |
 | `try-avoiding-anticheat-plugins` | Bypasses Anti-Cheat if necessary. | Boolean | `false` |
 
-### Example:
+# Example:
+
 ```yaml
 pain:
     spell-class: ".targeted.PainSpell"
