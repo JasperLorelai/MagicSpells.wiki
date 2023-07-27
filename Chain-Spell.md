@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ChainSpell.java)
 
+```yml
+spell-class: ".targeted.ChainSpell"
+```
+
+# Description:
+
 A targeted spell that will bounce from target to target.
 
 # Configuration:
@@ -12,6 +18,7 @@ A targeted spell that will bounce from target to target.
 | `bounce-range` | How far to look for a bounce target. | 8 |
 
 # Example:
+
 ```yaml
 firechain:
     spell-class: ".targeted.ChainSpell"
