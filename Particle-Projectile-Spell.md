@@ -1,9 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ParticleProjectileSpell.java)
 
+```yml
+spell-class: ".instant.ParticleProjectileSpell"
+```
+
 # Description:
 Fires a projectile that aims to hit a target with spells. You can configure it to have effects.
-
-
 
 # Configuration:
 
@@ -71,8 +73,6 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `spell-on-duration-end` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its `max-duration`. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-after-duration`) | String | Empty |
 | `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | String | Empty |
 | `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. Must be a targeted spell that can hit the ground. | String | Empty |
-
-
 
 # Example:
 
