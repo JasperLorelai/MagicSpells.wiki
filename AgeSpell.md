@@ -1,10 +1,14 @@
-# Age Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/AgeSpell.java)
+
+```yml
+spell-class: ".targeted.AgeSpell"
+```
+
+# Description:
 
 Targeted spell. A spell that sets the age of animals.
 
-## Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -12,7 +16,8 @@ Targeted spell. A spell that sets the age of animals.
 | `set-maturity` | If set to false won't change the state of the animal. | true |
 | `apply-age-lock` | If set to true locks the animal at the set age. | false |
 
-## Example:
+# Example:
+
 ```yaml
 age:
     spell-class: ".targeted.AgeSpell"
