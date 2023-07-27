@@ -1,10 +1,14 @@
-# **EntombSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/EntombSpell.java)
+
+```yml
+spell-class: ".targeted.EntombSpell"
+```
+
+# Description:
 
 Targeted Spell. Entombs the target
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -14,7 +18,7 @@ Targeted Spell. Entombs the target
 | `close-top-and-bottom` | Determines if the top and bottom of the tomb are open or not. | true |
 | `block-destroy-message` | Message to send when someone tries to break the entomb. | "" |
 
-### Spell Default:
+# Spell Default:
 
 ```yaml
 Entomb: 
