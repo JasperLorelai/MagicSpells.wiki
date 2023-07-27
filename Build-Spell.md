@@ -1,10 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/BuildSpell.java)
 
+```yml
+spell-class: ".targeted.BuildSpell"
+```
+
 # Description:
 
 Targeted location spell that allows a player to build blocks from a distance, using blocks from a configurable location in their inventory (the first hotbar slot by default).
-
-
 
 # Configuration:
 
@@ -17,8 +19,6 @@ Targeted location spell that allows a player to build blocks from a distance, us
 | `allowed-types` | The [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that can be built with this spell, as a comma-separated list of block materials. | `grass_block,stone,dirt` |
 | `str-cant-build` | Message that appears when a player can't build, either because a plugin blocks it or because there is no target. | You can't build there. |
 | `str-invalid-block` | Message that appears when a player tries to build a block that isn't in the allowed list. | You can't build that block. |
-
-
 
 # Example:
 
