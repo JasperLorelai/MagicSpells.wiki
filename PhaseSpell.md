@@ -1,12 +1,14 @@
-# **PhaseSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/PhaseSpell.java)
 
-### Description:
+```yml
+spell-class: ".instant.PhaseSpell"
+```
+
+# Description:
 
 Targeted Spell. Phase through blocks.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -16,8 +18,9 @@ Targeted Spell. Phase through blocks.
 | `range` | The maximum distance the caster can be from the wall they are trying to phase through. | 5 |
 | `str-cant-phase` | The message that appears if the spell fails. | Unable to find a place to phase to. |
 
-### Spell Default:
-````yaml
+# Spell Default:
+
+```yml
 phase:
     spell-class: ".instant.PhaseSpell"
     name: phase
@@ -32,4 +35,4 @@ phase:
         - mana 15
     str-cost: 15 mana
     str-cant-phase: Unable to find place to phase to.
-````
+```
