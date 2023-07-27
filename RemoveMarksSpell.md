@@ -1,15 +1,23 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/RemoveMarksSpell.java)
 
+```yml
+spell-class: ".targeted.RemoveMarksSpell"
+```
+
+# Description:
+
 A targeted spell that removes marks near a targeted location.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `radius` | Radius of the spell. | 10 |
 | `point-blank` | Should the spell search for marks at the caster's location? | false |
 | `mark-spell` | Internal name of the mark spell. | "" |
 
-## Example:
+# Example:
+
 ```yaml
 removemarks:
     spell-class: ".targeted.RemoveMarksSpell"
