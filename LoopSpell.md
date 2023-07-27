@@ -1,10 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/LoopSpell.java)
 
+```yml
+spell-class: ".targeted.LoopSpell"
+```
+
 # Description:
 
 Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at either a target, the target's location or their own location for some duration of time and a certain amount of iterations. The `LoopSpell` can also be used without a target or location if the `targeted` option is set to `false`.
-
-
 
 # Configuration Options:
 
@@ -37,8 +39,6 @@ Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at
 | `loop-modifiers` | List of [[modifiers]] checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 | `loop-target-modifiers` | List of target [[modifiers]] checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
 | `loop-location-modifiers` | List of location [[modifiers]] checked at the beginning of each iteration of the loop. Checked after `variable-mods-loop` and `variable-mods-target-loop` are performed. | String List | `null` |
-
-
 
 # Example:
 
