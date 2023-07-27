@@ -1,14 +1,22 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/TransmuteSpell.java)
 
+```yml
+spell-class: ".targeted.TransmuteSpell"
+```
+
+# Description:
+
 A targeted spell that sets the targeted block to another material.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `transmute-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should it change to? | gold_block |
 | `transmutable-types` | List of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) which this spell can target. | null |
 
-## Example:
+# Example:
+
 ```yaml
 transmute:
     spell-class: ".targeted.TransmuteSpell"
