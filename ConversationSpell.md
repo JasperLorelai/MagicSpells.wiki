@@ -1,15 +1,20 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ConversationSpell.java)
 
-## Description:
+```yml
+spell-class: ".targeted.ConversationSpell"
+```
+
+# Description:
+
 Opens a chat prompt that can be used to store the target's response in a variable.
 
-## Configuration:
+# Configuration:
 
 | Option | Description |
 |--------|-------------|
 | `conversation` | Starts a section with a number of options. Will fail if not defined. |
 
-### Conversation Options:
+## Conversation Options:
 
 | Option | Description | Data Type |
 |--------|-------------|-----------|
@@ -19,7 +24,7 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 | `escape-sequence` | The string (**in quotes**) the player can send to exit the conversation spell. | String |
 | `first-prompt` | Starts a section with a number of options. Will fail if not defined. | [Prompt Options](#prompt-options) |
 
-### Prompt Options:
+## Prompt Options:
 
 | Option | Description |
 |--------|-------------|
@@ -27,9 +32,8 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 | `prompt-text` | Accepts a string. The message that will be sent to the player upon the spell being cast. |
 | `variable-name` | The variable to save the response to. |
 
+# Example:
 
-
-## Example:
 ```yaml
 variables:
     varMagicUserResponse:
