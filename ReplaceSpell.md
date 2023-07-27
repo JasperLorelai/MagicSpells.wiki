@@ -1,8 +1,14 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ReplaceSpell.java)
 
+```yml
+spell-class: ".targeted.ReplaceSpell"
+```
+
+# Description:
+
 A targeted spell - replaces the targeted block.
 
-## Configuration:
+# Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -19,7 +25,8 @@ A targeted spell - replaces the targeted block.
 | `replace-blacklist` | List of [blocks](Other-Data-Types#block-data) which are irreplaceable. | null |
 | `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. | null |
 
-## Example:
+# Example:
+
 ```yml
 replace:
     spell-class: ".targeted.ReplaceSpell"
