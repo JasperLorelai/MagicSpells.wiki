@@ -1,17 +1,22 @@
-# Permission Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/PermissionSpell.java)
 
-## Description:
+```yml
+spell-class: ".PermissionSpell"
+```
+
+# Description:
+
 Temporarily grants the caster the configured permission node.
 
-## Configuration Options:
+# Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `duration` | The duration, in ticks, the player will receive the permission for. | 0 |
 | `permission-nodes` | A list of permission nodes to grant to the caster. |  |
 
-## Example:
+# Example:
+
 ```yaml
 permission:
   spell-class: ".PermissionSpell"
