@@ -1,16 +1,22 @@
-# Mount Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/MountSpell.java)
 
-Targeted spell that makes you ride your target. 
+```yml
+spell-class: ".targeted.MountSpell"
+```
 
-## Configuration:
+# Description:
+
+A targeted spell that makes you ride your target. 
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `duration` | Duration of the spell (in ticks). | 0 |
 | `reverse` | Should the target ride you instead? | false |
 
-## Example:
+# Example:
+
 ```yaml
 Mount:
     spell-class: ".targeted.MountSpell"
