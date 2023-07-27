@@ -1,9 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/GeyserSpell.java)
 
+```yml
+spell-class: ".targeted.GeyserSpell"
+```
+
 # Description:
+
 Targeted spell. Create a block geyser that shoots your enemy into the air.
-
-
 
 # Configuration Options:
 
@@ -17,8 +20,6 @@ Targeted spell. Create a block geyser that shoots your enemy into the air.
 | `ignore-armor` | Should the spell's damage ignore armor? | `false` |
 | `check-plugins` | Should the spell check damage-related plugins? | `true` |
 | `avoid-damage-modification` | Should the spell avoid damage modification? | `false` |
-
-
 
 # Spell Default:
 
