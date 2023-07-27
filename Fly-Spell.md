@@ -1,13 +1,21 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/FlySpell.java)
 
+```yml
+spell-class: ".targeted.FlySpell"
+```
+
+# Description:
+
 A targeted spell that sets player's flying state.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `target-state` | Target state (on/off/toggle). | toggle |
 
-## Example:
+# Example:
+
 ```yaml
 fly:
     spell-class: ".targeted.FlySpell"
