@@ -1,14 +1,22 @@
-**Description:** Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. When used it will save the value of any placeholder supported by the PlaceholderAPI plugin to a playerstring type variable. Most up to date [list of placeholders](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders).
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ext/PlaceholderAPIDataSpell.java)
 
-### Options:
+```yml
+spell-class: ".targeted.ext.PlaceholderAPIDataSpell"
+```
+
+# Description:
+
+Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. When used it will save the value of any placeholder supported by the PlaceholderAPI plugin to a playerstring type variable. Most up to date [list of placeholders](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders).
+
+# Options:
+
 | Options | Description |
 |---|---|
 | `variable-name` | Variable of playerstring type to save the placeholder value to. |
 | `placeholderapi-template` | The placeholder to save to the playerstring variable. This supports bracket placeholders and variable replacement. [List of placeholders.](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders). |
 
-### Examples:
+# Examples:
+
 ```yaml
 # Requires the Server PlaceholderAPI expansion.
 # Type /tps to use.
