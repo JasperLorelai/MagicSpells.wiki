@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ItemProjectileSpell.java)
 
+```yml
+spell-class: ".instant.ItemProjectileSpell"
+```
+
 # Description:
 
 A spell throws an item like a projectile, for example, throwing a block of ice as a projectile.
@@ -32,6 +36,7 @@ A spell throws an item like a projectile, for example, throwing a block of ice a
 | `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits ground. | "" |
  
 # Example:
+
 ```yaml
 itemprojectilepainspell:
     spell-class: ".targeted.PainSpell"
