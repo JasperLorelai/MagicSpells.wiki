@@ -1,10 +1,14 @@
-# Dowse Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/DowseSpell.java)
+
+```yml
+spell-class: ".instant.DowseSpell"
+```
+
+# Description:
 
 Instant spell. Finds blocks or entities in a certain radius
 
-## Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -15,7 +19,8 @@ Instant spell. Finds blocks or entities in a certain radius
 | `set-compass` | Whether to set the compass target to the found block/entity. | true |
 | `rotate-player` | Whether to rotate the player to face the found block/entity. | true |
 
-## Examples:
+# Examples:
+
 ```yaml
 dowse:
     spell-class: ".instant.DowseSpell"
