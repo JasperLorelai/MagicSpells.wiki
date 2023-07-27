@@ -1,15 +1,21 @@
-# Confusion Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ConfusionSpell.java)
+
+```yml
+spell-class: ".instant.ConfusionSpell"
+```
+
+# Description:
 
 Instant spell. Causes nearby monsters to attack each other.
 
-## Configuration Options:
+# Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `radius` | The radius of the spell. | 10 |
 
-## Example:
+# Example:
+
 ```yaml
 confusion:
   spell-class: ".instant.ConfusionSpell"
