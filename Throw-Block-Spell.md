@@ -1,8 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ThrowBlockSpell.java)
 
+```yml
+spell-class: ".instant.ThrowBlockSpell"
+```
+
+# Description:
+
 Instant spell. Throws a block of the given type (anvil by default), which turns into a regular block when it lands.
-
-
 
 # Configuration:
 
@@ -23,8 +27,6 @@ Instant spell. Throws a block of the given type (anvil by default), which turns 
 | `ensure-spell-cast` | If this is true, the plugin will constantly monitor the thrown block to make sure the spell goes off. This may have a negative effect on performance, so if you don't need this feature you can turn it off. | true |
 | `sticky-blocks` | If this is true, it will cause blocks to “stick” to walls, rather than hit them and fall down. | false |
 | `spell-on-land` | [Sub-spell](Spell-chaining#sub-spells) to cast when the block lands. | false |
-
-
 
 # Example:
 
