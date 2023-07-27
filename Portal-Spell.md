@@ -1,8 +1,15 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/PortalSpell.java)
 
+```yml
+spell-class: ".instant.PortalSpell"
+```
+
+# Description:
+
 Instant Spell that opens a portal to your marked location for a short time, which can be used multiple times by other players.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `mark-spell` | Internal name of the mark spell. | "" |
@@ -24,7 +31,8 @@ Instant Spell that opens a portal to your marked location for a short time, whic
 | `str-teleport-cost-fail` | Message displayed when you don't have enough reagents to pass through the portal. | "" |
 | `str-teleport-cooldown-fail` | Message displayed when your portal is on cooldown and you try to go through it. | "" |
 
-## Example:
+# Example:
+
 ```yaml
 portal:
     spell-class: ".instant.PortalSpell"
