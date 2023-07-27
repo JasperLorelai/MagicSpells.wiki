@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SpawnTntSpell.java)
 
+```yml
+spell-class: ".targeted.SpawnTntSpell"
+```
+
+# Description:
+
 A targeted spell that spawns TNT at the target location.
 
 # Configuration:
@@ -15,6 +21,7 @@ A targeted spell that spawns TNT at the target location.
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the TNT's explode location. | "" |
 
 # Example:
+
 ```yaml
 tnt:
     spell-class: ".targeted.SpawnTntSpell"
