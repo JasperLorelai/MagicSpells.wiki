@@ -1,10 +1,15 @@
-# GripSpell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/GripSpell.java)
 
-**Description:** Targeted spell. Teleports the targeted entity to your location.
+```yml
+spell-class: ".targeted.GripSpell"
+```
 
-### Configuration:
+# Description:
+
+Targeted spell. Teleports the targeted entity to your location.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `y-offset` | Height offset of the teleport location. (overrides relative-offset) | `0` |
@@ -13,7 +18,8 @@
 | `relative-offset` | Relative offset of the teleport location. | "1,1,0" |
 | `str-cant-grip` | Message sent to the caster when the target cannot be teleported. | Empty |
 
-### Example:
+# Example:
+
 ```yaml
 grip:
     spell-class: ".targeted.GripSpell"
