@@ -1,22 +1,21 @@
-# **TimeSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/TimeSpell.java)
 
-### Description:
-Instant spell. This spell changes the time of the world the caster is in.
+```yml
+spell-class: ".instant.TimeSpell"
+```
 
-Spell Power does not affect this spell.
+# Description:
 
-### Configuration Options:
+Instant spell. This spell changes the time of the world the caster is in. Spell Power does not affect this spell.
+
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `time-to-set` | The time to set. This is a number from 0 to 24000. Some approximate values are: 0 is dawn, 6000 is noon, 12000 is dusk, and 18000 is midnight. | 0 |
 | `str-announce` | The message to send to all players in the world when the time is changed. | The sun suddenly appears in the sky. |
 
-----
-
-### Spell Default:
+# Spell Default:
 
 ```yaml
 Dawn:
