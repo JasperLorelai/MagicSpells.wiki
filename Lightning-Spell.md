@@ -1,10 +1,15 @@
-# Lightning Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/LightningSpell.java)
 
-Targeted spell that casts a lightning strike on the targeted block or player.
+```yml
+spell-class: ".targeted.LightningSpell"
+```
 
-## Configuration:
+# Description:
+
+A targeted spell that casts a lightning strike on the targeted block or player.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | 0 |
@@ -14,7 +19,8 @@ Targeted spell that casts a lightning strike on the targeted block or player.
 | `charge-creepers` | Whether the bolt should be able to charge creepers. | true |
 | `require-entity-target` | Whether to require a target to strike the lightning bolt on, or to target the ground. | false |
 
-## Example:
+# Example:
+
 ```yaml
 lightning:
     spell-class: ".targeted.LightningSpell"
