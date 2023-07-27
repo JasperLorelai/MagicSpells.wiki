@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/EnderchestSpell.java)
 
+```yml
+spell-class: ".instant.EnderchestSpell"
+```
+
 # Description:
 
 The EnderChest spell is an instant spell that Opens the enderchest inventory of the caster.
