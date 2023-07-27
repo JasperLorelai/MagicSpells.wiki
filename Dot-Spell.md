@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/DotSpell.java)
 
+```yml
+spell-class: ".targeted.DotSpell"
+```
+
 # Description:
 
 A targeted spell that deals damage over time to a specified target.
@@ -17,6 +21,7 @@ A targeted spell that deals damage over time to a specified target.
 | `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
 
 # Example:
+
 ```yaml
 dot:
     spell-class: ".targeted.DotSpell"
