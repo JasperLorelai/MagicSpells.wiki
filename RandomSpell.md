@@ -1,7 +1,7 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/RandomSpell.java)
 
 ```yml
-spell-class: "."
+spell-class: ".RandomSpell"
 ```
 
 # Description:
