@@ -1,10 +1,13 @@
-# Volley Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/VolleySpell.java)
 
-Targeted spell that shoots a large number of arrows at a targeted block.
+```yml
+spell-class: ".targeted.VolleySpell"
+```
 
-## Configuration:
+A targeted spell that shoots a large number of arrows at a targeted block.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `fire` | How long to set the targets on fire. | 0 |
@@ -22,7 +25,8 @@ Targeted spell that shoots a large number of arrows at a targeted block.
 | `power-affects-speed` | Whether power should affect the speed the arrows fly at. | false |
 | `power-affects-arrow-count` | Whether power should affect how many arrows get fired. | true |
 
-## Example:
+# Example:
+
 ```yaml
 volley:
     spell-class: ".targeted.VolleySpell"
