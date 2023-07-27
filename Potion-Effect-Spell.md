@@ -1,6 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/PotionEffectSpell.java)
 
-Targeted spell that applies a potion effect to a target or the caster.
+```yml
+spell-class: ".targeted.PotionEffectSpell"
+```
+
+# Description:
+
+A targeted spell that applies a potion effect to a target or the caster.
 
 # Configuration:
 
@@ -17,6 +23,7 @@ Targeted spell that applies a potion effect to a target or the caster.
 | `spell-power-affects-strength` | Whether spell power should affect the potion strength. | true |
 
 # Example:
+
 ```yaml
 Potion:
     spell-class: ".targeted.PotionEffectSpell"
