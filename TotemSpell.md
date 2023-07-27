@@ -1,5 +1,9 @@
 [(Source Code)](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/TotemSpell.java)
 
+```yml
+spell-class: ".targeted.TotemSpell"
+```
+
 # Description:
 
 Totem spell spawns an armor stand which can pulse spells.
