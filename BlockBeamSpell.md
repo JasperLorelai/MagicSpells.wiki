@@ -1,10 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/BlockBeamSpell.java)
 
+```yml
+spell-class: ".instant.BlockBeamSpell"
+```
+
 # Description:
 
 Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination, using a block effect.  
-
-
 
 # Configuration:
 
@@ -35,8 +37,6 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | `""` |
 | `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | `""` |
 | `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits the ground. | `""` |
-
-
 
 # Example:
 
