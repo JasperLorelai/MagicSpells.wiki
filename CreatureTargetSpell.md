@@ -1,10 +1,15 @@
-## Description
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CreatureTargetSpell.java)
+
+```yml
+spell-class: ".targeted.CreatureTargetSpell"
+```
+
+# Description
 
 Targeted spell - If the caster is a mob it will cast a `spell` on the mob's current target.
 
-## Spell Example:
+# Spell Example:
+
 ```yaml
 mythicmob-ability1:
     spell-class: ".targeted.CreatureTargetSpell"
