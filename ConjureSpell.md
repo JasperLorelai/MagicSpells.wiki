@@ -1,12 +1,14 @@
-**Qualified Name:** com.nisovin.magicspells.spells.instant.ConjureSpell
-
-**Parent:** InstantSpell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ConjureSpell.java)
 
-**Functionality:** Spawns items in different ways.
+```yml
+spell-class: ".instant.ConjureSpell"
+```
 
-## Configuration:
+# Description:
+
+Spawns items in different ways.
+
+# Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -30,7 +32,7 @@
 | `calculate-drops-individually` | If this is true, each drop will be handled individually, meaning its random chance will be calculated separately, and it will be possible for everything to drop.  If this is false, the drops will be handled together and it will assume that all of the changes add up to 100%, so only one of the items will drop. | true |
 | `items` | A list of item(s) that will be spawned. (See below for formatting information) | null |
 
-#### Item Formatting:
+## Item Formatting:
 
 Each item in the list follows this format:
 
@@ -54,7 +56,7 @@ A few examples:
 
 `TOME:tome:leap:1 = A tome that teaches the leap spell will drop`
 
-## Example:
+# Example:
 
 ```yaml
 conjure:
