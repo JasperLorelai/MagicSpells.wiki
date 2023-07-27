@@ -1,19 +1,23 @@
-# Glow Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ext/GlowSpell.java)
 
-## Description:
-[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [XGlow](https://github.com/Xezard/XGlow) are required for this spell to work.
+```yml
+spell-class: ".targeted.ext.GlowSpell"
+```
 
+# Description:
+
+[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [XGlow](https://github.com/Xezard/XGlow) are required for this spell to work.
 Targeted spell. Causes the entity to glow, depending on the options below.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `duration` | Duration specified in ticks before the glow expires. Set to 0 to define an infinite duration. | 0 |
 | `color` | Determines the color of the glow. Color names can be found [here](https://papermc.io/javadocs/paper/1.16/org/bukkit/ChatColor.html)! | white |
 
-## Example:
+# Example:
+
 ```yaml
 Glow:
     spell-class: ".targeted.ext.GlowSpell"
