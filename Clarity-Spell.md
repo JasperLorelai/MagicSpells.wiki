@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ClaritySpell.java)
 
+```yml
+spell-class: ".buff.ClaritySpell"
+```
+
 # Targeting:
 This spell can be cast by/on all living entities.
 
