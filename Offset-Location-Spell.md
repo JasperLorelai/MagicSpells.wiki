@@ -1,6 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/OffsetLocationSpell.java)
 
-Targeted spell that casts other targeted spells at an offset.
+```yml
+spell-class: ".targeted.OffsetLocationSpell"
+```
+
+# Description:
+
+A targeted spell that casts other targeted spells at an offset.
 
 # Configuration:
 
@@ -11,6 +17,7 @@ Targeted spell that casts other targeted spells at an offset.
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at an offset. | "" |
 
 # Example:
+
 ```yaml
 Meteor:
     spell-class: ".TargetedMultiSpell"
