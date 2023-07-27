@@ -1,8 +1,12 @@
-# Modify Cooldown Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ModifyCooldownSpell.java)
 
-Targeted spell that changes the cooldown of specified spells. 
+```yml
+spell-class: ".targeted.ModifyCooldownSpell"
+```
+
+# Description
+
+A targeted spell that changes the cooldown of specified spells. 
 
 # Configuration:
 
@@ -13,6 +17,7 @@ Targeted spell that changes the cooldown of specified spells.
 |  | This spell depends on the [[Spell Filter]] options. |  |
 
 # Example:
+
 ```yaml
 ModifyCooldown:
     spell-class: ".targeted.ModifyCooldownSpell"
