@@ -1,10 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/MaterializeSpell.java)
 
+```yml
+spell-class: ".targeted.MaterializeSpell"
+```
+
 # Description:
 
 Materialize a block or pattern of blocks.
-
-
 
 # Configuration:
 
@@ -27,9 +29,7 @@ Materialize a block or pattern of blocks.
 | `fall-height` | Change how high falling blocks fall from. | 0.5 |
 | `remove-blocks` | Whether the blocks should be removed. | true |
 
-
 ## `restart-pattern-each-row`:
-
 Normally, the pattern continues if it has been reset. gold_block,iron_block pattern will continue within a 3x3 becoming...
 ```
 gold_block,iron_block,gold_block
