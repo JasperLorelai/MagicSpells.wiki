@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ProjectileModifySpell.java)
 
+```yml
+spell-class: ".targeted.ProjectileModifySpell"
+```
+
+# Description:
+
 `ProjectileModifySpell` modifies all nearby [[ParticleProjectiles\|Particle-Projectile-Spell]].
 
 # Configuration:
@@ -52,6 +58,7 @@
 | `projectile-modifiers` | Modifies `projectile-modifiers`. | String List | "" |
 
 # Examples:
+
 ```yaml
 Slow-Motion:
     spell-class: ".targeted.ProjectileModifySpell"
