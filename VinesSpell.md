@@ -1,8 +1,15 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/VinesSpell.java)
 
+```yml
+spell-class: ".targeted.VinesSpell"
+```
+
+# Description:
+
 A targeted spell that makes vines grow on the targeted block.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `up` | How far to spread the vines up. | 3 |
@@ -10,7 +17,8 @@ A targeted spell that makes vines grow on the targeted block.
 | `width` | How far to spread the vines horizontally. | 1 |
 | `animate-interval` | Interval between spawning vines. | 0 |
 
-## Example:
+# Example:
+
 ```yaml
 vines:
     spell-class: ".targeted.VinesSpell"
