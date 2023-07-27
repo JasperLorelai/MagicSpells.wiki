@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedMultiSpell.java)
 
+```yml
+spell-class: ".TargetedMultiSpell"
+```
+
+# Description:
+
 This is a special type of [Multi Spell](MultiSpell) that only works with targeted spells. It works with any spell that can target an entity or the ground. The difference with this spell is that it maintains the initial target, even if the caster moves or looks around, unlike the normal Multi Spell.
 
 # Configuration Options:
@@ -14,9 +20,11 @@ This is a special type of [Multi Spell](MultiSpell) that only works with targete
 | `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast, in order. You can also use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty |
 
 ## Delays:
+
 You can add a delay between spells by using the special “DELAY #” fake spell, where # is a number of server ticks to delay (1 second = 20 ticks). Please keep in mind that this simply delays the cast of the spells and does not maintain any state when the targeted multispell was cast. If the player moves or turns, the delayed spell will target whatever they are looking at when it fires, not what they were looking at when they first cast the spell.
 
 # Example:
+
 ```yaml
 smite:
     spell-class: ".TargetedMultiSpell"
