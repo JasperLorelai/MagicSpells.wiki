@@ -1,10 +1,15 @@
-# **ParticleCloudSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ParticleCloudSpell.java)
+
+```yml
+spell-class: ".targeted.ParticleCloudSpell"
+```
+
+# Description:
 
 Targeted Spell that creates a particle cloud at the target location applying potion effects.
 
-### Configuration Options:
+# Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `custom-name` | Name that displays above the cloud. | null |
@@ -28,7 +33,7 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 Format for the potion-effects:
   - PotionType(string) durationInTicks(int) amplifier(int) ambient(boolean) particles(boolean) icon(boolean)
 
-### Spell Example:
+# Spell Example:
 
 ```yaml
 particlecloud:
