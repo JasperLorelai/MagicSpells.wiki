@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/AreaEffectSpell.java)
 
+```yml
+spell-class: ".targeted.AreaEffectSpell"
+```
+
 # Description:
 
 The 'Area of Effect' spell is used for converting or applying, all spells listed in its string to an area, which is defined and limited by its configuration options.
