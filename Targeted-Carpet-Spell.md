@@ -1,9 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CarpetSpell.java)
 
+```yml
+spell-class: ".targeted.CarpetSpell"
+```
+
 # Description:
+
 Summon a carpet at the targeted block.
-
-
 
 # Configuration:
 
@@ -17,8 +20,6 @@ Summon a carpet at the targeted block.
 | `remove-on-touch` | Whether the carpets should disappear when someone touches it. | `true` |
 | `power-affects-radius` | Self-explanatory. | `true` |
 | `spell-on-touch` | [Sub-spell](Spell-chaining#sub-spells) to cast when someone touches the carpet. | `""` |
-
-
 
 # Example:
 
