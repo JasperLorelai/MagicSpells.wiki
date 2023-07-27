@@ -1,24 +1,26 @@
-# **RotateSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/RotateSpell.java)
 
-### Description:
+```yml
+spell-class: ".targeted.RotateSpell"
+```
+
+# Description:
 
 Targeted Spell. Rotates the target's yaw or pitch by a specified amount. 
 Other options allow the caster to make the target face them and vice versa.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `rotation-yaw` | Amount of degrees the target's yaw rotates in. | 10 |
 | `rotation-pitch` | Amount of degrees the target's pitch rotates in. | 0 |
 | `affect-pitch` | Enables the use of rotation-pitch. | false |
-| `face` | Controls the relation between the target and the caster - where they face. Valid values: "caster" (target faces caster), "target" (caster faces their target), "away-from-caster" and "away-from-target". | "" |
+| `face` | Controls the relation between the target and the caster - where they face. Valid values: `caster` (target faces caster), `target` (caster faces their target), `away-from-caster` and `away-from-target`. | "" |
 | `random` | The target rotates with a random amount of degrees. | false |
 | `mimic-direction` | Causes the caster/target to face in the same direction as the target/caster. This changes depending on whether you have `face-target` or `face-caster` enabled. | false |
 
-### Spell Default:
+# Spell Default:
 
 ```yaml
 Rotate: 
