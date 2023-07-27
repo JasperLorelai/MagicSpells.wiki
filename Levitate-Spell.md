@@ -1,10 +1,15 @@
-# Levitate Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/LevitateSpell.java)
 
-Targeted spell that levitates the targeted player, following your mouse movements. Can be set to pull the target in as well.
+```yml
+spell-class: ".targeted.LevitateSpell"
+```
 
-## Configuration:
+# Description:
+
+A targeted spell that levitates the targeted player, following your mouse movements. Can be set to pull the target in as well.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `tick-rate` | How often to pull the target towards the player's mouse. Lower numbers can cause lag, but are more accurate and steady, while higher numbers can cause the target to be thrown around somewhat. | 5 |
@@ -18,7 +23,8 @@ Targeted spell that levitates the targeted player, following your mouse movement
 | `cancel-on-spell-cast` | Whether to cancel the levitation if you cast another spell (see below). | false |
 || This spell supports [[Spell Filter]] options. ||
 
-## Example:
+# Example:
+
 ```yaml
 Levitate:
     spell-class: ".targeted.LevitateSpell"
