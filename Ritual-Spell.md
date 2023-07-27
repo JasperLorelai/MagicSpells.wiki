@@ -1,8 +1,15 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/RitualSpell.java)
 
+```yml
+spell-class: ".instant.RitualSpell"
+```
+
+# Description:
+
 Instant spell. The ritual spell allows you to create spells that must be cast by more than one person. It works well for spells that might be normally too powerful. A person casts the spell to begin the ritual, then anyone nearby can right click on the caster to join the ritual. Movement by any participant will interrupt the ritual. Once the ritual is complete, if there were enough participants the spell will be activated. This spell does nothing on its own, it just casts another spell upon completion.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `ritual-duration` | The duration of the ritual, in server ticks. | 200 |
@@ -21,7 +28,8 @@ Instant spell. The ritual spell allows you to create spells that must be cast by
 | `str-ritual-interrupted` | Message sent to all participants when the ritual is interrupted by movement. | (empty) |
 | `str-ritual-failed` | Message sent to all participants when the ritual completes but fails (not enough participants). | (empty) |
 
-## Example:
+# Example:
+
 ```yaml
 summon_helper:
     spell-class: ".targeted.SummonSpell"
