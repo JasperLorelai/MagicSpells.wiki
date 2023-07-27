@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/RewindSpell.java)
 
+```yml
+spell-class: ".targeted.RewindSpell"
+```
+
+# Description:
+
 A targeted spell that rewinds the targeted entity in time after a set delay.
 
 # Configuration:
@@ -17,6 +23,7 @@ A targeted spell that rewinds the targeted entity in time after a set delay.
 | `spell-on-rewind` | [Sub-spell](Spell-chaining#sub-spells) to cast once the rewind begins. | "" |
 
 # Example:
+
 ```yaml
 rewind:
     spell-class: ".targeted.RewindSpell"
