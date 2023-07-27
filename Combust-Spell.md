@@ -1,10 +1,16 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CombustSpell.java)
 
-Targeted spell that sets the target on fire.
+```yml
+spell-class: ".targeted.CombustSpell"
+```
 
+# Description:
+
+A targeted spell that sets the target on fire.
 Spell Power affects the fire duration (the fire-ticks option).
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `fire-ticks` | How long the target should burn. (in ticks) | 100 |
@@ -15,6 +21,7 @@ Spell Power affects the fire duration (the fire-ticks option).
 | `power-affects-fire-tick-damage` | Self-explanatory. | true |
 
 # Example:
+
 ```yaml
 combust:
     spell-class: ".targeted.CombustSpell"
