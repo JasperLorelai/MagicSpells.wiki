@@ -1,10 +1,14 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/RepairSpell.java)
 
+```yml
+spell-class: ".instant.RepairSpell"
+```
+
+# Description:
+
 Instant Spell that repairs durability on items and armor.
 
-
-
-## Configuration:
+# Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -14,9 +18,7 @@ Instant Spell that repairs durability on items and armor.
 | `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to repair. |  |
 | `str-nothing-to-repair` | The message that appears when there is nothing to repair. | Nothing to repair. |
 
-
-
-## Example:
+# Example:
 
 ```yml
 repair:
