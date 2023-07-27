@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/LeapSpell.java)
 
+```yml
+spell-class: ".instant.LeapSpell"
+```
+
+# Description:
+
 An [[instant spell]] that propels the caster in a certain direction depending on the options set. Compare this to the [[Velocity Spell]].
 
 # Configuration Options:
@@ -15,6 +21,7 @@ An [[instant spell]] that propels the caster in a certain direction depending on
 | `land-spell` | [Sub-spell](Spell-chaining#sub-spells) to cast upon landing. (Only works if you take fall damage). | "" |
 
 # Example:
+
 ```yaml
 leap:
     spell-class: ".instant.LeapSpell"
