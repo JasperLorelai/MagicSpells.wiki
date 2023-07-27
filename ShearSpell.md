@@ -1,12 +1,14 @@
-# **ShearSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ShearSpell.java)
 
-### Description:
+```yml
+spell-class: ".targeted.ShearSpell"
+```
+
+# Description:
 
 Targeted Spell. Shears the targeted sheep.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -17,7 +19,7 @@ Targeted Spell. Shears the targeted sheep.
 | `force-wool-color` | Should wool's color be forced? | false |
 | `random-wool-color` | Should the wool's color be random | false |
 
-### Spell Example:
+# Spell Example:
 
 ```yaml
 shear: 
