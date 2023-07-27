@@ -1,20 +1,22 @@
-# **SlimeSizeSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SlimeSizeSpell.java)
 
-### Description:
+```yml
+spell-class: ".targeted.SlimeSizeSpell"
+```
+
+# Description:
 
 Targeted Spell. Sets slime's size.
 
-### Configuration Options:
+# Configuration Options:
 
 | Option | Description | Default Value |
 |---|---|---|
-| `size` | Sets the slime's size by this value. | =5 |
-| `min-size` | Minimum size. | 0 |
-| `max-size` | Maximum size | 20 |
+| `size` | Sets the slime's size through [variable modification](Variable-Modification#varmod). | `=5` |
+| `min-size` | Minimum size. | `0` |
+| `max-size` | Maximum size | `20` |
 
-### Spell Example:
+# Spell Example:
 
 ```yaml
 slime: 
