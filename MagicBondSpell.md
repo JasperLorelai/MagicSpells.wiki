@@ -1,17 +1,23 @@
-# MagicBondSpell Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/MagicBondSpell.java)
+
+```yml
+spell-class: ".targeted.MagicBondSpell"
+```
+
+# Description:
 
 Targeted spell, creates a bond between the caster and targeted player which makes the target cast the same spells the caster does.
 
-## Configuration:
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `duration` | Duration of the spell (in ticks). | 200 |
 | `str-duration` | Message sent to the caster and targeted player when the bond is over. | "" |
 || This spell supports [[Spell Filter]] options. ||
 
-## Example:
+# Example:
+
 ```yaml
 Magic-Bond:
     spell-class: ".targeted.MagicBondSpell"
