@@ -1,8 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HomingProjectileSpell.java)
 
+```yml
+spell-class: ".targeted.HomingProjectileSpell"
+```
+
+# Description:
+
 A targeted spell that shoots a homing missile made of a projectile.
-
-
 
 # Configuration:
 
@@ -27,8 +31,6 @@ A targeted spell that shoots a homing missile made of a projectile.
 | `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `homing-modifiers`) | "" |
 | `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
 | `homing-modifiers` | [[Modifiers]] for the missile, if the modifier check won't pass, the missile will stop flying. | null |
-
-
 
 # Example:
 
