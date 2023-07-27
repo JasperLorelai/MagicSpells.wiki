@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/StonevisionSpell.java)
 
+```yml
+spell-class: ".buff.StonevisionSpell"
+```
+
 # Targeting:
 This spell can only be cast by/on players.
 
