@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/BeamSpell.java)
 
+```yml
+spell-class: ".instant.BeamSpell"
+```
+
+# Description:
+
 Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination.
 
 # General Configuration:
@@ -35,6 +41,7 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 | `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when beam hits a target, firing at the location the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
 
 # Example:
+
 ```yaml
 Fire_Beam:
     spell-class: ".instant.BeamSpell"
