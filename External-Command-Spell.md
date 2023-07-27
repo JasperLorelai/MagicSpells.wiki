@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/ExternalCommandSpell.java)
 
+```yml
+spell-class: ".ExternalCommandSpell"
+```
+
 # Description:
 
 Spell executes the specified commands. Can be specified to execute as the caster, targeted player, or as the console. Supports up to 10 custom parameters that can be used in commands.
