@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/ext/DisguiseSpell.java)
 
+```yml
+spell-class: ".buff.ext.DisguiseSpell"
+```
+
 # Targeting:
 This spell can be cast by/on all living entities.
 
