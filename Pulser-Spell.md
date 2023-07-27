@@ -1,6 +1,12 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/PulserSpell.java)
 
-Targeted spell that creates a block at the targeted location, which then casts spells.
+```yml
+spell-class: ".targeted.PulserSpell"
+```
+
+# Description:
+
+A targeted spell creates a block at the targeted location, which then casts spells.
 
 # Configuration:
 
@@ -19,6 +25,7 @@ Targeted spell that creates a block at the targeted location, which then casts s
 | `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | "You have too many effects at once." |
 
 # Example:
+
 ```yaml
 HunterTrap:
     spell-class: ".targeted.PulserSpell"
