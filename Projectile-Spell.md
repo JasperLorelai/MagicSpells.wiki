@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ProjectileSpell.java)
 
+```yml
+spell-class: ".instant.ProjectileSpell"
+```
+
+# Description:
+
 Projectile Spell that shoots a normal entity projectile.
 
 # Configuration:
@@ -28,8 +34,6 @@ Projectile Spell that shoots a normal entity projectile.
 | `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | "" |
 | `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
 | `projectile-modifiers` | [[Modifiers]] for the projectile. If the modifier checks won't pass, the projectile will stop flying. | null |
-
-
 
 # Example:
 
