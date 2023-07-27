@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/HoldRightSpell.java)
 
+```yml
+spell-class: ".targeted.HoldRightSpell"
+```
+
 # Description:
 
 Targeted spell. The `HoldRightSpell` allows for the caster to continuously cast a spell at an entity or block location while holding down right click, even despite targeting and line of sight.
@@ -18,6 +22,7 @@ Targeted spell. The `HoldRightSpell` allows for the caster to continuously cast 
 | `max-distance` | Maximum distance the caster can be from the target while holding down right click for `spell` to cast. | Float | `0` |
 
 # Example:
+
 ```yaml
 #Strikes targeted entity with lightning for up to 5 seconds while holding down right click
 #as long as the caster remains within 10 blocks of the target.
