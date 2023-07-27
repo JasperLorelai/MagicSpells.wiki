@@ -1,10 +1,14 @@
-# **ForcetossSpell**
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ForcetossSpell.java)
 
-**Description:** Targeted Spell. Throws your opponent.
+```yml
+spell-class: ".targeted.ForcetossSpell"
+```
 
-### Configuration:
+# Description:
+
+Targeted Spell. Throws your opponent.
+
+# Configuration:
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
@@ -17,7 +21,7 @@
 | `add-velocity-instead` | Defines if the velocity should be added instead of set. | Boolean | `false` |
 | `avoid-damage-modification` | Defines if damage should be modified by, for example, held items. | Boolean | `true` |
 
-### Example:
+# Example:
 
 ```yaml
 forcetoss:
