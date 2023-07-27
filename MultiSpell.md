@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/MultiSpell.java)
 
+```yml
+spell-class: ".MultiSpell"
+```
+
+# Description:
+
 MultiSpells can be used to combine spells to form new spells, to cast more than one spell at once, or to randomly cast one of several spells.
 
 # Configuration Options:
