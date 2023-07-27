@@ -1,10 +1,14 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/WallSpell.java)
 
+```yml
+spell-class: ".instant.WallSpell"
+```
+
+# Description:
+
 A spell used to create walls.
 
 # Configuration:
-
-
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -23,8 +27,6 @@ A spell used to create walls.
 | `always-on-ground` | Whether the wall should always be spawned at the ground. | `false` |
 | `prevent-breaking` | Whether the wall is unable to break. | `false` |
 | `check-plugins-per-block` | Whether it should check world-related plugins. | `true` |
-
-
 
 # Example:
 
