@@ -1,8 +1,15 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/RecallSpell.java)
 
-Instant spell that teleports the caster to the location they marked with the Mark Spell.
+```yml
+spell-class: ".instant.RecallSpell"
+```
 
-## Configuration:
+# Description:
+
+An instant spell that teleports the caster to the location they marked with the Mark Spell.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `mark-spell` | The internal name (the config header key name) of the Mark Spell that this spell is associated with. | mark |
@@ -14,7 +21,8 @@ Instant spell that teleports the caster to the location they marked with the Mar
 | `str-other-world` | Message that appears if allow-cross-world is false and the player is in the wrong world. | Your mark is in another world. |
 | `str-recall-failed` | Message that appears if the recall fails (generally if it is blocked by another plugin). | Could not recall. |
 
-## Example:
+# Example:
+
 ```yaml
 recall:
     spell-class: ".instant.RecallSpell"
