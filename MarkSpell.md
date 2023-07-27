@@ -1,10 +1,16 @@
-## Description:
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/MarkSpell.java)
+
+```yml
+spell-class: ".instant.MarkSpell"
+```
+
+# Description:
 
 Instant spell. Marks the caster's location, used with other spells.
-
 While not officially a targeted spell, MarkSpell implements "TargetedLocationSpell" and can be cast in other targeted spells.
 
-## Configuration Options:
+# Configuration Options:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `permanent-marks` | Whether the marks are permanent. | true |
@@ -12,7 +18,8 @@ While not officially a targeted spell, MarkSpell implements "TargetedLocationSpe
 | `use-as-respawn-location` | Whether the mark should be used as a respawn location. | false |
 | `default-mark` | Location of the default mark, format: world, x, y, z, yaw, pitch | world,0,0,0 |
 
-## Example:
+# Example:
+
 ```yaml
 mark:
     spell-class: ".instant.MarkSpell"
