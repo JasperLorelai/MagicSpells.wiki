@@ -1,10 +1,15 @@
-# Fireball Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/FireballSpell.java)
 
-Targeted spell that launches a fireball from the player.
+```yml
+spell-class: ".targeted.FireballSpell"
+```
 
-## Configuration:
+# Description:
+
+A targeted spell that launches a fireball from the player.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `explosion-size` | How large the explosion should be. Typical use won't require a number higher than 3. | 0 |
@@ -24,7 +29,8 @@ Targeted spell that launches a fireball from the player.
 | `relative-cast-position-offset` | The offset of the fireball relative to the caster. | 0,0,0 |
 | `absolute-cast-position-offset` | The offset to use from the caster(?). | 0,0,0 |
 
-## Example:
+# Example:
+
 ```yaml
 fireball:
     spell-class: ".targeted.FireballSpell"
