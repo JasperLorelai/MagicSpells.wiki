@@ -1,10 +1,15 @@
-# Forcebomb Spell
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/ForcebombSpell.java)
 
-Targeted spell that causes a knockback effect at the targeted location.
+```yml
+spell-class: ".targeted.ForcebombSpell"
+```
 
-## Configuration:
+# Description:
+
+A targeted spell that causes a knockback effect at the targeted location.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `pushback-force` | The strength of the knockback effect. Can accept negative values which will pull people towards the caster instead. | 30 |
@@ -15,7 +20,8 @@ Targeted spell that causes a knockback effect at the targeted location.
 | `call-target-events` | Whether the spell should call target events. | true |
 | `add-velocity-instead` | Change the target's velocity in a similar fashion to how they'd be knocked back, rather than just knocking them away. | false |
 
-## Example:
+# Example:
+
 ```yaml
 forcebomb:
     spell-class: ".targeted.ForcebombSpell"
