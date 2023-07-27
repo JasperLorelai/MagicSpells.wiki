@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/DrainlifeSpell.java)
 
+```yml
+spell-class: ".targeted.DrainlifeSpell"
+```
+
 # Description:
 
 Spell used to drain resources from the target.
