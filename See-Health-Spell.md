@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/buff/SeeHealthSpell.java)
 
+```yml
+spell-class: ".buff.SeeHealthSpell"
+```
+
 # Targeting:
 This spell can only be cast by/on players.
 
