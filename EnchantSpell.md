@@ -1,24 +1,21 @@
-# EnchantSpell
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/EnchantSpell.java)
 
-###  Description:
+```yml
+spell-class: ".instant.EnchantSpell"
+```
+
+#  Description:
 This spell allows the caster to enchant an item with the provided enchantments. 
 You can find a list of enchantment names [here.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
 
-**Qualified Name:** _com.nisovin.magicspells.spells.instant.EnchantSpell_
-
-**Parent:** _InstantSpell_
-
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/EnchantSpell.java)
-
-## Configuration:
+# Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `enchantments` | Which enchantments to use for the spell, and what level they are. | null |
 | `safe-enchants` | Whether to use safe enchants | true |
 
-
-## Spell Example:
+# Spell Example:
 
 ```yml
 Holy_Sword:
