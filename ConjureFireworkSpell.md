@@ -1,9 +1,15 @@
-# Conjure Firework Spell
-**Description:** Spell conjures a firework formatted by the configuration.
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/instant/ConjureFireworkSpell.java)
 
-## Configuration:
+```yml
+spell-class: ".instant.ConjureFireworkSpell"
+```
+
+# Description:
+
+Spell conjures a firework formatted by the configuration.
+
+# Configuration:
+
 | Option | Description | Default Value |
 |---|---|---|
 | `count` | Amount of fireworks. | 1 |
@@ -14,7 +20,8 @@
 | `firework-name` | Name of the firework. | "" |
 | `firework-effects` | Effects applied to the firework. | null |
 
-## Example:
+# Example:
+
 ```yml
 fireworks:
     spell-class: ".instant.ConjureFireworkSpell"
