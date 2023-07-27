@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/MenuSpell.java)
 
+```yml
+spell-class: ".MenuSpell"
+```
+
+# Description:
+
 A spell that opens a GUI with options.
 
 # Configuration:
@@ -37,6 +43,7 @@ A spell that opens a GUI with options.
 | `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item clicked cast a spell which was cast successfully. If it didn't cast successfully, it doesn't close the menu. |
 
 # Examples:
+
 ```yaml
 Menu:
     spell-class: ".MenuSpell"
