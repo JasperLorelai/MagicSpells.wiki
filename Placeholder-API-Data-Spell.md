@@ -4,16 +4,18 @@
 spell-class: ".targeted.ext.PlaceholderAPIDataSpell"
 ```
 
+[list of placeholders]: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
+
 # Description:
 
-Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. When used it will save the value of any placeholder supported by the PlaceholderAPI plugin to a playerstring type variable. Most up to date [list of placeholders](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders).
+Requires [PlaceholderAPI](https://placeholderapi.com/) plugin. When used it will save the value of any placeholder supported by the PlaceholderAPI plugin to a playerstring type variable. Most up-to-date [list of placeholders].
 
 # Options:
 
 | Options | Description |
 |---|---|
 | `variable-name` | Variable of playerstring type to save the placeholder value to. |
-| `placeholderapi-template` | The placeholder to save to the playerstring variable. This supports bracket placeholders and variable replacement. [List of placeholders.](https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders). |
+| `placeholderapi-template` | The placeholder to save to the [`playerstring` variable](https://github.cm/TheComputerGeek2/MagicSpells/wiki/Variables#playerstring-type). This supports bracket placeholders and variable replacement. [List of placeholders]. |
 
 # Examples:
 
