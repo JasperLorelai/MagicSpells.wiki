@@ -6,14 +6,14 @@ spell-class: ".targeted.MagicBondSpell"
 
 # Description:
 
-Targeted spell, creates a bond between the caster and targeted player which makes the target cast the same spells the caster does.
+Targeted spell. It creates a bond between the caster and the targeted entity. Every spell cast (attempt) by the caster, that is not on cooldown, will be cast by the target.
 
 # Configuration:
 
 | Option | Description | Default Value |
 |---|---|---|
 | `duration` | Duration of the spell (in ticks). | 200 |
-| `str-duration` | Message sent to the caster and targeted player when the bond is over. | "" |
+| `str-duration` | Message sent to the caster and targeted player when the bond ends. | "" |
 || This spell supports [[Spell Filter]] options. ||
 
 # Example:
