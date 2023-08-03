@@ -54,7 +54,7 @@ triggers:
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
 | `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `enchant` | | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
-| `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://papermc.io/javadocs/paper/1.18/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html). | `true` | `true` | `false` |
+| `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html). | `true` | `true` | `false` |
 | `enterbed` | Fires whenever a player enters a bed. | | `true` | `false` | `false` |
 | `equip/unequip` | Fires whenever a player equips or unequips their own armor. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
 | `fataldamage` | Fires whenever an entity is dealt fatal damage. | | `true` | `false` | `false` |
