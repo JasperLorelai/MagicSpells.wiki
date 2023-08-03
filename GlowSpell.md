@@ -14,7 +14,7 @@ Targeted spell. Causes the entity to glow, depending on the options below.
 | Option | Description | Default Value |
 |---|---|---|
 | `duration` | Duration specified in ticks before the glow expires. Set to 0 to define an infinite duration. | 0 |
-| `color` | Determines the color of the glow. Color names can be found [here](https://papermc.io/javadocs/paper/1.16/org/bukkit/ChatColor.html)! | white |
+| `color` | Determines the color of the glow. Color names can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html)! | white |
 
 # Example:
 
