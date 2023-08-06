@@ -12,6 +12,8 @@ The variable name (`varName`) should follow a naming convention:
 - It should not contain certain special characters to avoid systems processing the variable name assuming that the special character is some sort of operation. For instance, if the name contains `-`, something might assume that you're trying to do subtraction.
 - It should follow `lowerCamelCase`, `UpperCamelCase` or `snake_case` format. (Example: `meta_location_x`)
 
+Learn how to modify variables [here](Variable-Modification).
+
 ### General Configuration:
 
 | Option | Description | Variable Type | Default Value |
