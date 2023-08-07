@@ -14,7 +14,7 @@ size: "*2"
 
 ## `variable-mods-<type>`
 * These options are documented in [base spell configuration](Spell-Configuration#general-spell-options).
-* `type` can be `cast`, `caster`, and `target` (modifies target's variables).
+* `type` can be `cast`, `casted`, and `target` (modifies target's variables).
 * `varMod` refers to [modification itself](#varmod).
 * The format:
 ```yml
