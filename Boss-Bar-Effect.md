@@ -10,7 +10,7 @@
 | `style` | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. | solid |
 | `variable` | Name of the variable to display on the boss bar. | "" |
 | `max-value` | Max value for the variable. | 100 |
-| `duration` | Duration of the boss bar. 0 is indefinite. | 60 |
+| `duration` | Duration of the boss bar in server ticks. 0 is indefinite. | 60 |
 | `progress` | Progress of the boss bar. | 1 |
 | `broadcast` | Defines if this boss bar should be broadcast to all players. | false |
 | `remove` | If true, instead removes the boss bar associated with the namespace key. | false |
