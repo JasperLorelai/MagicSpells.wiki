@@ -28,5 +28,5 @@ tnt:
     range: 20
     fuse: 40
     velocity: 0
-    preven-block-damage: true
+    prevent-block-damage: true
 ```
