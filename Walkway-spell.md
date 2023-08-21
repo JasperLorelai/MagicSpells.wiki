@@ -28,7 +28,7 @@ walkway:
     description: Summon a moving magical walkway to take you places.
     cast-item: book
     cooldown: 60
-    platform-type: oak_wood
+    platform-type: oak_planks
     size: 6
     cancel-on-logout: true
     cancel-on-teleport: true
