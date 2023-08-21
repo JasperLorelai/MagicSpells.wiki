@@ -17,7 +17,7 @@ Buff spell **Uses** increment whenever the player moves.
 
 | Option | Description | Default Value |
 |---|---|---|
-| `platform-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should the platform be made of | `oak_wood` |
+| `platform-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should the platform be made of | `oak_planks` |
 | `size` | How big the platform is | `6` |
 
 # Example:
@@ -34,10 +34,10 @@ walkway:
     cancel-on-teleport: true
     cost:
         - mana 50
-        - oak_wood 1
+        - oak_planks 1
     use-cost:
         - mana 15
-        - oak_wood 1
+        - oak_planks 1
     use-cost-interval: 15
     str-cost: 50 mana, plus 15 mana and 1 oak wood every 15 blocks
     str-cast-self: You summon a magical walkway.
