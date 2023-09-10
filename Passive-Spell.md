@@ -80,7 +80,7 @@ triggers:
 | `magicspellsloaded` | Fires whenever the plugin finishes loading. | | `false` | `false` | `false` |
 | `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
 | `missarrow` | Fires whenever an entity misses an arrow shot. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `true` | `false` |
-| `mount` | Fires whenever the caster mounts an entity. | | `true` | `false` | `false` |
+| `mount` | Fires whenever the caster mounts an entity. | `Comma-separated list of mountable entities` | `true` | `false` | `false` |
 | `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | | `true` | `false` | `false` |
 | `pickupitem` | Fires whenever a player picks up an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `playeranimate` | Fires whenever a player's arm animates due to performing an action. |  `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
