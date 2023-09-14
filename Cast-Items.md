@@ -1,6 +1,6 @@
 # Description:
 
-Cast items are basically [[Magic Items]] defined in a single string line. Due to limitations, not all properties of an item are supported.
+Cast items are basically [[Magic Items]] defined in a single string line. Due to limitations, not all properties of an item are supported. Feel free to suggest what we could focus on adding!
 
 **It's best to reference a Magic Item instead**.
 ```yml
@@ -11,25 +11,44 @@ item: magicItemName
 
 # Configuration:
 
-The cast-item format is very simple (JSON stringified): `itemType{itemData, itemData,...}`. Here's what can you type in `itemData`:
+The cast-item format is very simple (JSON in string form): `'itemType{itemData, itemData,...}'. Here's what can you type in `itemData`:
 
 | Data | Description | Variable Type | Example |
 |------|-------------|---------------|---------|
 | `name` | Display name of the item. | String | `stone_sword{name:"God Sword"}` |
 | `amount` | Amount of the item. | Integer | `stone_sword{amount:2}` |
 | `durability` | Durability of the item. | Integer | `stone_sword{durability:10}` |
-| `customModelData` | Custom model data of the item. | Integer | `stone_sword{customModelData:20}` |
+| `repair-cost` | Repair penalty | Integer | `stone_sword{repair_cost:10}` |
+| `custom-model-data` | Custom model data of the item. | Integer | `stone_sword{customModelData:20}` |
+| `power` | Sets the approximate power of the firework. Each level of power is half a second of flight time. It should be `[0, 127]`. | Integer | `firework_rocket{power:1}` |
+| `firework-effect` | Follows strict format: `fireworkType hasTrail hasFlicker colors fadeColors`. `fireworkType` must be one of [these](https://jd.papermc.io/paper/1.18/org/bukkit/FireworkEffect.Type.html). `hasTrail` & `hasFlicker` must be either `true` or `false`. `colors` must be hex colors (without the `#` character), and you can list multiple separated by `,`. `fadeColors` follows the same format as `colors`, but it is optional unlike all other options. | String | `firework_rocket{firework_effect:"ball true true ff0000,ffffff,0000ff"}` |
+| `firework-effects` | Same as above, but in list form. | String list | `firework_rocket{firework_effects:["ball true true ff0000,ffffff,0000ff", "ball true true 000000"]}` |
+| `unbreakable` | Make the item unbreakable. | Boolean | `stone_sword{unbreakable:true}` |
+| `hide-tooltip` | Hide [item tooltip](https://minecraft.fandom.com/wiki/Tooltip#Item_tooltips). | Boolean | `stone_sword{hide_tooltip:true}` |
 | `color` | Hex color of the item. | String | `leather_boots{color:#214365}` |
-| `potion` | Potion type of the item. | String | `potion{potion:mundane}` |
+| `potion-data` | Potion type of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
+| `potion-effects` | A list of potion effects following the format: `type strength duration ambient particles icon`. Aside from type, all options are optional. `duration` should be in server ticks. `ambient`, `particles` and `icon` must either be that word, `true` or, `false`. | String list | `potion{potion-effects:["speed 1 600"]}` |
+| `skull-owner` | Player username of a skull (`player_head`). This (or `uuid`) and `texture` is required for the skull to be generated. | String | |
+| `uuid` | UUID of the skull owner - used instead of `skull-owner` username. | String | |
+| `texture` | You can find this and `signature` from a player's username using [this tool](https://mineskin.org/). | String | |
+| `signature` | Look above | String | |
 | `title` | Title of the item. | String | `written_book{title:"Interesting Book"}` |
 | `author` | Author of the item. | String | `written_book{author:"God"}` |
+| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`. Supports multi-line strings, a built in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | String list | `` |
 | `enchants` | Enchants of the item. | `enchantName:enchantLevel` | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
-| `lore` | Lore of the item. | `string1,string2,...` | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
+| `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
+| `attributes` | A list of strings representing [attribute modification](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#attributes). | String list | |
+| `lore` | Lore of the item. | String list | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
+| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". | | |
+| `ignored-attributes` | Documented [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#ignored-attributes). | String list | |
+| `blacklisted-attributes` | Documented [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#blacklisted-attributes). | String list | |
+| `strict-enchants` | Defines how item matching should behave while enchants are being matched. | Boolean | |
+| `strict-enchant-level` | Defines how item matching should behave while enchants are being matched. | Boolean | |
 
 
 
 # Example:
 
 ```yaml
-diamond_sword{name:"&aGod Sword", amount:3, enchants:{ fire_aspect:1, smite:2, sharpness:3 }, lore:[Very, Strong, Sword]}
+item-option: 'diamond_sword{name:"&aGod Sword", amount:3, enchants:{ fire_aspect:1, smite:2, sharpness:3 }, lore:[Very, Strong, Sword]}'
 ```
