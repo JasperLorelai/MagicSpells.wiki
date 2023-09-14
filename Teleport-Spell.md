@@ -6,7 +6,7 @@ spell-class: ".targeted.TeleportSpell"
 
 # Description:
 
-A targeted spell that teleports the caster to the location they're looking at.
+A targeted spell that teleports the caster to the entity target.
 
 # Configuration:
 
