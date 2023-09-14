@@ -187,6 +187,8 @@ magic-items:
 ```
 
 #### Skulls
+
+You can use this website to find these values for from a username: https://mineskin.org/
 | Option | Description |
 |---|---|
 | `skull-owner` | The name of the skull's owner. Must be defined if `uuid` is not defined for texture to apply. |
