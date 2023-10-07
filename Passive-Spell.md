@@ -45,7 +45,7 @@ triggers:
 
 | Listener Name | Description | TriggerVar | Cancellable | Has Entity Target | Has Location Target |
 |---------------|-------------|------------|-------------|-------------------|---------------------|
-| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(first) (second) (result)` where arguments can be `any` or an item with the [[Cast Items]] format. | `true` | `false` | `false` |
+| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items with the [[Cast Items]] format separated by a `\|`. | `true` | `false` | `false` |
 | `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `buff` | Ensures the buff spells specified in `spells` are always active. | | `false` | `false` | `false` |
@@ -62,7 +62,7 @@ triggers:
 | `foodlevelchange` | Fires whenever a player's food level changes. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `gamemodechange` | Fires whenever a player's game mode changes. | Comma-separated list of [game modes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html). | `true` | `false` | `false` |
 | `givedamage` | Fires whenever an entity deals damage to another entity. | `item1\|item2\|...` (where `item` follows the [[Cast Items]] format). Along with items you can put [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) too. | `true` | `true` | `false` |
-| `grindstone` | Fires whenever a player puts an item in a grindstone slot. | `(upper) (lower) (result)` where arguments can be `any` or an item using the [[Cast items]] format. | `true` | `false` | `false` |
+| `grindstone` | Fires whenever a player puts an item in a grindstone slot. | `(upperItems) (lowerItems) (resultItems)` where arguments can be `any` or items using the [[Cast items]] format separated by a `\|`. | `true` | `false` | `false` |
 | `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `hotbarselect` | Fires whenever a player selects an item on their hotbar. |  `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
@@ -99,7 +99,7 @@ triggers:
 | `sheepshear` | Fires whenever a player shears a sheep. | Comma-separated list of [dye colors](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). | `true` | `true` | `false` |
 | `shoot` | Fires whenever an entity shoots a bow. | | `true` | `false` | `false` |
 | `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the book being edited contains a page specified in the **TriggerVar**. | `true` | `false` | `false` |
-| `smith` | Fires whenever a player puts an item in a smithing table slot. | `(first) (second) (result)` where arguments can be `any` or an item following the [[Cast items]] format. | `true` | `false` | `false` |
+| `smith` | Fires whenever a player puts an item in a smithing table slot. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items following the [[Cast items]] format separated by a `\|`. | `true` | `false` | `false` |
 | `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). | `true` | `false` | `false` |
 | `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). |`false` | `false` | `false` |
 | `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. | String-based [Spell Filter](Spell-Filter#string-based-filter). | `false` | `false` | `false` |
