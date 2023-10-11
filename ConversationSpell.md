@@ -4,34 +4,50 @@
 spell-class: ".targeted.ConversationSpell"
 ```
 
+
+
+---
 # Description:
 
-Opens a chat prompt that can be used to store the target's response in a variable.
+Opens a chat prompt that can be used to store the target's response in a variable. This is a targeted spell, so remember to use `target-self: true` to capture the caster's response instead.
 
+
+
+---
 # Configuration:
 
 | Option | Description |
 |--------|-------------|
 | `conversation` | Starts a section with a number of options. Will fail if not defined. |
 
+
 ## Conversation Options:
 
 | Option | Description | Data Type |
 |--------|-------------|-----------|
-| `prefix` | Accepts a string (**in quotes**), must be within the conversation section. | String |
+| `prefix` | Accepts a string. | String |
 | `local-echo` | Whether or not to let the player see their responses in chat. | Boolean (True/False) |
 | `timeout-seconds` | The amount of time until the conversation automatically closes. | Int |
 | `escape-sequence` | The string (**in quotes**) the player can send to exit the conversation spell. | String |
-| `first-prompt` | Starts a section with a number of options. Will fail if not defined. | [Prompt Options](#prompt-options) |
+| `first-prompt` | Name is misleading - you can only have one prompt. Starts a section with a number of options. Will fail if not defined. | [Prompt Options](#prompt-options) |
+
 
 ## Prompt Options:
 
 | Option | Description |
 |--------|-------------|
-| `prompt-type` | Accepts the values regex, fixed-set, or enum. More info [here](https://github.com/TheComputerGeek2/MagicSpells/blob/3.6/MagicSpells%20Config%20Objects.md#conversationfactory). |
+| `prompt-type` | Accepts the values `regex`, `fixed-set`, or `enum`. More info [here](https://github.com/TheComputerGeek2/MagicSpells/blob/3.6/MagicSpells%20Config%20Objects.md#conversationfactory). |
 | `prompt-text` | Accepts a string. The message that will be sent to the player upon the spell being cast. |
 | `variable-name` | The variable to save the response to. |
 
+Expand that same section with the prompt type's specific options. For:
+- `regex` - add `regexp` option which accepts a valid RegExp string.
+- `fixed-set` - add an `options` string list for valid expected responses.
+- `enum` - add `enum-class` string with the full qualified class name of an enum. For example, limit valid responses to [Paper's potion effect types](<https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html>) by setting the string to the package and class name: `org.bukkit.potion.PotionEffectType`.
+
+
+
+---
 # Example:
 
 ```yaml
@@ -43,15 +59,15 @@ Conversation:
     spell-class: ".targeted.ConversationSpell"
     target-self: true
     conversation:
-        prefix: "§3§l[§bQuest§3§l] §7"
+        prefix: "&3&l[&bQuest&3&l] &7"
         local-echo: true
         first-prompt:
             prompt-type: fixed-set
             prompt-text: |
                 Are you a magic user? Can you help me?
-                §3Do you want to accept this quest? §bType your response!
-                §7- §aYes
-                §7- §cNo
+                &3Do you want to accept this quest? §bType your response!
+                &7- &aYes
+                &7- &cNo
             options:
                 - "Yes"
                 - "No"
