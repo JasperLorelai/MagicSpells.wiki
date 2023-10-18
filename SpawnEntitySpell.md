@@ -38,7 +38,7 @@ Targeted Spell. Spawns an entity at the targeted location.
 | `remove-ai` | Should the mob's ai be removed on spawn? | false |
 | `remove-mob` | Removes some of the mob's mechanics when it dies (set it to true if you don't know what you're doing) | true |
 | `use-caster-name` | Should the mob use the caster's name? | false |
-| `add-look-at-player-ai` | Should the mob look at players? | false |
+| `add-look-at-player-ai` | Should the mob constantly look at players? Requires `remove-ai`. | false |
 | `allow-spawn-in-midair` | Can the mob spawn in midair? | false |
 | `nameplate-formatting` | Allow nameplate formatting? | false |
 | `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | "" |
