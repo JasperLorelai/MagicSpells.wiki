@@ -6,7 +6,7 @@ spell-class: ".targeted.ForcetossSpell"
 
 # Description:
 
-Targeted Spell. Throws your opponent.
+Targeted entity spell that throws your opponent away from the caster (or towards if negative force is used).
 
 # Configuration:
 
