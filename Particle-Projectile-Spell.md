@@ -35,9 +35,9 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` |
 | `intermediate-hitboxes` | How often to check hitboxes between travelled locations | Integer | `0` |
 | `special-effect-interval` | How often to play the particle effects (in ticks) | Integer | `1` |
-| `max-distance` | The maximum distance this particle is allowed to travel. | Double | `15` |
-| `max-duration` | The maximum duration this particle is allowed to exist. | Double | `0` |
-| `hit-radius` | How far from the center of the particle to look for entities to hit. | Float | `1.5` |
+| `max-distance` | The maximum distance this particle is allowed to travel away from the start location. | Double | `15` |
+| `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` |
+| `hit-radius` | How far from the center of the projectile to look for entities to hit. | Float | `1.5` |
 | `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `1.5` |
 | `ground-hit-radius` | How far from the center of the particle to look for ground blocks. | Float | `0` |
 | `ground-vertical-hit-radius` | How far vertically from the center of the particle to look for ground blocks. | Float | `0` |
