@@ -1,5 +1,6 @@
 # Welcome to the MagicSpells wiki! 
 
+> [!WARNING]
 > MagicSpells only works with [PaperMC](https://papermc.io/) or its forks. Join our [Discord server](https://discord.magicspells.dev/) for help!
 
 ## Where to start:
