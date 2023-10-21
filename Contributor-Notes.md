@@ -1,7 +1,7 @@
 > [!NOTE]
 > **To Wiki Contributors:**
 > 
-> Below is the complete changelog for Beta 13. If you want to document something from it or notice that it has been documented, please remove it from this page.
+> Below is the complete changelog for Beta 13. If you want to document something from it or notice that it has been documented, please remove it from this page. Please leave a version notice for the documented item because as of writing we support Beta 11 through 13.
 
 # Table Of Contents:
 
