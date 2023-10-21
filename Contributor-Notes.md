@@ -5,7 +5,6 @@
 
 # Table Of Contents:
 
-- [Version Support](#version-support)
 - [GVR](#gvr)
   * [Unsupported](unsupported)
   * [Placeholders](#placeholders)
@@ -25,16 +24,7 @@
   * [Text Display Options](#text-display-options)
 - [Spell Effect Changes](#spell-effect-changes)
 - [Other Changes](#other-changes)
-- [Breaking Changes](#breaking-changes)
 - [Fixes](#fixes)
-
-
-
-###### [Back to Top](#table-of-contents)
----
-# Version Support:
-
-MS 4.0 Beta 13 supports MC 1.19.4 through 1.20.2.
 
 
 
@@ -252,7 +242,7 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
 * Added `spell-on-spawn` to SpawnEntitySpell, SteedSpell and TotemSpell. Casts a spell when the entity spawns. Will cast with the entity or its location as a target if applicable.
 * MenuSpell and PlayerMenuSpell `title` now supports MiniMessage.
 * DestroySpell:
-    - `falling-block-max-height` (int) - New option for setting max damage. [Read Breaking Change 1](#borked-1).
+    - `falling-block-max-height` (int) - New option for setting max damage.
 * PotionEffectSpell:
     - `override` (bool, false by default) - When enabled, any spell effects that are applied by the spell override old effects of the same type.
     - `icon` (bool, true by default) - Defines whether the potion effect should display an icon.
@@ -291,7 +281,7 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
     - `enable-max-y` (bool, true by default) - This fixes a bug where you could not set `max-y` to be below Y level 0.
     - `always-fly` (bool, false by default) - When true, the target of the spell cannot land.
 * MenuSpell:
-    - New options for `options` added because `spell-middle` was removed: `spell-drop` & `spell-swap`. [Read Breaking Change 3](#borked-3).
+    - New options for `options` added because `spell-middle` was removed: `spell-drop` & `spell-swap`.
 * WallSpell:
     - Added `cap-per-entity` (integer, 1 by default).
     - Removed `distance` as it never worked (use `range` instead).
@@ -304,7 +294,7 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
 * WalkwaySpell:
     - `stair-type` (block data string)
 * ParticleCloudSpell:
-    - `particle-name` was renamed to `particle`. [Listed as Breaking Change 4.](#borked-4)
+    - `particle-name` was renamed to `particle`.
 * FireballSpell:
     - Removed `do-offset-targeting-corrections`.
 * SteedSpell:
@@ -523,58 +513,10 @@ test-concatenation:
 
 ###### [Back to Top](#table-of-contents)
 ---
-# Breaking Changes:
-
-<ol>
-<li id="borked-1">DestroySpell's <code>falling-block-damage</code> corresponds to the damage increase per block travelled of a falling block, rather than the total damage it did previously. The maximum height for this damage increase was set equal to <code>falling-block-damage</code>. This maximum height is now controlled by the new <code>falling-block-max-height</code> option.</li>
-<li id="borked-2">Fixed an issue where the <code>hit-radius</code> and <code>vertical-hit-radius</code> of ParticleProjectileSpell were halved when hitting entities. <bold>Divide those values in your configurations by 2.</bold> <a href="https://gist.github.com/TonytheMacaroni/f04aaf8c5629db1d8ca1c9a7fa9593fe">Tony made a tool for this.</a></li>
-<li id="borked-3">Removed <code>spell-middle</code> as it can no longer reliably be detected. To compensate, we added <code>spell-drop</code> and <code>spell-swap</code>.</li>
-<li id="borked-4">ParticleCloudSpell's <code>particle-name</code> was renamed to <code>particle</code>.</li>
-</ol>
-
-
-
-###### [Back to Top](#table-of-contents)
----
 # Fixes:
 
-- Fixed an issue where only the `required`, `denied`, `continue`, and `stop` functioned properly in some `...-modifiers-...` options.
-- Fixed an issue that caused BowSpell to function improperly if `bow-name` was not set.
-- Many spells now properly check `can-target` when targeting an entity as a targeted subspell.
-- HealSpell will now check `cancel-if-full` when targeting an entity as a targeted subspell.
-- `castinstead` will now properly end spell execution when used in `target-modifiers`.
-- `target-modifiers` will no longer be checked for entities not on a spell's `can-target`.
-- Fixed a multitude of spells that did not properly send targeted messages or play spell effects.
-- ResourcePackSpell will now properly set the target's resource pack, rather than the caster.
-- Various attributes will now be applied before an entity spawns for the `armorstand` effect, `entity` effect and SpawnEntitySpell. This noteably includes the visibility of armor stands.
-- When `cast-on-animate` is enabled in `general.yml`, spells will no longer be casted if the hand animating is the offhand. A 150 ms global cooldown will be applied upon dropping an item. This is to prevent casting a spell from the animation of dropping the item.
-- Fixed issue preventing the `chance` cast argument from working in subspells.
-- Fixed issue that caused `vert-expand-radius` to be used in place of `horiz-expand-radius` for spell effects.
-- Fixed issue where `y-offset` in PasteSpell was not applied when targeting a location as a targeted subspell.
-- Fixed an issue that prevented the `can-target` of ChainSpell from functioning properly.
-- Fixed an issue that caused `target-modifiers` in ParticleProjectileSpell to not be properly checked in certain situations.
-- Fixed `cone` for AreaEffectSpell working only if you had `point-blank` option set to true.
 - The `max-distance` option for `line`/`trail` position effects will now stop displaying after the specified max distance, rather than not displaying the entire effect if the distance between the start and end exceeds the specified `max-distance`.
-- Fixed an issue that caused all entities spawned with SpawnEntitySpell to have an empty nameplate displayed when `nameplate-text` wasn't specified.
-- Fixed an issue that caused the `spell-on-hit-self` option on ParticleProjectileSpell to not function.
-- Fixed an issue that caused the `horiz-radius` option on DestroySpell to not functional correctly.
-- Fixed an issue that caused the `potion` option of the `splash` effect to function incorrectly.
-- Fixed an issue that caused the `duration` option on `smokeswirl` effects to not functional correctly.
-- Changed the default value of `pass-targeting` on TargetedMultiSpell, AreaEffectSpell, and LoopSpell to false, matching old behaviour.
-- Fixed an issue where the `hit-radius` and `vertical-hit-radius` of ParticleProjectileSpell were halved when hitting entities. **This is listed under [Breaking Change 2](#borked-2)**.
 - Buff passive trigger is now consistent with its description. `spells` no longer only cast buff spells.
-- Fix `ticks` passive double-cast.
-- Fixed an issue where PlayerMenuSpell would open its menu with an extra slot.
-- Fixed Fly spell not working.
-- Fixed `launch-speed` on WindwalkSpell being interrupted by teleport.
-- Fixed `block-chat-output` on ExternalCommandSpell.
-- Cooldown is now returned when `charges` are defined.
-- Fixed an issue where attacks with projectiles shot by a minion summoned with MinionSpell were not considered.
-- Fixed an issue where experience costs were calculated incorrectly.
-- Fixed an issue where the damage of explosions caused by `ExplodeSpell` was set to `damage-multiplier`, rather than multiplied by it.
-- Fixed an issue with the `power` and `addpower` modifier actions stripping some data in certain circumstances.
-- Fixed a lot of cases where `str-no-target` & `spell-on-fail` would not trigger when a target wasn't found.
-- Fixed `add-look-at-player-ai` being jittery.
 
 
 
