@@ -17,7 +17,7 @@ Spell executes the specified commands. Can be specified to execute as the caster
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |  |
 | `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 |
 | `temporary-op` | Self-explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped. | false |
-| `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken in 1.19 and will be fixed in the Beta 13 release.* | false |
+| `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken since 1.19 for versions below Beta 13.* | false |
 | `str-blocked-output` | A custom message. The option above describes when this message will be sent. Due to a limitation, it has to be sent even if it's an empty line. | "" |
 | `require-player-target` | Self-explanatory. | false |
 | `do-variable-replacement` | Lets you use `%var` and `%playervar` parameters in commands. | false |
