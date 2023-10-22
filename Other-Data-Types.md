@@ -74,7 +74,6 @@ One of:
 
 May be in formats:
 
-
 ## Literal:
 
 Hex number, from `000000` to `FFFFFF` (Red, Green, Blue).
@@ -101,4 +100,38 @@ color:
   red: 0
   green: 0
   blue: 0 
+```
+
+
+
+---
+# Vector:
+
+Defines a 3D vector (x, y, z). May be in formats:
+
+## String:
+
+```yml
+vector: "0,1,3" # "x,y,z"
+```
+
+
+## Config:
+
+```yml
+vector:
+  x: 10
+  y: 4
+  z: 6
+```
+
+
+## List:
+
+```yml
+vector_expanded:
+  - 1
+  - 4
+  - 3
+vector_compact: [1, 4, 3]
 ```
