@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 While active, the spell saves the internal spell name of spells that the entity gets targeted by in a string variable.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the entity is targeted.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the entity is targeted.
 
 # Configuration:
 
