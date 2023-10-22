@@ -20,6 +20,7 @@ Instant Spell that opens a portal to your marked location for a short time, whic
 | `max-distance` | Maximum distance between the marks. | 0 |
 | `effect-interval` | Interval between playing effects at the portal's location (in ticks). | 10 |
 | `teleport-cooldown` | Cooldown before each teleportation (in seconds). | 5 |
+| `start-teleport-cooldown` | **Since Beta 13.** Modify the teleport cooldown at the start of the portal cast, usually for the purpose of removing it. | `teleport-cooldown` |
 | `vert-radius` | Vertical radius of the portal. | 1 |
 | `horiz-radius` | Horizontal radius of the portal. | 1 |
 | `allow-return` | Whether players can return back through the portal. | true |
