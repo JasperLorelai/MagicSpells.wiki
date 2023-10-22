@@ -6,7 +6,7 @@ spell-class: ".instant.BeamSpell"
 
 # Description:
 
-Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination.
+Instant spell: A ranged mechanic that shoots in a line that travels instantly to its end destination.
 
 # General Configuration:
 
@@ -17,18 +17,20 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 | `hit-radius` | Radius around the beam that will be collided with. | 2 |
 | `max-distance` | Max distance it will travel before removal. | 30 |
 | `vertical-hit-radius` | Radius of the vertical collision. | 2 |
-| `y-offset` | Starting position of the beam according to caster's location. (Overrides relative-offset) | 0 |
+| `vertical-rotation` | **Since Beta 13.** Rotates the beam on the vertical axis in a constant way. | 0.0 |
+| `horizontal-rotation` | **Since Beta 13.** Rotates the beam on the horizontal axis in a constant way. | 0.0 |
+| `y-offset` | Starting position of the beam according to the caster's location. (Overrides relative-offset) | 0 |
 | `gravity` | How fast the beam falls, roughly in blocks per traveled distance. | 0 |
-| `interval` | How often it will play the spell's listed effects in ticks. | 1 |
+| `interval` | How often it will play the spell's listed effects in ticks? | 1 |
 | `rotation` | Rotation of the beam over time and distance to the degree given. | 0 |
 | `beam-vert-offset` | Starting position vertically. | 0 |
 | `beam-horiz-offset` | Starting position horizontally. | 0 |
-| `beam-spread` | Effectively the opposite of accuracy. A higher number means less accurate. | 0 |
-| `beam-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accurate. (overrides beam-spread) | 0 |
-| `beam-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accurate. (overrides beam-spread) | 0 |
-| `change-pitch` | Whether to change start location's pitch. | true |
+| `beam-spread` | Effectively the opposite of accuracy. A higher number means less accuracy. | 0 |
+| `beam-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. (overrides beam-spread) | 0 |
+| `beam-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides beam-spread) | 0 |
+| `change-pitch` | Whether to change the start location's pitch. | true |
 | `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | false |
-| `stop-on-hit-ground` | Should the beam stop itself when it hits ground? | false |
+| `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | false |
 
 # Spell Configuration:
 
@@ -38,7 +40,7 @@ Instant spell: A ranged mechanic which shoots in a line that travels instantly t
 | `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | "" |
 | `spell-on-travel` | [Sub-spell](Spell-chaining#sub-spells) cast on each block along the beam's length | "" |
 | `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits ground. | "" |
-| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when beam hits a target, firing at the location the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be casted at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
+| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the beam hits a target, firing at the location the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
 
 # Example:
 
