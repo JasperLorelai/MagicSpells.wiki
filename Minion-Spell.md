@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that summons a minion bound to the player.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the minion changes targets or deals damage.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the minion changes targets or deals damage.
 
 # Configuration:
 
