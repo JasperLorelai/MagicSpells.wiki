@@ -14,15 +14,19 @@ Projectile Spell that shoots a normal entity projectile.
 |---|---|---|
 | `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | arrow |
 | `relative-offset` | Relative offset applied at the start location. | "0,1.5,0" |
+| `effect-offset` | **Since Beta 13.** Offset for the effects from the projectile. | "0,0,0" |
 | `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | 1 |
 | `spell-interval` | Casts the spell-on-tick each defined ticks | 20 |
 | `special-effect-interval` | How often to play the particle effects (in ticks) | 0 |
+| `intermediate-effects` | **Since Beta 13.** Defines how often in ticks to play spell effects between traveled locations. | 0 |
+| `intermediate-hitboxes` | **Since Beta 13.** Defines how often in ticks to check hitboxes between traveled locations. | 0 |
 | `rotation` | Rotation of the start direction in angles. | 0 |
 | `velocity` | The velocity of the projectile. | 1 |
 | `hit-radius` | How far from the center of the particle to look for entities to hit. | 2 |
 | `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | 2 |
 | `vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. | 0 |
 | `horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. | 0 |
+| `visible` | **Since Beta 13.** Toggles projectile's visibility by default. | true |
 | `gravity` | Should gravity be applied to the projectile? | true |
 | `charged` | Should the wither skull be charged? | false |
 | `stop-on-modifier-fail` | Whether the projectile should disappear if projectile-modifiers will fail | true |
