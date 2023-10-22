@@ -8,10 +8,10 @@ spell-class: ".buff.FrostwalkSpell"
 This spell can be cast by/on all living entities.
 
 # Description:
-A buff spell that turns water source blocks beneath the entity into ice, similar to frost walker enchants, only customizable size.
+A buff spell that turns water source blocks beneath the entity into ice, similar to Frost Walker enchants, only customizable size.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the entity moves.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the entity moves.
 
 # Configuration:
 
