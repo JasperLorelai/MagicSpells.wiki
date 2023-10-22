@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that changes cooldown and cast times.
 
-# [Buff Uses:](Buff-Spell#uses)
-* Buff spell doesn't have **Uses**.
+# Buff Uses:
+* Buff spell doesn't have [Uses](Buff-Spell#uses).
 
 # Configuration:
 | Options | Description | Default Value |
