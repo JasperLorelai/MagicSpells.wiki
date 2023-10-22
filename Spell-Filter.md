@@ -1,4 +1,4 @@
-The **Spell Filter** is used to refer to a group of spells.
+The **Spell Filter** is used to refer to a group of spells. If the filter is empty, all spells pass it.
 
 The reference of spell tags below refers to a general spell option `tags` which can be a list of strings (e.g. `tags: ["Admin"]`).
 
