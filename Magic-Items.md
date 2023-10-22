@@ -4,13 +4,41 @@ If you want to define general magic items, the options for it can be found [here
 ```yml
 magic-items:
     <internal name>:
-        # This is where the options go.
 ```
 
 You can give yourself magic items using the `/ms magicitem` command.
 
-### Spigot's ItemStack Serialization Format
-If you want to use Spigot's ItemStack serialization then the specification can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can also generate magic items as ItemStack objects from hand held items using the [[Item Serialize Spell]].
+
+
+# Formats:
+
+## String Format:
+
+You can put a [[Cast Items]] configuration (string) to predefine a magic item. **Note that since Beta 13** the material name could be a different magic item's name you can extent options from.
+
+```yml
+magic-items:
+    <internal name>: 'stone{itemData, itemData, ...}'
+```
+
+
+## Config Format:
+
+```yml
+magic-items:
+    <internal name>:
+        # This is where the options go.
+        name: "..."
+        lore:
+            - line 1
+            - line 2
+            - ...
+```
+
+
+## Spigot's ItemStack Serialization Format:
+
+If you want to use Spigot's ItemStack serialization then the specification can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can also generate magic items as ItemStack objects from handheld items using the [[Item Serialize Spell]].
 
 The configuration will go like this:
 ```yml
@@ -21,7 +49,10 @@ magic-items:
             # This is where the options go.
 ```
 
-### Formatting
+
+
+# Formatting:
+
 Certain options support formatting codes, using the format `&<formatting code>`. The formatting codes can be found [here](https://minecraft.gamepedia.com/Formatting_codes). Hex color codes are also supported, by substituting `#RRGGBB` for `<formatting code>`.
 Examples: `&c`, `&#66ff00`.
 
@@ -29,10 +60,12 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 
 * **Note:** Magic items (names, lore, book pages) can now make use of the MiniMessage format. Documentation about the MiniMessage format can be found [here](https://docs.adventure.kyori.net/minimessage/)!
 
-### General Configuration Options
+
+
+# General Configuration Options:
 
 | Option | Description | Variable Type | Default |
-|---|---|---|---|
+|--------|-------------|---------------|---------|
 | `type` | Material name, as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
 | `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [[Menu Spell]], they will be parsed. | String | - |
 | `amount` | The amount of the item. | Integer | 1 |
@@ -47,7 +80,9 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `ignored-attributes` | As defined [here](Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
 | `blacklisted-attributes` | As defined [here](Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
 
-#### Ignored Attributes
+
+## Ignored Attributes:
+
 Magic items can sometimes be used as item filters, such as in [modifiers conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
 ```yml
 magic-items:
@@ -68,7 +103,9 @@ magic-items:
 
 Would match any stone sword, regardless of durability damage.
 
-#### Blacklisted Attributes
+
+## Blacklisted Attributes:
+
 Similar to `ignored-attributes`, except that any option defined in `blacklisted-attributes` is not allowed to exist on an item when it is compared to a magic item. For example:
 ```yml
 magic-items:
@@ -89,9 +126,11 @@ magic-items:
 
 Would only match redstone items that do **not** have a custom name, lore or enchantments.
 
-### Specific Configuration Options
 
-#### Items with Durability
+## Specific Configuration Options:
+
+### Items with Durability:
+
 | Option | Description |
 |---|---|
 | `durability` | The item's durability damage; items with full durability have a damage of 0. |
@@ -104,7 +143,9 @@ magic-items:
         durability: 20
 ```
 
-#### Potions
+
+### Potions:
+
 | Option | Description | Variable Type |
 |---|---|---|
 | `potion-effects` | A string list of status effects from. Format: `<potion effect type> (level) [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List |
@@ -122,7 +163,9 @@ magic-items:
             - "instant_health 1 0"
 ```
 
-#### Suspicious Stew
+
+### Suspicious Stew:
+
 | Option | Description | Variable Type |
 |---|---|---|
 | `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List |
@@ -136,7 +179,9 @@ magic-items:
             - "regeneration 100"
 ```
 
-#### Firework Stars
+
+### Firework Stars:
+
 | Option | Description | Variable Type | Default |
 |---|---|---|---|
 | `firework-type` | Type of the firework, as defined [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). | String | - |
@@ -156,7 +201,9 @@ magic-items:
         fade-colors: "B72C3C, D14009"
 ```
 
-#### Fireworks
+
+### Fireworks:
+
 | Option | Description | Variable Type | Default |
 |---|---|---|---|
 | `firework-effects` | Firework effects of the rocket. Format: `<type> <trail> <flicker> <colors> [fade-colors]`. | List | - |
@@ -173,7 +220,8 @@ magic-items:
             - "ball false false B72C3C,D14009"
 ```
 
-#### Leather Armor
+### Leather Armor:
+
 | Option | Description | Variable Type |
 |---|---|---|
 | `color` | Color (hex code) of the leather armor. | String |
@@ -186,9 +234,10 @@ magic-items:
         color: "8A0303"
 ```
 
-#### Skulls
 
-You can use this website to find these values for from a username: https://mineskin.org/
+### Skulls:
+
+You can use this website to find these values from a username: https://mineskin.org/
 | Option | Description |
 |---|---|
 | `skull-owner` | The name of the skull's owner. Must be defined if `uuid` is not defined for texture to apply. |
@@ -206,7 +255,9 @@ magic-items:
         signature: "XWHSTMXVrh2GWxJx8PX0kedO4t7SS6zpg7aTcslbo4WzKXufuE8DiO61sQm0LbQhMmrP9Zw9jCbkKtYtsruddC+jc5FYbHbpU9+dXLSJ2rWfAHRDbcw6IfrjyAEYPB3IyhoCPGaOitQrGoWIINvdYiipXbPOA3KuOBYdvsLSu30QTtVdujQ/RMCXrA6SIk1YeoVhsztjbWNnzevTe/C2WTSyVFYHNm618HudZbNM2qbDLwOMu0Ddzla+pf9roT3V0jZstStldIptZMOooIUmr57MfIZ6MQ8/76ZSBeaM/KDZu4w3VmyN18sTY+jDWzVm7onw+O3H3FRmJe0oWAofqoA3CoYH52YrkYSsCRo4CDojcX8SXv9DzsudAPnSL3gZ69LKP8VCqRY75TroclFMmptseS57yV9aJCAlFsccstveilefpCSUrVUoM8g/gzhuZwrQCBsVKlzVEQAcwvagxckHj2VqFHBrLoKrJDlG1ZFfHw9qMYvRkEnpHjlvV/CaVchWTeJ4MLt7xuGQM4CbldQELwl6ApwvWNvKLn3uPMJmyrAci3bZHIao9txXbRyn5M2EYMw1ftjDhAqrY982LkDK1WBcFgzTvzhlvBiLHbwLAjGUmdpBYKHfj2c4YPRz8wpnlvhwup81nDta90Lk+a6M1wXpj/V14FxNdWmypww="
 ```
 
-#### Written Books
+
+### Written Books:
+
 | Option | Description | Variable Type |
 |---|---|---|
 | `title` | Book title. | String |
@@ -230,7 +281,9 @@ magic-items:
             Here's another line.
 ```
 
-#### Banners
+
+### Banners:
+
 | Option | Description |
 |---|---|
 | `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". |
@@ -260,11 +313,14 @@ magic-items:
             - "bo black"
 ```
 
-### Uses
+
+
+# Uses:
 
 In most cases where magic items can be specified, usage of the inline [[Cast Items]] format is also supported. Some major uses of magic items are shown below.
 
-#### Reagent Costs
+
+## Reagent Costs:
 
 ```yml
 magic-items:
@@ -285,7 +341,8 @@ heal:
         - "mana-crystal 1"
 ```
 
-#### Modifiers
+
+## Modifiers:
 
 Certain [modifiers conditions](Modifiers#conditions) take magic items as arguments.
 
@@ -306,7 +363,8 @@ lift:
     type: "jump_boost"
 ```
 
-#### Passive Triggers
+
+## Passive Triggers:
 
 Certain [passive triggers](Passive-Spell#triggers) take magic items as arguments.
 ```yml
@@ -328,7 +386,8 @@ heavy_pain:
     str-cast-target: "&cYou've been heavily damaged!"
 ```
 
-#### Cast Items
+
+## Cast Items:
 
 ```yml
 magic-items:
