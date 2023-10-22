@@ -1,10 +1,15 @@
-**Description:** Allows you to use effectlib effects in your spells (Effectlib is an external plugin that allows you to create things like particle spheres easily)
-
 **Plugin Source:** https://github.com/Chronoken/EffectLib
 
-### Configuration:
-* This configuration should be under the `effectlib` configuration section. `effectlib` should be on the same level as `position` and the rest of spell effect options.
-* `subeffect` TODO
+
+# Description:
+
+Allows you to use effectlib effects in your spells (Effectlib is a library that allows you to create things like particle spheres easily).
+
+
+
+# Configuration:
+
+This configuration should be under the `effectlib` configuration section. `effectlib` should be on the same level as `position` and the rest of [[Spell Effects]] options.
 
 | Option | Description | Default Value |
 |---|---|---|
@@ -21,7 +26,7 @@
 | `speed` | The speed of the particle. | `0` |
 | `particleData` | This is a still-working precursor for `speed`. | `0` |
 | `delay` | A delay before the effect is played (in ticks). | `0` |
-| `period` | How many ticks in between each iteration. | `1` |
+| `period` | How many ticks are in between each iteration. | `1` |
 | `iterations` | How many times the effect is played. | `0` |
 | `duration` | Defined with milliseconds. If set, this will adjust iterations to match the defined delay such that the effect lasts a specific duration. |  |
 | `probability` | Probability that this effect will play on each iteration. This is a float number from 0-1. | `1` |
@@ -43,7 +48,7 @@
 | `particleOffsetY` | This can be used to apply y offset to spawned particles. | `0` |
 | `particleOffsetZ` | This can be used to apply z offset to spawned particles. | `0` |
 | `particleSize` | Used to scale up or down the size of redstone particles. | `1` |
-| `asynchronous` | Generally this shouldn't be changed, unless you want to make an async effect synchronous. `TurnEffect` & `JumpEffect` do not support this. | `true` |
+| `asynchronous` | Generally this shouldn't be changed unless you want to make an async effect synchronous. `TurnEffect` & `JumpEffect` do not support this. | `true` |
 | `disappearWithOriginEntity` | Should this effect stop playing if the origin entity becomes invalid? | `false` |
 | `disappearWithTargetEntity` | Should this effect stop playing if the target entity becomes invalid? | `false` |
 
@@ -51,7 +56,10 @@ A list of classes and their specific options can be found here:
 * On [[our wiki\|List-of-Effectlib-Classes]]
 * On the [EffectLib's official wiki](http://reference.elmakers.com/#effectlib)
 
-### Example:
+
+
+# Example:
+
 ```yaml
 sphere:
     spell-class: ".instant.DummySpell"
