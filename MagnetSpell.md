@@ -8,6 +8,8 @@ spell-class: ".instant.MagnetSpell"
 
 Instant spell. A spell that pulls nearby items to you.
 
+
+
 # Configuration Options:
 
 | Option | Description | Default Value |
@@ -17,6 +19,9 @@ Instant spell. A spell that pulls nearby items to you.
 | `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | false |
 | `force-pickup` | Whether to force the pickup of the items or not. | false |
 | `remove-item-gravity` | Whether to remove gravity from items or not. | false |
+| `remove-item-friction` | **Since Beta 13.** Removes friction experienced with the air and ground. | false |
+
+
 
 # Example:
 
