@@ -1,17 +1,23 @@
-**Description:** Plays a firework explosion¸.
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/FireworksEffect.java)
 
-### Configuration:
+# Description:
+
+Plays a firework explosion.
+
+
+
+# Configuration:
+
 | Option | Description | Default Value |
-|---|---|---|
+|--------|-------------|---------------|
 | `flicker` | Whether the firework should flicker | no |
 | `trail` | Should the firework have a trail? | no |
 | `colors` | a list of hexadecimal colors for the explosion (example: `ffffff,000000`) | FF0000 |
 | `fade-colors` | a list of hexadecimal colors for the after fading of the explosion (example: `ffffff,000000`) | FF0000 |
 | `flight` | How long should the firework fly before exploding | 0 |
 
-### Example:
+# Example:
+
 ```yaml
 effects:
   0:
