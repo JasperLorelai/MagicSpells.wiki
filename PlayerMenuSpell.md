@@ -29,6 +29,8 @@ This spell opens a menu with player heads of the current online players. Spells 
 | `spell-on-sneak-right` | Same as above, but for sneak right click. |  |
 | `player-modifiers` | If these [[modifiers]] don't pass, the player won't be shown in the menu. |  |
 | `variable-target` | Stores the selected player's username in this variable. |  |
+| `previous-page-item` | **Since Beta 13.** [Magic Item in string form](Cast-Items) for the "previous page" button when multiple pages of the menu are displayed. | `green_wool{name: "<gold>Previous Page</gold>"}` |
+| `next-page-item` | **Since Beta 13.** [Magic Item in string form](Cast-Items) for the "next page" button when multiple pages of the menu are displayed. | `green_wool{name: "<gold>Next Page</gold>"}` | 
 
 # Examples:
 
