@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that increases the player's mana regen rate.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment on mana regen event.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment on mana regen event.
 
 # Configuration:
 
