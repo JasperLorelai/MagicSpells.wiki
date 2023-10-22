@@ -16,9 +16,11 @@ The 'Area of Effect' spell is used for converting or applying, all spells listed
 | `max-targets` | Max targets for the AOE. 0 means there is no max. | Integer | `0` |
 | `circle-shape` | Whether the horizontal radius of the AOE should be circular.  | Boolean | `false` |
 | `cone` | If point-blank is set to true, which it is by default, this will make the AOE a cone instead of it being 360 degrees around the caster. Best way to explain it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | `0` |
+| `horizontal-cone` | **Since Beta 13.** Same as above, but this checks the horizontal cone instead. | Double | `0` |
 | `vertical-radius` | Vertical hit radius for the AOE. | Double | `5` |
 | `horizontal-radius` | Horizontal hit radius for the AOE. | Double | `10` |
 | `use-proximity` | Defines if the AOE should select targets by proximity. This is only useful if you have defined `max-targets`. | Boolean | `false` |
+| `ignore-radius` | **Since Beta 13.** When `true`, it makes the AOE target all entities in all worlds instead having a radius constraint. Use other options to limit the target list, including `target-modifiers` like usual. |  | 
 | `reverse-proximity` | Defines reverse proximity, if `use-proximity` is enabled. This makes the AOE look for further away targets instead. | Boolean | `false` |
 | `point-blank` | While set to true, when cast the start location of the AOE will be the caster's location. When it's set to false, the AOE center will be the block the caster was pointing at while casting the spell. | Boolean | `true` |
 | `fail-if-no-targets` | If set to false, if the AOE fails to find targets, it won't play any effects specified on it. | Boolean | `true` |
