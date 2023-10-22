@@ -64,12 +64,15 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 |---|---|---|
 | `max-distance` | If the distance between the two points is greater than the max distance defined by this option the effect will not play. | 100 (Blocks) |
 | `distance-between` | Defines the distance before the next effect should be played - until the second point is reached. | 1.0 (Block distance, double value) |
+| `start-location-height-offset` | **Since Beta 13.** | 0 |
+| `end-location-height-offset` | **Since Beta 13.** | 0 |
 
 ### Buff position-specific options:
 
 | Options | Description | Default Value |
 |---|---|---|
 | `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends. | 20 |
+| `drag-entity` | **Since Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the buff ends. | false |
 
 ### Orbit position-specific options:
 
@@ -84,6 +87,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `orbit-vert-expand-delay` | The interval in ticks at which to expand the vertical radius of the orbit. Distance is defined by `orbit-vert-expand-radius`. | 0 ticks |
 | `orbit-seconds-per-revolution` | Duration of one full cycle of the orbit defined in seconds. | 3.0s |
 | `orbit-tick-interval` | The interval in ticks for the orbit effect task. | 0 ticks |
+| `drag-entity` | **Since Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the orbit ends. | false |
 
 ## Effect Types:
 The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
