@@ -12,9 +12,9 @@ Targeted spell. The LoopSpell allows for the caster to repeatedly cast spells at
 
 | Option | Description | Type | Default Value |
 |---|---|---|---|
-| `delay` | Defines how long, in ticks, before the loop starts. | Long | `0` |
-| `duration` | Defines how long, in ticks, the loop will last. If less than or equal to 0, the loop will last indefinitely unless `iterations` is specified. | Long | `0` |
-| `interval` | Defines how long, in ticks, the interval between casting the `spells`. | Long | `20` |
+| `delay` | Defines how long, in ticks, before the loop starts. **Since Beta 13:** With negative values, the iterations are done immediately, instead of at the beginning of the next tick. | Long | `0` |
+| `duration` | Defines how long, in ticks, the loop will last. If less than or equal to 0, the loop will last indefinitely unless `iterations` are specified. | Long | `0` |
+| `interval` | Defines how long, in ticks, the interval between casting the `spells`. **Since Beta 13:** When `<=0`, all of the iterations of the loop are done at once. | Long | `20` |
 | `iterations` | Defines how many total iterations the loop will do. If less than or equal to 0, the loop will last indefinitely unless duration is specified. | Integer | `0` |
 | `y-offset` | Vertical offset when casting at a location | Double | `0` |
 | `targeted` | If `true`, depending on `require-entity-target` and `point-blank`, the loop will target an entity or location. If `false`, spells will be cast without an entity or location target. | Boolean | `true` |
