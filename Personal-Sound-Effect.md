@@ -1,0 +1,22 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/SoundPersonalEffect.java)
+
+# Description:
+
+Plays a Minecraft sound to specific targets. You can use [the Soundboard resource](https://jasperlorelai.eu/soundboard) to assist you in setting up this effect.
+
+
+
+# Configuration:
+
+This spell extends options from the [[Sound Effect]].
+
+| Option | Description | Variable Type | Default Value |
+|--------|-------------|---------------|---------------|
+| `target` | Can be: `position`, `target`, or `caster`. `position` means it plays to the target of the effect's `position`. | String | `position` |
+| `broadcast` | Defines if the effect should be played to everyone online. | Boolean | `false` |
+| `use-listener-as-target` | **Since Beta 13.** Determines the recipient of variable replacement. | Boolean | `false` |
+| `use-listener-as-default` | **Since Beta 13.** Determines the recipient of variable replacement. | Boolean | `true` |
+| `resolve-sound-per-player` | **Since Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
+| `resolve-pitch-per-player` | **Since Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
+| `resolve-volume-per-player` | **Since Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
+| `resolve-category-per-player` | **Since Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
