@@ -29,18 +29,20 @@ A spell that opens a GUI with options.
 | Option | Description |
 |---|---|
 | `slot` | The slot to put this item in. If two items have the same slot, the latest will override the previous item. Option modifiers can be used to control this and have a specific item appear based on the condition. |
-| `slots` | A list of slots to put the item in. The behaviour is the same as above. If both `slot` and `slots` are defined, `slot` will be ignored. |
+| `slots` | A list of slots to put the item in. The behavior is the same as above. If both `slot` and `slots` are defined, `slot` will be ignored. |
 | `item` | Magic item to display. Can be in string format using the [[Cast Items]] format or a configuration section using the [[Magic Items]] format. Custom name and lore support variable replacement. |
 | `items` | List of magic items, using the [[Cast Items]] format, to pick one random item from. If this is defined, it will ignore `item`. |
 | `quantity` | Quantity of the specified `item`. This can be a variable name. |
 | `modifiers` | [[Modifiers]] which determine whether the item is displayed in the slot. |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) casted if item is left clicked. |
-| `spell-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked. |
-| `spell-middle` | [Sub-spell](Spell-chaining#sub-spells) casted if item is middle mouse clicked. |
-| `spell-sneak-left` | [Sub-spell](Spell-chaining#sub-spells) casted if item is left clicked while sneaking. |
-| `spell-sneak-right` | [Sub-spell](Spell-chaining#sub-spells) casted if item is right clicked while sneaking. |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is left clicked. |
+| `spell-right` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is right clicked. |
+| `spell-middle` | **Removed in Beta 13. Undetectable unless in Creative mode since around 1.18.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is middle mouse clicked. |
+| `spell-sneak-left` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is left clicked while sneaking. |
+| `spell-sneak-right` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is right clicked while sneaking. |
+| `spell-drop` | **Since Beta 13.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is dropped with the drop key. |
+| `spell-swap` | **Since Beta 13.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is swapped offhand with the swap key. |
 | `power` | The spell power of the clicked spell. |
-| `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item clicked cast a spell which was cast successfully. If it didn't cast successfully, it doesn't close the menu. |
+| `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item is clicked cast a spell that was cast successfully. If it doesn't cast successfully, it doesn't close the menu. |
 
 # Examples:
 
