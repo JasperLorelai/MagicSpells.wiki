@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that heavily increases the player's sprint speed.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the player activates sprint.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the player activates sprint.
 
 # Configuration:
 
