@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 Creates a magical walkway of blocks that always stays ahead of the entity. This spell can be glitchy - use the Windwalk Spell as an alternative.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the player moves.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the player moves.
 
 # Configuration:
 
