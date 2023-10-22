@@ -33,7 +33,8 @@ Totem spell spawns an armor stand which can pulse spells.
 | `str-at-cap` | String message for if the player has the maximum amount of totems out already. | "You have too many effects at once." |
 | `totem-name` | The entity's custom name. Supports variable replacement | "" |
 | `spells` | [Sub-spell](Spell-chaining#sub-spells) **list** to pulse through. | Empty |
-| `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the totem should cast if it is broken. | null |
+| `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the totem should cast if it is broken. |  |
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is cast on spawn with the entity or its location as the target if applicable. |  |
 
 # Example:
 ```yaml
