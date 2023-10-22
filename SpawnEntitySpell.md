@@ -42,8 +42,9 @@ Targeted Spell. Spawns an entity at the targeted location.
 | `allow-spawn-in-midair` | Can the mob spawn in midair? | false |
 | `nameplate-formatting` | Allow nameplate formatting? | false |
 | `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | "" |
-| `attributes` | [Attribute list](Other-Data-Types#attributes) for the mob. | null |
-| `potion-effects` | Potion effect list for the mob | null |
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is casted on spawn with the entity or its location as the target if applicable. |  |  
+| `attributes` | [Attribute list](Other-Data-Types#attributes) for the mob. |  |
+| `potion-effects` | Potion effect list for the mob |  |
 
 # Example:
 
