@@ -15,6 +15,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `vert-radius` | Vertical radius | `3` |
 | `horiz-radius` | Horizontal radius | `3` |
 | `falling-block-damage` | The amount of damage caused when a falling block lands on a player. | `0` |
+| `falling-block-max-height` | The max amount of damage caused. | `0` |
 | `velocity` | Velocity | `0` |
 | `velocity-type` | Options: `up`, `random`, `randomup`, `down`, `toward`, `away`, `none` | `none` |
 | `prevent-landing-blocks` | If this is true, blocks will disappear rather than land on the ground. | `false` |
