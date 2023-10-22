@@ -17,6 +17,8 @@ Buff spell **Uses** increment every 20 ticks - hardcoded.
 
 | Option | Description | Default Value |
 |---|---|---|
+| `always-fly` | **Since Beta 13.** When true, the target of the spell cannot land. | false |
+| `enable-max-y` | **Since Beta 13.** This fixes a bug where you could not set `max-y` to be below Y level 0. | true |
 | `fly-speed` | The speed the player flies. | 0.1 |
 | `launch-speed` | If this is greater than zero, the caster will be thrown into the air upon casting the spell (and won't fall because they'll be flying). The bigger the number, the higher they'll go. | 1 |
 | `max-y` | The maximum height y-value a player can fly. | 260 |
