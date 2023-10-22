@@ -239,15 +239,10 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
 ---
 # New Spell Options:
 
-* Added `spell-on-spawn` to SpawnEntitySpell, SteedSpell and TotemSpell. Casts a spell when the entity spawns. Will cast with the entity or its location as a target if applicable.
 * MenuSpell and PlayerMenuSpell `title` now supports MiniMessage.
-* DestroySpell:
-    - `falling-block-max-height` (int) - New option for setting max damage.
 * PotionEffectSpell:
     - `override` (bool, false by default) - When enabled, any spell effects that are applied by the spell override old effects of the same type.
     - `icon` (bool, true by default) - Defines whether the potion effect should display an icon.
-* OrbitSpell:
-    - `follow-yaw` (bool, false by default) - When true, the orbit is adjusted as the target changes yaw. If the target rotates counter-clockwise, the orbit will rotate to match.
 * ProjectileModifySpell:
     - `stop` (bool, false by default) - When true, stops all trackers hit by the spell.
     - `circle-shape` (bool, false by default) - When true, checks the hitbox in a cylinder area.
@@ -275,13 +270,9 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
     - Added support for entity effects.
 * ParticleProjectileSpell:
     - `start-height-check` & `max-height-check` (integer, 10 by default) - Checks how far above the projectile can be when `hug-surface` is set to true. `start-height-check` works only when you cast the projectile. `max-height-check` does the check as the projectile travels.
-* FlySpell:
-    - `set-flying` (bool, false by default) - Sets the target in flight state. When false, it will just allow the target to fly on demand.
 * WindwalkSpell:
     - `enable-max-y` (bool, true by default) - This fixes a bug where you could not set `max-y` to be below Y level 0.
     - `always-fly` (bool, false by default) - When true, the target of the spell cannot land.
-* MenuSpell:
-    - New options for `options` added because `spell-middle` was removed: `spell-drop` & `spell-swap`.
 * WallSpell:
     - Added `cap-per-entity` (integer, 1 by default).
     - Removed `distance` as it never worked (use `range` instead).
@@ -289,16 +280,6 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
     - `icon` & `ambient` (bool)
 * MagnetSpell:
     - `remove-item-friction` (bool, false by default)
-* HealSpell:
-    - `ignore-if-full` (bool, false by default)
-* WalkwaySpell:
-    - `stair-type` (block data string)
-* ParticleCloudSpell:
-    - `particle-name` was renamed to `particle`.
-* FireballSpell:
-    - Removed `do-offset-targeting-corrections`.
-* SteedSpell:
-    - `type` now supports EntityData.
 
 
 
