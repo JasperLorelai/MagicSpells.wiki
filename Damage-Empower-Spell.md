@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that modifies the damage of spells.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever a damage spell is cast with the buff active.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever a damage spell is cast with the buff active.
 
 # Configuration:
 
