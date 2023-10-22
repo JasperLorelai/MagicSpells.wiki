@@ -9,7 +9,7 @@ Spawns in a spray of items. The items cannot be picked up. They are removed afte
 # Configuration:
 
 | Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+|--------|-------------|---------------|---------------|
 | `type` | A material to drop. | String | "" |
 | `amount` | Defines the number of items to drop. | Integer | 15 |
 | `duration` | Defines the lifetime of the dropped items. | Integer | 10 |
