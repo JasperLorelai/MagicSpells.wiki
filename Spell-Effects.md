@@ -1,4 +1,5 @@
-# Description
+# Description:
+
 Spell effects can be played at selected positions to make the effect play at the start, during or after a spell is cast. For example, you could make lightning strike you when you cast a particle projectile, you could make it cast at the position of the projectile all throughout its flight at a set interval, you could make it strike where the projectile lands, etc.
 
 You can define spell effects in the spell option `effects`. This is not where the effect options go, but the effect name section which includes all of the effect options.
@@ -25,9 +26,11 @@ The map keys `1` and `2` are the names of the effects. The name of the effect do
 
 
 # Configuration
+
 For a spell effect to load successfully, it needs to have at least a defined [`position`](#effect-positions-and-their-options) and [`effect`](#effect-types) with valid values.
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
+
 
 ## General Configuration:
 
@@ -42,6 +45,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `relative-offset` | Same as above, but it's relative. | "0,0,0" |
 | `modifiers` | [[Modifiers]] which determine whether the spell effect should be played or not. |  |
 | `location-modifiers` | Same as above but the conditions check location. |  |
+
 
 ## Effect Positions (and their options):
 
@@ -58,6 +62,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `buff` or `active`([Options](#buff-position-specific-options)) | Plays the effect at the affected entity until the buff ends. |
 | `orbit` ([Options](#orbit-position-specific-options)) | Plays the effect at the orbit's location until the buff ends. |
 
+
 ### Line position-specific options:
 
 | Options | Description | Default Value |
@@ -67,12 +72,14 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `start-location-height-offset` | **Since Beta 13.** | 0 |
 | `end-location-height-offset` | **Since Beta 13.** | 0 |
 
+
 ### Buff position-specific options:
 
 | Options | Description | Default Value |
 |---|---|---|
 | `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends. | 20 |
 | `drag-entity` | **Since Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the buff ends. | false |
+
 
 ### Orbit position-specific options:
 
@@ -89,7 +96,9 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `orbit-tick-interval` | The interval in ticks for the orbit effect task. | 0 ticks |
 | `drag-entity` | **Since Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the orbit ends. | false |
 
+
 ## Effect Types:
+
 The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
 
 **Types:**
@@ -114,7 +123,7 @@ The effect types that have a hyperlink include special options that are specific
 * `smoketrail` - Creates a trail of smoke. Has the `duration` and `interval` options.
 * `smokeswirl` - Creates an orbiting swirl of smoke. Has the `duration` option.
 * [`sound`](Sound-Effect)
-* [`soundpersonal`](Sound-Effect) - Same as the sound effect, but it is only played to the player targeted by the effect's spell.
+* [`soundpersonal`](Personal-Sound-Effect)
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * `splash` - Plays the effect when a splash potion is thrown.
 * [`title`](Title-Effect)
