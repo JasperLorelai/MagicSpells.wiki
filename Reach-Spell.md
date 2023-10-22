@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that lets the player place and (instantly) destroy blocks.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the player right clicks or left clicks.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the player right clicks or left clicks.
 
 # Configuration:
 
