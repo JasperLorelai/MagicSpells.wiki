@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 This spell allows the entity to walk across the water by spawning lily pads beneath its feet. Spell Power does not affect this spell.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the entity moves.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the entity moves.
 
 # Configuration:
 This buff spell has no individual options.
