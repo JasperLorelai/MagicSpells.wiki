@@ -20,6 +20,7 @@ Instant Spell that summons a rideable entity.
 | `style` | Style of the horse. | "" |
 | `armor` | Armor of the horse. | "" |
 | `str-already-mounted` | Message sent to the caster when he tries to use this spell while riding an entity. | "You are already mounted!" |
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is cast on spawn with the entity or its location as the target if applicable. |  |
 
 # Example:
 
