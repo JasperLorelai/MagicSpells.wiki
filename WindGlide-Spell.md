@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 Elytra flight without visible elytra.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment on `interval`.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment on `interval`.
 
 # Configuration:
 
