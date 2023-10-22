@@ -8,7 +8,7 @@ spell-class: ".buff.MinionSpell"
 This spell can only be cast by/on players.
 
 # Description:
-A buff spell that summons a minion bound to the player.
+A buff spell that summons a minion bound to the player. The caster can target the minion with spells marked with `beneficial: true`.
 
 # Buff Uses:
 Buff spell [Uses](Buff-Spell#uses) increment whenever the minion changes targets or deals damage.
