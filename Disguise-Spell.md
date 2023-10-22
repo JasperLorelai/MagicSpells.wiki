@@ -12,8 +12,8 @@ This spell disguises the entity disguise as another entity.
 
 This spell requires [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) which also requires [ProtocolLib](https://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/).
 
-# [Buff Uses:](Buff-Spell#uses)
-The buff spell doesn't have **Uses**.
+# Buff Uses:
+The buff spell doesn't have [Uses](Buff-Spell#uses).
 
 # Configuration:
 
