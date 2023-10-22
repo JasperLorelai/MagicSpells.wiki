@@ -14,6 +14,7 @@ A spell used to create walls.
 |---|---|---|
 | `wall-types` | List of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the wall is made of. | `null` |
 | `str-no-target` | Message sent to the caster when it's unable to create a wall. | `Unable to create a wall.` |
+| `str-at-cap` | **Since Beta 13.** Message sent to the caster when they have reached `cap-per-entity`. | `You have too many effects at once.` |
 | `spell-on-break` | [[Sub-spell\|Spell-chaining#sub-spells]] which is casted at the broken wall block. | `""` |
 | `y-offset` | Start height location | `-1` |
 | `distance` | Distance of the wall. | `3` |
@@ -21,6 +22,7 @@ A spell used to create walls.
 | `wall-depth` | How thick the wall is. | `1` |
 | `wall-height` | Height of the wall. | `3` |
 | `wall-duration` | how many ticks the wall is activated for. | `15` |
+| `cap-per-entity` | **Since Beta 13.** If too many walls are placed, the spell fails with the message from `str-at-cap`. | `1` |
 | `range` | How far the wall should be placed from where you cast it. | `3` |
 | `check-plugins` | Whether it should check world-related plugins. | `true` |
 | `prevent-drops` | Whether it should prevent block drops from the wall. | `true` |
