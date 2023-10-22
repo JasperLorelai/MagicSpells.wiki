@@ -50,7 +50,7 @@
 
 # Attribute types:
 
-Find min and max values [here](https://minecraft.fandom.com/wiki/Attribute#Attributes_available_on_all_living_entities).
+Find min and max values [here](https://minecraft.wiki/w/Attribute#Attributes_available_on_all_living_entities).
 
 ## Modifiable:
 
