@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that turns nearby blocks into any other block, client-side only.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the player moves.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the player moves.
 
 # Configuration:
 
