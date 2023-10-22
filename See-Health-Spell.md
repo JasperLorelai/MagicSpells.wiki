@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that allows players to see their target's health bar.
 
-# [Buff Uses:](Buff-Spell#uses)
-* Buff spell doesn't have **Uses**.
+# Buff Uses:
+* Buff spell doesn't have [Uses](Buff-Spell#uses).
 
 # Configuration:
 | Option | Description | Default Value |
