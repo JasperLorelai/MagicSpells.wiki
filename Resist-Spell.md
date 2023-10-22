@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that reduces the amount of damage taken from specified sources.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the entity resists a spell.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the entity resists a spell.
 
 # Configuration:
 
