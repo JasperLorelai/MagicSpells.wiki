@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that prevents the entity from being targeted by other entities. This refers to aggressive entities, not spell targeting.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever an aggressive entity targets the entity.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever an aggressive entity targets the entity.
 
 # Configuration:
 This buff spell has no individual options.
