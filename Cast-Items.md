@@ -30,13 +30,13 @@ item: magicItemName
 | `color` | Hex color of the item. | String | `leather_boots{color:#214365}` |
 | `potion-data` | Potion type of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
 | `potion-effects` | A list of potion effects following the format: `type strength duration ambient particles icon`. Aside from type, all options are optional. `duration` should be in server ticks. `ambient`, `particles`, and `icon` must either be that word, `true` or, `false`. | String list | `potion{potion-effects:["speed 1 600"]}` |
-| `skull-owner` | Player username of a skull (`player_head`). This (or `uuid`) and `texture` is required for the skull to be generated. | String | |
+| `skull-owner` | Player username of a skull (`player_head`). This (or `uuid`) and `texture` are required for the skull to be generated. | String | |
 | `uuid` | UUID of the skull owner - used instead of `skull-owner` username. | String | |
 | `texture` | You can find this and `signature` from a player's username using [this tool](https://mineskin.org/). | String | |
 | `signature` | Look above | String | |
 | `title` | Title of the item. | String | `written_book{title:"Interesting Book"}` |
 | `author` | Author of the item. | String | `written_book{author:"God"}` |
-| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`. Supports multi-line strings, a built-in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | String list | `` |
+| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. | String list | `written_book{pages=["Page 1:\n\nparagraph 1<br><br>paragraph 2<br><br>paragraph 3", "Page 2"]}` |
 | `enchants` | Enchants of the item. | `enchantName:enchantLevel` | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
 | `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | String list | |
