@@ -1,10 +1,15 @@
-**Description:** Plays a particle effect.
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ParticlesEffect.java)
 
-### Configuration:
+# Description:
+
+Plays a particle effect.
+
+
+
+# Configuration:
+
 | Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+|--------|-------------|---------------|---------------|
 | `particle-name` | the name of the particle that is displayed. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | String | "" |
 | `material` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to use for the particle - if that particle supports material (block, falling dust, item). | String | "" |
 | `count` | The number of particles that are displayed in the effect. | Integer | 5 |
@@ -20,7 +25,10 @@
 
 All particle names can be found at https://goo.gl/5mnajo.
 
-### Example:
+
+
+# Example:
+
 ```yaml
 lavabuff:
     spell-class: ".buff.DummySpell"
