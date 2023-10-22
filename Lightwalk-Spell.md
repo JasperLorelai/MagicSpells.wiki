@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that lights up the player's path.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the player moves.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the player moves.
 
 # Configuration:
 
