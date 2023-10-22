@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that causes the player to hover above the water. It activates flying for the player but prevents them from flying above the water, and deactivates it if they move over land.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever every 20 ticks - hardcoded.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever every 20 ticks - hardcoded.
 
 # Configuration:
 
