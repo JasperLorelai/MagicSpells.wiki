@@ -17,7 +17,8 @@ Buff spell **Uses** increment whenever the player moves.
 
 | Option | Description | Default Value |
 |---|---|---|
-| `platform-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should the platform be made of | `oak_planks` |
+| `platform-type` | [Block Data](Other-Data-Types#block-data) | `oak_planks` |
+| `stair-type` | [Block Data](Other-Data-Types#block-data) | `platform-type` unless it was set to cobblestone or oak planks, in which case it uses according stairs for the platform. |
 | `size` | How big the platform is | `6` |
 
 # Example:
