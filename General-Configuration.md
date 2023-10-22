@@ -22,9 +22,9 @@
 | `enable-tempgrant-perms` | Defines if `tempgrant` permission should be enabled or not. | `true` |
 | `separate-player-spells-per-world` | Whether to create separate spellbooks for a player per world. This would allow you to have different kinds of spell sets per world. | `false` |
 | `allow-cycle-to-no-spell` | The option to let players cycle to "no spell" on any bound item. | `false` |
-| `reverse-bow-cycle-buttons` | Defines if cycling spells while holding a bow should function with reverse buttons - left to cycle, right to cast. | `false` |
+| `reverse-bow-cycle-buttons` | Defines, if cycling spells while holding a bow, should function with reverse buttons - left to cycle, right to cast. | `true` |
 | `cast-bound-bow-spells-from-offhand` | Disables casting triggered by shooting a bow in the offhand. | `false` |
-| `bow-cycle-spells-sneaking` | Defines if bows should cycle spells while the player is sneaking instead. | `false` |
+| `bow-cycle-spells-sneaking` | Defines if bows should cycle spells while the player is sneaking instead. | `true` |
 | `always-show-message-on-cycle` | The option to always show str-spell-change when cycling through spells. | `false` |
 | `only-cycle-to-castable-spells` | This option determines whether the player will be able to scroll through all spells bound to that item, or only the ones that they know. | `true` |
 | `spell-icon-slot` | Defines the slot where to display the spell icon on. | `-1` |
