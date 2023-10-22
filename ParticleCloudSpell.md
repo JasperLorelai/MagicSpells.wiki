@@ -13,7 +13,7 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 | Option | Description | Default Value |
 |---|---|---|
 | `custom-name` | Name that displays above the cloud. | null |
-| `particle-name` | Particle used to make the cloud. | EXPLOSION_NORMAL |
+| **Before Beta 13**: `particle-name`<br>**Since Beta 13**: `particle` | Particle used to make the cloud. | EXPLOSION_NORMAL |
 | `material` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) of the particle. | "" |
 | `size` | Redstone size. | 1 |
 | `dust-color` | Redstone color. | FF0000 |
