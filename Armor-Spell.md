@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that summons armor for the entity.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the entity receives damage while wearing the armor buff.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the entity receives damage while wearing the armor buff.
 
 # Configuration:
 
