@@ -9,6 +9,7 @@
 
 ---
 # General Spells:
+
 * [Bow Spell](BowSpell)
 * [Dummy Spell](DummySpell)
 * [[External Command Spell]]
@@ -22,12 +23,13 @@
 * [Random Spell](RandomSpell)
 * [Targeted Multi Spell](TargetedMultiSpell)
 
-#### [**Back To Top**](#table-of-contents)
+#### [Back To Top](#table-of-contents)
 
 
 
 ---
 # Command Spells:
+
 * [[Admin Teach Spell]]
 * [[Bind Spell]]
 * [[Forget Spell]]
@@ -44,12 +46,15 @@
 * [[Tome Spell]]
 * [[Unbind Spell]]
 
-#### [**Back To Top**](#table-of-contents)
+#### [Back To Top](#table-of-contents)
 
 
 
 ---
-# [Instant Spells:](Instant-Spell)
+# Instant Spells:
+
+> The following spells extend from the [[Instant Spell]].
+
 * [Beam Spell](BeamSpell)
 * [Block Beam Spell](BlockBeamSpell)
 * [Cast At Mark Spell](CastAtMarkSpell)
@@ -87,18 +92,22 @@
 * [[Velocity Spell]]
 * [[Wall Spell]]
 
-#### [**Back To Top**](#table-of-contents)
+#### [Back To Top](#table-of-contents)
 
 
 
 ---
-# [Targeted Spells:](Targeted-Spell)
+# Targeted Spells:
+
+> The following spells extend from the [[Targeted Spell]].
 
 ## External:
 * [Glow Spell](GlowSpell)
 * [[Placeholder API Data Spell]]
 
+
 ## Internal:
+
 * [Age Spell](AgeSpell)
 * [Area Effect Spell](AreaEffectSpell)
 * [[Area Scan Spell]]
@@ -183,17 +192,23 @@
 * [[Volley Spell]]
 * [[Zap Spell]]
 
-#### [**Back To Top**](#table-of-contents)
+#### [Back To Top](#table-of-contents)
 
 
 
 ---
-# [Buff Spells:](Buff-Spell)
+# Buff Spells:
+
+> The following spells extend from the [[Buff Spell]].
+
 
 ## External:
+
 * [[Disguise Spell]]
 
+
 ## Internal:
+
 * [[Armor Spell]]
 * [Carpet Spell](Buff-Carpet-Spell)
 * [[Clarity Spell]]
@@ -223,3 +238,5 @@
 * [Water Walk Spell](Waterwalk-Spell)
 * [Wind Glide Spell](WindGlide-Spell)
 * [Wind Walk Spell](WindWalkSpell)
+
+#### [Back To Top](#table-of-contents)
