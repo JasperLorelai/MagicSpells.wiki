@@ -1,18 +1,24 @@
-**Description:** Plays a Minecraft sound.
-
-* You can use [the Soundboard resource](https://mhaprodigy.uk/soundboard/) to assist you in setting up this effect.
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/SoundEffect.java)
 
-### Configuration:
+# Description:
+
+Plays a Minecraft sound. You can use [the Soundboard resource](https://jasperlorelai.eu/soundboard) to assist you in setting up this effect.
+
+
+
+# Configuration:
+
 | Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+|--------|-------------|---------------|---------------|
 | `sound` | Sound name. Can be a resource pack's sound name. | String | random.pop |
 | `volume` | The volume of the sound. | Float | `1` |
 | `pitch` | The pitch of the sound. (0-2) | Float | `1` |
 | `category` | Define a [sound category](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/SoundCategory.html). | String | master |
 
-### Example:
+
+
+# Example:
+
 ```yaml
 sound:
     spell-class: ".instant.DummySpell"
