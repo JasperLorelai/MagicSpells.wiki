@@ -6,7 +6,7 @@
 
 | Option | Description | Variable Type | Default Value |
 |---|---|---|---|
-| `type` | Block type and its [block data](https://minecraft.fandom.com/wiki/Block_states). Format: `quartz_stairs[waterlogged=true]` | String | fire |
+| `type` | [Block data](Other-Data-Types#block-data) | String | fire |
 | `types` | Block types that will be randomly appearing. | String List | null |
 | `radius` | Radius of the nova. | Integer | `3` |
 | `range` | Display range of the nova. | Integer | `20` |
