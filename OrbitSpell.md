@@ -25,6 +25,7 @@ A targeted spell that creates an orbit rotating around the target.
 | `vert-expand-radius` | How much to expand the orbit radius vertically?. (requires `vert-expand-delay`) | 0 |
 | `horiz-expand-radius` | How much to expand the orbit radius horizontally?. (requires `horiz-expand-delay`) | 0 |
 | `seconds-per-revolution` | How many seconds does the orbit need to make a full circle? | 3 |
+| `follow-yaw` | **Since Beta 13.** When true, the orbit is adjusted as the target changes yaw. If the target rotates counter-clockwise, the orbit will rotate to match. | false |
 | `stop-on-hit-entity` | Should the orbit disappear when it hits an entity? | false |
 | `stop-on-hit-ground` | Should the orbit disappear when it hits the ground? | false |
 | `counter-clockwise` | Should the orbit rotate in a reverse way? | false |
