@@ -79,6 +79,12 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | List | - |
 | `ignored-attributes` | As defined [here](Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
 | `blacklisted-attributes` | As defined [here](Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
+| `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String | - |
+| `strict-enchants` | **Since Beta 13.** When false, enchantments other than those specified on the magic item no longer cause the match to fail. | Boolean | true |
+| `strict-enchant-level` | **Since Beta 13.** With false, items being matched require at least the level of enchantments specified on the magic item, rather than the exact level. | Boolean | true |
+| `strict-durability` | **Since Beta 13.** When false, the magic item requires at least the specified durability, instead of exactly the same amount. | Boolean | true |
+| `strict-block-data` | **Since Beta 13.** When false, the magic item uses `BlockData#matches` instead of strict equality. | Boolean | true |
+
 
 
 ## Ignored Attributes:
@@ -262,7 +268,7 @@ magic-items:
 |---|---|---|
 | `title` | Book title. | String |
 | `author` | Book author. | String |
-| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`. Supports multi-line strings, a built in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | List |
+| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. Supports multi-line strings, a built-in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | List |
 
 
 ```yml
