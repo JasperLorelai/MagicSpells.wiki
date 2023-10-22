@@ -1,11 +1,15 @@
-**Description:** Creates an expanding block nova
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/NovaEffect.java)
 
-### Configuration:
+# Description:
+
+Creates an expanding block nova
+
+
+
+# Configuration:
 
 | Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+|--------|-------------|---------------|---------------|
 | `type` | [Block data](Other-Data-Types#block-data) | String | fire |
 | `types` | Block types that will be randomly appearing. | String List | null |
 | `radius` | Radius of the nova. | Integer | `3` |
@@ -19,7 +23,8 @@
 | `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | Boolean | `true` |
 
 
-### Example:
+# Example:
+
 ```yaml
 nova:
     spell-class: ".instant.DummySpell"
