@@ -36,7 +36,7 @@
 | `updateDirections` | If set to `false`, Entity-bound directions will not update during the Effect. | `true` |
 | `material` | Defines the block type to be used in `BLOCK_CRACK`, `BLOCK_DUST` and `FALLING_DUST`. | `""` |
 | `materialData` | The data value of the material being used. | `0` |
-| `blockData` | A string with [block states](https://minecraft.fandom.com/wiki/Block_states) inside square brackets. | |
+| `blockData` | [Block data](Other-Data-Types#block-data) | |
 | `blockDuration` | Fake block duration. | |
 | `particleCount` | Amount of particles played in one iteration. | `1` |
 | `particleOffsetX` | This can be used to apply x offset to spawned particles. | `0` |
