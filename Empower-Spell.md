@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that increases the spell power of spells cast while it's active by a multiplier.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever a spell's power is modified.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever a spell's power is modified.
 
 # Configuration:
 
