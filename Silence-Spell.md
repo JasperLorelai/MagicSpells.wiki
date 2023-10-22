@@ -15,6 +15,8 @@ A targeted spell that takes away the target's ability to cast spells.
 | `prevent-cast` | Whether to stop the target from casting spells. | Boolean | `true` |
 | `prevent-chat` | Whether to stop the target from using chat. | Boolean | `false` |
 | `prevent-commands` | Whether to stop the target from using commands. | Boolean | `false` |
+| `notify-helper-spells` | **Since Beta 13.** When true, casting such spells that pass the spell filter will display the `str-silenced` message to the caster. | `false` |
+| `notify-passive-spells` | **Since Beta 13.** When true, casting such spells that pass the spell filter will display the `str-silenced` message to the caster. | `false` |
 | `spell-on-denied-cast` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's spell was silenced. | String | null |
 | `spell-on-denied-chat` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's chat was silenced. | String | null |
 | `spell-on-denied-command` | [Sub-spell](Spell-chaining#sub-spells) to cast whenever the target's command was silenced. | String | null |
