@@ -10,8 +10,8 @@ This spell can only be cast by/on players.
 # Description:
 A buff spell that makes the player completely invisible to all entities.
 
-# [Buff Uses:](Buff-Spell#uses)
-The buff spell doesn't have **Uses**.
+# Buff Uses:
+The buff spell doesn't have [Uses](Buff-Spell#uses).
 
 # Configuration:
 | Option | Description | Default Value |
