@@ -36,13 +36,16 @@ Targeted Spell. Spawns an entity at the targeted location.
 | `no-ai` | Should the mob spawn with no ai? | false |
 | `gravity` | Should the mob use gravity? | true |
 | `remove-ai` | Should the mob's ai be removed on spawn? | false |
+| `invulnerable` | **Since Beta 13.** When true, makes the entity invulnerable to all kinds of damage. | false |
 | `remove-mob` | Removes some of the mob's mechanics when it dies (set it to true if you don't know what you're doing) | true |
 | `use-caster-name` | Should the mob use the caster's name? | false |
+| `center-location` | **Since Beta 13.** Centers the spawn location for the entity. | true |
 | `add-look-at-player-ai` | Should the mob constantly look at players? Requires `remove-ai`. | false |
 | `allow-spawn-in-midair` | Can the mob spawn in midair? | false |
 | `nameplate-formatting` | Allow nameplate formatting? | false |
+| `cancel-attack` | **Since Beta 13.** Determines whether or not the attacks done by a spawned entity are canceled when `attack-spell` is specified. | true |
 | `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | "" |
-| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is casted on spawn with the entity or its location as the target if applicable. |  |  
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is cast on spawn with the entity or its location as the target if applicable. |  |  
 | `attributes` | [Attribute list](Other-Data-Types#attributes) for the mob. |  |
 | `potion-effects` | Potion effect list for the mob |  |
 
