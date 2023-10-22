@@ -66,3 +66,39 @@ One of:
 - `tippedarrow`
 - `trident`
 - `witherskull`
+
+
+
+---
+# Color:
+
+May be in formats:
+
+
+## Literal:
+
+Hex number, from `000000` to `FFFFFF` (Red, Green, Blue).
+
+* Integer:
+```yml
+color: 0xffaa00 
+```
+* String:
+```yml
+color_1: "#ffaa00"
+color_2: "c0ffee"
+# Must be in quotes if it starts with # because it'll otherwise be a YAML comment.
+color_3: #ff0000 
+```
+
+
+## Config:
+
+Each component may be in range `[0, 255]`.
+
+```yml
+color:
+  red: 0
+  green: 0
+  blue: 0 
+```
