@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that allows the entity to breathe underwater.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment on `tick-interval`.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment on `tick-interval`.
 
 # Configuration:
 
