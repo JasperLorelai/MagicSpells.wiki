@@ -9,7 +9,7 @@ Plays a title on your screen.
 # Configuration:
 
 | Option | Description | Default Value |
-|---|---|---|
+|--------|-------------|---------------|
 | `fade-in` | Time it takes for the title to fade in. | 10 |
 | `stay` | Duration of the title. | 40 |
 | `fade-out` | Time it takes for the title to fade out. | 10 |
