@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 This spell lets the caster fly through the air, which works the same as creative mode flying.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment every 20 ticks - hardcoded.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment every 20 ticks - hardcoded.
 
 # Configuration Options:
 
