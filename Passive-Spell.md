@@ -48,7 +48,7 @@ triggers:
 | `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items with the [[Cast Items]] format separated by a `\|`. | `true` | `false` | `false` |
 | `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
-| `buff` | Ensures the buff spells specified in `spells` are always active. | | `false` | `false` | `false` |
+| `buff` | Ensures the buff spells specified in `spells` are always active. Non buff spells listed are also casted in such cases. | | `false` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Cast Items]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
