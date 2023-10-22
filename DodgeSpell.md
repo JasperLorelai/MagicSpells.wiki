@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that makes the entity dodge an incoming [[Particle Projectile Spell]].
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the entity dodges a projectile.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the entity dodges a projectile.
 
 # Configuration:
 
