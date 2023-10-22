@@ -23,7 +23,9 @@ Buff spell **Uses** increment whenever the player activates sprint.
 | `acceleration-delay` | Start delay before the first acceleration. | 0 |
 | `acceleration-increase` | Speed increase per acceleration. | 0 |
 | `acceleration-interval` | Interval before each acceleration. | 0 |
+| `icon` | **Since Beta 13.** Toggles effect icon visibility. | true |
 | `hidden` | Toggles particle visibility. | false |
+| `ambient` | **Since Beta 13.** Toggles ambient particle visibility. | false |
 | `power-affects-strength` | Self explanatory. | true |
 
 # Example:
