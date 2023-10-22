@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 A buff spell that allows the entity to reflect spells.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever a spell targets the entity.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever a spell targets the entity.
 
 # Configuration:
 
