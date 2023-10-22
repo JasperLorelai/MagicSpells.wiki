@@ -10,8 +10,8 @@ This spell can be cast by/on all living entities.
 # Description:
 Summon a carpet at the entity's feet. It will follow the entity as it moves. If it jumps, it will move up. If the entity is a player, they can sneak to make it move downwards.
 
-# [Buff Uses:](Buff-Spell#uses)
-Buff spell **Uses** increment whenever the carpet moves.
+# Buff Uses:
+Buff spell [Uses](Buff-Spell#uses) increment whenever the carpet moves.
 
 # Configuration:
 
