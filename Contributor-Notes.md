@@ -15,7 +15,6 @@
   * [GVR Spell Options](#gvr-spell-options)
 - [Area Scan Spell](#area-scan-spell)
 - [New Sub-spell Cast Arguments](#new-sub-spell-cast-arguments)
-- [New Spell Options](#new-spell-options)
 - [Magic/Cast Item Changes](#)
 - [Entity Data Changes](#entity-data-changes)
   * [Mutual Options](#mutual-options)
@@ -24,7 +23,6 @@
   * [Text Display Options](#text-display-options)
 - [Spell Effect Changes](#spell-effect-changes)
 - [Other Changes](#other-changes)
-- [Fixes](#fixes)
 
 
 
@@ -237,54 +235,6 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
 
 ###### [Back to Top](#table-of-contents)
 ---
-# New Spell Options:
-
-* MenuSpell and PlayerMenuSpell `title` now supports MiniMessage.
-* PotionEffectSpell:
-    - `override` (bool, false by default) - When enabled, any spell effects that are applied by the spell override old effects of the same type.
-    - `icon` (bool, true by default) - Defines whether the potion effect should display an icon.
-* ProjectileModifySpell:
-    - `stop` (bool, false by default) - When true, stops all trackers hit by the spell.
-    - `circle-shape` (bool, false by default) - When true, checks the hitbox in a cylinder area.
-    - `affect-enemy-projectiles` (bool, true by default) - Lets you affect enemy projectiles.
-    - `affect-owned-projectiles` (bool, true by default) - Lets you affect projectiles owned by you.
-* BeamSpell:
-    - `vertical-rotation` & `horizontal-rotation` (double, 0 by default) - Rotates the beam on the vertical/horizontal axis in a constant way.
-* AreaEffectSpell:
-    - `horizontal-cone` (double, 0 by default) - Checks the horizontal cone between the AOE location and the target hit.
-    - `ignore-radius` (bool, false by default) - When `true`, it makes the AOE target all entities instead having a radius constraint.
-* SpawnEntitySpell:
-    - `invulnerable` (bool, false by default) - When true, makes the entity invulnerable to all kind of damage.
-    - `cancel-attack` (bool, true by default) - Determines whether or not the attacks done by a spawned entity are cancelled when `attack-spell` is specified.
-    - `center-location` (bool, true by default) - Centers the spawn location for the entity.
-* SilenceSpell:
-    - `notify-helper-spells` & `notify-passive-spells` (bool, false by default) - When true, casting helper or passive spells will display the `str-silenced` message to the caster.
-* PlayerMenuSpell:
-    - Added multi-page support to menus. Added `previous-page-item` and `next-page-item` options for the magic items used for the previous/next buttons in the menu.
-* PortalSpell:
-    - `start-cooldown-teleport` (double, `teleport-cooldown` by default)
-* ProjectileSpell:
-    - `intermediate-hitboxes` & `intermediate-effects` (integer, 0 by default) - How often in ticks to check hitboxes or play spell effects between travelled locations.
-    - `visible` (bool)
-    - `effect-offset` (string in the format: `"x,y,z"`)
-    - Added support for entity effects.
-* ParticleProjectileSpell:
-    - `start-height-check` & `max-height-check` (integer, 10 by default) - Checks how far above the projectile can be when `hug-surface` is set to true. `start-height-check` works only when you cast the projectile. `max-height-check` does the check as the projectile travels.
-* WindwalkSpell:
-    - `enable-max-y` (bool, true by default) - This fixes a bug where you could not set `max-y` to be below Y level 0.
-    - `always-fly` (bool, false by default) - When true, the target of the spell cannot land.
-* WallSpell:
-    - Added `cap-per-entity` (integer, 1 by default).
-    - Removed `distance` as it never worked (use `range` instead).
-* HasteSpell:
-    - `icon` & `ambient` (bool)
-* MagnetSpell:
-    - `remove-item-friction` (bool, false by default)
-
-
-
-###### [Back to Top](#table-of-contents)
----
 # Magic/Cast Item Changes:
 
 - You can now use an existing Magic Items in the place of the material to create a derivative magic item. For example, if there is a Magic Item named `branch` configured as `stick{name:"Branch"}`, you can create a new Magic Item `magic-branch` configured as `branch{fake-glint:true}`, which is the same as doing `stick{name:"Branch",fake-glint:true}`.
@@ -394,16 +344,11 @@ Accepts a key `block` with a Block Data string value.
 
 ## Effect Position Changes:
 
-- PlayerMenuSpell now plays effects in position `disabled` when the menu is closed.
-- SummonSpell will now play effects in effect position `delayed` when the summon is accepted.
-- TreeSpell will now play effects in effect position `special` when generating a tree using `animation-speed: >0`.
 - Added `start-location-height-offset` and `end-location-height-offset` options for the `line`/`trail` effect position.
 
 
 ## Effect Options:
 
-- Refactored [HelixEffect](<https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/HelixEffect.java>) for Effectlib, it's now able to rotate based on pitch/yaw just like CircleEffect.
-- `entity` effect can now play at spell locations.
 - Added `radius` (default: 50 blocks) to `particles` effect so that particles are only shown to players in that radius.
 - Added `duration` (int) in ticks for `entity` effect.
 - Added `drag-entity` (bool, false by default) to `buff`/`orbit` effect positions. If you make an entity effect with buff position, it will spawn the entity each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the `buff`/`orbit` ends.
@@ -456,7 +401,6 @@ test-concatenation:
     str-cast-self: "%var:test_str%"
 ```
 - In `variable-mods-target` the player whose variable is modified is the target's by default. You can now change this by using: `caster:varName =<varMod>`
-- DrainlifeSpell now fires `MagicSpellsEntityRegainHealthEvent` when giving health. This will only present a noticeable difference with third party plugins listening for the event, as well as with the `regainhealth` passive trigger.
 - DisguiseSpell now supports an alternative format for the disguise option. `disguise` can now be a string, using the same format as Lib's Disguises' disguise command, as shown [here](<https://www.spigotmc.org/wiki/lib-s-disguises-using-the-commands/#constructing-a-disguise-using-a-command>). **The old format for disguises is marked for removal.**
 - DataSpell supports non-player entities if the variable the data will be stored to is of a global type.
 - `variablestringequals` condition now supports comparing a variable to a variable, instead of only a variable to a static value.
@@ -468,7 +412,6 @@ test-concatenation:
 - The `givedamage` and `takedamage` triggers no longer fire if the final damage of the event is 0.
 - `fataldamage` trigger now has an optional **TriggerVar**: `fataldamage damageCause,damageCause,...`
 - Added light to the `list` of pathable blocks for spells.
-- WindwalkSpell now restores flight states after ending.
 - Added BlockData variable replacement for `NovaSpell` and `NovaEffect`.
 - Added `height` and `width` to Data spell elements.
 - `ReachSpell`, `BuildSpell`, `MaterializeSpell`, and `ZapSpell` now use block data instead of material for playing break effects.
@@ -484,20 +427,10 @@ test-concatenation:
     add-velocity-instead: false
     power-affects-velocity: true
 ```
-- Refactored `CastListener`. Now also listens for `PrePlayerAttackEntityEvent`, in order to process cast/cycle actions when attacking entities with `cast-on-animate: false`. Additionally, shooting will now only cast `BowSpell` spells.
 - The `reverse-bow-cycle-buttons` and `bow-cycle-spells-sneaking` options in `general.yml` are now `true` by default.
 - All custom recipe ingredient options are no longer limited to material names; they may now be [material tags](<https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/MaterialTags.html>) (singular or a yaml list of them) or magic items in a string/config format (also either singular or a yaml list of values).
 - LoopSpell now properly supports 0 and negative values of `interval`. When `interval` is `<=0`, all of the iterations of the loop are done at once. With negative values of `delay`, the iterations are done immediately, instead of at the beginning of the next tick.
-* Minions can now be targeted by the caster by spells marked as `beneficial`.
-
-
-
-###### [Back to Top](#table-of-contents)
----
-# Fixes:
-
-- The `max-distance` option for `line`/`trail` position effects will now stop displaying after the specified max distance, rather than not displaying the entire effect if the distance between the start and end exceeds the specified `max-distance`.
-- Buff passive trigger is now consistent with its description. `spells` no longer only cast buff spells.
+- Minions can now be targeted by the caster by spells marked as `beneficial`.
 
 
 
