@@ -1,3 +1,7 @@
+# Description:
+
+A spell that once activated stays active for a set duration. The options below extend from the [[Targeted Spell]].
+
 # Configuration:
 
 | Option | Description | Variable Type | Default |
@@ -18,11 +22,11 @@
 
 ## Uses:
 
-Most buff spells have special events which define when a buff **Use** happened. Some buffs, like `DummySpell`, don't. The below options can be used to configure how buff Uses behave. You can use **Uses**, for example, to make the buff last forever (`duration: 0`), but end after it depletes its uses.
+Most buff spells have special events that define when a buff **Use** happened. Some buffs, like `DummySpell`, don't. The below options can be used to configure how buff Uses behave. You can use **Uses**, for example, to make the buff last forever (`duration: 0`), but end after it depletes its uses.
 
 | Option | Description | Variable Type | Default Value |
 |--------|-------------|---------------|---------------|
 | `use-cost` | A string list of [reagents](Other-Data-Types#reagents) required for the buff to remain active. The cost will be charged only when the buff spell's **Uses** is incremented. | String List | null |
 | `use-cost-interval` | Interval defines after how many **Uses** the spell can charge `use-cost`. | Integer | 0 |
 | `num-uses` | Number of **Uses** before the buff spell expires. | Integer | 0 |
-| `spell-on-use-increment` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell **Uses** have been incremented (depends on the buff spell type). This spell will be cast once even if `num-uses` is set to 0. | String | null |
+| `spell-on-use-increment` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell **Uses** has been incremented (depends on the buff spell type). This spell will be cast once even if `num-uses` is set to 0. | String | null |
