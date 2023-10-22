@@ -12,7 +12,7 @@ Allows you to use effectlib effects in your spells (Effectlib is a library that 
 This configuration should be under the `effectlib` configuration section. `effectlib` should be on the same level as `position` and the rest of [[Spell Effects]] options.
 
 | Option | Description | Default Value |
-|---|---|---|
+|--------|-------------|---------------|
 | `class` | Defines the effectlib class. A list of these classes can be found [[here\|List-of-Effectlib-Classes]]. | |
 | `type`| The three types of effects are `delayed`, `instant`, and `repeating`. `delayed` effects are delayed once based on the interval of time specified in the `delay` option. `instant` effects are played once instantly. `repeating` effects are played instantly several times based on the interval of time specified in the `period` option and the number of times specified in the `iterations` option.| `Varies`|
 | `particle` | The name of the particle that is displayed. Use Spigot particle names which can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | `spell_mob` |
