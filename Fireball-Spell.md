@@ -23,7 +23,6 @@ A targeted spell that launches a fireball from the player.
 | `gravity` | Whether or not to apply gravity to the fireball. | false |
 | `no-explosion-effect` | Whether to completely disable the resulting explosion from the fireball. | true |
 | `require-entity-target` | Whether or not to require a target. | false |
-| `do-offset-targeting-corrections` | Whether to correct the targeting when using offset. | true |
 | `use-relative-cast-location-offset` | Whether or not to use relative cast position. | false |
 | `use-absolute-cast-location-offset` | Whether or not to use absolute cast position. | false |
 | `relative-cast-position-offset` | The offset of the fireball relative to the caster. | 0,0,0 |
