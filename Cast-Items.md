@@ -11,7 +11,9 @@ item: magicItemName
 
 # Configuration:
 
-The cast-item format is very simple (JSON in string form): `'itemType{itemData, itemData,...}'. Here's what can you type in `itemData`:
+* The cast item format is very simple (JSON in string form): `'itemType{itemData, itemData, ...}'`.
+* Instead of that format you can also extend existing magic items (e.g. `magicItem`) with `magicItem{itemData, itemData, ...}`.
+* Here's what can you type in `itemData`:
 
 | Data | Description | Variable Type | Example |
 |------|-------------|---------------|---------|
