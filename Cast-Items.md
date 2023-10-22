@@ -37,11 +37,11 @@ The cast-item format is very simple (JSON in string form): `'itemType{itemData, 
 | `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`. Supports multi-line strings, a built in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | String list | `` |
 | `enchants` | Enchants of the item. | `enchantName:enchantLevel` | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
-| `attributes` | A list of strings representing [attribute modification](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#attributes). | String list | |
+| `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | String list | |
 | `lore` | Lore of the item. | String list | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
 | `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". | | |
-| `ignored-attributes` | Documented [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#ignored-attributes). | String list | |
-| `blacklisted-attributes` | Documented [here](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Items#blacklisted-attributes). | String list | |
+| `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
+| `blacklisted-attributes` | Documented [here](Magic-Items#blacklisted-attributes). | String list | |
 | `strict-enchants` | Defines how item matching should behave while enchants are being matched. | Boolean | |
 | `strict-enchant-level` | Defines how item matching should behave while enchants are being matched. | Boolean | |
 
