@@ -10,7 +10,7 @@ Plays a particle effect.
 
 | Option | Description | Variable Type | Default Value |
 |--------|-------------|---------------|---------------|
-| `particle-name` | the name of the particle that is displayed. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | String | "" |
+| `particle-name` | The name of the particle that is displayed. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | String | "" |
 | `count` | The number of particles that are displayed in the effect. | Integer | 5 |
 | `speed` | The speed of the particle | Double | 0.2 |
 | `horiz-spread` | Defines how much the particle is spread horizontally. | Double | 0.2 |
