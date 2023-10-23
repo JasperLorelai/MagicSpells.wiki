@@ -12,6 +12,7 @@ Plays a particle effect.
 |--------|-------------|---------------|---------------|
 | `particle-name` | The name of the particle that is displayed. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | String | "" |
 | `count` | The number of particles that are displayed in the effect. | Integer | 5 |
+| `radius` | **Since Beta 13.** Particles are only shown to players in that radius. | Integer | 50 |
 | `speed` | The speed of the particle | Double | 0.2 |
 | `horiz-spread` | Defines how much the particle is spread horizontally. | Double | 0.2 |
 | `vert-spread` | Defines how much the particle is spread vertically. | Double | 0.2 |
