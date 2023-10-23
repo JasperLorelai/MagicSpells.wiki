@@ -10,7 +10,7 @@ Plays a particle effect.
 
 | Option | Description | Variable Type | Default Value |
 |--------|-------------|---------------|---------------|
-| `particle-name` | The name of the particle that is displayed. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | String | "" |
+| `particle-name` | The name of the particle that is displayed. [List of particle names.](https://minecraft.wiki/w/Particles) | String | "" |
 | `count` | The number of particles that are displayed in the effect. | Integer | 5 |
 | `radius` | **Since Beta 13.** Particles are only shown to players in that radius. | Integer | 50 |
 | `speed` | The speed of the particle | Double | 0.2 |
@@ -19,23 +19,23 @@ Plays a particle effect.
 | `x-spread` | X axis spread. Takes priority over `horiz-spread`. | Double | `horiz-spread` |
 | `y-spread` | Y axis spread. Takes priority over `vert-spread`. | Double | `vert-spread` |
 | `z-spread` | Z axis spread. Takes priority over `horiz-spread`. | Double | `horiz-spread` |
-| `force` | Whether to send the particle to players within an extended range and encourage their client to render it regardless of settings. | Boolean | False |
+| `force` | Whether to send the particle to players within an extended range and encourage their client to render it regardless of settings. Normally it's within 32 blocks, with this enabled it's within 512 blocks. | Boolean | False |
 
 
 ## Dumb formats:
 
-For some reason certain particles use dumb formats to achieve their custom data configurations. List below:
+Some particles have exceptions to how the above values are used in order to configure their custom data:
 
-### `spell_mob` & `spell_mob_ambient`:
+### `entity_effect` & `ambient_entity_effect`:
 
 Coloring these particles requires:
-- `count: 0` - It'll then only spawn one particle. If you need to spawn more, you'll have to make the effect play multiple times, probably by using a Dummy Buff spell, and having the effect on `buff` position, controlling the duration of the particles with the buff's `duration`, and the interval with the `buff` position's `effect-interval: <ticks>`.
-- `speed: 1`
-- `x/y/z-offset` will be used to control the color as (red, green, blue) colors respectively. Values must be up to `1.0`. This means that the value should `color/255`.
+- `count: 0` - It'll then only spawn one particle. If you need to spawn more, you'll have to make the effect play multiple times, probably by using a Dummy Buff spell, and having the effect on the `buff` position, controlling the duration of the particles with the buff's `duration`, and the interval with the `buff` position's `effect-interval: <ticks>`.
+- `speed` - Used to act like values instead of RGBE, where speed acts like an exponent that makes colors brighter or dimmer. The default for this is 128.
+- `x/y/z-offset` will be used to control the color as (red, green, and blue) colors respectively. Values must be up to `1.0`. This means that the value should be `color/255`.
 
 Example below. Note that **since Beta 13**, you don't have to calculate the color as the equation will be understood and calculated by MS. You can find a [color picker here](https://g.co/kgs/fvnExM) - set the `red`, `green`, and `blue` values to the RGB color values.
 ```yml
-particle-name: spell_mob
+particle-name: entity_effect
 count: 0
 speed: 1
 x-spread: red / 255
@@ -48,10 +48,10 @@ z-spread: blue / 255
 
 Coloring these particles requires:
 - `count: 0` - It'll then only spawn one particle. See above for a way to spawn more.
-- `speed: 1`
-- `x-offset` will be used to control the color. Must be up to `1.0`. There are 24 notes and their colors, so the color value should be `note/24`.
-- `y-offset: 0`
-- `z-offset: 0`
+- `speed: 1` - Used as a multiplier for colors.
+- `x-spread` will be used to control the color. Must be up to `1.0`. There are 24 notes and their colors, so the color value should be `note/24`.
+- `y-spread: 0`
+- `z-spread: 0`
 
 
 ![Notes](https://media.discordapp.net/attachments/1079904377571131433/1165806260214583336/latest.png?ex=654830b0&is=6535bbb0&hm=5492cc3803fd21aa764a18f53c8be8a9459905798641b8aab3ae7d5798e5646d "Note colors")
@@ -65,6 +65,14 @@ x-spread: note / 24
 y-spread: 0
 z-spread: 0
 ```
+
+
+### Directional particles:
+
+Some particles have motion. You apply it by having:
+- `count: 0` - It'll only spawn one particle.
+- `speed: 1` - Acts like a multiplier for the motion.
+- `x/y/z-spread` - Moton vector
 
 
 ## Particle-specific options:
