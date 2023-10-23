@@ -72,7 +72,7 @@ One of:
 ---
 # Color:
 
-May be in formats:
+You can find a [color picker tool here](https://g.co/kgs/fvnExM). May be in formats:
 
 ## Literal:
 
