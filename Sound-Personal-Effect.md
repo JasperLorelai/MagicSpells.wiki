@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/SoundPersonalEffect.java)
 
+```yml
+effect: soundpersonal
+```
+
 # Description:
 
 Plays a Minecraft sound to specific targets. You can use [the Soundboard resource](https://jasperlorelai.eu/soundboard) to assist you in setting up this effect.
