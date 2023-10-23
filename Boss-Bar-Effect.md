@@ -1,13 +1,24 @@
-**Description:** Shows a message on the boss bar.
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/BossBarEffect.java)
 
-## Configuration:
+```yml
+effect: bossbar
+```
+
+
+
+# Description:
+
+Shows a message on the boss bar.
+
+
+
+# Configuration:
+
 | Option | Description | Default Value |
-|---|---|---|
+|--------|-------------|---------------|
 | `title` | Title of the boss bar. | "" |
 | `color` | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`. | red |
-| `style` | Case insensitive. Valid style values: `Solid`, `segmented_6`, `segmented_10`, `segmented_12` and `segmented_20`. | solid |
+| `style` | Case insensitive. Valid style values: `solid`, `segmented_6`, `segmented_10`, `segmented_12`, and `segmented_20`. | solid |
 | `variable` | Name of the variable to display on the boss bar. | "" |
 | `max-value` | Max value for the variable. | 100 |
 | `duration` | Duration of the boss bar in server ticks. 0 is indefinite. | 60 |
@@ -19,7 +30,10 @@
 | `visible` | Defines if the boss bar is visible. | true |
 | `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time. | "" |
 
-## Example:
+
+
+# Example:
+
 ```yaml
 bossbar:
     spell-class: ".instant.DummySpell"
