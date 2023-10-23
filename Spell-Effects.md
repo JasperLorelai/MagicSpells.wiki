@@ -104,6 +104,7 @@ The effect types that have a hyperlink include special options that are specific
 **Types:**
 * [`armorstand`](Armorstand-Effect)
 * [`actionbartext`](Action-Bar-Text-Effect)
+* [`blockbreak`](Block-Break-Effect)
 * [`bossbar`](Boss-Bar-Effect)
 * [`broadcast`](Broadcast-Effect)
 * `cloud`- Creates a cloud of smoke, has the `radius` option.
@@ -127,6 +128,7 @@ The effect types that have a hyperlink include special options that are specific
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * `splash` - Plays the effect when a splash potion is thrown.
 * [`title`](Title-Effect)
+* [`toast`](Toast-Effect)
 * [`effectlib`](Effectlib-Effect) - Plays the effect on `position` like normal.
 * `effectlibline` - Use this when you're using `position: line`.
 * `effectlibentity` - Use this effect when you want the effect to follow the entity while playing.
