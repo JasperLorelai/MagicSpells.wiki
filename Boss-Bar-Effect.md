@@ -13,7 +13,9 @@
 | `duration` | Duration of the boss bar in server ticks. 0 is indefinite. | 60 |
 | `progress` | Progress of the boss bar. | 1 |
 | `broadcast` | Defines if this boss bar should be broadcast to all players. | false |
-| `remove` | If true, instead removes the boss bar associated with the namespace key. | false |
+| `use-listener-as-target` | **Since Beta 13.** Determines the recipient of variable replacement. | false |
+| `use-listener-as-default` | **Since Beta 13.** Determines the recipient of variable replacement. | true |
+| `remove` | If true, instead remove the boss bar associated with the namespace key. | false |
 | `visible` | Defines if the boss bar is visible. | true |
 | `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time. | "" |
 
