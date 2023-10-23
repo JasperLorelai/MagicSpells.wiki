@@ -117,7 +117,7 @@ The effect types that have a hyperlink include special options that are specific
 * `lightning` - Creates a lightning strike.
 * [`nova`](Nova-Effect)
 * [`particles`](Particles-Effect)
-* [`particlespersonal`](Particles-Effect) - Same as the `particles` effect, but it is only played to the player targeted by the effect's spell.
+* [`particlespersonal`](Particles-Personal-Effect)
 * [`particlecloud`](Particle-Cloud-Effect)
 * `potion` - Creats a potion effect particles. Has `duration` in ticks and `color` - hex format.
 * `smoketrail` - Creates a trail of smoke. Has the `duration` and `interval` options.
