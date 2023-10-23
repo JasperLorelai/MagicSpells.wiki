@@ -1,5 +1,9 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/BlockBreakEffect.java)
 
+```yml
+effect: blockbreak
+```
+
 > [!WARNING]
 > Introduced in Beta 13.
 
