@@ -124,7 +124,7 @@ The effect types that have a hyperlink include special options that are specific
 * `smoketrail` - Creates a trail of smoke. Has the `duration` and `interval` options.
 * `smokeswirl` - Creates an orbiting swirl of smoke. Has the `duration` option.
 * [`sound`](Sound-Effect)
-* [`soundpersonal`](Personal-Sound-Effect)
+* [`soundpersonal`](Sound-Personal-Effect)
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * `splash` - Plays the effect when a splash potion is thrown.
 * [`title`](Title-Effect)
