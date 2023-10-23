@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/EntityEffect.java)
 
+```yml
+effect: entity
+```
+
+
+
 # Description:
 
 This effect only works on the `projectile` effect position. The effect spawns an entity and teleports along the projectile's path.
