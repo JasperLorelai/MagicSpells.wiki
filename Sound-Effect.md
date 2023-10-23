@@ -1,5 +1,11 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/SoundEffect.java)
 
+```yml
+effect: sound
+```
+
+
+
 # Description:
 
 Plays a Minecraft sound. You can use [the Soundboard resource](https://jasperlorelai.eu/soundboard) to assist you in setting up this effect.
