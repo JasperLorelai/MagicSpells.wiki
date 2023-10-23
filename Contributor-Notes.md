@@ -1,6 +1,6 @@
 > [!NOTE]
 > **To Wiki Contributors:**
-> 
+>
 > Below is the complete changelog for Beta 13. If you want to document something from it or notice that it has been documented, please remove it from this page. Please leave a version notice for the documented item because as of writing we support Beta 11 through 13.
 
 # Table Of Contents:
@@ -13,15 +13,12 @@
     - [Built-in Functions](#built-in-functions)
     - [Extra Functions](#extra-functions)
   * [GVR Spell Options](#gvr-spell-options)
-- [Area Scan Spell](#area-scan-spell)
 - [New Sub-spell Cast Arguments](#new-sub-spell-cast-arguments)
-- [Magic/Cast Item Changes](#)
 - [Entity Data Changes](#entity-data-changes)
   * [Mutual Options](#mutual-options)
   * [Block Display Options](#block-display-options)
   * [Item Display Options](#item-display-options)
   * [Text Display Options](#text-display-options)
-- [Spell Effect Changes](#spell-effect-changes)
 - [Other Changes](#other-changes)
 
 
@@ -139,7 +136,6 @@ You can also use mathematical functions in numeric options (e.g. `damage: "%var:
 | Class | Option and its default |
 |-------|------------------------|
 | `ItemSpray` spell effect | `resolve-force-per-item: false` |
-| `soundpersonal` effect | `resolve-sound-per-player: false`<br>`resolve-pitch-per-player: false`<br>`resolve-volume-per-player: false`<br>`resolve-category-per-player: false` |
 | ClaritySpell | `constant-multiplier: true` |
 | CombustSpell | `constant-fire-tick-damage: true` |
 | ConfusionSpell | `power-affects-radius: true` |
@@ -191,35 +187,6 @@ You can also use mathematical functions in numeric options (e.g. `damage: "%var:
 
 
 ---
-# Area Scan Spell:
-
-New spell capable of searching for blocks within a certain radius and casting spells on them. `location-modifiers` are only checked for the initial block, use `scan-modifiers` for individual block checks.
-```yml
-spell-class: ".targeted.AreaScanSpell"
-```
-| Option | Description | Type | Default |
-|--------|-------------|------|---------|
-| `radius` or `x-radius`, `y-radius` & `z-radius` |  | Integer |  |
-| `inner-radius` or `inner-x-radius`, `inner-y-radius` & `inner-z-radius` |  | Integer |  |
-| `max-blocks` | Max blocks to scan. | Integer |  |
-| `tolerance` | Used when determining what falls into the scanned area when `shape` takes the value of `x_cylinder`, `y_cylinder`, `z_cylinder`, or `ellipsoid`. A value lesser than one is more strict (and thus, less blocks are scanned), while a value greater than one is more lax (and thus, more blocks are scanned). | Float | 1 |
-| `inner-tolerance` | Same as above, but used in the inner radius. |  |  |
-| `absolute-offset` or `relative-offset` | Applies an offset to the area being scanned. | Vector string | `"0,0,0"` |
-| `shape` | Shape of the scan. Supported options are `box`, `x_cylinder`, `y_cylinder`, `z_cylinder`, and `ellipsoid`. | String | `"box"` |
-| `x-variable`, `y-variable` & `z-variable` | If a block is successfully found, its coordinates are saved to the variables specified in these options. This occurs before `location-modifiers` is checked for the block. | String |  |
-| `spell` | Defines a subspell to cast when a block is successfully found. If the subspell supports targeting a location, the block found is supplied as the target. | String |  |
-| `point-blank` | When true, the caster's location is targeted instead. | Bool | `false` |
-| `block-coords` | The blocks scanned when casting the spell are reached by applying an offset to the origin location of the spell. When `block-coords: true`, the origin's coordinates are modified to be block coordinates, eliminating the fractional component of the coordinates. | Bool | `false` |
-| `fail-if-not-found` |  | Bool | `true` |
-| `power-affects-radius` |  | Bool | `true` |
-| `power-affects-max-blocks` |  | Bool | `true` |
-| `blocks` | When defined, any blocks scanned must match at least one of the block data specified. | Block data string list |  |
-| `denied-blocks` | When defined, any blocks scanned must not match any of the block data specified. | Block data string list |  |
-| `scan-modifiers` | Location modifiers checked against each block in the scan. | String list | |
-
-
-
----
 # New Sub-spell Cast Arguments:
 
 Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-arguments>). New arguments:
@@ -230,20 +197,6 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
 | `pass-power` | `pass-power=true` | Defaults to true. |
 | `pass-targeting` | `pass-targeting=true` | Default depends on spell which casted the sub-spell. |
 | `invert` | `invert=false` | Defaults to false. When enabled, the following takes place:<br>- If a caster is present, it becomes an entity target.<br>- If an entity target is present, it becomes the caster.<br>- If both a caster and an entity target exist, `invert: true` swaps them. |
-
-
-
-###### [Back to Top](#table-of-contents)
----
-# Magic/Cast Item Changes:
-
-- You can now use an existing Magic Items in the place of the material to create a derivative magic item. For example, if there is a Magic Item named `branch` configured as `stick{name:"Branch"}`, you can create a new Magic Item `magic-branch` configured as `branch{fake-glint:true}`, which is the same as doing `stick{name:"Branch",fake-glint:true}`.
-- Added support for [MiniMessage](<https://docs.advntr.dev/minimessage/format.html>).
-- Added `strict-enchants` (bool, true by default). When a magic item with `strict-enchants: false` is used to match an item, enchantments other than those specified on the magic item no longer cause the match to fail.
-- Added `block-data` (string) - specifies the block data for an item with BlockDataMeta.
-- Added `strict-enchant-level` (bool, true by default). With `strict-enchant-level: false`, items being matched require at least the level of enchantments specified on the magic item, rather than the exact level.
-- Added `strict-durability` (bool, true by default). When `strict-durability: false`, the magic item requires at least the specified durability, instead of exactly the same amount.
-- Added `strict-block-data` (bool, true by default). When `strict-block-data: false`, the magic item uses BlockData#matches instead of strict equality.
 
 
 
@@ -288,7 +241,7 @@ Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/M
 Either in:
 
 * Angle-axis form:
-* 
+*
 | Option | Description |
 |--------|-------------|
 | `angle` | Float |
@@ -340,36 +293,6 @@ Accepts a key `block` with a Block Data string value.
 
 ###### [Back to Top](#table-of-contents)
 ---
-# Spell Effect Changes:
-
-## Effect Position Changes:
-
-- Added `start-location-height-offset` and `end-location-height-offset` options for the `line`/`trail` effect position.
-
-
-## Effect Options:
-
-- Added `radius` (default: 50 blocks) to `particles` effect so that particles are only shown to players in that radius.
-- Added `duration` (int) in ticks for `entity` effect.
-- Added `drag-entity` (bool, false by default) to `buff`/`orbit` effect positions. If you make an entity effect with buff position, it will spawn the entity each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the `buff`/`orbit` ends.
-- Added `use-listener-as-default` (bool, by default) to `soundpersonal` effect.
-- Added `use-viewer-as-target` & `use-viewer-as-default` (bool, by default) to `bossbar` effect.
-
-
-## New Spell Effects:
-
-- Added `blockbreak` location spell effect (block break cracking). Has options `range` (integer, 32 by default) and `stage` (integer, 0 by default). Breaking stages follow the interval `[0,9]`, and values outside that range reset the cracking overlay.
-- Added the `toast` spell effect. It's that little advancement completion message that pops up like a toast. Here are its options:
-	* `text` - text of the toast.
-	* `frame` - [frame](https://jd.papermc.io/paper/1.20/io/papermc/paper/advancement/AdvancementDisplay.Frame.html) of the toast.
-	* `icon` - icon item, takes a magic item. Defaults to `air`.
-	* `broadcast` - whether the toast should be broadcasted to all players. Defaults to `false`.
-	* `use-viewer-as-target` - whether the viewer of the toast should be used for targeted replacement. Defaults to `false`.
-	* `use-viewer-as-default` - whether the viewer of the toast should be used for default replacement. Defaults to `true`.
-
-
-###### [Back to Top](#table-of-contents)
----
 # Other Changes:
 
 - You can now concatenate and repeat strings in string variable mods using the addition and multiplication operators, respectively.
@@ -413,7 +336,6 @@ test-concatenation:
 - `fataldamage` trigger now has an optional **TriggerVar**: `fataldamage damageCause,damageCause,...`
 - Added light to the `list` of pathable blocks for spells.
 - Added BlockData variable replacement for `NovaSpell` and `NovaEffect`.
-- Added `height` and `width` to Data spell elements.
 - `ReachSpell`, `BuildSpell`, `MaterializeSpell`, and `ZapSpell` now use block data instead of material for playing break effects.
 - Added support for prepending `#` instead of `tag:` to specify tags in string-based spell filters.
 - Added `defaults.yml` file which overrides the hardcoded spell default option values. The spell should be defined as a configuration section, the spell class is the identifier, then you define your own default spell values for the class.
@@ -427,10 +349,7 @@ test-concatenation:
     add-velocity-instead: false
     power-affects-velocity: true
 ```
-- The `reverse-bow-cycle-buttons` and `bow-cycle-spells-sneaking` options in `general.yml` are now `true` by default.
 - All custom recipe ingredient options are no longer limited to material names; they may now be [material tags](<https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/MaterialTags.html>) (singular or a yaml list of them) or magic items in a string/config format (also either singular or a yaml list of values).
-- LoopSpell now properly supports 0 and negative values of `interval`. When `interval` is `<=0`, all of the iterations of the loop are done at once. With negative values of `delay`, the iterations are done immediately, instead of at the beginning of the next tick.
-- Minions can now be targeted by the caster by spells marked as `beneficial`.
 
 
 
