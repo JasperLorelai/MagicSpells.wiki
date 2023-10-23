@@ -1,5 +1,10 @@
 **Plugin Source:** https://github.com/Chronoken/EffectLib
 
+```yml
+effect: effectlib
+```
+
+
 
 # Description:
 
