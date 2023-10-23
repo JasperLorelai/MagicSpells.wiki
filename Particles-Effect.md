@@ -1,4 +1,4 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ParticlesEffect.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/ParticlesPersonalEffect.java)
 
 # Description:
 
@@ -11,25 +11,124 @@ Plays a particle effect.
 | Option | Description | Variable Type | Default Value |
 |--------|-------------|---------------|---------------|
 | `particle-name` | the name of the particle that is displayed. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | String | "" |
-| `material` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to use for the particle - if that particle supports material (block, falling dust, item). | String | "" |
 | `count` | The number of particles that are displayed in the effect. | Integer | 5 |
 | `speed` | The speed of the particle | Double | 0.2 |
 | `horiz-spread` | Defines how much the particle is spread horizontally. | Double | 0.2 |
 | `vert-spread` | Defines how much the particle is spread vertically. | Double | 0.2 |
-| `x-spread` | Defines x axis spread. | Double | 0.2 |
-| `y-spread` | Defines y axis spread. | Double | 0.2 |
-| `z-spread` | Defines z axis spread. | Double | 0.2 |
-| `size` | Defines particle size (currently only supported by the redstone particle). | Double | 1 |
-| `color` | Defines particle color. | String | #ff0000 |
+| `x-spread` | X axis spread. Takes priority over `horiz-spread`. | Double | `horiz-spread` |
+| `y-spread` | Y axis spread. Takes priority over `vert-spread`. | Double | `vert-spread` |
+| `z-spread` | Z axis spread. Takes priority over `horiz-spread`. | Double | `horiz-spread` |
 | `force` | Whether to send the particle to players within an extended range and encourage their client to render it regardless of settings. | Boolean | False |
 
-All particle names can be found at https://goo.gl/5mnajo.
+
+## Dumb formats:
+
+For some reason certain particles use dumb formats to achieve their custom data configurations. List below:
+
+### `spell_mob` & `spell_mob_ambient`:
+
+Coloring these particles requires:
+- `count: 0` - It'll then only spawn one particle. If you need to spawn more, you'll have to make the effect play multiple times, probably by using a Dummy Buff spell, and having the effect on `buff` position, controlling the duration of the particles with the buff's `duration`, and the interval with the `buff` position's `effect-interval: <ticks>`.
+- `speed: 1`
+- `x/y/z-offset` will be used to control the color as (red, green, blue) colors respectively. Values must be up to `1.0`. This means that the value should `color/255`.
+
+Example below. Note that **since Beta 13**, you don't have to calculate the color as the equation will be understood and calculated by MS. You can find a [color picker here](https://g.co/kgs/fvnExM) - set the `red`, `green`, and `blue` values to the RGB color values.
+```yml
+particle-name: spell_mob
+count: 0
+speed: 1
+x-spread: red / 255
+y-spread: green / 255
+z-spread: blue / 255
+```
+
+
+### `note`:
+
+Coloring these particles requires:
+- `count: 0` - It'll then only spawn one particle. See above for a way to spawn more.
+- `speed: 1`
+- `x-offset` will be used to control the color. Must be up to `1.0`. There are 24 notes and their colors, so the color value should be `note/24`.
+- `y-offset: 0`
+- `z-offset: 0`
+
+
+![Notes](https://media.discordapp.net/attachments/1079904377571131433/1165806260214583336/latest.png?ex=654830b0&is=6535bbb0&hm=5492cc3803fd21aa764a18f53c8be8a9459905798641b8aab3ae7d5798e5646d "Note colors")
+
+Example below. Note that **since Beta 13**, you don't have to calculate the color as the equation will be understood and calculated by MS.
+```yml
+particle-name: note
+count: 0
+speed: 1
+x-spread: note / 24
+y-spread: 0
+z-spread: 0
+```
+
+
+## Particle-specific options:
+
+### `redstone`:
+
+| Option | Type | Default Value |
+|--------|------|---------------|
+| `color` | [Color](Other-Data-Types#color) | `ff0000` (red) |
+| `size` | Integer | `1` |
+
+
+### `item_crack`:
+
+| Option | Type |
+|--------|------|
+| `material` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) |
+
+
+### `block_crack`, `falling_dust`, and `block_marker`:
+
+| Option | Type |
+|--------|------|
+| `material` | [Block Data](Other-Data-Types#block-data) |
+
+
+### `dust_color_transition`:
+
+| Option | Type | Default Value |
+|--------|------|---------------|
+| `color` | [Color](Other-Data-Types#color) | `ff0000` (red) |
+| `to-color` | [Color](Other-Data-Types#color) | `000000` (black) |
+| `size` | Integer | `1` |
+
+
+### `vibration`:
+
+| Option | Type | Default Value |
+|--------|------|---------------|
+| `vibration-origin` | Can be: `caster`, `target`, or `position` (effect's `position`). | `position` |
+| `vibration-relative-offset` | [Vector](Other-Data-Types#vector) |  |
+| `vibration-offset` | [Vector](Other-Data-Types#vector) |  |
+| `static-destination` | Boolean | false |
+| `vibration-destination` | Can be: `caster`, `target`, or `position` (effect's `position`). | `position` |
+| `arrival-time` | Integer | `-1` |
+
+
+### `sculk_charge`:
+
+| Option | Type | Default Value |
+|--------|------|---------------|
+| `sculk-charge-rotation` | Float | `0` |
+
+
+### `shriek`:
+
+| Option | Type | Default Value |
+|--------|------|---------------|
+| `shriek-delay` | Integer | `0` |
 
 
 
 # Example:
 
-```yaml
+```yml
 lavabuff:
     spell-class: ".buff.DummySpell"
     duration: 10
