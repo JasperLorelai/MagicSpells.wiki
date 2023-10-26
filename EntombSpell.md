@@ -18,7 +18,7 @@ Targeted Spell. Entombs the target
 | `close-top-and-bottom` | Determines if the top and bottom of the tomb are open or not. | true |
 | `block-destroy-message` | Message to send when someone tries to break the entomb. | "" |
 
-# Spell Default:
+# Example:
 
 ```yaml
 Entomb: 
