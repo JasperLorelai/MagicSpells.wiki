@@ -5,28 +5,42 @@ spell-class: ".buff.ext.DisguiseSpell"
 ```
 
 # Targeting:
+
 This spell can be cast by/on all living entities.
 
-# Description:
-This spell disguises the entity disguise as another entity.
 
-This spell requires [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) which also requires [ProtocolLib](https://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/).
+
+# Description:
+
+This spell disguises the entity disguise as another entity. This spell requires [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) which also requires [ProtocolLib](https://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/).
+
+
 
 # Buff Uses:
+
 The buff spell doesn't have [Uses](Buff-Spell#uses).
+
+
 
 # Configuration:
 
+
+## Before Beta 13:
+
+> [!IMPORTANT]
+> This format may be used in Beta 13 as well, but it has been marked for removal.
+
 | Option | Description | Default Value |
-|---|---|---|
+|--------|-------------|---------------|
 | `player-name` | player name if the disguise entity is a player | "" |
 | `skin-name` | skin name if the disguise entity is a player | player-name |
 | `data` | data used for disguises | 0 |
 | `burning` | Should the disguised entity burn? | false |
 | `glowing` | Should the disguised entity glow? | false |
-| `disguise` | [[Entity Data]] config section | - |
+| `disguise` | [[Entity Data]] config section |  |
 
-# Example:
+
+### Example 1:
 
 ```yaml
 Disguise:
@@ -38,4 +52,25 @@ Disguise:
         type: clayfish
         color: red
         pattern-color: blue
+```
+
+
+## Since Beta 13:
+
+> [!IMPORTANT]
+> The following format was added in Beta 13. The previous may still be used, but it is marked for removal.
+
+| Option | Description |
+|--------|-------------|
+| `disguise` | [Disguise command arguments](https://www.spigotmc.org/wiki/lib-s-disguises-using-the-commands/#constructing-a-disguise-using-a-command) (Find out the appropriate options for a mob with `/dhelp <entityType>`) |
+
+
+### Example 2:
+
+```yaml
+Disguise:
+    spell-class: ".buff.ext.DisguiseSpell"
+    name: "Disguise"
+    toggle: true
+    disguise: "Tropical_Fish setPattern CLAYFISH setPatternColor BLUE setBodyColor RED"
 ```
