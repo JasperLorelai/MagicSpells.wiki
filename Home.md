@@ -11,3 +11,11 @@
 - Learn how to [[chain spells here\|Spell-chaining]].
 - Reload the server using the `/ms reload` [[command\|Commands]].
 - Read the rest of our documentation on the Sidebar to the right.
+
+## Currently Supported Versions:
+
+Here's a list of versions we offer support for
+ The earliest version is documented on the Wiki without version notices.
+- [4.0 Beta 11](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/ba2ed2a43d)
+- [4.0 Beta 12](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/7e23bad82a)
+- [4.0 Beta 13](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/d8c0381) - [Documentation in progress](https://github.com/TheComputerGeek2/MagicSpells/wiki/Contributor-Notes/)
