@@ -6,7 +6,7 @@ spell-class: ".targeted.DataSpell"
 
 # Description:
 
-Targeted spell. Fetches a specific data-element and places it in a variable
+Fetches a specific data element and places it in a variable. Only players can cast this spell. **Since Beta 13** non-players can cast it too if the variable is of a "global" type.
 
 # Configuration Options:
 
