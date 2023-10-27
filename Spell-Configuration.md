@@ -5,11 +5,32 @@ The section covers all base (general) spell options. For individual spell option
 
 
 
-# Configuration files:
+# Configuration Files:
 
 You can configure spells in spell configuration files. A spell file is any file in the `MagicSpells` plugin folder which has a name that starts with `spell` and ends with `.yml` (A [[YAML\|YAML Guide]] file, like `spells-regular.yml`). You can also put spell files in any folder in the `MagicSpells` folder which has a name that starts with `spells` (e.g. `spellsFireMagic`). Subfolders aren't supported.
 
+
+## Mini Spell Files:
+
 You can also make something called "mini spell config", but it's highly restrictive. With this method, mini configs are loaded from any file in `spellconfig` and any folder within it. Mini config files are files where you can only store one spell per file. The file name dictates the spell name, but they have to end with `.yml`. Inside the mini config file, the spell configuration is not under a "spell name" configuration section, but top-level. Only spell configuration is loaded (no variable declaration, etc.).
+
+
+## Default Options:
+
+> [!WARNING]
+> The Defaults file is available **since Beta 13**.
+
+Inside the `defaults.yml` file you can override the hardcoded spell default option values. The spell should be defined as a configuration section, the spell class is the section key. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisivin.spells` may be omitted. Example:
+```yml
+".instant.LeapSpell":
+    rotation: 0
+    upward-velocity: 15
+    forward-velocity: 40
+    client-only: false
+    cancel-damage: true
+    add-velocity-instead: false
+    power-affects-velocity: true
+```
 
 
 
@@ -28,6 +49,7 @@ You can also make something called "mini spell config", but it's highly restrict
 
 | Option | Description | Variable Type | Default Value |
 |--------|-------------|---------------|---------------|
+| `spell-class` | Aside from these general option every class has its own options - you can find them along with their class name in the [[Spell List]]. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisivin.spells` may be omitted. | String |  |
 | `name` | String that gets displayed as spell name when scrolling through a spell list. We call it the external spell name because when listing a spell with this option as a subspell, you wouldn't use this name, but the internal spell name. It supports color codes, but when trying to cast the spell using the cast command, you have to specify the spell in quotations, without color codes. | String | null |
 | `helper-spell` | This option is documented [here](Spell-chaining#sub-spells). | Boolean | false |
 | `always-granted` | If enabled, all players will be taught this spell. For more about permissions check [[this page\|Permissions]] of our wiki. | Boolean | false |
