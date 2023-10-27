@@ -295,11 +295,6 @@ Accepts a key `block` with a Block Data string value.
 ---
 # Other Changes:
 
-- DisguiseSpell now supports an alternative format for the disguise option. `disguise` can now be a string, using the same format as Lib's Disguises' disguise command, as shown [here](<https://www.spigotmc.org/wiki/lib-s-disguises-using-the-commands/#constructing-a-disguise-using-a-command>). **The old format for disguises is marked for removal.**
-- `fataldamage` trigger now has an optional **TriggerVar**: `fataldamage damageCause,damageCause,...`
-- Added light to the `list` of pathable blocks for spells.
-- `ReachSpell`, `BuildSpell`, `MaterializeSpell`, and `ZapSpell` now use block data instead of material for playing break effects.
-
 ## VarMod page:
 
 - You can now concatenate and repeat strings in string variable mods using the addition and multiplication operators, respectively.
@@ -331,15 +326,6 @@ test-concatenation:
     str-cast-self: "%var:test_str%"
 ```
 - In `variable-mods-target` the player whose variable is modified is the target's by default. You can now change this by using: `caster:varName =<varMod>`.
-
-## Modifiers page:
-
-- `variablestringequals` condition now supports comparing a variable to a variable, instead of only a variable to a static value.
-- `potioneffect` condition now supports `<`, `>` and `=` as comparision operators.
-- Added the `overground` condition. Takes an integer as an argument; checks whether the entity is over a solid block within the specified depth.
-- `lightlevel` modifier condition's new format: `lightlevel <type>;>7` - type is optional and be: `any`, `block`, `sky`. It can be omitted (just `>7`), in which case it checks any like it used to.
-- Added `los` (line of sight) modifier condition.
-- Added `velocityactive (velocitySpell)` modifier condition.
 
 
 
