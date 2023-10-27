@@ -1,59 +1,150 @@
-# Custom Recipes
+# Description:
 
 Custom recipes can be defined in the `general.yml` file or any spell file. The main configuration looks like this:
 ```yml
 recipes:
-   randomKey:
-       # (Recipe configuration section)
-       # type: 
+  randomKey:
+    # (Recipe configuration section)
+    # type:
+    # . . .
 ```
 
-### General configuration
+
+
+# Configuration:
+
 | Option | Description |
-|---|---|
-| `type` | Valid types: [`shaped`](#shaped-recipe), [`shapeless`](#shapeless-recipe), [`furnace`](#cooking-recipe), [`smoking`](#cooking-recipe), [`campfire`](#cooking-recipe), [`blasting`](#cooking-recipe), [`stonecutting`](#stonecutter-recipe), and [`smithing`](#smithing-recipe). |
-| `result` | Magic Item |
-| `quantity` | Quantity of the result. |
+|--------|-------------|
+| `type` | See [Recipe types below](#recipe-types). |
 | `group` | A string. This can be used to group recipes in the Recipe Book. For example, all dye recipes are grouped. |
+| `result` | Magic Item in [string](Cast-Items) or [configuration](Magic-Items) format. |
+| `quantity` | Quantity of the result. |
 | `namespace-key` | This key is a string which makes the recipe unique from all other recipes. It has to be lowercase. |
 
-#### Shaped Recipe:
-| Option | Description |
-|---|---|
-| `shape` | Recipe shape is a string list. It should have 3 string elements, every 3 characters long. It's representing a 3x3 shape. Take a look below for an example. |
-| `ingredients ` | Map of the ingredients. Key-value pair, where the key is a shape character, and the value is a material. Unmapped characters usually represent air. |
 
-**Example:**
+## Recipe types:
+
+* `shaped`:
+
+| Option | Description |
+|--------|-------------|
+| `shape` | Recipe shape is a string list. It should have 3 string elements, every 3 characters long. It's representing a 3x3 shape. Take a look below for an example. |
+| `ingredients ` | Map of the ingredients. Key-value pair, where the key is a shape character, and the value is a [Recipe Choice](#recipe-choice). Unmapped characters usually represent air. |
+
+Example:
 ```yml
 shape:
-    - "I#I"
-    - "III"
-    - "III"
+  - "I#I"
+  - "III"
+  - "III"
 ingredients:
-    I: iron_ingot
+  I: iron_ingot
 ```
 
-#### Shapeless Recipe:
-| Option | Description |
-|---|---|
-| `ingredients` | A string list of materials. |
 
-#### Cooking Recipe:
-This represents `smoking`, `campfire` and `blasting` recipes.
+* `shapeless`:
 
 | Option | Description |
-|---|---|
-| `ingredient` | A material. |
-| `experience` | Number of experience points to reward. |
+|--------|-------------|
+| `ingredients` | Map of the ingredients. Key-value pair, where the key is ignored, and the value is a [Recipe Choice](#recipe-choice). |
+```yml
+type: shapeless
+result: written_book
+ingredients:
+  1: book
+  2: inc_sac
+  three: feather
+```
+
+
+* `stonecutter`:
+
+| Option | Description |
+|--------|-------------|
+| `ingredient` | [Recipe Choice](#recipe-choice) |
+
+
+* `smithing`:
+
+| Option | Description |
+|--------|-------------|
+| `base` | [Recipe Choice](#recipe-choice) |
+| `template` | **Since Beta 13, and MC 1.20.** [Recipe Choice](#recipe-choice) |
+| `addition` | [Recipe Choice](#recipe-choice) |
+| `copyNbt` | **Since Beta 13.** `true` by default. Defines whether to copy the NBT from the `base` item to the `result`. |
+
+
+* Cooking recipes - recipe `type` for these may be: `blasting`, `campfire`, `furnace`, or `smoking`.
+
+| Option | Description |
+|--------|-------------|
+| `ingredient` | [Recipe Choice](#recipe-choice) |
+| `experience` | Number (double) of experience points to reward. |
 | `cooking-time` | Server ticks duration. |
 
-#### Stonecutter Recipe:
-| Option | Description |
-|---|---|
-| `ingredient` | A material. |
 
-#### Smithing Recipe:
-| Option | Description |
-|---|---|
-| `base` | A material. |
-| `addition` | A material. |
+
+---
+# Recipe Choice:
+
+> [!WARNING]
+> Before Beta 13, a "Recipe Choice" could only be a material name.
+> ```yml
+> ingredient: stick
+> ```
+> Everything below this alert is only valid since Beta 13.
+
+Recipe Choice defines what items are allowed as ingredients for a recipe in a specific slot. It may either be [Material Tags](#material-tags) or specific [Items](#items).
+
+
+## Material Tags:
+
+### Singular:
+
+```yml
+ingredient: "tag:armor"
+```
+
+
+### List:
+
+Example of a slot that accepts any armor piece. This is the same as the singular `armor` material tag.
+```yml
+ingredient:
+- "tag:helmets"
+- "tag:chestplates"
+- "tag:leggings"
+- "tag:boots"
+```
+
+
+## Items:
+
+Accepts [Magic Items in string format](Cast-Items) and [Magic Item in configuration format](Magic-Items).
+
+### Singular:
+
+Example:
+```yml
+# May be in config format:
+ingredient:
+  type: stick
+  name: "<gold>Magic Twig"
+# Or string format:
+ingredient: 'stick{name: "<gold>Magic Twig"}'
+```
+
+
+### List:
+
+Example of an ingredient which may be a stick named "Magic Twig", **colored gold or red**.
+```yml
+type: stonecutter
+# 
+ingredient:
+# Compact config format:
+- {type: stick, name: "<gold>Magic Twig"}
+# String format:
+- 'stick{name: "<red>Magic Twig"}'
+- ...
+```
