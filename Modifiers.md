@@ -86,10 +86,11 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `inregion` | Passes if the entity is inside the WorldGuard region specified in **ConditionVar** with the format: `world:regionName` |
 | `isnpc` | Passes if the target is an NPC. |
 | `lastdamagetype` | Passes if the entity's last [Damage Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) matches the one specified in **ConditionVar**. |
-| `lastlife` | Checks the alive time of the previous life, which is specified in ticks using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
-| `leaping` | Passes if the entity is in air because its velocity was changed by the leap spell specified in **ConditionVar** (the internal name). |
+| `lastlife` | Checks the lifetime of the previous life, which is specified in ticks using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
+| `leaping` | Passes if the entity is in the air because its velocity was changed by the Leap spell specified in **ConditionVar** (the internal name). |
 | `level` | Checks the user's level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
-| `lightlevel` | Checks the entity's light level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
+| `lightlevel` | Checks the entity's light level using the **ConditionVar** format:  `lightType`[`[operator]`](#operator)`[number]`. `lightType` may only be used **since Beta 13**, and its valid values are: `block`, `sky`, or `any` (default if omitted).  |
+| `los` | **Since Beta 13.** Checks if the caster has a line of sight towards the target. |
 | `loopactive` | Checks if the target currently has a loop active in the spell specified in the **ConditionVar**. |
 | `lookingatblock` | If the entity is looking at the [block](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one block or multiple separated by a comma, with no space after. |
 | `mana` | Checks the player's mana using the **ConditionVar** format:  [`[operator]`](#operator)`[number](%)` |
@@ -111,6 +112,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `openslots` | Check the player's empty inventory slots using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `outside` | Passes if the entity or location has no blocks above it. |
 | `overblock` | Passes if the entity or location has blocks specified in **ConditionVar** using the format: `block;height`. `block` refers to [block data](Other-Data-Types#block-data), and it can be multiple block types separated by a comma, no space after. |
+| `overground` | **Since Beta 13.** Passes if the entity is over a solid block within the specified depth in **ConditionVar**. |
 | `ownedbuffactive` | Passes if the entity has a buff spell active cast by the caster of this modifier. **ConditionVar** accepts an internal name of a buff spell. |
 | `ownedloopactive` | Checks if the target currently has a loop active that was cast by the caster in the spell specified in the **ConditionVar**. |
 | `oxygen` | Check's the entity's oxygen level using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
@@ -119,7 +121,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `playercount` | Checks the server's player count using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `playeronline` | Passes if an online player's username matches the **ConditionVar**. |
 | `pluginenabled` | Passes if a presently enabled plugin's name matches **ConditionVar**. |
-| `potioneffect` | Passes if the entity has an active potion effect that matches the **ConditionVar**'s format: `effectType` or `effectType:potency` |
+| `potioneffect` | Passes if the entity has an active potion effect that matches the **ConditionVar**'s format: `effectType` or `effectType:potency`. **Since Beta 13** potion type and potency can be separated by an [operator for comparison](#operator). |
 | `power` | Checks the spell's power using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `raining` | Passes if it's raining at the entity's location or targeted location. |
 | `receivingredstone` | Checks the targeted location's redstone signal of power using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
@@ -136,7 +138,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `spellselected` | Passes if the currently selected spell of the player's cast/bound item passes the string-based [Spell Filter](Spell-Filter#string-based-filter). |
 | `spelltag` | Passes if this spell's tag matches **ConditionVar**. |
 | `sprinting` | Passes if the player is sprinting. |
-| `storm` | Passes if there's a storm at the entity's location or at the targeted location. |
+| `storm` | Passes if there's a storm at the entity's location or the targeted location. |
 | `swimming` | Passes if the player is swimming. |
 | `targetmaxhealth` | Checks the targeted entity's max health using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `targeting` | Passes if the spell is targeting an entity type that matches at least one element of **ConditionVar**. Valid list: `caster` or an entity type. One type or multiple separated by a comma, with no space after. If nothing is specified it will assume that all types are allowed. |
@@ -147,14 +149,15 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `uptime` | Passes if the time in seconds since the server started is greater than the amount specified in **ConditionVar**. |
 | `variable` | Checks the player's variable using the **ConditionVar** format:  `[varName]`[`[operator]`](#operator)`[number/variableName]` |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's variable. The **ConditionVar** must be the variable name. |
-| `variablestringequals` | Passes if the player's string variable value matches the one specified. **ConditionVar** format: `varName:value` . The value must be a string, with no space character. Value can be "null" to check for empty values. |
+| `variablestringequals` | Passes if the player's string variable value matches the one specified. **ConditionVar** format: `varName:value` . The value must be a string, with no space character. Value can be "null" to check for empty values. **Since Beta 13** it may also be a variable: `varName1:varName2`. |
+| `velocityactive` | **Since Beta 13.** Passes if the entity is in the air because its velocity was changed by the Velocity spell specified in **ConditionVar** (the internal name). |
 | `wearing` | Passes if the player has any of the items specified in **ConditionVar** in any wearable slots. **ConditionVar**'s format `itemFormat,itemFormat,...`, where `itemFormat` follows format: `material:durability\|customName`. `material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), `durability` can be omitted or you can put `*`. If `customName` has spaces, replace them with `__`. |
 | `wearinginslot` | Passes if the player has the item specified in the specific wearable slot. **ConditionVar** format: `slot=itemType`. Valid slot types: `helm` (`hat`, `head`), `chest` (`tunic`), `leg` (`pant`), `boot` (`shoe`, `feet`). `itemType` refers to [material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html). |
 | `wearingprecise` | Passes if the player is wearing the item specified in **ConditionVar** using the [[Cast Items]] format in any of their wearable slots. |
 | `world` | Passes if the entity or targeted location is in the world specified in **ConditionVar**. |
 | `worldguardbooleanflag` | Passes if the top-level region the player is standing in has the **boolean** flag specified in **ConditionVar** set to **TRUE**. |
 | `worldguardmembership` | Passes if the player has membership status in the top-level region the player is standing in. The type of membership must be specified in **ConditionVar** as one of: `owner`, `member`, or `member_only`. |
-| `worldguardstateflag` | Passes if the top-level region the player is standing in has the **state** flag specified in **ConditionVar** set to **ALLOW**. |
+| `worldguardstateflag` | Passes, if the top-level region the player is standing in, has the **state** flag specified in **ConditionVar** set to **ALLOW**. |
 | `yaw` | Checks the entity's yaw value using the **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 
 #### [**Back To Top**](#configuration)
