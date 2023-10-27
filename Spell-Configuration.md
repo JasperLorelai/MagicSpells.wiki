@@ -51,7 +51,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 |--------|-------------|---------------|---------------|
 | `spell-class` | Aside from these general option every class has its own options - you can find them along with their class name in the [[Spell List]]. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisivin.spells` may be omitted. | String |  |
 | `name` | String that gets displayed as spell name when scrolling through a spell list. We call it the external spell name because when listing a spell with this option as a subspell, you wouldn't use this name, but the internal spell name. It supports color codes, but when trying to cast the spell using the cast command, you have to specify the spell in quotations, without color codes. | String | null |
-| `helper-spell` | This option is documented [here](Spell-chaining#sub-spells). | Boolean | false |
+| `helper-spell` | This option is documented [here](Spell-chaining#helper-spells). | Boolean | false |
 | `always-granted` | If enabled, all players will be taught this spell. For more about permissions check [[this page\|Permissions]] of our wiki. | Boolean | false |
 | `permission-name` | It defaults to the internal spell name, but it can be changed to any string. Multiple spells can have the same `permission-name`. For more about permissions visit [[this page\|Permissions]]. | String | Internal spell name |
 | `incantations` | A list of strings that would cast the spell when sent in chat by a player. | String list | null |
