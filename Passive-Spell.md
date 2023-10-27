@@ -8,7 +8,7 @@ spell-class: ".PassiveSpell"
 
 Passive spells are different from the rest of the spells in a way that they cannot be cast by the cast command, by cast items (clicking) or as sub-spells (by another spell like the Multi spell). Instead, Passive spells are considered as [main spells](Spell-chaining#main-spells) and they are only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its sub-spells listed in `spells`.
 
-Based on the trigger specified the sub-spells cast are able to target entities that have caused them. For instance, a `takedamage` trigger fires whenever the caster is attacked. Attaching a pain spell with this trigger will hurt the attacker.
+Based on the trigger specified the sub-spells cast can target entities that have caused them. For instance, a `takedamage` trigger fires whenever the caster is attacked. Attaching a pain spell with this trigger will hurt the attacker.
 
 
 
@@ -48,7 +48,7 @@ triggers:
 | `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items with the [[Cast Items]] format separated by a `\|`. | `true` | `false` | `false` |
 | `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
-| `buff` | Ensures the buff spells specified in `spells` are always active. Non buff spells listed are also casted in such cases. | | `false` | `false` | `false` |
+| `buff` | Ensures the buff spells specified in `spells` are always active. **Since Beta 13** non-buff spells listed are also cast in such cases. | | `false` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Cast Items]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
@@ -56,8 +56,8 @@ triggers:
 | `enchant` | | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html). | `true` | `true` | `false` |
 | `enterbed` | Fires whenever a player enters a bed. | | `true` | `false` | `false` |
-| `equip/unequip` | Fires whenever a player equips or unequips their own armor. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
-| `fataldamage` | Fires whenever an entity is dealt fatal damage. | | `true` | `false` | `false` |
+| `equip/unequip` | Fires whenever a player equips or removes their armor. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
+| `fataldamage` | Fires whenever an entity is dealt fatal damage. | **Since Beta 13**, you can optionally list [damage causes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html): `cause_1\|cause_2\|...` | `true` | `false` | `false` |
 | `fish` | Fires whenever a player is fishing. | Comma separated list of [fishing states](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerFishEvent.State.html) or [entity types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). | `true` | `true` | `true` |
 | `foodlevelchange` | Fires whenever a player's food level changes. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `gamemodechange` | Fires whenever a player's game mode changes. | Comma-separated list of [game modes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html). | `true` | `false` | `false` |
@@ -84,7 +84,7 @@ triggers:
 | `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | | `true` | `false` | `false` |
 | `pickupitem` | Fires whenever a player picks up an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `playeranimate` | Fires whenever a player's arm animates due to performing an action. |  `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
-| `playermove` | Fires whenever a player moves. | Tolerance value that dictates how big a movement has to be in order to activate the passive trigger. | `true` | `false` | `false` |
+| `playermove` | Fires whenever a player moves. | Tolerance value that dictates how big a movement has to be to activate the passive trigger. | `true` | `false` | `false` |
 | `playermovetoblock` | Fires whenever a player moves from one block location to another. | | `true` | `false` | `false` |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. | `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), `action` is a list of [actions](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html) that caused the change in status of the potion effect and `cause` is the [cause](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | `true` | `false` | `false` |
 | `prepareenchant` | Fires whenever a player puts an item in an enchantment table slot. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
@@ -98,7 +98,7 @@ triggers:
 | `rightclickitem` | Fires whenever a player right-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
 | `sheepshear` | Fires whenever a player shears a sheep. | Comma-separated list of [dye colors](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). | `true` | `true` | `false` |
 | `shoot` | Fires whenever an entity shoots a bow. | | `true` | `false` | `false` |
-| `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the book being edited contains a page specified in the **TriggerVar**. | `true` | `false` | `false` |
+| `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the edited book contains a page specified in the **TriggerVar**. | `true` | `false` | `false` |
 | `smith` | Fires whenever a player puts an item in a smithing table slot. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items following the [[Cast items]] format separated by a `\|`. | `true` | `false` | `false` |
 | `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). | `true` | `false` | `false` |
 | `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). |`false` | `false` | `false` |
@@ -133,7 +133,7 @@ An event priority can be appended to your **TriggerVar**. This will let your ser
 | `lowpriority` | Event call is of low importance. |
 | `lowestpriority` | Event call is of very low importance and should be run first, to allow other plugins to customise the outcome further. |
 | `monitorpriority` | Event is listened to purely for monitoring the outcome of an event. |
-| `normalpriority` | Event call is neither important nor unimportant, and maybe run normally. |
+| `normalpriority` | Event call is neither important nor unimportant and may run normally. |
 
 
 
