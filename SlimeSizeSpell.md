@@ -12,7 +12,7 @@ Targeted Spell. Sets slime's size.
 
 | Option | Description | Default Value |
 |---|---|---|
-| `size` | Sets the slime's size through [variable modification](Variable-Modification#varmod). | `=5` |
+| `size` | Modifies the Slime's size through [Assignment](Variable-Modification#assignment) as if it was a numeric variable. | `=5` |
 | `min-size` | Minimum size. | `0` |
 | `max-size` | Maximum size | `20` |
 
@@ -23,5 +23,5 @@ slime:
     spell-class: ".targeted.SlimeSizeSpell"
     cast-item: stick
     cooldown: 15
-    size: =2
+    size: "=2"
 ```
