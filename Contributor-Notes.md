@@ -1,137 +1,14 @@
 > [!NOTE]
 > **To Wiki Contributors:**
 >
-> Below is the complete changelog for Beta 13. If you want to document something from it or notice that it has been documented, please remove it from this page. Please leave a version notice for the documented item because as of writing we support Beta 11 through 13.
+> Below is the changelog for Beta 13. If you want to document something from it or notice that it has been documented, please remove it from this page. Please leave a version notice for the documented item because as of writing we support Beta 11 through 13.
+>
+> After the changelog is documented, we should revisit all options and mark if they support GVR expressions.
 
-# Table Of Contents:
-
-- [GVR](#gvr)
-  * [Unsupported](unsupported)
-  * [Placeholders](#placeholders)
-  * [Functions](#cunctions)
-    - [Operators](#operators)
-    - [Built-in Functions](#built-in-functions)
-    - [Extra Functions](#extra-functions)
-  * [GVR Spell Options](#gvr-spell-options)
-- [New Sub-spell Cast Arguments](#new-sub-spell-cast-arguments)
-- [Entity Data Changes](#entity-data-changes)
-  * [Mutual Options](#mutual-options)
-  * [Block Display Options](#block-display-options)
-  * [Item Display Options](#item-display-options)
-  * [Text Display Options](#text-display-options)
-- [Other Changes](#other-changes)
-
-
-
-###### [Back to Top](#table-of-contents)
 ---
-# GVR:
+# GVR Spell Options:
 
-A long-awaited feature for MagicSpells is **Global Variable Replacement**. Most options now support the ability to hold a dynamic value by using our internal MS placeholders and external (PlaceholderAPI) placeholders for their values. They also support mathematical functions.
-
-
-## Unsupported:
-
-If you're unsure if an option has GVR support, use a placeholder or a (function if the option is numeric) with a predictable value (e.g. `damage: 1 + 1`). If the value resolves to what it should (e.g. 1 heart of damage), then it supports GVR. Otherwise, it will use the default value instead.
-
-Modifiers for sure do not support GVR except for the variable modifier action - because [VariableMod](<https://github.com/TheComputerGeek2/MagicSpells/wiki/Variable-Modification#varmod>) supports them.
-```yml
-- always variable test_num;=%var:base_damage% + power^2
-```
-
-While options where you specify a spell name most likely do not support GVR, their cast arguments do. Here's an example of the `args` argument.
-```yml
-# Doesn't work
-spell-on-hit: %var:spellName%
-# Does work
-spell-on-hit-entity: message(args=["%a sent you a kiss"])
-```
-
-
-## Placeholders:
-
-Here's a list of MS placeholders:
-- Required parameters are in `<>`, optional are in `[]`.
-- PAPI placeholders can be resolved by non-player entities - the expansion does its own logic for such cases.
-- Variable placeholders do not work for non-player entities unless the variable is of a global type.
-- You cannot put MS placeholders inside each other. One must end before another is specified. You can however put PAPI's inner placeholders inside each other (e.g. `%a_{b_{c}}%`). [MS has a PAPI Expansion](<https://github.com/JasperLorelai/Expansion-MagicSpells>) with which you can do something like: `str-cast-self: %papi:ms_cooldown_now_{ms_selectedspell},0% seconds left`
-
-| Format | Description |
-|--------|-------------|
-| `%var:<varName>:[precision]%` | Return the recipient's variable value. `precision` defines decimal places. |
-| `%castervar:<varName>:[precision]%` | Same as above, but the recipient is always the caster. |
-| `%targetvar:<varName>:[precision]%` | Same as above, but the recipient is always the target. |
-| `%playervar:<player>:<varName>:[precision]%` | `player` can be a username of a player. |
-| `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or with the new `args` subspell argument (e.g. `spell: spellName(args=[1.5, "test"])`). |
-| `%papi:<placeholder>%` | Return the placeholder's value parsed against the recipient. Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
-| `%casterpapi:<placeholder>%` | Same as above, but the recipient is always the caster. |
-| `%targetpapi:<placeholder>%` | Same as above, but the recipient is always the target. |
-| `%playerpapi:<player>:<placeholder>%` | `player` can be a username of a player. |
-| `%a` | Caster's name. This can only be used in string/text options. |
-| `%t` | Target's name. This can only be used in string/text options. |
-| `power` | Spell's power. This can only be used in numeric options. |
-
-
-
-## Functions:
-
-You can also use mathematical functions in numeric options (e.g. `damage: "%var:base_damage% + power^2"`). We use [exp4j](<https://www.objecthunter.net/exp4j/>) for this.
-
-
-### Operators:
-
-| Name | Example |
-|------|---------|
-| Addition | `2 + 2` |
-| Subtraction | `2 - 2` |
-| Multiplication | `2 * 2` |
-| Division | `2 / 2` |
-| Exponents | `2 ^ 2` |
-| Unary Minus & Plus (Sign Operators) | `+2 - (-2)` |
-| Modulo | `2 % 2` |
-
-
-### Built-in Functions:
-
-| Name | Function |
-|------|----------|
-| Absolute value | `abs` |
-| Arc cosine | `acos` |
-| Arc sine | `asin` |
-| Arc tangent | `atan` |
-| Cubic root | `cbrt` |
-| Nearest upper integer | `ceil` |
-| Cosine | `cos` |
-| Hyperbolic cosine | `cosh` |
-| Euler's number raised to the power (e^x) | `exp` |
-| Nearest lower integer | `floor` |
-| Logarithmus naturalis (base e) | `log` |
-| Logarithm (base 10) | `log10` |
-| Logarithm (base 2) | `log2` |
-| Sine | `sin` |
-| Hyperbolic sine | `sinh` |
-| Square root | `sqrt` |
-| Tangent | `tan` |
-| Hyperbolic tangent | `tanh` |
-| Signum function | `signum` |
-
-
-### Extra Functions:
-
-| Function | Description |
-|----------|-------------|
-| `rand(x,y)` | Generate a random number from x to y. |
-| `prob(p,x,y)` | A random (p%) chance to return x, else return y. |
-| `min(x,y)` | Return the minimum of x or y. |
-| `max(x,y)` | Return the maximum of x or y. |
-| `select(v,x,y,z)` | If `v < 0`, return x, if `v = 0` return y, if `v > 0` return z. |
-
-
-## GVR Spell Options:
-
-<details>
-
-<summary>Here's a list of spell options added that configure GVR behaviour in spells.</summary>
+Here's a list of spell options added that configure GVR behaviour in spells.</summary>
 
 | Class | Option and its default |
 |-------|------------------------|
@@ -182,25 +59,8 @@ You can also use mathematical functions in numeric options (e.g. `damage: "%var:
 | WindglideSpell | `constant-height: true`<br>`constant-velocity: true` |
 | WindwalkSpell | `constant-max-y: true`<br>`constant-fly-speed: true`<br>`constant-max-altitude: true` |
 
-</details>
 
 
-
----
-# New Sub-spell Cast Arguments:
-
-Read about what [Cast Arguments are here](<https://github.com/TheComputerGeek2/MagicSpells/wiki/Cast-arguments>). New arguments:
-| Name | Example | Description |
-|------|---------|-------------|
-| `args` | `args=[1, 2.5, "text"]` | Arguments can then be fetched with the `%arg` [placeholder](#GVR). |
-| `targeting` | `targeting=normal` | The option changes how a subspell is casted in regards to targeting an entity and/or location. The possible values are: `normal`, `entity_from_location`, `entity`, `location`, and `none` (without target). `normal` is the default value where targeting is determined automatically, with priority: `entity_from_location` -> `entity` -> `location` -> `none`, depending on whether the targeting option applies to the spell used in the subspell. |
-| `pass-power` | `pass-power=true` | Defaults to true. |
-| `pass-targeting` | `pass-targeting=true` | Default depends on spell which casted the sub-spell. |
-| `invert` | `invert=false` | Defaults to false. When enabled, the following takes place:<br>- If a caster is present, it becomes an entity target.<br>- If an entity target is present, it becomes the caster.<br>- If both a caster and an entity target exist, `invert: true` swaps them. |
-
-
-
-###### [Back to Top](#table-of-contents)
 ---
 # Entity Data Changes:
 
@@ -288,45 +148,3 @@ Accepts a key `block` with a Block Data string value.
 | `see-through` | Boolean |
 | `default-background` | Boolean |
 | `alignment` | Can be [one of these](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TextDisplay.TextAlignment.html). |
-
-
-
-###### [Back to Top](#table-of-contents)
----
-# Other Changes:
-
-## VarMod page:
-
-- You can now concatenate and repeat strings in string variable mods using the addition and multiplication operators, respectively.
-```yml
-variables:
-    test_str:
-        type: playerstring
-        permanent: false
-    test_str_2:
-        type: playerstring
-        permanent: false
-
-test-repeat:
-    spell-class: ".instant.DummySpell"
-    variable-mods-cast:
-        - test_str =abc
-        - test_str *3
-    # abcabcabc
-    str-cast-self: "%var:test_str%"
-
-test-concatenation:
-    spell-class: ".instant.DummySpell"
-    variable-mods-cast:
-        - test_str =abc
-        - test_str +def
-        - test_str_2 =ghi
-        - test_str +%var:test_str_2%
-    # abcdefghi
-    str-cast-self: "%var:test_str%"
-```
-- In `variable-mods-target` the player whose variable is modified is the target's by default. You can now change this by using: `caster:varName =<varMod>`.
-
-
-
-###### [Back to Top](#table-of-contents)
