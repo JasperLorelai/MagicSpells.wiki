@@ -176,7 +176,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 ## Actions:
 
 | Action | Description | Value |
-|---|---|---|
+|--------|-------------|-------|
 | `required` or `require` | If the condition fails to pass, the spell will fail. | None |
 | `denied` or `deny` | If the condition passes, the spell will fail. | None |
 | `power` or `empower` or `multiply` | If the condition passes, the Spell Power will be multiplied by the amount specified in **Value**. | Spell Power (Float) |
@@ -189,7 +189,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `cast` | If the condition passes, the spell specified in **Value** will be cast. | Internal Spell Name |
 | `castinstead` | If the condition passes, the spell specified in **Value** will be cast instead of this spell. | Internal Spell Name |
 | `variable` | If the condition passes, the variable modification specified in **Value** will be done. | [[VarMod\|Variable-Modification#variable-modifier-action]] |
-| `string` | If the condition passes, the string variable specified in **Value** will be set to the value also specified there. This action is a shorthand for: `variable stringVar;=newValue` | Format: `stringVar newValue`. |
+| `string` | If the condition passes, the string variable specified in **Value** will be set to the new value. | Format: `stringVar newValue`. |
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
