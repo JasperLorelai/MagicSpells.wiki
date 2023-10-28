@@ -70,7 +70,7 @@ Can be `true` (default) or `false`.
 > [!WARNING]
 > Added in **Beta 13**.
 
-Can be `true` or `false`. The default depends on the spell which cast the sub-spell.
+Can be `true` or `false`, or a [string expression](Expression#string) with those values. The default depends on the spell which cast the sub-spell.
 
 
 
@@ -79,22 +79,25 @@ Can be `true` or `false`. The default depends on the spell which cast the sub-sp
 > [!WARNING]
 > Added in **Beta 13**.
 
-Create spell arguments passed to the sub-spell. Arguments can then be fetched with the `%arg` placeholder. The value should be a JSON array of strings (e.g. `args=[1, 2.5, "text"]`).
+Create spell arguments passed to the sub-spell. Arguments can then be fetched with the [`%arg` placeholder](Expression#placeholders). The value should be a JSON array of strings (e.g. `args=[1, 2.5, "text"]`). Each element may be a [string expression](Expression#string).
 
 
 
 ## `power`:
 
-**Default: 1.** Define with how much spell power should the spell be cast.
+* **Default: 1.** Define with how much spell power should the spell be cast.
+* **Since Beta 13** the value may be a [function expression](Expression#function).
 
 
 
 ## `delay`:
 
-Delay in server ticks after which to cast the spell.
+* Delay in server ticks after which to cast the spell.
+* **Since Beta 13** the value may be a [function expression](Expression#function).
 
 
 
 ## `chance`:
 
-Chance for the spell to cast, 0-100.
+* Chance for the spell to cast, 0-100.
+* **Since Beta 13** the value may be a [function expression](Expression#function).
