@@ -1,81 +1,295 @@
-**This section explains how to properly configure entity data section in spells.**
+# Description:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `size` | Sets the size of the entity (slime and pufferfish size) | 0 |
-| `baby` | Spawns baby version of the entity | false |
-| `tamed` | Spawns tamed version of the entity | false |
-| `angry` | Spawns angry version of the entity | false |
-| `chested` | Spawns chested version of the entity | false |
-| `powered` | Spawns powered version of the entity | false |
-| `saddled` | Spawns saddled version of the entity | false |
-| `sheared` | Spawns sheared version of the entity | false |
-| `material` | Defines the material. | "" |
-| `type` | Defines entity type. | "" |
-| `color` | Defines the entity color. | "" |
-| `pattern-color` | Defines the pattern color. | "" |
-| `style` | Defines the entity style | "" |
-| `entity` | Defines the entity type | "" |
+Entity data is a configuration section with data needed to summon an entity.
 
-**Supported entities and how options affect them:**
 
-| Entity | Options |
-|---|---|
-| `player` | - |
-| `wither_skeleton` | - |
-| `zombie_villager` | - |
-| `creeper` | `powered` - makes the creeper powered |
-| `villager` | `type` - sets the villager profession |
-| `sheep` | `color` - sets the sheep color <br> `sheared` - makes the sheep sheared |
-| `rabbit` | `type` - sets the rabbit type |
-| `wolf` | `color` - sets the wolf's collar color <br> `tamed` - makes the wolf tamed <br> `angry` - makes the wolf angry |
-| `pig` | saddled - makes the pig saddled |
-| `iron_golem` | - |
-| `mooshroom` | - |
-| `magma_cube` | `size` - sets the magma cube size |
-| `ocelot` | - |
-| `snow_golem` | - |
-| `wither` | - |
-| `ender_dragon` | - |
-| `horse` | `color` - sets the horse color <br> `style` - sets the horse style <br> `saddled` - makes the horse wear a saddle |
-| `skeleton_horse` | `saddled` - makes the horse wear a saddle |
-| `zombie_horse` | `saddled` - makes the horse wear a saddle |
-| `mule` | `chested` - makes the mule wear chests |
-| `donkey` | `chested` - makes the mule wear chests |
-| `elder_guardian` | - |
-| `slime` | `size` - sets the slime size |
-| `cod` | - |
-| `salmon` | - |
-| `pufferfish` | `size` - sets the pufferfish size |
-| `tropical_fish` | `type` - sets the fish pattern <br> `color` - sets the fish base color <br> `pattern-color` - sets the pattern color |
-| `llama` | `color` - sets the llama color <br> `material` - sets the decor material |
-| `polar_bear` | - |
-| `armor_stand` | `small` - makes the armor stand small <br> `has-arms` - should the armor stand have arms? <br> `marker` - should it be a marker? (meaning it has a very small collision box) <br> `visible` - should the armor stand be visible? <br> `has-base-plate` - should the armor stand have its base plate? <br> `head-angle` - head angle <br> `body-angle` - body angle <br> `left-arm-angle` - left arm angle <br> `right-arm-angle` - right arm angle <br> `left-leg-angle` - left leg angle <br> `right-leg-angle` - right leg angle |
-| `bat` | - |
-| `blaze` | - |
-| `dolphin` | - |
-| `enderman` | `material` - sets the item in its hands |
-| `ghast` | - |
-| `guardian` | - |
-| `illusioner` | - |
-| `vindicator` | - |
-| `evoker` | - |
-| `skeleton` | - |
-| `spider` | - |
-| `cave_spider` | - |
-| `giant` | - |
-| `zombie` | `baby` - makes the zombie a baby |
-| `zombie_pigman` | - |
-| `silverfish` | - |
-| `witch` | - |
-| `endermite` | - |
-| `shulker` | - |
-| `cow` | - |
-| `chicken` | - |
-| `squid` | - |
-| `parrot` | `type` - sets the parrot variant |
-| `turtle` | - |
-| `phantom` | `size` - sets the size of the phantom |
-| `drowned` | - |
-| `falling_block` | `material` - sets the falling block material |
-| `item` | `material` - sets the item material |
+
+# Configuration:
+
+| Option | Description |
+|--------|-------------|
+| `entity` | String with a case insensitive [Entity Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html). |
+| `relative-offset` | [Vector](Other-Data-Types#vector) |
+| `baby` | `true` or `false`, applicable to [Ageable](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Ageable.html) entities. |
+
+
+## Entity Specific Configuration:
+
+<details>
+<summary><code>dropped_item</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) |
+</details>
+
+
+
+<details>
+<summary><code>falling_block</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) |
+</details>
+
+
+
+<details>
+<summary><code>armor_stand</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `small` | Boolean | `false` |
+| `has-arms` | Boolean | `true` |
+| `marker` | Boolean | `false` |
+| `visible` | Boolean | `true` |
+| `has-base-plate` | Boolean | `true` |
+| `head-angle` | [Vector](Other-Data-Types#vector) |  |
+| `body-angle` | [Vector](Other-Data-Types#vector) |  |
+| `left-arm-angle` | [Vector](Other-Data-Types#vector) |  |
+| `right-arm-angle` | [Vector](Other-Data-Types#vector) |  |
+| `left-leg-angle` | [Vector](Other-Data-Types#vector) |  |
+| `right-leg-angle` | [Vector](Other-Data-Types#vector) |  |
+</details>
+
+
+
+<details>
+<summary><code>donkey</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `saddled` | Boolean | `false` |
+</details>
+
+
+
+<details>
+<summary><code>mule</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `saddled` | Boolean | `false` |
+</details>
+
+
+
+<details>
+<summary><code>creeper</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `powered` | Boolean | `false` |
+</details>
+
+
+
+<details>
+<summary><code>slime</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `size` | Integer | 0 |
+</details>
+
+
+
+<details>
+<summary><code>enderman</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) |
+</details>
+
+
+
+<details>
+<summary><code>pig</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `saddled` | Boolean | `false` |
+</details>
+
+
+
+<details>
+<summary><code>sheep</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `sheared` | Boolean | `false` |
+| `color` | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html) |  |
+</details>
+
+
+
+<details>
+<summary><code>wolf</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `anrgy` | Boolean | `false` |
+| `tamed` | Boolean | `false` |
+| `color` | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html) |  |
+</details>
+
+
+
+<details>
+<summary><code>mushroom_cow</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/MushroomCow.Variant.html) |
+</details>
+
+
+
+<details>
+<summary><code>horse</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `saddled` | Boolean | `saddled` |
+| `chested` | Boolean | `false` |
+| `color` | [Horse Color](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Horse.Color.html) |  |
+| `style` | [Horse Style](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Horse.Style.html) |  |
+</details>
+
+
+
+<details>
+<summary><code>rabbit</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `type` | [Rabbit Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Rabbit.Type.html) |
+</details>
+
+
+
+<details>
+<summary><code>llama</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `color` | [Llama Color](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Llama.Color.html) |
+| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) |
+| `saddled` | Boolean | `false` |
+</details>
+
+
+
+<details>
+<summary><code>parrot</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Parrot.Variant.html) |
+</details>
+
+
+
+<details>
+<summary><code>villager</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `type` | [Villager Profession](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Villager.Profession.html) |
+</details>
+
+
+
+<details>
+<summary><code>phantom</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `size` | Integer | 0 |
+</details>
+
+
+
+<details>
+<summary><code>pufferfish</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `size` | Integer | 0 |
+</details>
+
+
+
+<details>
+<summary><code>tropical_fish</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `color` | [Color](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html) |
+| `pattern-color` | [Pattern Color](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html) |
+| `type` | [Pattern](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TropicalFish.Pattern.html) |
+</details>
+
+
+
+<details>
+<summary><code>cat</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `type` | [Cat Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Cat.Type.html) |
+</details>
+
+
+
+<details>
+<summary><code>panda</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `main-gene` | [Panda Gene](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Panda.Gene.html) |
+| `hidden-gene` | [Panda Gene](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Panda.Gene.html) |
+</details>
+
+
+
+<details>
+<summary><code>trader_llama</code></summary>
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| `saddled` | Boolean | `false` |
+</details>
+
+
+
+<details>
+<summary><code>fox</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `type` | [Fox Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Fox.Type.html) |
+</details>
+
+
+
+<details>
+<summary><code>axolotl</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Axolotl.Variant.html) |
+</details>
+
+
+
+<details>
+<summary><code>frog</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Frog.Variant.html) |
+</details>
