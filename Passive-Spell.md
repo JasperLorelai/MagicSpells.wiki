@@ -99,11 +99,11 @@ triggers:
 | `shoot` | Fires whenever an entity shoots a bow. | | `true` | `false` | `false` |
 | `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the edited book contains a page specified in the **TriggerVar**. | `true` | `false` | `false` |
 | `smith` | Fires whenever a player puts an item in a smithing table slot. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items following the [[Cast items]] format separated by a `\|`. | `true` | `false` | `false` |
-| `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). | `true` | `false` | `false` |
-| `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). |`false` | `false` | `false` |
-| `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. | String-based [Spell Filter](Spell-Filter#string-based-filter). | `false` | `false` | `false` |
-| `spelltarget` | Fires whenever an entity has targeted another entity with a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). | `true` | `true` | `false` |
-| `spelltargeted` | Fires whenever an entity has been targeted by another entity with a spell. | String-based [Spell Filter](Spell-Filter#string-based-filter). | `true` | `true` | `false` |
+| `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
+| `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#string). |`false` | `false` | `false` |
+| `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. | String-based [Spell Filter](Spell-Filter#string). | `false` | `false` | `false` |
+| `spelltarget` | Fires whenever an entity has targeted another entity with a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `true` | `false` |
+| `spelltargeted` | Fires whenever an entity has been targeted by another entity with a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `true` | `false` |
 | `startfly` | Fires whenever a player starts flying. | | `true` | `false` | `false` |
 | `startglide` | Fires whenever an entity starts gliding. | | `true` | `false` | `false` |
 | `startsneak` | Fires whenever a player starts sneaking. | | `true` | `false` | `false` |
