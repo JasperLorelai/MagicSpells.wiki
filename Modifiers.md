@@ -135,7 +135,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `slotselected` | **ConditionVar** format:  [`[operator]`](#operator)`[number]` |
 | `sneaking` | Passes if the player is sneaking. |
 | `spellcaststate` | Passes if this spell's cast state matches **ConditionVar**. |
-| `spellselected` | Passes if the currently selected spell of the player's cast/bound item passes the string-based [Spell Filter](Spell-Filter#string-based-filter). |
+| `spellselected` | Passes if the currently selected spell of the player's cast/bound item passes the string-based [Spell Filter](Spell-Filter#string). |
 | `spelltag` | Passes if this spell's tag matches **ConditionVar**. |
 | `sprinting` | Passes if the player is sprinting. |
 | `storm` | Passes if there's a storm at the entity's location or the targeted location. |
