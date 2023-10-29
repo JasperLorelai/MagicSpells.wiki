@@ -14,20 +14,19 @@ Based on the trigger specified the sub-spells cast can target entities that have
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
-| `chance` | The likelihood that the passive spell will cast its sub-spells. | `100` |
-| `delay` | The amount of time in ticks the passive spell will wait before casting spells. | -1 |
-| `can-trigger` | [Target list](Valid-Target-List#mixed) | `players` |
-| `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | `true` |
-| `cast-without-target` | If the trigger event contains a targeted entity or location of the event, this controls if the passive's sub-spells should target them. | `false` |
-| `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | `false` |
-| `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | `false` |
-| `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | `false` |
-| `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | `false` |
-| `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | `false` |
-| `triggers` | A list of triggers that the passive spell will attach itself to. | Empty |
-| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. | Empty |
+| Option | Description | Variable Type | Default Value |
+|---|---|---|---|
+| `chance` | The likelihood that the passive spell will cast its sub-spells. | Float | `100` |
+| `delay` | The amount of time in ticks the passive spell will wait before casting spells. | Integer | -1 |
+| `can-trigger` | [Target list](Valid-Target-List#mixed) | String List | `players` |
+| `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | Boolean | `true` |
+| `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | Boolean | `false` |
+| `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | Boolean | `false` |
+| `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | Boolean | `false` |
+| `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` |
+| `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | Boolean | `false` |
+| `triggers` | A list of triggers that the passive spell will attach itself to. | String List | Empty |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. | String List | Empty |
 
 
 
