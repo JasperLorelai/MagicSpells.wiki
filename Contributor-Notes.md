@@ -1,14 +1,9 @@
 > [!NOTE]
 > **To Wiki Contributors:**
 >
-> Below is the changelog for Beta 13. If you want to document something from it or notice that it has been documented, please remove it from this page. Please leave a version notice for the documented item because as of writing we support Beta 11 through 13.
->
-> After the changelog is documented, we should revisit all options and mark if they support GVR expressions.
+> Below a list of undocumented Beta 13 features. If you want to document something from it, please remove it from this page. Please leave a version notice for the documented item because as of writing we support Beta 11 through 13. After this list, we should revisit all options and mark if they support GVR expressions.
 
----
-# GVR Spell Options:
-
-Here's a list of spell options added that configure GVR behaviour in spells.</summary>
+Here's a list of spell options added that configure GVR behaviour in spells.
 
 | Class | Option and its default |
 |-------|------------------------|
@@ -58,93 +53,3 @@ Here's a list of spell options added that configure GVR behaviour in spells.</su
 | WallSpell | `power-affects-wall-width: true`<br>`power-affects-wall-height: true`<br>`power-affects-wall-duration: true` |
 | WindglideSpell | `constant-height: true`<br>`constant-velocity: true` |
 | WindwalkSpell | `constant-max-y: true`<br>`constant-fly-speed: true`<br>`constant-max-altitude: true` |
-
-
-
----
-# Entity Data Changes:
-
-- Added `glowing` (bool).
-* Added `color` to Shulker in entity data ([list](<https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html>)).
-- Added entity types: `block_display`, `item_display`, and `text_display`. This refers to the new [Display entities added in 1.19.4](<https://minecraft.wiki/w/Display>).
-
-**Below are new options related to Display entities.**
-
-
-## Mutual Options:
-
-| Option | Description |
-|--------|-------------|
-| `transformation` | Config section with options from the [Transformation config](#transformation-config) below. |
-| `interpolation-duration` | Integer |
-| `interpolation-delay` | Integer |
-| `view-range` | Float |
-| `shadow-radius` & `shadow-strength` | Float |
-| `height` & `width` | Float |
-| `billboard` | Can be [one of these](<https://jd.papermc.io/paper/1.20/org/bukkit/entity/Display.Billboard.html>). |
-| `glow-color-override` | Color |
-| `brightness` | Config section with Integer options `block` & `sky`. |
-
-
-#### Transformation config:
-
-| Option | Description |
-|--------|-------------|
-| `left-rotation` | Config section with options from the [Rotation Matrix config](#rotation-matrix-config) below. |
-| `right-rotation` | Config section with options from the [Rotation Matrix config](#rotation-matrix-config) below. |
-| `translation` | Either a string `"x,y,z"` or a config section with those keys. |
-| `scale` | Either a string `"x,y,z"` or a config section with those keys. |
-
-
-#### Rotation Matrix config:
-
-Either in:
-
-* Angle-axis form:
-*
-| Option | Description |
-|--------|-------------|
-| `angle` | Float |
-| `axis` | Either a string `"x,y,z"` or a config section with those keys. |
-
-* **Quaternion form**, which accepts either a string `"x,y,z,w"`, a config section with those keys, or a list with 4 items.
-```yml
-# Config
-...-rotation:
-  x: #x
-  y: #y
-  z: #z
-  w: #w
-# List
-...-rotation:
-  - #x
-  - #y
-  - #z
-  - #w
-```
-
-
-## Block Display Options:
-
-Accepts a key `block` with a Block Data string value.
-
-
-## Item Display Options:
-
-| Option | Description |
-|--------|-------------|
-| `item` | Magic Item |
-| `item-display-transform` |  Can be [one of these](https://jd.papermc.io/paper/1.20/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html). |
-
-
-## Text Display Options:
-
-| Option | Description |
-|--------|-------------|
-| `line-width` | Integer |
-| `background` | Hex color, but with support for Alpha `#AARRGGBB`. |
-| `text-opacity` | Integer |
-| `shadow` | Boolean |
-| `see-through` | Boolean |
-| `default-background` | Boolean |
-| `alignment` | Can be [one of these](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TextDisplay.TextAlignment.html). |
