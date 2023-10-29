@@ -1,10 +1,12 @@
-The **Spell Filter** is used to refer to a group of spells. If the filter is empty, all spells pass it.
+# Description:
 
-The reference of spell tags below refers to a general spell option `tags` which can be a list of strings (e.g. `tags: ["Admin"]`).
+* The **Spell Filter** is used to refer to a group of spells. If the filter is empty, all spells pass it.
+* The reference of spell tags below refers to a general spell option `tags` which can be a list of strings (e.g. `tags: ["Admin"]`).
+* The filter does **not** support [Expressions](Expression) from **Beta 13**.
 
 
 
-## Config-based filter:
+# Config:
 
 | Option | Description |
 |--------|-------------|
@@ -15,7 +17,7 @@ The reference of spell tags below refers to a general spell option `tags` which 
 
 
 
-## String-based filter:
+# String:
 
 - Follows the format: `"allowedSpell,!disallowedSpell,tag:allowedTag,!tag:disallowedTag"`
 - **Since Beta 13**, you may use `#` instead of `tag:` to denote a tag. E.g. `"allowedSpell,!disallowedSpell,#allowedTag,!#disallowedTag"`
