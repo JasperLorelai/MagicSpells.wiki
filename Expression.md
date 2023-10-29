@@ -52,7 +52,7 @@ String expressions support [placeholder](#placeholders) text replacement. Additi
 # Function:
 
 > [!WARNING]
-> This is only possible **since Beta 13**.
+> This is only possible **since Beta 13**. In older versions, it has to be an unchanging "constant" value.
 
 Function expression evaluates into one numeric output. Note: we use [exp4j](https://www.objecthunter.net/exp4j/) for this.
 An additional `power` [placeholder](#placeholders) is possible to use in these expressions, which refers to spell power (e.g. `damage: "4 * power"`).
