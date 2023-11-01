@@ -4,19 +4,28 @@
 spell-class: ".instant.ConfusionSpell"
 ```
 
+
+
 # Description:
 
 Instant spell. Causes nearby monsters to attack each other.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | The radius of the spell. | 10 |
+
+# Configuration:
+
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|--------|-------------|------|---------|
+| `radius` | The radius of the spell. | Double | `10` |
+| `power-affects-radius` | **Since Beta 13** Defines expression evaluation behaviour. | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 confusion:
   spell-class: ".instant.ConfusionSpell"
   description: Cause nearby monsters to attack each other.
