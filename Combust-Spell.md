@@ -17,14 +17,14 @@ A targeted spell that sets the target on fire.
 **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
-|--------|-------------|------|---------|
-| `fire-ticks` | How long the target should burn. (in ticks) | `100` |
-| `fire-tick-damage` | How much damage should be dealt each damage tick. | `1` |
-| `prevent-immunity` | If this is true, the temporary damage immunity given to a player upon taken damage will not be given for this spell. | `true` |
-| `check-plugins` | If this is true, the spell will attempt to check other plugins for pvp restrictions. | `true` |
-| `power-affects-fire-ticks` | Self-explanatory. | `true` |
-| `power-affects-fire-tick-damage` | Self-explanatory. | `true` |
-| `constant-fire-tick-damage` | **Since Beta 13** Defines expression evaluation behaviour. | `true` |
+|:-------|:------------|:----:|:-------:|
+| `fire-ticks` | How long the target should burn. (in ticks) | Integer | `100` |
+| `fire-tick-damage` | How much damage should be dealt each damage tick. | Double | `1` |
+| `prevent-immunity` | If this is true, the temporary damage immunity given to a player upon taken damage will not be given for this spell. | Boolean | `true` |
+| `check-plugins` | If this is true, the spell will attempt to check other plugins for pvp restrictions. | Boolean | `true` |
+| `power-affects-fire-ticks` |  | Boolean | `true` |
+| `power-affects-fire-tick-damage` |  | Boolean | `true` |
+| `constant-fire-tick-damage` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
 
 
 
