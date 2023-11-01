@@ -26,13 +26,13 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever a damage spell is cast wit
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* This spell supports [Spell Filter](Spell-Filter#config) options.
+* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `damage-multiplier` | A number to multiply spell damage by. If you want to reduce spell damage, this number should be less than 1. | Float | `1.5` |
 | `constant-damage-multiplier` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
-|| This spell supports [[Spell Filter]] options. ||
 
 
 
