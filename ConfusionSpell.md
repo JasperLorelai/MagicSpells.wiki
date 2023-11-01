@@ -17,9 +17,9 @@ Instant spell. Causes nearby monsters to attack each other.
 **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
-|--------|-------------|------|---------|
+|:-------|:------------|:----:|:-------:|
 | `radius` | The radius of the spell. | Double | `10` |
-| `power-affects-radius` | **Since Beta 13** Defines expression evaluation behaviour. | `true` |
+| `power-affects-radius` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
 
 
 
@@ -33,7 +33,7 @@ confusion:
   cooldown: 20
   radius: 10
   cost:
-      - mana 30
+    - mana 30
   str-cost: 30 mana
   str-cast-self: You cause nearby monsters to become confused and attack each other.
 ```
