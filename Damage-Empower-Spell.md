@@ -4,24 +4,41 @@
 spell-class: ".buff.DamageEmpowerSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can be cast by/on all living entities.
 
+
+
 # Description:
+
 A buff spell that modifies the damage of spells.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment whenever a damage spell is cast with the buff active.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `damage-multiplier` | A number to multiply spell damage by. If you want to reduce spell damage, this number should be less than 1. | 1.5 |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `damage-multiplier` | A number to multiply spell damage by. If you want to reduce spell damage, this number should be less than 1. | Float | `1.5` |
+| `constant-damage-multiplier` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
 || This spell supports [[Spell Filter]] options. ||
 
+
+
 # Example:
-```yaml
+
+```yml
 Damage-Empower:
     spell-class: ".buff.DamageEmpowerSpell"
     damage-multiplier: 1.5
