@@ -32,8 +32,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `block-types-to-throw` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to throw. If this is not defined, it will throw all solid blocks except bedrock. | String |  | `false` |
 | `block-types-to-remove` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to remove completely. If this is not defined, it will remove all non-solid blocks. | String |  | `false` |
 
-note what supports gvr then done
-make a list of all pages and tick off which one was reformatted ig
+
 
 # Example:
 
