@@ -4,25 +4,34 @@
 spell-class: ".targeted.DotSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that deals damage over time to a specified target.
 
+
+
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `delay` | Defines the delay before the first damage is dealt. | Integer | `1` |
 | `interval` | Defines the interval of each damage dealt, in server ticks. | Integer | `20` |
 | `duration` | Defines the duration of the spell, in server ticks. | Integer | `200` |
 | `damage` | Defines the amount of damage per hit. | Float | `2` |
+| `power-affects-multiplier` | **Since Beta 13.** | Boolean | `true` |
 | `prevent-knockback` | Defines if the spell should cause knockback. | Boolean | `false` |
-| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
-| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
+| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  |
+| `damage-type` | Defines the [damage cause](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
+
+
 
 # Example:
 
-```yaml
+```yml
 dot:
     spell-class: ".targeted.DotSpell"
     damage: 1
