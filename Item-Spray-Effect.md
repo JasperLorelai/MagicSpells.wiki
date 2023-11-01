@@ -14,18 +14,21 @@ Spawns in a spray of items. The items cannot be picked up. They are removed afte
 
 # Configuration:
 
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
 | Option | Description | Variable Type | Default Value |
 |--------|-------------|---------------|---------------|
-| `type` | A material to drop. | String | "" |
-| `amount` | Defines the number of items to drop. | Integer | 15 |
-| `duration` | Defines the lifetime of the dropped items. | Integer | 10 |
-| `force` | Defines the spread of the dropped items. | Double | 1 |
+| `type` | A material to drop. | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |  |
+| `amount` | Defines the number of items to drop. | Integer | `15` |
+| `duration` | Defines the lifetime of the dropped items. | Integer | `10` |
+| `force` | Defines the spread of the dropped items. | Double | `1` |
+| `resolve-force-per-item` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
 
 
 
 # Example:
 
-```yaml
+```yml
 effects:
     eff1:
         position: projectile
