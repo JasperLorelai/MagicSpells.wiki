@@ -4,27 +4,38 @@
 spell-class: ".targeted.FarmSpell"
 ```
 
+
+
 # Description:
 
 Targeted Spell. Make crops grow around the target location.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `crop-type` | The [crop type](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to grow if the farmland is empty. | wheat |
-| `radius` | Radius of the growth. | 3 |
-| `growth` | Growth value. | 1 |
-| `targeted` | If set to false, the growth location will be set to the player's current location. | false |
-| `grow-wart` | Whether the spell should grow warts. | false |
-| `grow-wheat` | Whether the spell should grow wheat. | true |
-| `grow-carrots` | Whether the spell should grow carrots. | true |
-| `grow-potatoes` | Whether the spell should grow potatoes. | true |
-| `grow-beetroot` | Whether the spell should grow beetroot. | false |
 
-# Spell Default:
+# Configuration:
 
-```yaml
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `crop-type` | The [crop type](Other-Data-Types#block-data) to grow if the farmland is empty. | String | `"wheat"` |
+| `resolve-crop-type-per-crop` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
+| `radius` | Radius of the growth. | Integer | `3` |
+| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` |
+| `growth` | Growth value. | Integer | `1` |
+| `resolve-growth-per-crop` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
+| `targeted` | If set to false, the growth location will be set to the player's current location. | Boolean | `false` |
+| `grow-wart` | Whether the spell should grow warts. | Boolean | `false` |
+| `grow-wheat` | Whether the spell should grow wheat. | Boolean | `true` |
+| `grow-carrots` | Whether the spell should grow carrots. | Boolean | `true` |
+| `grow-potatoes` | Whether the spell should grow potatoes. | Boolean | `true` |
+| `grow-beetroot` | Whether the spell should grow beetroot. | Boolean | `false` |
+
+
+
+# Example:
+
+```yml
 farm:
     spell-class: ".targeted.FarmSpell"
     name: farm
