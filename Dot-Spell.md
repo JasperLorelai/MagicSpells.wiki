@@ -22,7 +22,7 @@ A targeted spell that deals damage over time to a specified target.
 | `interval` | Defines the interval of each damage dealt, in server ticks. | Integer | `20` |
 | `duration` | Defines the duration of the spell, in server ticks. | Integer | `200` |
 | `damage` | Defines the amount of damage per hit. | Float | `2` |
-| `power-affects-multiplier` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-damage` | **Since Beta 13.** | Boolean | `true` |
 | `prevent-knockback` | Defines if the spell should cause knockback. | Boolean | `false` |
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  |
 | `damage-type` | Defines the [damage cause](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
