@@ -7,20 +7,6 @@ Here's a list of spell options added that configure GVR behaviour in spells.
 
 | Class | Option and its default |
 |-------|------------------------|
-| `ItemSpray` spell effect | `resolve-force-per-item: false` |
-| ClaritySpell | `constant-multiplier: true` |
-| CombustSpell | `constant-fire-tick-damage: true` |
-| ConfusionSpell | `power-affects-radius: true` |
-| DamageEmpowerSpell | `constant-damage-multiplier: true` |
-| DestroySpell | `resolve-damage-per-block: false`<br>`resolve-velocity-per-block: false`<br>`resolve-max-height-per-block: false`<br>`resolve-velocity-type-per-block: false` |
-| DodgeSpell | `constant-distance: true` |
-| DotSpell | `power-affects-damage: true` |
-| DowseSpell | `power-affects-radius: true` |
-| DrainlifeSpell | `power-affects-amount: true` |
-| EmpowerSpell | `constant-multiplier: true` |
-| EntombSpell | `power-affects-duration: true` |
-| ExplodeSpell | `power-affects-explosion-size: true`<br>`power-affects-damage-multiplier: true` |
-| FarmSpell | `power-affects-radius: true`<br>`resolve-growth-per-crop: false`<br>`resolve-crop-type-per-crop: false` |
 | FireballSpell | `power-affects-damage-multiplier: true`<br>`power-affects-no-explosion-damage: true` |
 | FlamewalkSpell | `constant-radius: true`<br>`constant-fire-ticks: true` |
 | ForcebombSpell | `power-affects-force: true` |
