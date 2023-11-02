@@ -4,23 +4,30 @@
 spell-class: ".targeted.EntombSpell"
 ```
 
+
+
 # Description:
 
-Targeted Spell. Entombs the target
+Targeted Spell. Entombs the target.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block-type` | [Block material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) used for the tomb. | glass |
-| `duration` | Duration of the entomb (in ticks). | 20 |
-| `allow-breaking` | If the target is allowed to break the tomb. | true |
-| `close-top-and-bottom` | Determines if the top and bottom of the tomb are open or not. | true |
-| `block-destroy-message` | Message to send when someone tries to break the entomb. | "" |
+
+# Configuration:
+
+| Option | Description | Type | Default | Supports Expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `block-type` | [Block data](Other-Data-Types#block-data) used for the tomb. | String | `"glass"` | `true` |
+| `duration` | Duration of the entomb (in ticks). | Integer | `20` | `true` | `true` |
+| `power-affects-duration` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `allow-breaking` | If the target is allowed to break the tomb. | Boolean | `true` | `false` |
+| `close-top-and-bottom` | Determines if the top and bottom of the tomb are open or not. | Boolean | `true` | `true` |
+| `block-destroy-message` | Message to send when someone tries to break the entomb. | String |  | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 Entomb: 
     spell-class: ".targeted.EntombSpell"
     name: Entomb
