@@ -4,30 +4,39 @@
 spell-class: ".targeted.DrainlifeSpell"
 ```
 
+
+
 # Description:
 
 Spell used to drain resources from the target.
 
+
+
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `take-type` | Valid values: `health`, `mana`, `hunger`, `experience`. | String | `health` |
-| `give-type` | What should be given to the caster. | String | `health` |
-| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
-| `take-amt` | Amount to take from the target. | Float | `2` |
-| `give-amt` | The amount to give to the caster. | Float | `2` |
-| `animation-speed` | The speed of the spell effect. A smaller number is faster. | Integer | `2` |
-| `instant` | Defines if the caster should receive the effect instantly or wait until the animation brings them to the caster. | Boolean | `true` |
-| `ignore-armor` | Ignores armor. | Boolean | `true` |
-| `check-plugins` | Whether to attempt to check other plugins for PvP restrictions. | Boolean | `true` |
-| `show-spell-effect` | Whether to show the animated smoke moving from target to caster. | Boolean | `true` |
-| `avoid-damage-modification` | Whether the damage of this spell shouldn't be modified by any spells. | Boolean | `true` |
-| `spell-on-animation` | [Sub-spell](Spell-chaining#sub-spells) to cast when the animation reaches the caster. | String | Empty |
-| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports Expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `take-type` | Valid values: `health`, `mana`, `hunger`, `experience`. | String | `"health"` | `true` |
+| `give-type` | What should be given to the caster. | String | `"health"` | `true` |
+| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  | `true` |
+| `take-amt` | Amount to take from the target. | Float | `2` | `true` |
+| `give-amt` | The amount to give to the caster. | Float | `2` | `true` |
+| `animation-speed` | The speed of the spell effect. A smaller number is faster. | Integer | `2` | `true` |
+| `instant` | Defines if the caster should receive the effect instantly or wait until the animation brings them to the caster. | Boolean | `true` | `true` |
+| `ignore-armor` | Ignores armor. | Boolean | `true` | `true` |
+| `check-plugins` | Whether to attempt to check other plugins for PvP restrictions. | Boolean | `true` | `true` |
+| `show-spell-effect` | Whether to show the animated smoke moving from target to caster. | Boolean | `true` | `true` |
+| `avoid-damage-modification` | Whether the damage of this spell shouldn't be modified by any spells. | Boolean | `true` | `true` |
+| `spell-on-animation` | [Sub-spell](Spell-chaining#sub-spells) to cast when the animation reaches the caster. | String |  | `false` |
+| `damage-type` | Defines the [damage cause](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` | `true` |
+
+
 
 # Example:
-```yaml
+
+```yml
 drainlife:
     spell-class: ".targeted.DrainlifeSpell"
     name: drainlife
