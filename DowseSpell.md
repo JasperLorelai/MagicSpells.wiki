@@ -4,24 +4,34 @@
 spell-class: ".instant.DowseSpell"
 ```
 
+
+
 # Description:
 
 Instant spell. Finds blocks or entities in a certain radius
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block-type` | The [block type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to find. Overrides entity-type. | "" |
-| `entity-type` | The [entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) to find | "" |
-| `str-not-found` | The message that is displayed when the block is not found. | No dowsing target found. |
-| `radius` | The search radius. Affected by Spell Power | 4 |
-| `set-compass` | Whether to set the compass target to the found block/entity. | true |
-| `rotate-player` | Whether to rotate the player to face the found block/entity. | true |
+
+# Configuration:
+
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+
+| Option | Description | Type | Default | Supports Expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `block-type` | The [block type](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to find. Overrides entity-type. | String |  | `false` |
+| `entity-type` | Can be either `player`, `player:<playerName>`, or [entity type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary) to find. | String |  | `false` |
+| `str-not-found` | The message that is displayed when the block is not found. | String | `"No dowsing target found."` | `false` |
+| `radius` | The search radius. Affected by Spell Power | Integer | `4` | `true` |
+| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `set-compass` | Whether to set the compass target to the found block/entity. | Boolean | `true` | `true` |
+| `rotate-player` | Whether to rotate the player to face the found block/entity. | Boolean | `true` | `true` |
+
+
 
 # Examples:
 
-```yaml
+```yml
 dowse:
     spell-class: ".instant.DowseSpell"
     name: dowse
@@ -41,7 +51,7 @@ dowse:
     str-not-found: No iron ore found nearby.
 ```
 
-```yaml
+```yml
 mob_dowse:
     spell-class: ".instant.DowseSpell"
     name: mobdowse
