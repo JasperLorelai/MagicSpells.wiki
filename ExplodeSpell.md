@@ -4,27 +4,37 @@
 spell-class: ".targeted.ExplodeSpell"
 ```
 
+
+
 # Description:
 
 Targeted Spell. Creates an explosion at the targeted location.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `explosion-size` | Size of the explosion. | 4 |
-| `backfire-chance` | Backfire chance. | 0 |
-| `damage-multiplier` | Damage multiplier. | 0 |
-| `add-fire` | Whether fire should be added into the explosion. | false |
-| `simulate-tnt` | Whether the explosion should simulate tnt. | true |
-| `ignore-cancelled` | Whether a cancelled explosion should be ignored. | false |
-| `prevent-block-damage` | Whether the explosion should prevent blocks from taking damage. | false |
-| `prevent-player-damage` | Whether the explosion should prevent players from taking damage. | false |
-| `prevent-animal-damage` | Whether the explosion should prevent animals from taking damage. | false |
 
-# Spell Default:
+# Configuration:
 
-```yaml
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `explosion-size` | Size of the explosion. | Float | `4` |
+| `power-affects-explosion-size` | **Since Beta 13.** | Boolean | `true` |
+| `backfire-chance` | Backfire chance. | Integer | `0` |
+| `damage-multiplier` | Damage multiplier. | Float | `0` |
+| `power-affects-damage-multiplier` | **Since Beta 13.** | Boolean | `true` |
+| `add-fire` | Whether fire should be added into the explosion. | Boolean | `false` |
+| `simulate-tnt` | Whether the explosion should simulate tnt. | Boolean | `true` |
+| `ignore-cancelled` | Whether a cancelled explosion should be ignored. | Boolean | `false` |
+| `prevent-block-damage` | Whether the explosion should prevent blocks from taking damage. | Boolean | `false` |
+| `prevent-player-damage` | Whether the explosion should prevent players from taking damage. | Boolean | `false` |
+| `prevent-animal-damage` | Whether the explosion should prevent animals from taking damage. | Boolean | `false` |
+
+
+
+# Example:
+
+```yml
 explode:
     spell-class: ".targeted.ExplodeSpell"
     name: explode
