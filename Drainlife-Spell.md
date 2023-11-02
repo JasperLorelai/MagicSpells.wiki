@@ -23,6 +23,7 @@ Spell used to drain resources from the target.
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  | `true` |
 | `take-amt` | Amount to take from the target. | Float | `2` | `true` |
 | `give-amt` | The amount to give to the caster. | Float | `2` | `true` |
+| `power-affects-amount` | **Since Beta 13.** | Boolean | `true` |
 | `animation-speed` | The speed of the spell effect. A smaller number is faster. | Integer | `2` | `true` |
 | `instant` | Defines if the caster should receive the effect instantly or wait until the animation brings them to the caster. | Boolean | `true` | `true` |
 | `ignore-armor` | Ignores armor. | Boolean | `true` | `true` |
