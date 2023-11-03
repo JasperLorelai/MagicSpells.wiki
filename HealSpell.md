@@ -4,24 +4,33 @@
 spell-class: ".targeted.HealSpell"
 ```
 
+
+
 # Description:
 
 Targeted Spell that heals the target.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `heal-amount` | Defines the amount of health to heal. | `10` |
-| `heal-percent` | Defines the percentage of health to heal. | `0` |
-| `check-plugins` | Defines if the spell should emit events for other plugins to check. | `true` |
-| `cancel-if-full` | Defines if the spell should heal even if full health. | `true` |
-| `ignore-if-full` | **Since Beta 13.** Defines whether the spell should ignore targets at full health. | `false` |
-| `str-max-health` | Defines a message to be sent if the target is at max health. | %t is already at max health. |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `heal-amount` | Defines the amount of health to heal. | Double | `10` | `true` |
+| `power-affects-heal-amount` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `heal-percent` | Defines the percentage of health to heal. | Double | `0` | `true` |
+| `check-plugins` | Defines if the spell should emit events for other plugins to check. | Boolean | `true` | `true` |
+| `cancel-if-full` | Defines if the spell should heal even if full health. | Boolean | `true` | `true` |
+| `ignore-if-full` | **Since Beta 13.** Defines whether the spell should ignore targets at full health. | String | `false` | `true` |
+| `str-max-health` | Defines a message to be sent if the target is at max health. | String | `"%t is already at max health."` | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 heal: 
     spell-class: ".targeted.HealSpell"
     name: heal
