@@ -4,26 +4,36 @@
 spell-class: ".targeted.GeyserSpell"
 ```
 
+
+
 # Description:
 
 Targeted spell. Create a block geyser that shoots your enemy into the air.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `geyser-type` | [Block data](Other-Data-Types#block-data) | `water` |
-| `damage` | Damage dealt by the geyser. | `0` |
-| `velocity` | Velocity applied to the entity. | `10` |
-| `geyser-height` | Height of the geyser. | `4` |
-| `animation-speed` | The animated speed of the geyser. | `2` |
-| `ignore-armor` | Should the spell's damage ignore armor? | `false` |
-| `check-plugins` | Should the spell check damage-related plugins? | `true` |
-| `avoid-damage-modification` | Should the spell avoid damage modification? | `false` |
 
-# Spell Default:
+# Configuration:
 
-```yaml
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `geyser-type` | [Block data](Other-Data-Types#block-data) | String | `"water"` |
+| `damage` | Damage dealt by the geyser. | Double | `0` |
+| `power-affects-damage` | **Since Beta 13.** | Boolean | `true` |
+| `velocity` | Velocity applied to the entity. | Double | `10` |
+| `power-affects-velocity` | **Since Beta 13.** | Boolean | `true` |
+| `geyser-height` | Height of the geyser. | Integer | `4` |
+| `animation-speed` | The animated speed of the geyser. | Integer | `2` |
+| `ignore-armor` | Should the spell's damage ignore armor? | Boolean | `false` |
+| `check-plugins` | Should the spell check damage-related plugins? | Boolean | `true` |
+| `avoid-damage-modification` | Should the spell avoid damage modification? | Boolean | `false` |
+
+
+
+# Example:
+
+```yml
 geyser:
     spell-class: ".targeted.GeyserSpell"
     name: geyser
