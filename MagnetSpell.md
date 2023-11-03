@@ -10,22 +10,27 @@ Instant spell. A spell that pulls nearby items to you.
 
 
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the magnet spell. | 5 |
-| `velocity` | The velocity the items are being pulled at. | 1 |
-| `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | false |
-| `force-pickup` | Whether to force the pickup of the items or not. | false |
-| `remove-item-gravity` | Whether to remove gravity from items or not. | false |
-| `remove-item-friction` | **Since Beta 13.** Removes friction experienced with the air and ground. | false |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|--------|-------------|------|---------|
+| `radius` | Radius of the magnet spell. | Double | `5` |
+| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` |
+| `velocity` | The velocity the items are being pulled at. | Double | `1` |
+| `power-affects-velocity` | **Since Beta 13.** | Boolean | `true` |
+| `resolve-velocity-per-item` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` |
+| `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | Boolean | `false` |
+| `force-pickup` | Whether to force the pickup of the items or not. | Boolean | `false` |
+| `remove-item-gravity` | Whether to remove gravity from items or not. | Boolean | `false` |
+| `remove-item-friction` | **Since Beta 13.** Removes friction experienced with the air and ground. | Boolean | `false` |
 
 
 
 # Example:
 
-```yaml
+```yml
 magnet:
   spell-class: ".instant.MagnetSpell"
   name: magnet
