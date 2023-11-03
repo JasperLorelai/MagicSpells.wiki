@@ -118,6 +118,9 @@ vector: "0,1,3" # "x,y,z"
 
 ## Config:
 
+> [!IMPORTANT]
+> This format is only available **since Beta 13**. It also supports dynamic values through [expressions](Expression#function).
+
 ```yml
 vector:
   x: 10
@@ -127,6 +130,9 @@ vector:
 
 
 ## List:
+
+> [!IMPORTANT]
+> This format is only available **since Beta 13**. It also supports dynamic values through [expressions](Expression#function).
 
 ```yml
 vector_expanded:
