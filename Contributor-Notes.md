@@ -7,17 +7,6 @@ Here's a list of spell options added that configure GVR behaviour in spells.
 
 | Class | Option and its default |
 |-------|------------------------|
-| FireballSpell | `power-affects-damage-multiplier: true`<br>`power-affects-no-explosion-damage: true` |
-| FlamewalkSpell | `constant-radius: true`<br>`constant-fire-ticks: true` |
-| ForcebombSpell | `power-affects-force: true` |
-| ForcepushSpell | `power-affects-force: true` |
-| GeyserSpell | `power-affects-damage: true`<br>`power-affects-velocity: true` |
-| GlowSpell | `power-affects-duration: true` |
-| HealSpell | `power-affects-heal-amount: true` |
-| HomingProjectileSpell | `power-affects-velocity: true` |
-| LeapSpell | `power-affects-velocity: true` |
-| LightningSpell | `power-affects-additional-damage: true` |
-| MagnetSpell | `power-affects-radius: true`<br>`power-affects-velocity: true`<br>`resolve-velocity-per-item: false` |
 | ManaRegenSpell | `constant-regen-mod-amt: true` |
 | ManaSpell | `power-affects-mana: true` |
 | ModifyCooldownSpell | `power-affects-seconds: true`<br>`power-affects-multiplier: true` |
