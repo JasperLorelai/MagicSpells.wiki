@@ -4,21 +4,30 @@
 spell-class: ".targeted.PainSpell"
 ```
 
+
+
 # Description:
 
 Damage spell that deals direct damage to the target.
 
+
+
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String | Empty |
-| `damage-type` | Defines the [damage cause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `ENTITY_ATTACK` |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  |
+| `damage-type` | Defines the [damage cause](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
 | `damage` | How much damage should be dealt to. | Float | `4` |
+| `power-affects-damage` | **Since Beta 13.** | Boolean | `true` |
 | `ignore-armor` | Whether or not the spell should ignore armor that the target is wearing, ignores resistance as well. | Boolean | `false` |
 | `check-plugins` | Checks if plugins are enabled for certain things. | Boolean | `true` |
 | `avoid-damage-modification` | Defines if the spell should avoid damage modification. | Boolean | `true` |
 | `try-avoiding-anticheat-plugins` | Bypasses Anti-Cheat if necessary. | Boolean | `false` |
+
+
 
 # Example:
 
