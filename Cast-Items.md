@@ -1,6 +1,6 @@
 # Description:
 
-Cast items are basically [[Magic Items]] defined in a single string line. Due to limitations, not all properties of an item are supported. Feel free to suggest what we could focus on adding!
+Cast items are [[Magic Items]] defined in a single string line. Due to limitations, not all properties of an item are supported. Feel free to suggest what we could focus on adding!
 
 **It's best to reference a Magic Item instead**.
 ```yml
@@ -36,18 +36,18 @@ item: magicItemName
 | `signature` | Look above | String | |
 | `title` | Title of the item. | String | `written_book{title:"Interesting Book"}` |
 | `author` | Author of the item. | String | `written_book{author:"God"}` |
-| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. | String list | `written_book{pages=["Page 1:\n\nparagraph 1<br><br>paragraph 2<br><br>paragraph 3", "Page 2"]}` |
+| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. | String list | `written_book{pages=["Page 1:\n\nparagraph 1<br><br>paragraph 2<br><br>paragraph 3", "Page 2"]}` |
 | `enchants` | Enchants of the item. | `enchantName:enchantLevel` | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
-| `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | String list | |
+| `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | String list | |
 | `lore` | Lore of the item. | String list | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
-| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". | String list | |
+| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". | String list | |
 | `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
 | `blacklisted-attributes` | Documented [here](Magic-Items#blacklisted-attributes). | String list | |
 | `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String | `stone_sword{block-data: [state_1=value, state_2=value, ...]}` |
 | `strict-enchants` | **Since Beta 13.** True by default. When false, enchantments other than those specified on the magic item no longer cause the match to fail. | Boolean | |
 | `strict-enchant-level` | **Since Beta 13.** True by default. With false, items being matched require at least the level of enchantments specified on the magic item, rather than the exact level. | Boolean | |
-| `strict-durability` | **Since Beta 13.** True by default. When false, the magic item requires at least the specified durability, instead of exactly the same amount. | Boolean | |
+| `strict-durability` | **Since Beta 13.** True by default. When false, the magic item requires at least the specified durability, instead of the same amount. | Boolean | |
 | `strict-block-data` | **Since Beta 13.** True by default. When false, the magic item uses `BlockData#matches` instead of strict equality. | Boolean | |
 
 
