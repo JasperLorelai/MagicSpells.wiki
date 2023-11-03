@@ -24,7 +24,7 @@ Targeted Spell that heals the target.
 | `check-plugins` | Defines if the spell should emit events for other plugins to check. | Boolean | `true` | `true` |
 | `cancel-if-full` | Defines if the spell should heal even if full health. | Boolean | `true` | `true` |
 | `ignore-if-full` | **Since Beta 13.** Defines whether the spell should ignore targets at full health. | String | `false` | `true` |
-| `str-max-health` | Defines a message to be sent if the target is at max health. | String | `"%t is already at max health."` | `false` |
+| `str-max-health` | Defines a message to be sent if the target is at max health. | [Rich Text](Expression#rich-text) | `"%t is already at max health."` | `false` |
 
 
 
