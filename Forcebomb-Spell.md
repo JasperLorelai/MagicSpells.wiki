@@ -4,25 +4,34 @@
 spell-class: ".targeted.ForcebombSpell"
 ```
 
+
+
 # Description:
 
-A targeted spell that causes a knockback effect at the targeted location.
+A targeted spell that causes a knock-back effect at the targeted location.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `pushback-force` | The strength of the knockback effect. Can accept negative values which will pull people towards the caster instead. | 30 |
-| `additional-vertical-force` | The additional knockback to apply vertically, rather than purely horizontal. | 15 |
-| `max-vertical-force` | The maximum vertical velocity a target can get from this spell. | 20 |
-| `radius` | The radius of the area to deal knockback in. | 3 |
-| `y-offset` | The vertical offset to begin the knockback from. | 0 |
-| `call-target-events` | Whether the spell should call target events. | true |
-| `add-velocity-instead` | Change the target's velocity in a similar fashion to how they'd be knocked back, rather than just knocking them away. | false |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `pushback-force` | The strength of the knockback effect. Can accept negative values which will pull people towards the caster instead. | Double | `30` |
+| `additional-vertical-force` | The additional knockback to apply vertically, rather than purely horizontal. | Double | `15` |
+| `max-vertical-force` | The maximum vertical velocity a target can get from this spell. | Double | `20` |
+| `power-affects-force` | **Since Beta 13.** | Boolean | `true` |
+| `radius` | The radius of the area to deal knockback in. | Double | `3` |
+| `y-offset` | The vertical offset to begin the knockback from. | Double | `0` |
+| `call-target-events` | Whether the spell should call target events. | Boolean | `true` |
+| `add-velocity-instead` | Change the target's velocity in a similar fashion to how they'd be knocked back, rather than just knocking them away. | Boolean | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 forcebomb:
     spell-class: ".targeted.ForcebombSpell"
     name: forcebomb
