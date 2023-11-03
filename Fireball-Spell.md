@@ -4,33 +4,41 @@
 spell-class: ".targeted.FireballSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that launches a fireball from the player.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `explosion-size` | How large the explosion should be. Typical use won't require a number higher than 3. | 0 |
-| `damage-multiplier` | How much damage the fireball should do. Not a set number, actual amount of damage scales exponentially with the number. | 0 |
-| `no-explosion-damage` | How much damage to do if the explosion has been disabled. | 5 |
-| `no-explosion-damage-range` | The area to deal the damage of the no-explosion-damage option. | 3 |
-| `no-fire` | Whether the fireball should cause fires where it hits. | true |
-| `no-explosion` | Whether the fireball should cause an explosion where it hits. | true |
-| `check-plugins` | Whether the spell should check damage related plugins. | true |
-| `small-fireball` | If true, will use a blaze fireball instead of a ghast fireball. | false |
-| `gravity` | Whether or not to apply gravity to the fireball. | false |
-| `no-explosion-effect` | Whether to completely disable the resulting explosion from the fireball. | true |
-| `require-entity-target` | Whether or not to require a target. | false |
-| `use-relative-cast-location-offset` | Whether or not to use relative cast position. | false |
-| `use-absolute-cast-location-offset` | Whether or not to use absolute cast position. | false |
-| `relative-cast-position-offset` | The offset of the fireball relative to the caster. | 0,0,0 |
-| `absolute-cast-position-offset` | The offset to use from the caster(?). | 0,0,0 |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `explosion-size` | How large the explosion should be. Typical use won't require a number higher than 3. | Float | `0` |
+| `damage-multiplier` | How much damage the fireball should do. Not a set number, actual amount of damage scales exponentially with the number. | Double | `0` |
+| `no-explosion-damage` | How much damage to do if the explosion has been disabled. | Double | `5` |
+| `no-explosion-damage-range` | The area to deal the damage of the no-explosion-damage option. | Double | `3` |
+| `no-fire` | Whether the fireball should cause fires where it hits. | Boolean | `true` |
+| `no-explosion` | Whether the fireball should cause an explosion where it hits. | Boolean | `true` |
+| `check-plugins` | Whether the spell should check damage related plugins. | Boolean | `true` |
+| `small-fireball` | If true, will use a blaze fireball instead of a ghast fireball. | Boolean | `false` |
+| `gravity` | Whether or not to apply gravity to the fireball. | Boolean | `false` |
+| `no-explosion-effect` | Whether to completely disable the resulting explosion from the fireball. | Boolean | `true` |
+| `require-entity-target` | Whether or not to require a target. | Boolean | `false` |
+| `use-relative-cast-location-offset` | Whether or not to use relative cast position. | Boolean | `false` |
+| `use-absolute-cast-location-offset` | Whether or not to use absolute cast position. | Boolean | `false` |
+| `relative-cast-position-offset` | The offset of the fireball relative to the caster. | [Vector](Other-Data-Types#vector) |  |
+| `absolute-cast-position-offset` | Absolute offset of the fireball from the caster. | [Vector](Other-Data-Types#vector) |  |
+
+
 
 # Example:
 
-```yaml
+```yml
 fireball:
     spell-class: ".targeted.FireballSpell"
     name: fireball
