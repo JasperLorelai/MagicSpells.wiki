@@ -20,7 +20,9 @@ A targeted spell that launches a fireball from the player.
 |:-------|:------------|:----:|:-------:|
 | `explosion-size` | How large the explosion should be. Typical use won't require a number higher than 3. | Float | `0` |
 | `damage-multiplier` | How much damage the fireball should do. Not a set number, actual amount of damage scales exponentially with the number. | Double | `0` |
+| `power-affects-damage-multiplier` | **Since Beta 13.** | Boolean | `true` |
 | `no-explosion-damage` | How much damage to do if the explosion has been disabled. | Double | `5` |
+| `power-affects-no-explosion-damage` | **Since Beta 13.** | Boolean | `true` |
 | `no-explosion-damage-range` | The area to deal the damage of the no-explosion-damage option. | Double | `3` |
 | `no-fire` | Whether the fireball should cause fires where it hits. | Boolean | `true` |
 | `no-explosion` | Whether the fireball should cause an explosion where it hits. | Boolean | `true` |
