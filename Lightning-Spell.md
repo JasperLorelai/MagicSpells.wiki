@@ -4,24 +4,33 @@
 spell-class: ".targeted.LightningSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that casts a lightning strike on the targeted block or player.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | 0 |
-| `zap-pigs` | Whether the bolt should be able to turn pigs into zombie pigmen. | true |
-| `no-damage` | Whether the initial strike should deal damage or not. | false |
-| `check-plugins` | Whether the spell should check damage related plugins. | true |
-| `charge-creepers` | Whether the bolt should be able to charge creepers. | true |
-| `require-entity-target` | Whether to require a target to strike the lightning bolt on, or to target the ground. | false |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | Double | `0` |
+| `power-affects-additional-damage` | **Since Beta 13.** | Boolean | `true` |
+| `zap-pigs` | Whether the bolt should be able to turn pigs into zombie pigmen. | Boolean | `true` |
+| `no-damage` | Whether the initial strike should deal damage or not. | Boolean | `false` |
+| `check-plugins` | Whether the spell should check damage related plugins. | Boolean | `true` |
+| `charge-creepers` | Whether the bolt should be able to charge creepers. | Boolean | `true` |
+| `require-entity-target` | Whether to require a target to strike the lightning bolt on, or to target the ground. | Boolean | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 lightning:
     spell-class: ".targeted.LightningSpell"
     name: lightning
