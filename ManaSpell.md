@@ -4,19 +4,26 @@
 spell-class: ".instant.ManaSpell"
 ```
 
+
+
 # Description:
 
 Instant spell. A spell that restores mana.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `mana` | How much mana to restore. Negative value takes mana instead. | 25 |
+
+# Configuration:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `mana` | How much mana to restore. Negative value takes mana instead. | Integer | `25` |
+| `power-affects-mana` | **Since Beta 13.** | Boolean | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 mana:
   spell-class: ".instant.ManaSpell"
   name: mana
