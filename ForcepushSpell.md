@@ -4,23 +4,32 @@
 spell-class: ".instant.ForcepushSpell"
 ```
 
+
+
 # Description:
 
 Instant spell. Pushes away nearby entities from the caster.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the push. | 3 |
-| `pushback-force` | Force of the push. | 30 |
-| `additional-vertical-force` | Additional vertical force of the push. | 15 |
-| `max-vertical-force` | Max vertical force of the push. | 20 |
-| `add-velocity-instead` | Whether the spell should add velocity instead of setting it. | false |
+
+# Configuration:
+
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `radius` | Radius of the push. | Double | `3` |
+| `pushback-force` | Force of the push. | Double | `30` |
+| `additional-vertical-force` | Additional vertical force of the push. | Double | `15` |
+| `max-vertical-force` | Max vertical force of the push. | Double | `20` |
+| `power-affects-force` | **Since Beta 13.** | Boolean | `true` |
+| `add-velocity-instead` | Whether the spell should add velocity instead of setting it. | Boolean | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 forcepush:
     spell-class: ".instant.ForcepushSpell"
     name: forcepush
