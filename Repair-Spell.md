@@ -4,19 +4,27 @@
 spell-class: ".instant.RepairSpell"
 ```
 
+
+
 # Description:
 
 Instant Spell that repairs durability on items and armor.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `repair-amount` | How much to repair. | 300 |
-| `to-repair` | A list of inventory slots to repair. See the example for the list of options. |  |
-| `ignore-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to ignore. |  |
-| `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to repair. |  |
-| `str-nothing-to-repair` | The message that appears when there is nothing to repair. | Nothing to repair. |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `repair-amount` | How much to repair. | Integer | `300` | `true` |
+| `to-repair` | A list of inventory slots to repair. See the example for the list of options. | String List |  | `false` |
+| `ignore-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to ignore. | String List |  | `false` |
+| `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to repair. | String List |  | `false` |
+| `str-nothing-to-repair` | The message that appears when there is nothing to repair. | [Rich Text](Expression#rich-text) | `"Nothing to repair."` | `false` |
+
+
 
 # Example:
 
