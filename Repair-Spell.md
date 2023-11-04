@@ -19,6 +19,7 @@ Instant Spell that repairs durability on items and armor.
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `repair-amount` | How much to repair. | Integer | `300` | `true` |
+| `resolve-repair-amount-per-item` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
 | `to-repair` | A list of inventory slots to repair. See the example for the list of options. | String List |  | `false` |
 | `ignore-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to ignore. | String List |  | `false` |
 | `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to repair. | String List |  | `false` |
@@ -31,8 +32,6 @@ Instant Spell that repairs durability on items and armor.
 ```yml
 repair:
     spell-class: ".instant.RepairSpell"
-    name: repair
-    description: Repairs your gear.
     cast-item: book
     cooldown: 120
     repair-amount: 300
