@@ -21,7 +21,7 @@ Instant spell. Finds blocks or entities in a certain radius
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `block-type` | The [block type](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to find. Overrides entity-type. | String |  | `false` |
 | `entity-type` | Can be either `player`, `player:<playerName>`, or [entity type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary) to find. | String |  | `false` |
-| `str-not-found` | The message that is displayed when the block is not found. | String | `"No dowsing target found."` | `false` |
+| `str-not-found` | The message that is displayed when the block is not found. | [Rich Text](Expression#rich-text) | `"No dowsing target found."` | `false` |
 | `radius` | The search radius. Affected by Spell Power | Integer | `4` | `true` |
 | `power-affects-radius` | **Since Beta 13.** | Boolean | `true` | `true` |
 | `set-compass` | Whether to set the compass target to the found block/entity. | Boolean | `true` | `true` |
