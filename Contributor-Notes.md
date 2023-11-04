@@ -7,18 +7,6 @@ Here's a list of spell options added that configure GVR behaviour in spells.
 
 | Class | Option and its default |
 |-------|------------------------|
-| ManaRegenSpell | `constant-regen-mod-amt: true` |
-| ManaSpell | `power-affects-mana: true` |
-| ModifyCooldownSpell | `power-affects-seconds: true`<br>`power-affects-multiplier: true` |
-| PainSpell | `power-affects-damage: true` |
-| PhaseSpell | `power-affects-max-distance: true` |
-| PurgeSpell | `power-affects-radius: true` |
-| ReflectSpell | `constant-reflected-spell-power-multiplier: true` |
-| RemoveMarksSpell | `power-affects-radius: true` |
-| RepairSpell | `resolve-repair-amount-per-item: false` |
-| ReplaceSpell | `resolve-duration-per-block: false` |
-| ResistSpell | `constant-multiplier: true` |
-| SeeHealthSpell | `constant-symbol: true`<br>`constant-bar-size: true` |
 | SilenceSpell | `power-affects-duration: true` |
 | SpellHasteSpell | `power-affects-cast-time-mod-amt: true`<br>`power-affects-cooldown-mod-amt: true`<br>`constant-cast-time-mod-amt: true`<br>`constant-cooldown-mod-amt: true` |
 | StunSpell | `power-affects-duration: true` |
