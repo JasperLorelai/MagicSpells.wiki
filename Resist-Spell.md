@@ -4,26 +4,43 @@
 spell-class: ".buff.ResistSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can be cast by/on all living entities.
 
+
+
 # Description:
+
 A buff spell that reduces the amount of damage taken from specified sources.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment whenever the entity resists a spell.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `multiplier` | How much to reduce the damage taken. Accepts decimal values; use a number below 1 to make it reduce damage. 0.5, for example, will reduce incoming damage by 50%. | 0.5 |
-| `power-affects-multiplier` | Self-explanatory. | true |
-| `spell-damage-types` | A list of the types of damage to reduce, specifically from spells. | null |
-| `normal-damage-types` | A general list of damage types to reduce globally. List of damage types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). | null |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `multiplier` | How much to reduce the damage taken. Accepts decimal values; use a number below 1 to make it reduce damage. 0.5, for example, will reduce incoming damage by 50%. | Flaot | `0.5` | `true` |
+| `power-affects-multiplier` |  | Boolean | `true` | `true` |
+| `constant-multiplier` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `spell-damage-types` | A list of the types of damage to reduce, specifically from spells. | String List |  | `false` |
+| `normal-damage-types` | A general list of damage types to reduce globally. List of damage types [here](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | String List |  | `false` |
+
+
 
 # Example:
-```yaml
+
+```yml
 Pavise:
     spell-class: ".buff.ResistSpell"
     duration: 6
