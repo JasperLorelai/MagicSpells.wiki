@@ -4,21 +4,30 @@
 spell-class: ".targeted.RemoveMarksSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that removes marks near a targeted location.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the spell. | 10 |
-| `point-blank` | Should the spell search for marks at the caster's location? | false |
-| `mark-spell` | Internal name of the mark spell. | "" |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `radius` | Radius of the spell. | Float | `10` | `true` |
+| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `point-blank` | Should the spell search for marks at the caster's location? | Boolean | `false` | `true` |
+| `mark-spell` | Internal name of the mark spell. | String |  | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 removemarks:
     spell-class: ".targeted.RemoveMarksSpell"
     radius: 20
