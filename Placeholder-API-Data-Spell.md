@@ -6,31 +6,54 @@ spell-class: ".targeted.ext.PlaceholderAPIDataSpell"
 
 [list of placeholders]: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 
+> [!WARNING]
+> **Since Beta 13** if you're using this spell to store a placeholder into a variable to then use it in a message or any other similar string like that, you can instead use the [`%papi` MS placeholder](Expression#placeholders) directly.
+
+
+
 # Description:
 
-Requires [PlaceholderAPI](https://placeholderapi.com/) plugin. When used it will save the value of any placeholder supported by the PlaceholderAPI plugin to a playerstring type variable. Most up-to-date [list of placeholders].
+Requires [PlaceholderAPI](https://placeholderapi.com/) plugin. When used it will save the value of any placeholder supported by the PlaceholderAPI plugin to a `playerstring` type variable. Most up-to-date [list of placeholders].
 
-# Options:
 
-| Options | Description |
-|---|---|
-| `variable-name` | Variable of playerstring type to save the placeholder value to. |
-| `placeholderapi-template` | The placeholder to save to the [`playerstring` variable](https://github.cm/TheComputerGeek2/MagicSpells/wiki/Variables#playerstring-type). This supports bracket placeholders and variable replacement. [List of placeholders]. |
 
-# Examples:
+# Configuration:
 
-```yaml
-# Requires the Server PlaceholderAPI expansion.
-# Type /tps to use.
+| Options | Description | Type | Default | Supports expression |
+|:--------|:------------|:----:|:-------:|:-------------------:|
+| `variable-name` | Variable of playerstring type to save the placeholder value to. | String |  | `true` |
+| `placeholderapi-template` | The placeholder to save to the [`playerstring` variable](Variables#variable-types). This supports bracket placeholders and variable replacement. [List of placeholders]. | String |  | Only the following placeholders: `%var`, `%castervar`, `%targetvar`, and `%playervar`. |
+| `use-target-variables` |  | Boolean | `true` | `true` |
+| `set-target-variable` |  | Boolean | `false` | `true` |
+| `set-target-placeholders` | Target of placeholders. | Boolean | `true` | `true` |
+
+
+
+# Example:
+
+Requires the [Server PlaceholderAPI](https://api.extendedclip.com/expansions/server/) expansion. Run `/tps` to use.
+
+```yml
 variables:
     String:
         type: playerstring
 
 tps:
     spell-class: ".targeted.ext.PlaceholderAPIDataSpell"
+    always-granted: true
     incantations: ["/tps"]
     target-self: true
     variable-name: String
     placeholderapi-template: "%server_tps%"
-    str-cast-self: "TPS&f: &b%var:String%"
+    str-cast-self: "<dark_aqua>TPS<white>: <aqua>%var:String%"
+```
+
+> [!NOTE]
+> **Since Beta 13** you can instead do this:
+```yml
+tps:
+    spell-class: ".instant.DummySpell"
+    incantations: ["/tps"]
+    always-granted: true
+    str-cast-self: "<dark_aqua>TPS<white>: <aqua>%papi:server_tps%" 
 ```
