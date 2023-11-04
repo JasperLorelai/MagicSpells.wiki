@@ -4,26 +4,35 @@
 spell-class: ".targeted.ReplaceSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell - replaces the targeted block.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `y-offset` | Modifies the start height location. | 0 |
-| `radius-up` | Radius of the spell up. | 1 |
-| `radius-down` | Radius of the spell down. | 1 |
-| `radius-horiz` | Horizontal radius of the spell. | 1 |
-| `duration` | Duration of the block replacement. | 0 |
-| `point-blank` | Should it target blocks at the caster's location? | false |
-| `check-plugins` | Let plugins recognise the modification of this block by the player. | true |
-| `replace-random` | Should it replace blocks with random blocks from replace-with? | true |
-| `power-affects-radius` | Should spell power affect radius? | false |
-| `replace-blocks` | List of [blocks](Other-Data-Types#block-data) which can be replaced by other blocks. List `all` to allow all blocks. | null |
-| `replace-blacklist` | List of [blocks](Other-Data-Types#block-data) which are irreplaceable. | null |
-| `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. | null |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `y-offset` | Modifies the start height location. | Integer | `0` | `true` |
+| `radius-up` | Radius of the spell up. | Integer | `1` | `true` |
+| `radius-down` | Radius of the spell down. | Integer | `1` | `true` |
+| `radius-horiz` | Horizontal radius of the spell. | Integer | `1` | `true` |
+| `duration` | Duration of the block replacement. | Integer | `0` | `true` |
+| `resolve-duration-per-block` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
+| `point-blank` | Should it target blocks at the caster's location? | Boolean | `false` | `true` |
+| `check-plugins` | Let plugins recognise the modification of this block by the player. | Boolean | `true` | `true` |
+| `replace-random` | Should it replace blocks with random blocks from replace-with? | Boolean | `true` | `true` |
+| `power-affects-radius` | Should spell power affect radius? | Boolean | `false` | `true` |
+| `replace-blocks` | List of [blocks](Other-Data-Types#block-data) which can be replaced by other blocks. List `all` to allow all blocks. | String List |  | `false` |
+| `replace-blacklist` | List of [blocks](Other-Data-Types#block-data) which are irreplaceable. | String List |  | `false` |
+| `replace-with` | List of [blocks](Other-Data-Types#block-data) which should replace blocks from the `replace-blocks` list. | String List |  | `false` |
+
+
 
 # Example:
 
