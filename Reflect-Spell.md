@@ -4,30 +4,44 @@
 spell-class: ".buff.ReflectSpell"
 ```
 
+
+
 # Targeting:
 This spell can be cast by/on all living entities.
 
+
+
 # Description:
+
 A buff spell that allows the entity to reflect spells.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment whenever a spell targets the entity.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `shield-breakers` | List of spells which ignore the spell | null |
-| `delayed-reflection-spells` | List of spells | null |
-| `reflected-spell-power-multiplier` | Power multiplier for the reflected spell | 1 |
-| `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power | false |
-| `delayed-reflection-spells-use-payload-shield-breaker` |  | true |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `shield-breakers` | List of spells which ignore the spell | String List |  | `false` |
+| `delayed-reflection-spells` | List of spells | String List |  | `false` |
+| `reflected-spell-power-multiplier` | Power multiplier for the reflected spell | Float | `1` | `true` |
+| `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power | Boolean | `false` | `true` |
+| `delayed-reflection-spells-use-payload-shield-breaker` |  | Boolean | `true` | `true` |
+
+
 
 # Example:
-```yaml
+
+```yml
 reflect:
     spell-class: ".buff.ReflectSpell"
-    name: reflect
     spell-icon: glass_pane
     description: Reflect spells cast at you.
     cooldown: 30
