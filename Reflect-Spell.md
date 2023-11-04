@@ -32,6 +32,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever a spell targets the entity
 | `shield-breakers` | List of spells which ignore the spell | String List |  | `false` |
 | `delayed-reflection-spells` | List of spells | String List |  | `false` |
 | `reflected-spell-power-multiplier` | Power multiplier for the reflected spell | Float | `1` | `true` |
+| `constant-reflected-spell-power-multiplier` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
 | `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power | Boolean | `false` | `true` |
 | `delayed-reflection-spells-use-payload-shield-breaker` |  | Boolean | `true` | `true` |
 
