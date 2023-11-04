@@ -4,24 +4,31 @@
 spell-class: ".instant.PurgeSpell"
 ```
 
+
+
 # Description:
 
 An instant spell that kills all monsters and animals around you.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the spell. | 15 |
-| `entities` | Entity list (if null, can target all entities). | null |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `radius` | Radius of the spell. | Double | 15 | `true` |
+| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `entities` | Entity list (if null, can target all entities). | String List | null | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 purge:
     spell-class: ".instant.PurgeSpell"
-    name: purge
-    description: Kill all monsters and animals around you.
     cast-item: bone
     cooldown: 60
     radius: 8
