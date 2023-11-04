@@ -4,24 +4,43 @@
 spell-class: ".buff.SeeHealthSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can only be cast by/on players.
 
+
+
 # Description:
+
 A buff spell that allows players to see their target's health bar.
 
+
+
 # Buff Uses:
+
 Buff spell doesn't have [Uses](Buff-Spell#uses).
 
+
+
 # Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `bar-size` | Size of the health bar | 20 |
-| `update-interval` | The interval between the bar update | 5 |
-| `symbol` | Symbol used to create the bar | "=" |
+
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `bar-size` | Size of the health bar | Integer | `20` | `true` |
+| `constant-bar-size` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `update-interval` | The interval between the bar update | Integer | `5` | `false` |
+| `symbol` | Symbol used to create the bar | String | `"="` | `true` |
+| `constant-symbol` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+
+
 
 # Example:
-```yaml
+
+```yml
 SeeHealth:
     spell-class: ".buff.SeeHealthSpell"
     cooldown: 300
