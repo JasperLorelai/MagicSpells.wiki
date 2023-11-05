@@ -4,47 +4,50 @@
 spell-class: ".instant.BeamSpell"
 ```
 
+
+
 # Description:
 
-Instant spell: A ranged mechanic that shoots in a line that travels instantly to its end destination.
+A ranged mechanic that shoots in a line that travels instantly to its end destination.
 
-# General Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `relative-offset` | Modifies the start location of the beam by the defined vector. | 0,0.5,0 |
-| `target-relative-offset` | Modifies the entity target location of the beam by the defined vector. | 0,0.5,0 |
-| `hit-radius` | Radius around the beam that will be collided with. | 2 |
-| `max-distance` | Max distance it will travel before removal. | 30 |
-| `vertical-hit-radius` | Radius of the vertical collision. | 2 |
-| `vertical-rotation` | **Since Beta 13.** Rotates the beam on the vertical axis in a constant way. | 0.0 |
-| `horizontal-rotation` | **Since Beta 13.** Rotates the beam on the horizontal axis in a constant way. | 0.0 |
-| `y-offset` | Starting position of the beam according to the caster's location. (Overrides relative-offset) | 0 |
-| `gravity` | How fast the beam falls, roughly in blocks per traveled distance. | 0 |
-| `interval` | How often it will play the spell's listed effects in ticks? | 1 |
-| `rotation` | Rotation of the beam over time and distance to the degree given. | 0 |
-| `beam-vert-offset` | Starting position vertically. | 0 |
-| `beam-horiz-offset` | Starting position horizontally. | 0 |
-| `beam-spread` | Effectively the opposite of accuracy. A higher number means less accuracy. | 0 |
-| `beam-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. (overrides beam-spread) | 0 |
-| `beam-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides beam-spread) | 0 |
-| `change-pitch` | Whether to change the start location's pitch. | true |
-| `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | false |
-| `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | false |
 
-# Spell Configuration:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | "" |
-| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | "" |
-| `spell-on-travel` | [Sub-spell](Spell-chaining#sub-spells) cast on each block along the beam's length | "" |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits ground. | "" |
-| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the beam hits a target, firing at the location the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `relative-offset` | Modifies the start location of the beam by the defined vector. | [Vector](Other-Data-Types#vector) | `0,0.5,0` | Depends on vector format. |
+| `target-relative-offset` | Modifies the entity target location of the beam by the defined vector. | [Vector](Other-Data-Types#vector) | `0,0.5,0` | Depends on vector format. |
+| `hit-radius` | Radius around the beam that will be collided with. | Double | `2` | `true` |
+| `max-distance` | Max distance it will travel before removal. | Double | `30` | `true` |
+| `vertical-hit-radius` | Radius of the vertical collision. | Double | `2` | `true` |
+| `vertical-rotation` | **Since Beta 13.** Rotates the beam on the vertical axis constantly. | Double | `0` | `true` |
+| `horizontal-rotation` | **Since Beta 13.** Rotates the beam on the horizontal axis constantly. | Double | `0` | `true` |
+| `y-offset` | Starting position of the beam according to the caster's location. (Overrides `relative-offset`) | Double | `0` | `true` |
+| `gravity` | How fast the beam falls, roughly in blocks per travelled distance. | Float | `0` | `true` |
+| `interval` | How often will it play the spell's listed effects in ticks? | Float | `1` | `true` |
+| `rotation` | Rotation of the beam over time and distance to the degree given. | Float | `0` | `true` |
+| `beam-vert-offset` | Starting position vertically. | Float | `0` | `true` |
+| `beam-horiz-offset` | Starting position horizontally. | Float | `0` | `true` |
+| `beam-spread` | Effectively the opposite of accuracy. A higher number means less accuracy. | Float | `0` | `true` |
+| `beam-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. (overrides `beam-spread`) | Float | `0` | `true` |
+| `beam-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides `beam-spread`) | Float | `0` | `true` |
+| `change-pitch` | Whether to change the start location's pitch. | Boolean | `true` | `true` |
+| `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | Boolean | `false` | `true` |
+| `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | Boolean | `false` | `true` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | String |  | `float` |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | String |  | `float` |
+| `spell-on-travel` | [Sub-spell](Spell-chaining#sub-spells) cast on each block along the beam's length | String |  | `float` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits ground. | String |  | `float` |
+| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the beam hits a target, firing at the location where the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be cast at the zombie's head. It must be a targeted spell that can hit the ground. | String |  | `float` |
+
+
 
 # Example:
 
-```yaml
+```yml
 Fire_Beam:
     spell-class: ".instant.BeamSpell"
     name: "&cFire &6Beam&e"
