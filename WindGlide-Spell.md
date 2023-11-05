@@ -4,29 +4,47 @@
 spell-class: ".buff.WindGlideSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can be cast by/on all living entities.
 
+
+
 # Description:
+
 Elytra flight without visible elytra.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment on `interval`.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to be casted | null |
-| `collision-spell` | [Sub-spell](Spell-chaining#sub-spells) to be casted when the caster collides with a block | null |
-| `block-collision-dmg` | Should damage on block collision be disabled? | true |
-| `cancel-on-collision` | Should the spell be cancelled on block collision? | false |
-| `velocity` | How fast the player moves | 20.0 |
-| `height` | Whether or not the player sinks or rises | 0.0 |
-| `interval` | How many ticks until the spell and velocity is executed | 4 |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports Expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to be casted | String |  | `false` |
+| `collision-spell` | [Sub-spell](Spell-chaining#sub-spells) to be casted when the caster collides with a block | String |  | `false` |
+| `block-collision-dmg` | Should damage on block collision be disabled? | Boolean | `true` | `true` |
+| `cancel-on-collision` | Should the spell be cancelled on block collision? | Boolean | `false` | `true` |
+| `velocity` | How fast the player moves | Double | `20` | `true` |
+| `constant-velocity` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `height` | Whether or not the player sinks or rises | Double | `0` | `true` |
+| `constant-height` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `interval` | How many ticks until the spell and velocity is executed | Integer | `4` | `false` |
+
+
 
 # Example:
-```yaml
+
+```yml
 Windglide:
     spell-class: ".buff.WindglideSpell"
     duration: 20
