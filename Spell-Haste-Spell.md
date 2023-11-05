@@ -4,24 +4,45 @@
 spell-class: ".buff.SpellHasteSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can be cast by/on all living entities.
 
+
+
 # Description:
+
 A buff spell that changes cooldown and cast times.
 
+
+
 # Buff Uses:
+
 Buff spell doesn't have [Uses](Buff-Spell#uses).
 
+
+
 # Configuration:
-| Options | Description | Default Value |
-| --- | --- | --- |
-| `cast-time-mod-amt` | As a percentage, the amount to change the cast time. A negative number reduces the cast time, while a positive number will increase it. | -25 |
-| `cooldown-mod-amt` | The amount to change the cooldown by, as a percentage. A negative number reduces the cooldown, while a positive number will increase it. | -25 |
-|| This spell supports [[Spell Filter]] options. ||
+
+* This spell supports [Spell Filter](Spell-Filter#config) options.
+* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Options | Description | Type | Default |
+|:--------|:------------|:----:|:-------:|
+| `cast-time-mod-amt` | As a percentage, the amount to change the cast time. A negative number reduces the cast time, while a positive number will increase it. | Float | `-25` |
+| `power-affects-cast-time-mod-amt` | **Since Beta 13.** | Boolean | `true` |
+| `constant-cast-time-mod-amt` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` |
+| `cooldown-mod-amt` | The amount to change the cooldown by, as a percentage. A negative number reduces the cooldown, while a positive number will increase it. | Float | `-25` |
+| `power-affects-cooldown-mod-amt` | **Since Beta 13.** | Boolean | `true` |
+| `constant-cooldown-mod-amt` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` |
+
+
 
 # Example:
-```yaml
+
+```yml
 SpellHaste:
       spell-class: ".buff.SpellHasteSpell"
       cooldown: 60
