@@ -4,38 +4,47 @@
 spell-class: ".instant.WallSpell"
 ```
 
+
+
 # Description:
 
 A spell used to create walls.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `wall-types` | List of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the wall is made of. | `null` |
-| `str-no-target` | Message sent to the caster when it's unable to create a wall. | `Unable to create a wall.` |
-| `str-at-cap` | **Since Beta 13.** Message sent to the caster when they have reached `cap-per-entity`. | `You have too many effects at once.` |
-| `spell-on-break` | [[Sub-spell\|Spell-chaining#sub-spells]] which is casted at the broken wall block. | `""` |
-| `y-offset` | Start height location | `-1` |
-| `distance` | Distance of the wall. | `3` |
-| `wall-width` | How many blocks wide? | `5` |
-| `wall-depth` | How thick the wall is. | `1` |
-| `wall-height` | Height of the wall. | `3` |
-| `wall-duration` | how many ticks the wall is activated for. | `15` |
-| `cap-per-entity` | **Since Beta 13.** If too many walls are placed, the spell fails with the message from `str-at-cap`. | `1` |
-| `range` | How far the wall should be placed from where you cast it. | `3` |
-| `check-plugins` | Whether it should check world-related plugins. | `true` |
-| `prevent-drops` | Whether it should prevent block drops from the wall. | `true` |
-| `always-on-ground` | Whether the wall should always be spawned at the ground. | `false` |
-| `prevent-breaking` | Whether the wall is unable to break. | `false` |
-| `check-plugins-per-block` | Whether it should check world-related plugins. | `true` |
+* Use [general `range` options](Spell-Configuration#targeting-options) to control distance of the wall.
+* **Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports Expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `wall-types` | List of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) the wall is made of. | String List |  | `false` |
+| `str-no-target` | Message sent to the caster when it's unable to create a wall. | [Rich Text](Expression#rich-text) | `"Unable to create a wall."` | `true` |
+| `str-at-cap` | **Since Beta 13.** Message sent to the caster when they have reached `cap-per-entity`. | [Rich Text](Expression#rich-text) | `"You have too many effects at once."` | `true` |
+| `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) which is casted at the broken wall block. | String |  | `false` |
+| `y-offset` | Start height location | Integer | `-1` | `true` |
+| `wall-width` | How many blocks wide? | Integer | `5` | `true` |
+| `power-affects-wall-width` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `wall-depth` | How thick the wall is. | Integer | `1` | `true` |
+| `wall-height` | Height of the wall. | Integer | `3` | `true` |
+| `power-affects-wall-height` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `wall-duration` | how many ticks the wall is activated for. | Integer | `15` | `true` |
+| `power-affects-wall-duration` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `cap-per-entity` | **Since Beta 13.** If too many walls are placed, the spell fails with the message from `str-at-cap`. | Integer | `1` | `false` |
+| `check-plugins` | Whether it should check world-related plugins. | Boolean | `true` | `true` |
+| `prevent-drops` | Whether it should prevent block drops from the wall. | Boolean | `true` | `true` |
+| `always-on-ground` | Whether the wall should always be spawned at the ground. | Boolean | `false` | `true` |
+| `prevent-breaking` | Whether the wall is unable to break. | Boolean | `false` | `true` |
+| `check-plugins-per-block` | Whether it should check world-related plugins. | Boolean | `true` | `true` |
+
+
 
 # Example:
 
 ```yml
 wall:
     spell-class: ".instant.WallSpell"
-    name: wall
     description: Creates a temporary wall to block your enemies.
     cast-item: stick
     cooldown: 15
