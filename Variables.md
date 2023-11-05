@@ -21,7 +21,7 @@ variables:
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `type` | Defines the information the variable can contain. Valid types: [`global`](#global-type), [`player`](#player-type), [`globalstring`](#globalstring-type), [`playerstring`](#playerstring-type), [`distancetolocation`](#distancetolocation-type), and [`squareddistancetolocation`](#squareddistancetolocation-type). | String | `"global"` |
+| `type` | Defines the information the variable can contain. [Valid types can be found below.](#variable-types) | String | `"global"` |
 | `permanent` | Defines if this variable's value should be saved during reloads/restarts. | Boolean | `true` |
 | `scoreboard-title` | If not defined, this feature will remain being disabled. The scoreboard feature only works for `player` type variables. Now supports color codes. | String |  |
 | `scoreboard-position` | Defines the position of the scoreboard display. Valid positions: `sidebar`, `nameplate`, or `playerlist`. | String |  |
@@ -31,15 +31,16 @@ variables:
 
 ## BossBar configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `title` | Defines the title of the boss bar. | String |  |
-| `style` | Defines the [boss bar style](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarStyle.html). | String | `"solid"` |
-| `color` | Defines the [boss bar color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html). | String | `"purple"` |
+| `style` | Defines the [boss bar style](https://jd.papermc.io/paper/1.20/org/bukkit/boss/BarStyle.html#enum-constant-summary). | String | `"solid"` |
+| `color` | Defines the [boss bar color](https://jd.papermc.io/paper/1.20/org/bukkit/boss/BarColor.html#enum-constant-summary). | String | `"purple"` |
 | `namespace-key` | Defines the Namespace Key of this boss bar. If this is unique, this boss bar will display separately. | String | `"ms_variable"` |
 
 
 ## Meta variables:
+
 Meta variables are special variables that help you access or modify special data regarding an entity, player, server, or other. An example is getting the server's player count, setting a player's compass target location, etc. A list of these variables can be found [here](Meta-Variables).
 
 
@@ -51,11 +52,11 @@ Meta variables are special variables that help you access or modify special data
 * The `global` variable type has no defined owner. If you're modifying it through the `ms variable modify` command, you can specify the `<player>` parameter as `-` or any string which isn't a valid player name.
 * The Java variable type of this variable is Double.
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `default` | Defines the default variable value. | Double | `0` |
 | `min` | Defines min bounds. | Double | `0` |
-| `max` | Defines max bounds. | Double | `Double.MAX_VALUE` |
+| `max` | Defines max bounds. | Double | `Double.MAX_VALUE` = (2-2<sup>-52</sup>)&middot;2<sup>1023</sup> |
 </details>
 
 
@@ -92,11 +93,11 @@ The `playerstring` is player-bound. All other properties are shared with the [`g
 * This variable cannot be modified. It returns distance calculated by the defined configuration.
 * The Java variable type of this variable is String.
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `default` | Defines the default value to return if something failed. | Double | `0` |
 | `cross-world` | Defines whether the distance can be calculated across worlds. | Boolean | `false` |
-| `target-location` | Define location to calculate distance from. Format: `world,x,y,z`. | String | `world,0,0,0` |
+| `target-location` | Define location to calculate distance from. Format: `"world,x,y,z"`. | String | `"world,0,0,0"` |
 | `cross-world-distance-multiplier` | Defines cross-world multiplier. | Double | `1` |
 </details>
 
