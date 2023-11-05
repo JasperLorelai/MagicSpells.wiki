@@ -4,34 +4,43 @@
 spell-class: ".targeted.VolleySpell"
 ```
 
+
+
+# Description:
+
 A targeted spell that shoots a large number of arrows at a targeted block.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `fire` | How long to set the targets on fire. | 0 |
-| `speed` | The velocity to apply to the arrows shot. | 20 |
-| `arrows` | The amount of arrows to shoot in total. | 10 |
-| `spread` | How wide a spray the arrows should cover. | 150 |
-| `remove-delay` | How long to wait before erasing the arrows that land in the ground. | 0 |
-| `shoot-interval` | Time between arrows firing, in ticks. | 0 |
-| `knockback-strength` | Strength of the knockback. | 0 |
-| `damage` | Damage dealt by arrows. | 4 |
-| `y-offset` | Start height offset of the location. | 3 |
-| `gravity` | Whether to apply gravity to the arrows or not. | true |
-| `critical` | Should the arrow have a critical effect? | false |
-| `no-target` | Whether to require a target for the spell. | false |
-| `power-affects-speed` | Whether power should affect the speed the arrows fly at. | false |
-| `power-affects-arrow-count` | Whether power should affect how many arrows get fired. | true |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `fire` | Defines how long to set the targets on fire. | Integer | `0` |
+| `speed` | The velocity to apply to the arrows shot. | Float | `20` |
+| `arrows` | The amount of arrows to shoot in total. | Integer | `10` |
+| `spread` | How wide a spray the arrows should cover. | Float | `150` |
+| `remove-delay` | How long to wait before erasing the arrows that land in the ground. | Integer | `0` |
+| `shoot-interval` | Time between arrows firing, in ticks. | Integer | `0` |
+| `knockback-strength` | Strength of the knockback. | Integer | `0` |
+| `damage` | Damage dealt by arrows. | Double | `4` |
+| `y-offset` | Start height offset of the location. | Double | `3` |
+| `gravity` | Whether to apply gravity to the arrows or not. | Boolean | `true` |
+| `critical` | Should the arrow have a critical effect? | Boolean | `false` |
+| `no-target` | Whether to require a target for the spell. | Boolean | `false` |
+| `power-affects-speed` | Whether power should affect the speed the arrows fly. | Boolean | `false` |
+| `power-affects-arrow-count` | Whether power should affect how many arrows get fired. | Boolean | `true` |
+| `resolve-options-per-arrow` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 volley:
     spell-class: ".targeted.VolleySpell"
-    name: volley
-    spell-icon: bow
     description: Send a volley of arrows at your targeted location.
     cast-item: blaze_rod
     cooldown: 45
