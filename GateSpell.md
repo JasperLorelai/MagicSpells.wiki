@@ -4,45 +4,36 @@
 spell-class: ".instant.GateSpell"
 ```
 
+
+
 # Description:
 
-Instant spell. Teleports you to the existing world and defined coordinates; both world and coordinates are case-sensitive. Use `SPAWN` instead of coordinates for the highest y-value safe location or `EXACTSPAWN` for the exact spawn coordinates, including y-value, or `CURRENT`.
+Teleports you to the existing world and defined coordinates; both world and coordinates are case-sensitive. Use `SPAWN` instead of coordinates for the highest y-value safe location or `EXACTSPAWN` for the exact spawn coordinates, including y-value, or `CURRENT`.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `world` | Specify which world you would tp to. | `CURRENT` |
-| `coordinates` | Coordinates to teleport to. | `SPAWN` |
-| `str-gate-failed` | What to say when the teleport fails. | Unable to teleport. |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
-# Examples:
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `world` | Specify which world you would teleport to. May be: `current`, `default` (first loaded world), or a specific world name. | String | `"current"` |
+| `coordinates` | Coordinates to teleport to. May be: `spawn` (safe location), `exactspawn` (may be unsafe), `current`, or a specific location through the format `x,y,z` or `x,y,z,yaw,pitch`. | String | `"spawn"` |
+| `str-gate-failed` | What to say when the teleport fails. | [Rich Text](Expression#rich-text) | `"Unable to teleport."` |
 
-```yaml
-Gate:
+
+
+# Example:
+
+```yml
+spawn:
   spell-class: ".instant.GateSpell"
-  name: Gate
-  cast-item: book
+  always-granted: true
+  incantations: ["/spawn"]
   cooldown: 50
   cost:
     - mana 10
   str-cost: "10 mana."
-  world: CURRENT
-  coordinates: SPAWN
-  str-gate-failed: "Unable to teleport."
-```
-
-Another Format for it is this just replace the x,y,z with actual numbers same for yaw and pitch, but they are optional, so you can remove them!.
-```yaml
-Gate:
-  spell-class: ".instant.GateSpell"
-  name: Gate
-  cast-item: book
-  cooldown: 50
-  cost:
-    - mana 10
-  str-cost: "10 mana."
-  world: CURRENT
-  coordinates: "x,y,z,yaw,pitch"
+  world: current
+  coordinates: spawn
   str-gate-failed: "Unable to teleport."
 ```
