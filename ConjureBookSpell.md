@@ -4,24 +4,30 @@
 spell-class: ".instant.ConjureBookSpell"
 ```
 
+
+
 # Description:
 
 Spell conjures a book formatted by the configuration.
 
-**Note:** Books conjured via the ConjureBookSpell can now make use of the MiniMessage format in regards to their `title` , `author` , and `pages`. Documentation about the MiniMessage format can be found [here](https://docs.adventure.kyori.net/minimessage/)!
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | `0` |
-| `gravity` | Defines whether the dropped item should float. | `true` |
-| `open-instead` | Whether the book should be opened when the spell is casted. If this option is set to `true` , the book will not be added to the caster's inventory or dropped. | `false` |
-| `add-to-inventory` | Defines if the book should be dropped or spawned in the next free slot. | `true` |
-| `title` | Title of the book. | "Book" |
-| `author` | Author of the book. | "Steve" |
-| `pages` | String list. Supports color codes. | `null` |
-| `lore` | Item lore. Supports color codes. | `null` |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `pickup-delay` | If `add-to-inventory` is set to false, this will determine the pickup delay in server ticks. | Integer | `0` |
+| `gravity` | Defines whether the dropped item should float. | Boolean | `true` |
+| `open-instead` | Whether the book should be opened when the spell is casted. If this option is set to `true`, the book will not be added to the caster's inventory or dropped. | Boolean | `false` |
+| `add-to-inventory` | Defines if the book should be dropped or spawned in the next free slot. | Boolean | `true` |
+| `title` |  | [Rich Text](Expression#rich-text) | `"Book"` |
+| `author` |  | [Rich Text](Expression#rich-text) | `"Steve"` |
+| `pages` |  | String list of [Rich Text](Expression#rich-text) |  |
+| `lore` | Item's lore. | String list of [Rich Text](Expression#rich-text) |  |
+
+
 
 # Example:
 
@@ -32,12 +38,12 @@ book:
     pickup-delay: 100
     title: "Book of Magic"
     author: "nisovin"
-    pages: ["&9Looks like...","&9You were fooled &4{{disp}}&9."]
+    pages: ["&9Looks like...","&9You were fooled &4%a&9."]
     effects:
       cloud:
         position: special
         effect: particlecloud
-        particle-name: endRod
+        particle-name: end_rod
         radius: 2
         radius-per-tick: 0.01
         duration: 100
