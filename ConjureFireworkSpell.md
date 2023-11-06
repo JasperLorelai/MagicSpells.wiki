@@ -4,21 +4,44 @@
 spell-class: ".instant.ConjureFireworkSpell"
 ```
 
+
+
 # Description:
 
-Spell conjures a firework formatted by the configuration.
+The spell conjures a firework formatted by the configuration.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `count` | Amount of fireworks. | 1 |
-| `flight` | Flight duration. | 2 |
-| `pickup-delay` | If add-to-inventory is set to false, this will determine the pickup delay in server ticks. | 0 |
-| `gravity` | Defines whether the dropped item should float. | true |
-| `add-to-inventory` | Defines if the firework should be dropped or spawned in the next free slot. | true |
-| `firework-name` | Name of the firework. | "" |
-| `firework-effects` | Effects applied to the firework. | null |
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `count` |  | Integer | `1` | `true` |
+| `flight` | Flight power, where each level is approximately half a second of flight time. | Integer | `2` | `true` |
+| `pickup-delay` | If `add-to-inventory` is set to false, this will determine the pickup delay in server ticks. | Integer | `0` | `true` |
+| `gravity` | Defines whether the dropped item should obey gravity. | Boolean | `true` | `true` |
+| `add-to-inventory` | Defines if the firework should be dropped or spawned in the next free slot. | Boolean | `true` | `true` |
+| `firework-name` | This supports [Rich Text](Expression#rich-text), but without string expressions. It only supports formatting without placeholders. | String |  | `false` |
+| `firework-effects` | String list of [Firework effects](#firework-effect) applied to the firework. | String List |  | `false` |
+
+
+## Firework effect:
+
+Follows format `<type> <trail> <twinkle> <colors>`:
+- `type` is required, and may be: `ball` (or `smallball`), `largeball`, `star`, `burst`, `creeper`.
+- `trail` is optional, and to enable you just have to write `trail`.
+- `twinkle` is optional, and to enable you just have to write `twinkle` (or `flicker`).
+- `colors` is required, and in it, you may list one or multiple colors separated by a `,`. The colors must be in hex, without `#`.
+
+Some examples:
+```yml
+firework-effects:
+    - ball c0ffee #no trail or twinkle, just a blue-ish ball
+    - largeball trail ff0000,00ff00,0000ff #red, green, and blue large ball with trail
+    - burst trail flicker 000000 #black burst with trail and flicker (twinkle)
+```
+
+
 
 # Example:
 
