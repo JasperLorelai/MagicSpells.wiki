@@ -14,6 +14,8 @@ The spell conjures a firework formatted by the configuration.
 
 # Configuration:
 
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `count` |  | Integer | `1` | `true` |
