@@ -4,26 +4,33 @@
 spell-class: ".instant.FlightPathSpell"
 ```
 
+
+
 # Description:
 
-Instant spell. A spell that makes the player mount an entity and travels to the specified location.
+A spell that makes the player mount an entity and travels to the specified location.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `speed` | The speed you travel at | 1.5 |
-| `x` | The x position to travel to | 0 |
-| `z` | The z position to travel to | 0 |
-| `interval` | Interval between traveling | 5 |
-| `cruising-altitude` | The height the caster will fly to before flying toward the target position. | 150 |
+
+# Configuration:
+
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `speed` | The speed you travel at. | Float | `1.5` | `true` |
+| `x` | The x position to travel to. | Float | `0` | `true` |
+| `z` | The z position to travel to. | Float | `0` | `true` |
+| `interval` | Interval between traveling. | Integer | `5` | `false` |
+| `cruising-altitude` | The height the caster will fly to before flying toward the target position. | Integer | `150` | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 flightpath:
     spell-class: ".instant.FlightPathSpell"
-    name: Flightpath
     cast-item: stick
     cooldown: 20
     x: 0 
