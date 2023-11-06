@@ -4,21 +4,29 @@
 spell-class: ".instant.FoodSpell"
 ```
 
+
+
 # Description:
 
-Instant spell. Restores Hunger and adds saturation.
+Restores Hunger and adds saturation.
+
+
 
 # Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `food` | How much hunger to restore. | 4 |
-| `saturation` | How much saturation to add before your hunger decays. | 2.5 |
-| `max-saturation` | Max saturation. | 0 |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `food` | How much hunger to restore. | Integer | `4` |
+| `saturation` | How much saturation to add before your hunger decays. | Float | `2.5` |
+| `max-saturation` | Max saturation. | Float | `0` |
+
+
 
 # Example:
 
-```yaml
+```yml
 Food:
   spell-class: ".instant.FoodSpell"
   cast-item: stick
