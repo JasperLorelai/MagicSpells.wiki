@@ -4,39 +4,50 @@
 spell-class: ".instant.BlockBeamSpell"
 ```
 
+
+
 # Description:
 
-Instant spell: A ranged mechanic which shoots in a line that travels instantly to its end destination, using a block effect.  
+A ranged mechanic which shoots in a line that travels instantly to its end destination, using a block effect.  
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block-type` | Type of the [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) used in the spell. | `stone` |
-| `relative-offset` | Modifies the start location of the beam by the defined vector. | `0,0.5,0` |
-| `target-relative-offset` | Modifies the entity target location of the beam by the defined vector. | `0,0.5,0` |
-| `remove-delay` | Delay before removing the blocks | `40` |
-| `health` | Health of each block | `2000` |
-| `hit-radius` | Radius around the beam that will be collided with. | `2` |
-| `max-distance` | Max distance it will travel before removal. | `30` |
-| `vertical-hit-radius` | Radius of the vertical collision. | `2` |
-| `gravity` | How fast the beam falls, roughly in blocks per travelled distance. | `0` |
-| `y-offset` | Starting position of the beam according to caster's location. (Overrides relative-offset) | `0` |
-| `interval` | How often it will play the spell's listed effects in ticks. | `1` |
-| `rotation` | Rotation of the beam over time and distance to the degree given. | `0` |
-| `rotation-x` | Rotation of the beam around its x-axis | `0` |
-| `rotation-y` | Rotation of the beam around its y-axis | `0` |
-| `rotation-z` | Rotation of the beam around its z-axis | `0` |
-| `beam-vert-offset` | Starting position vertically. | `0` |
-| `beam-horiz-offset` | Starting position horizontally. | `0` |
-| `small` | Whether the blocks should be smaller. | `false` |
-| `use-hp-fix` | Whether to use the hp fix. | `false` |
-| `change-pitch` | Whether to change start location's pitch. | `true` |
-| `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | `false` |
-| `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | `false` |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | `""` |
-| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | `""` |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits the ground. | `""` |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `block-type` | Block used in the beam. Must be a [magic item in string form](Cast-Items). | String | `"stone"` | `false` |
+| `relative-offset` | Modifies the start location of the beam by the defined vector. | [Vector](Other-Data-Types#vector) | `"0,0.5,0"` | Depends on vector format. |
+| `target-relative-offset` | Modifies the entity target location of the beam by the defined vector. | [Vector](Other-Data-Types#vector) | `"0,0.5,0"` | Depends on vector format. |
+| `remove-delay` | Delay before removing the blocks | Integer | `40` | `true` |
+| `health` | Health of each block | Double | `2000` | `true` |
+| `hit-radius` | Radius around the beam that will be collided with. | Double | `2` | `true` |
+| `max-distance` | Max distance it will travel before removal. | Double | `30` | `true` |
+| `vertical-hit-radius` | Radius of the vertical collision. | Double | `2` | `true` |
+| `gravity` | How fast the beam falls, roughly in blocks per travelled distance. | Float | `0` | `true` |
+| `y-offset` | Starting position of the beam according to caster's location. (Overrides `relative-offset`) | Float | `0` | `true` |
+| `interval` | How often it will play the spell's listed effects in ticks. | Float | `1` | `true` |
+| `rotation` | Rotation of the beam over time and distance to the degree given. | Float | `0` | `true` |
+| `rotation-x` | Rotation of the beam around its x-axis | Float | `0` | `true` |
+| `rotation-y` | Rotation of the beam around its y-axis | Flaot | `0` | `true` |
+| `rotation-z` | Rotation of the beam around its z-axis | Float | `0` | `true` |
+| `beam-vert-offset` | Starting position vertically. | Float | `0` | `true` |
+| `beam-horiz-offset` | Starting position horizontally. | Float | `0` | `true` |
+| `beam-spread` | Effectively the opposite of accuracy. A higher number means less accuracy. | Float | `0` | `true` |
+| `beam-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. (overrides `beam-spread`) | Float | `0` | `true` |
+| `beam-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides `beam-spread`) | Float | `0` | `true` |
+| `small` | Whether the blocks should be smaller. | Boolean | `false` | `true` |
+| `use-hp-fix` | Whether to use the hp fix. | Boolean | `false` | `true` |
+| `change-pitch` | Whether to change start location's pitch. | Boolean | `true` | `true` |
+| `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | Boolean | `false` | `true` |
+| `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | Boolean | `false` | `true` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | String |  | `false` |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits the ground. | String |  | `false` |
+
+
 
 # Example:
 
