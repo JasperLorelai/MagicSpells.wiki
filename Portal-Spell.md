@@ -4,33 +4,39 @@
 spell-class: ".instant.PortalSpell"
 ```
 
+
+
 # Description:
 
-Instant Spell that opens a portal to your marked location for a short time, which can be used multiple times by other players.
+Opens a portal to your Mark spell's location for a short time, which can be used multiple times by other players.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `mark-spell` | Internal name of the mark spell. | "" |
-| `second-mark-spell` | Internal name of the second mark spell, if it's empty, it's going to use the caster's current location | "" |
-| `teleport-cost` | Cost of each teleportation, [reagent list](Other-Data-Types#reagents). | empty |
-| `duration` | Duration of the portal (in ticks). | 400 |
-| `min-distance` | Minimum distance between the marks. | 10 |
-| `max-distance` | Maximum distance between the marks. | 0 |
-| `effect-interval` | Interval between playing effects at the portal's location (in ticks). | 10 |
-| `teleport-cooldown` | Cooldown before each teleportation (in seconds). | 5 |
-| `start-teleport-cooldown` | **Since Beta 13.** Modify the teleport cooldown at the start of the portal cast, usually for the purpose of removing it. | `teleport-cooldown` |
-| `vert-radius` | Vertical radius of the portal. | 1 |
-| `horiz-radius` | Horizontal radius of the portal. | 1 |
-| `allow-return` | Whether players can return back through the portal. | true |
-| `teleport-other-players` | Whether other players can access the portal. | true |
-| `charge-cost-to-teleporter` | Whether teleporting other players should charge them with teleport-cost. | false |
-| `str-no-mark` | Message displayed when the `mark-spell` doesn't have a marked location. | "You have not marked a location to make a portal to." |
-| `str-too-far` | Message displayed when you are too far from the marked location. | "You are too far away from your marked location." |
-| `str-too-close` | Message displayed when you are too close to the marked location. | "You are too close to your marked location." |
-| `str-teleport-cost-fail` | Message displayed when you don't have enough reagents to pass through the portal. | "" |
-| `str-teleport-cooldown-fail` | Message displayed when your portal is on cooldown and you try to go through it. | "" |
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `mark-spell` | Internal name of the mark spell. | String |  | `false` |
+| `second-mark-spell` | Internal name of the second mark spell, if it's empty, it's going to use the caster's current location. | String |  | `false` |
+| `teleport-cost` | Cost of each teleportation, [reagent list](Other-Data-Types#reagents). | String List |  |`false`|
+| `duration` | Duration of the portal (in ticks). | Integer | `400` | `true` |
+| `min-distance` | Minimum distance between the marks. | Integer | `10` | `true` |
+| `max-distance` | Maximum distance between the marks. | Integer | `0` | `true` |
+| `effect-interval` | Interval between playing effects at the portal's location (in ticks). | Integer | `10` | `true` |
+| `teleport-cooldown` | Cooldown before each teleportation (in seconds). | Double | `5` | `true` |
+| `start-teleport-cooldown` | **Since Beta 13.** Modify the teleport cooldown at the start of the portal cast, usually for the purpose of removing it. | Double | `teleport-cooldown` | `true` |
+| `vert-radius` | Vertical radius of the portal. | Float | `1` | `true` |
+| `horiz-radius` | Horizontal radius of the portal. | Float | `1` | `true` |
+| `allow-return` | Whether players can return back through the portal. | Boolean | `true` | `true` |
+| `teleport-other-players` | Whether other players can access the portal. | Boolean | `true` | `true` |
+| `charge-cost-to-teleporter` | Whether teleporting other players should charge them with teleport-cost. | Boolean | `false` | `true` |
+| `str-no-mark` | Message displayed when the `mark-spell` doesn't have a marked location. | [Rich Text](Expression#rich-text) | `"You have not marked a location to make a portal to."` | `true` |
+| `str-too-far` | Message displayed when you are too far from the marked location. | [Rich Text](Expression#rich-text) | `"You are too far away from your marked location."` | `true` |
+| `str-too-close` | Message displayed when you are too close to the marked location. | [Rich Text](Expression#rich-text) | `"You are too close to your marked location."` | `true` |
+| `str-teleport-cost-fail` | Message displayed when you don't have enough reagents to pass through the portal. | [Rich Text](Expression#rich-text) |  | `true` |
+| `str-teleport-cooldown-fail` | Message displayed when your portal is on cooldown and you try to go through it. | [Rich Text](Expression#rich-text) |  | `true` |
+
+
 
 # Example:
 
