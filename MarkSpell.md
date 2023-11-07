@@ -4,26 +4,30 @@
 spell-class: ".instant.MarkSpell"
 ```
 
+
+
 # Description:
 
-Instant spell. Marks the caster's location, used with other spells.
-While not officially a targeted spell, MarkSpell implements "TargetedLocationSpell" and can be cast in other targeted spells.
+Marks the caster's location, used with other spells. MarkSpell implements "TargetedLocationSpell" and can be cast by other targeted spells.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `permanent-marks` | Whether the marks are permanent. | true |
-| `enable-default-marks` | Whether to enable default marks. | false |
-| `use-as-respawn-location` | Whether the mark should be used as a respawn location. | false |
-| `default-mark` | Location of the default mark, format: world, x, y, z, yaw, pitch | world,0,0,0 |
+
+# Configuration:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `permanent-marks` | Whether the marks are permanent. | Boolean | `true` |
+| `enable-default-marks` | Whether to enable default marks. | Boolean | `false` |
+| `use-as-respawn-location` | Whether the mark should be used as a respawn location. | Boolean | `false` |
+| `default-mark` | Location of the default mark, format: `world,x,y,z,yaw,pitch`, but `yaw` and `pitch` are optional. | String | `"world,0,0,0"` |
+
+
 
 # Example:
 
-```yaml
+```yml
 mark:
     spell-class: ".instant.MarkSpell"
-    name: mark
     cast-item: stick
     cooldown: 60
     description: Marks your location.
