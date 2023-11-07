@@ -4,77 +4,86 @@
 spell-class: ".instant.ParticleProjectileSpell"
 ```
 
+
+
 # Description:
+
 Fires a projectile that aims to hit a target with spells. You can configure it to have effects.
+
+
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `start-forward-offset` | Modifies the forward offset. (Overrides `start-x-offset`) | Float | `1` |
-| `start-x-offset` | Modifies the start x offset. | Float | `1` |
-| `start-y-offset` | Modifies the start y offset. | Float | `0` |
-| `start-z-offset` | Modifies the start z offset. | Float | `0` |
-| `target-y-offset` | Modifies the target's y offset. | Float | `0` |
-| `relative-offset` | Relative offset applied at the start location. (Overrides all options above) | String | "1,1,0" |
-| `effect-offset` | Effect offset applied at the projectile location. | String | "0,0,0" |
-| `projectile-acceleration` | Increases the projectile's speed over time. | Float | `0` |
-| `projectile-acceleration-delay` | How often should it increase the projectile's speed? (in ticks). | Integer | `0` |
-| `projectile-turn` | Rotates the projectile around this angle each tick it flies (forms a circle) | Float | `0` |
-| `projectile-velocity` | How fast the projectile moves, roughly in blocks per second. | Float | `10` |
-| `projectile-vert-offset` | An offset of the direction the projectile moves vertically in tangent values. | Float | `0` |
-| `projectile-horiz-offset` | An offset of the direction the projectile moves horizontally in degrees. | Float | `0` |
-| `projectile-gravity` | How fast the projectile falls, roughly in blocks per second. | Float | `0` |
-| `projectile-vert-gravity` | How fast the projectile falls, roughly in blocks per second. (overrides `projectile-gravity`) | Float | `0` |
-| `projectile-horiz-gravity` | Applies gravity affecting its horizontal rotation (forms a spiral) | Float | `0` |
-| `projectile-spread` | Effectively the opposite of accuracy. A higher number means less accuracy. | Float | `0` |
-| `projectile-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. (overrides `projectile-spread`) | Float | `0` |
-| `projectile-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides `projectile-spread`) | Float | `0` |
-| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | Integer | `2` |
-| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-tick` each defined ticks | Integer | `20` |
-| `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` |
-| `intermediate-hitboxes` | How often to check hitboxes between travelled locations | Integer | `0` |
-| `special-effect-interval` | How often to play the particle effects (in ticks) | Integer | `1` |
-| `max-distance` | The maximum distance this particle is allowed to travel away from the start location. | Double | `15` |
-| `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` |
-| `hit-radius` | How far from the center of the projectile to look for entities to hit. | Float | `1.5` |
-| `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `1.5` |
-| `ground-hit-radius` | How far from the center of the particle to look for ground blocks. | Float | `0` |
-| `ground-vertical-hit-radius` | How far vertically from the center of the particle to look for ground blocks. | Float | `0` |
-| `ground-materials` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html), defined ground blocks for the projectile. | String List | null (path-able blocks by default) |
-| `disallowed-ground-materials` | The ground [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List | null |
-| `tick-spell-limit` | How many times can the `spell-on-tick` be casted? Works only if the value is more than 0 | Integer | `0` |
-| `max-entities-hit` | How many targets can it hit before it disappears? | Integer | `0` |
-| `max-height-check` | **Since Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check as the projectile travels. | Integer | `10` |
-| `start-height-check` | **Since Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check only when you cast the projectile. | Integer | `10` | 
-| `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | Float | `0.6` |
-| `hug-surface` | Whether this projectile should hug the surface rather than follow an arc. If this is true, the `projectile-gravity` will be ignored. | Boolean | `false` |
-| `controllable` | If set to true, the projectile will follow your cursor's direction | Boolean | `false` |
-| `change-pitch` | If set to false, the projectile's start location will set its pitch to 0 | Boolean | `true` |
-| `hit-self` | Whether the projectile should hit the caster. | Boolean | `false` |
-| `hit-ground` | Whether the projectile should trigger the spell upon running into the ground. | Boolean | `true` |
-| `hit-players` | Whether the projectile should hit players. | Boolean | `false` |
-| `hit-non-players` | Whether the projectile should hit non-players. | Boolean | `true` |
-| `hit-air-at-end` | Whether the projectile should trigger the spell if it reaches max-distance without hitting anything. | Boolean | `false` |
-| `hit-air-during` | Whether the projectile should trigger the spell all the way it travels. | Boolean | `false` |
-| `hit-air-after-duration` | Whether the projectile should trigger the spell if it reaches `max-duration` without hitting anything. | Boolean | `false` |
-| `stop-on-hit-entity` | Whether the projectile should stop upon hitting an entity. If this is false, it will continue through and could hit multiple targets. | Boolean | `true` |
-| `stop-on-hit-ground` | Whether the projectile should stop upon hitting the ground. If this is false, it will pass through the ground and will not stop unless `max-distance` or `max-duration` is set | Boolean | `true` |
-| `stop-on-modifier-fail` | Whether the projectile should disappear if `projectile-modifiers` will fail | Boolean | `true` |
-| `allow-caster-interact` | Whether the caster can create interactions without other players | Boolean | `true` |
-| `power-affects-velocity` | Whether the spell power affects the velocity of the projectile. | Boolean | `true` |
-| `can-target` | Target list for the projectile. (overrides `hit-self`, `hit-players`, `hit-non-players`) | String List | null |
-| `projectile-modifiers` | [[Modifiers]] for the projectile, if the modifier check won't pass, the projectile will stop flying. | String List | null |
-| `interactions` | Interaction list (- projectileToCollideWith spellOnCollision) | String List | null |
-| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String | Empty |
-| `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-air-at-end`) | String | Empty |
-| `spell-on-hit-self` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the caster. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-self`) | String | Empty |
-| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-during` and `spell-interval`) | String | Empty |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-ground`) | String | Empty |
-| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-players` or `hit-non-players` or `can-target` list) | String | Empty |
-| `spell-on-duration-end` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its `max-duration`. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-after-duration`) | String | Empty |
-| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | String | Empty |
-| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. Must be a targeted spell that can hit the ground. | String | Empty |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `start-forward-offset` | Modifies the forward offset. (Overrides `start-x-offset`) | Float | `1` | `true` |
+| `start-x-offset` | Modifies the start x offset. | Float | `1` | `true` |
+| `start-y-offset` | Modifies the start y offset. | Float | `0` | `true` |
+| `start-z-offset` | Modifies the start z offset. | Float | `0` | `true` |
+| `target-y-offset` | Modifies the target's y offset. | Float | `0` | `true` |
+| `relative-offset` | Relative offset applied at the start location. (Overrides all options above) | [Vector](Other-Data-Types#vector) | `"1,1,0"` | `true` |
+| `effect-offset` | Effect offset applied at the projectile location. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
+| `projectile-acceleration` | Increases the projectile's speed over time. | Float | `0` | `true` |
+| `projectile-acceleration-delay` | How often should it increase the projectile's speed? (in ticks). | Integer | `0` | `true` |
+| `projectile-turn` | Rotates the projectile around this angle each tick it flies (forms a circle) | Float | `0` | `true` |
+| `projectile-velocity` | How fast the projectile moves, roughly in blocks per second. | Float | `10` | `true` |
+| `projectile-vert-offset` | An offset of the direction the projectile moves vertically in tangent values. | Float | `0` | `true` |
+| `projectile-horiz-offset` | An offset of the direction the projectile moves horizontally in degrees. | Float | `0` | `true` |
+| `projectile-gravity` | How fast the projectile falls, roughly in blocks per second. | Float | `0` | `true` |
+| `projectile-vert-gravity` | How fast the projectile falls, roughly in blocks per second. (overrides `projectile-gravity`) | Float | `0` | `true` |
+| `projectile-horiz-gravity` | Applies gravity affecting its horizontal rotation (forms a spiral) | Float | `0` | `true` |
+| `projectile-spread` | Effectively the opposite of accuracy. A higher number means less accuracy. | Float | `0` | `true` |
+| `projectile-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. (overrides `projectile-spread`) | Float | `0` | `true` |
+| `projectile-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides `projectile-spread`) | Float | `0` | `true` |
+| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | Integer | `2` | `true` |
+| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-tick` each defined ticks | Integer | `20` | `true` |
+| `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` | `true` |
+| `intermediate-hitboxes` | How often to check hitboxes between travelled locations | Integer | `0` | `true` |
+| `special-effect-interval` | How often to play the particle effects (in ticks) | Integer | `1` | `true` |
+| `max-distance` | The maximum distance this particle is allowed to travel away from the start location. | Double | `15` | `true` |
+| `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` | `true` |
+| `hit-radius` | How far from the center of the projectile to look for entities to hit. | Float | `1.5` | `true` |
+| `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `1.5` | `true` |
+| `ground-hit-radius` | How far from the center of the particle to look for ground blocks. | Float | `0` | `true` |
+| `ground-vertical-hit-radius` | How far vertically from the center of the particle to look for ground blocks. | Float | `0` | `true` |
+| `ground-materials` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary), defined ground blocks for the projectile. | String List | Pathable blocks | `false` |
+| `disallowed-ground-materials` | The ground [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List |  | `false` |
+| `tick-spell-limit` | How many times can the `spell-on-tick` be casted? Works only if the value is more than 0 | Integer | `0` | `true` |
+| `max-entities-hit` | How many targets can it hit before it disappears? | Integer | `0` | `true` |
+| `max-height-check` | **Since Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check as the projectile travels. | Integer | `10` | `true` |
+| `start-height-check` | **Since Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check only when you cast the projectile. | Integer | `10` | `true` | 
+| `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | Float | `0.6` | `true` |
+| `hug-surface` | Whether this projectile should hug the surface rather than follow an arc. If this is true, the `projectile-gravity` will be ignored. | Boolean | `false` | `true` |
+| `controllable` | If set to true, the projectile will follow your cursor's direction | Boolean | `false` | `true` |
+| `change-pitch` | If set to false, the projectile's start location will set its pitch to 0 | Boolean | `true` | `true` |
+| `hit-self` | Whether the projectile should hit the caster. | Boolean | `false` | `false` |
+| `hit-ground` | Whether the projectile should trigger the spell upon running into the ground. | Boolean | `true` | `true` |
+| `hit-players` | Whether the projectile should hit players. | Boolean | `false` | `false` |
+| `hit-non-players` | Whether the projectile should hit non-players. | Boolean | `true` | `false` |
+| `hit-air-at-end` | Whether the projectile should trigger the spell if it reaches `max-distance` without hitting anything. | Boolean | `false` | `true` |
+| `hit-air-during` | Whether the projectile should trigger the spell all the way it travels. | Boolean | `false` | `true` |
+| `hit-air-after-duration` | Whether the projectile should trigger the spell if it reaches `max-duration` without hitting anything. | Boolean | `false` | `true` |
+| `stop-on-hit-entity` | Whether the projectile should stop upon hitting an entity. If this is false, it will continue through and could hit multiple targets. | Boolean | `true` | `true` |
+| `stop-on-hit-ground` | Whether the projectile should stop upon hitting the ground. If this is false, it will pass through the ground and will not stop unless `max-distance` or `max-duration` is set | Boolean | `true` | `true` |
+| `stop-on-modifier-fail` | Whether the projectile should disappear if `projectile-modifiers` will fail | Boolean | `true` | `true` |
+| `allow-caster-interact` | Whether the caster can create interactions without other players | Boolean | `true` | `true` |
+| `power-affects-velocity` | Whether the spell power affects the velocity of the projectile. | Boolean | `true` | `true` |
+| `can-target` | Target list for the projectile. (overrides `hit-self`, `hit-players`, `hit-non-players`) | String List |  | `true` |
+| `projectile-modifiers` | [[Modifiers]] for the projectile, if the modifier check won't pass, the projectile will stop flying. | String List |  | `false` |
+| `interactions` | A string list of interactions formatted like this: `projectileToCollideWith spellOnCollision` | String List |  | `false` |
+| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
+| `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-air-at-end`) | String |  | `false` |
+| `spell-on-hit-self` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the caster. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-self`) | String |  | `false` |
+| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-during` and `spell-interval`) | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-ground`) | String |  | `false` |
+| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-players` or `hit-non-players` or `can-target` list) | String |  | `false` |
+| `spell-on-duration-end` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its `max-duration`. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-after-duration`) | String |  | `false` |
+| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | String |  | `false` |
+| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. Must be a targeted spell that can hit the ground. | String |  | `false` |
+
+
 
 # Example:
 
