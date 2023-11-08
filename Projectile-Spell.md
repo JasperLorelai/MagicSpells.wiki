@@ -4,48 +4,57 @@
 spell-class: ".instant.ProjectileSpell"
 ```
 
+
+
 # Description:
 
 Projectile Spell that shoots a normal entity projectile.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | arrow |
-| `relative-offset` | Relative offset applied at the start location. | "0,1.5,0" |
-| `effect-offset` | **Since Beta 13.** Offset for the effects from the projectile. | "0,0,0" |
-| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | 1 |
-| `spell-interval` | Casts the spell-on-tick each defined ticks | 20 |
-| `special-effect-interval` | How often to play the particle effects (in ticks) | 0 |
-| `intermediate-effects` | **Since Beta 13.** Defines how often in ticks to play spell effects between traveled locations. | 0 |
-| `intermediate-hitboxes` | **Since Beta 13.** Defines how often in ticks to check hitboxes between traveled locations. | 0 |
-| `rotation` | Rotation of the start direction in angles. | 0 |
-| `velocity` | The velocity of the projectile. | 1 |
-| `hit-radius` | How far from the center of the particle to look for entities to hit. | 2 |
-| `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | 2 |
-| `vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. | 0 |
-| `horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. | 0 |
-| `visible` | **Since Beta 13.** Toggles projectile's visibility by default. | true |
-| `gravity` | Should gravity be applied to the projectile? | true |
-| `charged` | Should the wither skull be charged? | false |
-| `stop-on-modifier-fail` | Whether the projectile should disappear if projectile-modifiers will fail | true |
-| `max-duration` | The maximum duration this projectile is allowed to exist. | 10 |
-| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | "" |
-| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
-| `spell-on-hit-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits an entity, firing at the location the projectile hits the entity. For example, if the projectile hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | "" |
-| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | "" |
-| `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | "" |
-| `projectile-modifiers` | [[Modifiers]] for the projectile. If the modifier checks won't pass, the projectile will stop flying. | null |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | String | `arrow` | `true` |
+| `projectile-name` |  | String | `arrow` | `true` |
+| `relative-offset` | Relative offset applied at the start location. | [Vector](Other-Data-Types#vector) | `"0,1.5,0"` | `true` |
+| `effect-offset` | **Since Beta 13.** Offset for the effects from the projectile. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
+| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks). | Integer | `1` | `true` |
+| `spell-interval` | Casts the `spell-on-tick` each defined ticks. | Integer | `20` | `true` |
+| `special-effect-interval` | How often to play the particle effects (in ticks). | Integer | `0` | `true` |
+| `intermediate-effects` | **Since Beta 13.** Defines how often in ticks to play spell effects between traveled locations. | Integer | `0` | `true` |
+| `intermediate-hitboxes` | **Since Beta 13.** Defines how often in ticks to check hitboxes between traveled locations. | Integer | `0` | `true` |
+| `rotation` | Rotation of the start direction in angles. | Float | `0` | `true` |
+| `velocity` | The velocity of the projectile. | Float | `1` | `true` |
+| `hit-radius` | How far from the center of the particle to look for entities to hit. | Float | `2` | `true` |
+| `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `2` | `true` |
+| `vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. | Float | `0` | `true` |
+| `horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. | Float | `0` | `true` |
+| `visible` | **Since Beta 13.** Toggles projectile's visibility by default. | Boolean | `true` | `true` |
+| `gravity` | Should gravity be applied to the projectile? | Boolean | `true` | `true` |
+| `charged` | Set whether or not the wither skull be charged. | Boolean | `false` | `true` |
+| `incendiary` | Set whether or not this explosive's explosion causes fire. Applies to [these following projectile types](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Explosive.html#org.bukkit.entity). | Boolean | `false` | `true` |
+| `check-plugins` | Alerts other plugins about this projectile moving. | Boolean | `true` | `true` |
+| `stop-on-modifier-fail` | Whether the projectile should disappear if `projectile-modifiers` will fail | Boolean | `true` | `true` |
+| `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `10` | `true` |
+| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
+| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | String |  | `false` |
+| `spell-on-hit-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits an entity, firing at the location the projectile hits the entity. For example, if the projectile hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | String |  | `false` |
+| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | String |  | `false` |
+| `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its `max-duration`. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | String |  | `false` |
+| `projectile-modifiers` | [[Modifiers]] for the projectile. If the modifier checks won't pass, the projectile will stop flying. | String List |  | `false` |
+
+
 
 # Example:
 
 ```yml
 explosivearrow:
     spell-class: ".instant.ProjectileSpell"
-    name: explosivearrow
-    spell-icon: arrow
     description: Cause an explosion where an arrow lands
     cast-item: blaze_rod
     cooldown: 30
