@@ -4,24 +4,31 @@
 spell-class: ".instant.RoarSpell"
 ```
 
+
+
 # Description:
 
-Instant Spell that forces nearby enemies to attack you.
+Forces nearby enemies to attack you.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | Radius of the spell. | 8 |
-| `str-no-target` | Message sent to the caster when there are no targets. | "No targets found." |
-| `cancel-if-no-targets` | Whether the spell should be cancelled when there are no targets. | true |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `radius` | Radius of the spell. | Double | `8` |
+| `str-no-target` | Message sent to the caster when there are no targets. | [Rich Text](Expression#rich-text) | `"No targets found."` |
+| `cancel-if-no-targets` | Whether the spell should be cancelled when there are no targets. | Boolean | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 roar:
     spell-class: ".instant.RoarSpell"
-    name: roar
     description: Forces nearby enemies to attack you.
     cast-item: book
     cooldown: 15
