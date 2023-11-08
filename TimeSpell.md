@@ -4,18 +4,24 @@
 spell-class: ".instant.TimeSpell"
 ```
 
+
+
 # Description:
 
-Instant spell. This spell changes the time of the world the caster is in. Spell Power does not affect this spell.
+This spell changes the time of the world the caster is in. Spell Power does not affect this spell.
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `time-to-set` | The time to set. This is a number from 0 to 24000. Some approximate values are: 0 is dawn, 6000 is noon, 12000 is dusk, and 18000 is midnight. | 0 |
-| `str-announce` | The message to send to all players in the world when the time is changed. | The sun suddenly appears in the sky. |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
-# Spell Default:
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `time-to-set` | The time to set. This is a number from `0` to `24000`. Some approximate values are: `0` is dawn, `6000` is noon, `12000` is dusk, and `18000` is midnight. | Integer | `0` |
+| `str-announce` | The message to send to all players in the world when the time is changed. | [Rich Text](Expression#rich-text) | `"The sun suddenly appears in the sky."` |
+
+
+
+# Example:
 
 ```yaml
 Dawn:
