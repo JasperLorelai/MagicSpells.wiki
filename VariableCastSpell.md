@@ -4,20 +4,28 @@
 spell-class: ".instant.VariableCastSpell"
 ```
 
+
+
 # Description:
 
-Casts a spell saved to the variable's name.
+Casts a spell (hard cast) saved in the variable.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `variable-name` | Name of the variable. | null |
-| `str-doesnt-contain-spell` | Message sent to the caster when the variable-name doesn't contain a valid spell. | "You do not have a valid spell in memory" |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `variable-name` | Name of the variable. | String |  |
+| `str-doesnt-contain-spell` | Message sent to the caster when the `variable-name` doesn't contain a valid spell. | [Rich Text](Expression#rich-text) | `"You do not have a valid spell in memory"` |
+
+
 
 # Example:
 
-```yaml
+```yml
 variablecast:
     spell-class: ".instant.VariableCastSpell"
     variable-name: spell_variable
