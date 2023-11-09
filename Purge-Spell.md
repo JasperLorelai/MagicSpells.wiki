@@ -18,9 +18,9 @@ An instant spell that kills all monsters and animals around you.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `radius` | Radius of the spell. | Double | 15 | `true` |
+| `radius` | Radius of the spell. | Double | `15` | `true` |
 | `power-affects-radius` | **Since Beta 13.** | Boolean | `true` | `true` |
-| `entities` | Entity list (if null, can target all entities). | String List | null | `false` |
+| `entities` | You can optionally restrict the spell to a list of [entity types](Other-Data-Types#entity-type). | String List |  | `false` |
 
 
 
