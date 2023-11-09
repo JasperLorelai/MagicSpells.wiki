@@ -4,6 +4,8 @@
 spell-class: ".buff.ext.DisguiseSpell"
 ```
 
+
+
 # Targeting:
 
 This spell can be cast by/on all living entities.
@@ -30,14 +32,14 @@ The buff spell doesn't have [Uses](Buff-Spell#uses).
 > [!IMPORTANT]
 > This format may be used in Beta 13 as well, but it has been marked for removal.
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
-| `player-name` | player name if the disguise entity is a player | "" |
-| `skin-name` | skin name if the disguise entity is a player | player-name |
-| `data` | data used for disguises | 0 |
-| `burning` | Should the disguised entity burn? | false |
-| `glowing` | Should the disguised entity glow? | false |
-| `disguise` | [[Entity Data]] config section |  |
+| Option | Description | Default |
+|:-------|:------------|:-------:|
+| `player-name` | Player name if the disguise entity is a player. |  |
+| `skin-name` | Skin name if the disguise entity is a player. | `player-name` |
+| `data` | Data used for disguises. | `0` |
+| `burning` | Should the disguised entity burn? | `false` |
+| `glowing` | Should the disguised entity glow? | `false` |
+| `disguise` | [[Entity Data]] config section. |  |
 
 
 ### Example 1:
@@ -61,8 +63,8 @@ Disguise:
 > The following format was added in Beta 13. The previous may still be used, but it is marked for removal.
 
 | Option | Description |
-|--------|-------------|
-| `disguise` | [Disguise command arguments](https://www.spigotmc.org/wiki/lib-s-disguises-using-the-commands/#constructing-a-disguise-using-a-command) (Find out the appropriate options for a mob with `/dhelp <entityType>`) |
+|:-------|:------------|
+| `disguise` | [Disguise command arguments](https://www.spigotmc.org/wiki/lib-s-disguises-using-the-commands/#constructing-a-disguise-using-a-command) (Find out the appropriate options for a mob with `/dhelp <entityType>`). Supports dynamic values through [string](Expression#string) expressions. |
 
 
 ### Example 2:
