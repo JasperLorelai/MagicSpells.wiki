@@ -4,31 +4,45 @@
 spell-class: ".buff.ReachSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can only be cast by/on players.
 
+
+
 # Description:
+
 A buff spell that lets the player place and (instantly) destroy blocks.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment whenever the player right clicks or left clicks.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `range` | The range, in blocks, which the caster can now place and break. | 15 |
-| `consume-blocks` | Whether to use blocks in the player's inventory as a cost for placement. | true |
-| `drop-blocks` | Whether broken blocks should drop as items. | true |
-| `disallowed-break-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be broken by this spell. | null |
-| `disallowed-place-blocks` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) that are not allowed to be placed by this spell. | null |
+* This spell uses [general range options](Spell-Configuration#targeting-options).
+* **Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `consume-blocks` | Defines whether to use blocks in the player's inventory as a cost for placement. | Boolean | `true` | `true` |
+| `drop-blocks` | Defines whether broken blocks should drop as items. | Boolean | `true` | `true` |
+| `disallowed-break-blocks` | [Materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) | String List |  | `false` |
+| `disallowed-place-blocks` | [Materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) | String List |  | `false` |
+
+
 
 # Example:
+
 ```yml
 reach:
     spell-class: ".buff.ReachSpell"
-    name: reach
-    spell-icon: dispenser
     description: Place and destroy blocks from far away.
     cast-item: stick
     cooldown: 120
