@@ -30,4 +30,4 @@ can-target: [element1,element2,element3]
 - `castermount` or `selfmount`
 - `casterpassenger` or `selfpassenger`
 - `entitytarget` or `mobtarget`
-- [Entity Type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
+- [Entity Type](Other-Data-Types#entity-type)
