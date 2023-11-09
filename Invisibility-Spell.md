@@ -4,23 +4,40 @@
 spell-class: ".buff.InvisibilitySpell"
 ```
 
+
+
 # Targeting:
+
 This spell can only be cast by/on players.
 
+
+
 # Description:
+
 A buff spell that makes the player completely invisible to all entities.
 
+
+
 # Buff Uses:
+
 The buff spell doesn't have [Uses](Buff-Spell#uses).
 
+
+
 # Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `prevent-pickups` | Stop the caster from picking up any items while vanishing. | true |
-| `mob-radius` | If any creature is within the radius and targets you, its target is set to null | true |
+
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `prevent-pickups` | Stop the caster from picking up any items while vanishing. | Boolean | `true` |
+| `mob-radius` | If any creature is within the radius and targets you, its target is set to null | Double | `30` |
+
+
 
 # Example:
-```yaml
+
+```yml
 Vanish:
     spell-class: ".buff.InvisibilitySpell"
     permission-name: assassin
