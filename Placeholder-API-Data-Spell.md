@@ -19,7 +19,7 @@ Requires [PlaceholderAPI](https://placeholderapi.com/) plugin. When used it will
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Options | Description | Type | Default | Supports expression |
 |:--------|:------------|:----:|:-------:|:-------------------:|
