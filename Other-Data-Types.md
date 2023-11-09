@@ -44,6 +44,13 @@ attributes:
 
 
 ---
+# Entity Type:
+
+[Spigot's entity type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary) or [Vanilla entity resource location](https://minecraft.wiki/w/Java_Edition_data_values#Entities) entity type. It's case-insensitive and underscores are optional - words can be connected.
+
+
+
+---
 # Projectile types:
 
 One of:
@@ -118,9 +125,6 @@ vector: "0,1,3" # "x,y,z"
 
 ## Config:
 
-> [!IMPORTANT]
-> This format is only available **since Beta 13**. It also supports dynamic values through [expressions](Expression#function).
-
 ```yml
 vector:
   x: 10
@@ -130,9 +134,6 @@ vector:
 
 
 ## List:
-
-> [!IMPORTANT]
-> This format is only available **since Beta 13**. It also supports dynamic values through [expressions](Expression#function).
 
 ```yml
 vector_expanded:
