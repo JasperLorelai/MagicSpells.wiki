@@ -4,28 +4,43 @@
 spell-class: ".buff.WalkwaySpell"
 ```
 
+
+
 # Targeting:
+
 This spell can be cast by/on all living entities.
 
+
+
 # Description:
+
 Creates a magical walkway of blocks that always stays ahead of the entity. This spell can be glitchy - use the Windwalk Spell as an alternative.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment whenever the player moves.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `platform-type` | [Block Data](Other-Data-Types#block-data) | `oak_planks` |
-| `stair-type` | [Block Data](Other-Data-Types#block-data) | `platform-type` unless it was set to cobblestone or oak planks, in which case it uses according stairs for the platform. |
-| `size` | How big the platform is | `6` |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `platform-type` | [Block Data](Other-Data-Types#block-data) | String | `"oak_planks"` |
+| `stair-type` | [Block Data](Other-Data-Types#block-data) | String | `platform-type` unless it was set to cobblestone or oak planks, in which case it uses according stairs for the platform. |
+| `size` | How big the platform is | Integer | `6` |
+
+
 
 # Example:
+
 ```yml
 walkway:
     spell-class: ".buff.WalkwaySpell"
-    name: walkway
     description: Summon a moving magical walkway to take you places.
     cast-item: book
     cooldown: 60
