@@ -4,26 +4,40 @@
 spell-class: ".buff.LifewalkSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can be cast by/on all living entities.
 
+
+
 # Description:
+
 A buff spell that causes flowers and shrubbery to grow where you walk.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment on `tick-interval`.
 
+
+
 # Configuration:
-| Option | Description | Default Value |
-|---|---|---|
-| `tick-interval` | How often, in ticks, the spell should update the caster's position to attempt to place more flowers and shrubs. | 15 |
-| `blocks` | material list with its chance to spawn | null |
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `tick-interval` | How often, in ticks, the spell should update the caster's position to attempt to place more flowers and shrubs. | Integer | `15` |
+| `blocks` | List of [materials](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) (may be lowercase) to spawn. Must be listed with the format `material chance`, where `chance` is an integer from 0-100. | String List | `[tall_grass 25, fern 20, poppy 15, dandelion 10, oak_sapling 5]` |
+
+
 
 # Example:
-```yaml
+
+```yml
 lifewalk:
     spell-class: ".buff.LifewalkSpell"
-    name: lifewalk
     description: Flowers grow in your footsteps!
     cast-item: book
     tick-interval: 15
