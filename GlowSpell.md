@@ -4,21 +4,29 @@
 spell-class: ".targeted.ext.GlowSpell"
 ```
 
+
+
 # Description:
 
-[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [XGlow](https://github.com/Xezard/XGlow) are required for this spell to work.
-Targeted spell. Causes the entity to glow, depending on the options below.
+[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) and [XGlow](https://github.com/Xezard/XGlow) are required for this spell to work. This spell causes the entity to glow.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `duration` | Duration specified in ticks before the glow expires. Set to 0 to define an infinite duration. | 0 |
-| `color` | Determines the color of the glow. Color names can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html)! | white |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `duration` | Duration specified in ticks before the glow expires. Set to 0 to define an infinite duration. | Integer | `0` |
+| `power-affects-duration` | **Since Beta 13.** | Boolean | `true` |
+| `color` | Determines the [color of the glow](https://jd.papermc.io/paper/1.20/org/bukkit/ChatColor.html#enum-constant-summary) (ignore **Depricated** flags). | String | `"white"` |
+
+
 
 # Example:
 
-```yaml
+```yml
 Glow:
     spell-class: ".targeted.ext.GlowSpell"
     duration: 0
