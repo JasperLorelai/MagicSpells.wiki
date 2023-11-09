@@ -4,28 +4,43 @@
 spell-class: ".buff.GillsSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can be cast by/on all living entities.
 
+
+
 # Description:
+
 A buff spell that allows the entity to breathe underwater.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment on `tick-interval`.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `head-effect` | Should the player get a block placed on their head | true |
-| `head-block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) name of the head block | glass |
-| `refill-air-bar` | Should the player's air bar be refilled? | true |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `head-effect` | Defines whether or not the player should get a block placed on their head. | Boolean | `true` |
+| `head-block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) name of the head block. | String | `"glass"` |
+| `refill-air-bar` |  | Boolean | `true` |
+
+
 
 # Example:
+
 ```yml
 gills:
     spell-class: ".buff.GillsSpell"
-    name: gills
     description: Allows you to breathe underwater.
     cast-item: book
     head-effect: true
