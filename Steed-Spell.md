@@ -18,7 +18,7 @@ Summons a rideable entity.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `type` | [Entity Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary) | String | `"horse"` | `true` |
+| `type` | [Entity Type](Other-Data-Types#entity-type) | String | `"horse"` | `true` |
 | `gravity` | Whether gravity should be applied to the entity. | Boolean | `true` | `true` |
 | `has-chest` | Whether mobs with chests should spawn with them. | Boolean | `false` | `true` |
 | `jump-strength` | Jump strength for horses. | Double | `1` | `true` |
