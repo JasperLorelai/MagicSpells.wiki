@@ -4,30 +4,44 @@
 spell-class: ".buff.StonevisionSpell"
 ```
 
+
+
 # Targeting:
+
 This spell can only be cast by/on players.
 
+
+
 # Description:
+
 A buff spell that turns nearby blocks into any other block, client-side only.
 
+
+
 # Buff Uses:
+
 Buff spell [Uses](Buff-Spell#uses) increment whenever the player moves.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `radius` | The radius that blocks get turned into glass. | 4 |
-| `unobfuscate` | If you are running a plugin that obfuscates ore, you will need to set this to true if you want the player to see the real ores when using this spell. You should leave this false to save system resources if you don't use such a plugin. | false |
-| `transparent-types` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to turn into a new block. | null |
-| `material` | [Block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to show the `transparent-types` as. | barrier |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `radius` | The radius that blocks get turned into glass. | Integer | `4` | `true` |
+| `unobfuscate` | If you are running a plugin that obfuscates ore, you will need to set this to true if you want the player to see the real ores when using this spell. You should leave this false to save system resources if you don't use such a plugin. | Boolean | `false` | `true` |
+| `transparent-types` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to turn into a new block. | String List |  | `false` |
+| `material` | [Block](Other-Data-Types#block-data) to show the `transparent-types` as. | String | `"barrier"` | `true` |
+
+
 
 # Example:
+
 ```yml
 stonevision:
     spell-class: ".buff.StonevisionSpell"
-    name: stonevision
-    spell-icon: stone
     description: See through stone.
     cast-item: book
     range: 4
