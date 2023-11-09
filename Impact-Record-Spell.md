@@ -15,11 +15,11 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the entity is targeted.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `variable-name` | Name of the variable | "" |
-| `record-cancelled` | Whether the record should be cancelled | false |
-|| This spell supports [[Spell Filter]] options **defined under a `filter` configuration section**. ||
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `variable-name` |  | String |  |
+| `record-cancelled` | Defines whether the spell should record cancelled spells too. | Boolean | `false` |
+| `filter` |  | [Spell Filter config section](Spell-Filter#config) |  |
 
 # Example:
 ```yml
