@@ -51,6 +51,13 @@ attributes:
 
 
 ---
+# Potion Effect Type:
+
+Case-insensitive [Spigot's potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary) or [Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values#Effects).
+
+
+
+---
 # Projectile types:
 
 One of:
