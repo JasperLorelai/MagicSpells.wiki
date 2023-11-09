@@ -4,21 +4,29 @@
 spell-class: ".targeted.AgeSpell"
 ```
 
+
+
 # Description:
 
-Targeted spell. A spell that sets the age of animals.
+A spell that sets the age of animals.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `age` | The age negative values will give you a baby. | 0 |
-| `set-maturity` | If set to false won't change the state of the animal. | true |
-| `apply-age-lock` | If set to true locks the animal at the set age. | false |
+
+# Configuration:
+
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `age` | The age negative values will give you a baby. | Integer | `0` |
+| `set-maturity` | If set to false won't change the state of the animal. | Boolean | `true` |
+| `apply-age-lock` | If set to true locks the animal at the set age. | Boolean | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 age:
     spell-class: ".targeted.AgeSpell"
     age: 0
