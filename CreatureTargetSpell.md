@@ -4,13 +4,16 @@
 spell-class: ".targeted.CreatureTargetSpell"
 ```
 
+
+
 # Description
 
-Targeted spell - If the caster is a mob it will cast a `spell` on the mob's current target.
+If the caster is a mob it will cast a [`spell`](Spell-chaining#sub-spells) on the mob's current target.
 
-# Spell Example:
 
-```yaml
+# Example:
+
+```yml
 mythicmob-ability1:
     spell-class: ".targeted.CreatureTargetSpell"
     spell: combust
