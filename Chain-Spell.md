@@ -4,22 +4,30 @@
 spell-class: ".targeted.ChainSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that will bounce from target to target.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast on each target. | heal |
-| `bounces` | Number of times this spell should bounce. | 3 |
-| `interval` | The interval between bounces, in server ticks. | 10 |
-| `bounce-range` | How far to look for a bounce target. | 8 |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast on each target. | String | `"heal"` | `false` |
+| `bounces` | Number of times this spell should bounce. | Integer | `3` | `true` |
+| `interval` | The interval between bounces, in server ticks. | Integer | `10` | `true` |
+| `bounce-range` | How far to look for a bounce target. | Double | `8` | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 firechain:
     spell-class: ".targeted.ChainSpell"
     spell: pain
