@@ -6,28 +6,26 @@ spell-class: ".targeted.ConversationSpell"
 
 
 
----
 # Description:
 
 Opens a chat prompt that can be used to store the target's response in a variable. This is a targeted spell, so remember to use `target-self: true` to capture the caster's response instead.
 
 
 
----
 # Configuration:
 
 | Option | Description |
-|--------|-------------|
+|:-------|:------------|
 | `conversation` | Starts a section with a number of options. Will fail if not defined. |
 
 
 ## Conversation Options:
 
-| Option | Description | Data Type |
-|--------|-------------|-----------|
+| Option | Description | Type |
+|:-------|:------------|:----:|
 | `prefix` | Accepts a string. | String |
-| `local-echo` | Whether or not to let the player see their responses in chat. | Boolean (True/False) |
-| `timeout-seconds` | The amount of time until the conversation automatically closes. | Int |
+| `local-echo` | Whether or not to let the player see their responses in chat. | Boolean |
+| `timeout-seconds` | The amount of time until the conversation automatically closes. | Integer |
 | `escape-sequence` | The string (**in quotes**) the player can send to exit the conversation spell. | String |
 | `first-prompt` | Name is misleading - you can only have one prompt. Starts a section with a number of options. Will fail if not defined. | [Prompt Options](#prompt-options) |
 
@@ -35,7 +33,7 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 ## Prompt Options:
 
 | Option | Description |
-|--------|-------------|
+|:-------|:------------|
 | `prompt-type` | Accepts the values `regex`, `fixed-set`, or `enum`. |
 | `prompt-text` | Accepts a string. The message that will be sent to the player upon the spell being cast. |
 | `variable-name` | The variable to save the response to. |
@@ -47,10 +45,9 @@ Expand that same section with the prompt type's specific options. For:
 
 
 
----
 # Example:
 
-```yaml
+```yml
 variables:
     varMagicUserResponse:
         type: playerstring
