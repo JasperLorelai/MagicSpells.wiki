@@ -4,15 +4,19 @@
 spell-class: ".targeted.CleanseSpell"
 ```
 
+
+
 # Description:
 
-Targeted spell. Removes debuffs/buffs and Spells like buffs, stuns, etc.
+Removes debuffs/buffs and Spells like buffs, stuns, etc.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `remove` | List of spells or [status effects](https://minecraft.gamepedia.com/Status_effect) to remove. | "fire", "hunger", "poison", "wither" |
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `remove` | List of spells or [status effects](Other-Data-Types#potion-effect-type) to remove. | String List | `[fire, hunger, poison, wither]` |
 
 * To remove spells use those prefixes:
   * `dot:spellName`
@@ -24,12 +28,13 @@ Targeted spell. Removes debuffs/buffs and Spells like buffs, stuns, etc.
   * `loop:spellName`
 * If you want to remove all spells of a certain type use `*` instead of the spell name.
 
+
+
 # Example:
 
-```yaml
+```yml
 cleanse:
     spell-class: ".targeted.CleanseSpell"
-    name: cleanse
     cast-item: stick
     cooldown: 10
     target-self: true
