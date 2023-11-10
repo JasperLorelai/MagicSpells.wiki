@@ -4,25 +4,32 @@
 spell-class: ".targeted.BombSpell"
 ```
 
+
+
 # Description:
 
-Targeted spell. Spawns a block which disappears after a delay, casting a spell at its location.
+Spawns a block which disappears after a delay, casting a spell at its location.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) of the block. | stone |
-| `fuse` | Delay before the block disappears | 100 |
-| `interval` | Interval between playing effects | 20 |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast after the block disappears | "" |
+
+# Configuration:
+
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) of the block. | String | `"stone"` | `true` |
+| `fuse` | Delay before the block disappears. | Integer | `100` | `true` |
+| `interval` | Interval between playing effects. | Integer | `20` | `true` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast after the block disappears. | String |  | `false` |
+
+
 
 # Example:
 
 ```yml
 Smoke-Bomb:
     spell-class: ".targeted.BombSpell"
-    name: "Smoke Bomb"
     cast-item: bone
     permission-name: smoke_bomb
     block: cyan_terracotta
