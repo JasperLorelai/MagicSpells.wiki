@@ -1,3 +1,19 @@
+# Table Of Contents:
+
+Types listed here:
+- [Block Data](#block-data)
+- [Attributes](#attributes)
+- [Reagents](#reagents)
+- [Boolean State](#boolean-state)
+- [Entity Type](#entity-type)
+- [Potion Effect Type](#potion-effect-type)
+- [Projectile Types](#projectile-types)
+- [Color](#color)
+- [Vector](#vector)
+
+
+
+---
 # Block Data:
 
 Block data is a pair of [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) and its possible [block states](https://minecraft.wiki/w/Block_states). The material part is case insensitive, meaning it could be lowercase. Format:
@@ -44,6 +60,16 @@ attributes:
 
 
 ---
+# Boolean State:
+
+A boolean state may either be exclusively on, exclusively off, or toggling between either states. Use the following values for:
+- **on**: `on`, `yes`, `true`, `enable`, or `enabled`
+- **off**: `off`, `no`, `false`, `disable`, or `disabled`
+- **toggle**: `toggle`, or `switch`
+
+
+
+---
 # Entity Type:
 
 [Spigot's entity type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary) or [Vanilla entity resource location](https://minecraft.wiki/w/Java_Edition_data_values#Entities) entity type. It's case-insensitive and underscores are optional - words can be connected.
@@ -58,7 +84,7 @@ Case-insensitive [Spigot's potion type](https://jd.papermc.io/paper/1.20/org/buk
 
 
 ---
-# Projectile types:
+# Projectile Types:
 
 One of:
 - `arrow`
