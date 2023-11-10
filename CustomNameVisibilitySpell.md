@@ -4,15 +4,23 @@
 spell-class: ".targeted.CustomNameVisibilitySpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that sets entity's custom name visibility.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `target-state` | Target state (on/off/toggle). | toggle |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `target-state` | [Boolean State](Other-Data-Types#boolean-state) | `"toggle"` |
+
+
 
 # Example:
 
