@@ -4,19 +4,27 @@
 spell-class: ".targeted.EntitySilenceSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that toggles mob sounds.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `target-state` | Target state (on/off/toggle). | toggle |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `target-state` | [Boolean State](Other-Data-Types#boolean-state) | `"toggle"` |
+
+
 
 # Example:
 
-```yaml
+```yml
 sound:
     spell-class: ".targeted.EntitySilenceSpell"
     range: 20
