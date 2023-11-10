@@ -4,23 +4,31 @@
 spell-class: ".targeted.CaptureSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that allows the caster to capture a mob and a Mob Egg is dropped in its place
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `item-name` | The name of the spawned item. Use %name% to fill in the entity's name from the entity-names option in general.yml. | null |
-| `item-lore` | The lore (tooltip) of the spawned item. Use %name% to fill in the entity's name from the entity-names option in general.yml. | null |
-| `gravity` | Whether gravity should be enabled | true |
-| `add-to-inventory` | Whether to add the egg to the caster's inventory rather than dropping it on the ground. | false |
-| `power-affects-quantity` | Whether the Spell Power can affect the quantity of eggs dropped. | true |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `item-name` | The name of the spawned item. Use `%name%` to fill in the entity's name from the `entity-names` option in `general.yml`. | [Rich Text](Expression#rich-text) |  |
+| `item-lore` | The lore (tooltip) of the spawned item. Use `%name%` to fill in the entity's name from the `entity-names` option in `general.yml`. | [Rich Text](Expression#rich-text) List |  |
+| `gravity` | Whether gravity should be enabled | Boolean | `true` |
+| `add-to-inventory` | Whether to add the egg to the caster's inventory rather than dropping it on the ground. | Boolean | `false` |
+| `power-affects-quantity` | Whether the Spell Power can affect the quantity of eggs dropped. | Boolean | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 capture:
     spell-class: ".targeted.CaptureSpell"
     range: 100
