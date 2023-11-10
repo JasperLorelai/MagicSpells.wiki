@@ -4,22 +4,29 @@
 spell-class: ".targeted.BlinkSpell"
 ```
 
+
+
 # Description:
 
-Targeted spell. Warps to targeted block
+Warps to targeted block.
 
-# Configuration Options:
 
-Range option controls how far the caster can blink.
 
-| Option | Description | Default Value |
-|---|---|---|
-| `str-cant-blink` | If the blink fails it will send this message. | You can't blink there. |
-| `pass-through-ceiling` | Whether to pass through ceilings or not. | false |
+# Configuration:
+
+* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* [General spell range options](Spell-Configuration#targeting-options) control how far the caster can blink.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `str-cant-blink` | If the blink fails it will send this message. | [Rich Text](Expression#rich-text) | `"You can't blink there."` |
+| `pass-through-ceiling` | Defines whether or not to pass through ceilings or not. | Boolean | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 blink:
     spell-class: ".targeted.BlinkSpell"
     range: 20
