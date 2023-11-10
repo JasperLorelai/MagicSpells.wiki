@@ -1,16 +1,20 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/CraftSpell.java)
 
 ```yml
-spell-class: ".targeted.CraftSpell"
+spell-class: ".instant.CraftSpell"
 ```
+
+
 
 # Description:
 
-Instant spell. Opens a workbench without the need of having one.
+Opens a workbench without the need of having one.
+
+
 
 # Example:
 
-```yaml
+```yml
 craft:
   spell-class: ".instant.CraftSpell"
   cooldown: 20
