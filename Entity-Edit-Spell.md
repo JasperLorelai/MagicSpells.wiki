@@ -4,16 +4,24 @@
 spell-class: ".targeted.EntityEditSpell"
 ```
 
+
+
 # Description:
 
-Targeted entity spell: You can edit the entity's attributes using this spell.
+You can edit the entity's attributes using this spell.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
-| `attributes` | [Attribute list](Other-Data-Types#attributes) | |
-| `toggle` | Toggles the applied modification. | `false` |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `attributes` | [Attribute list](Other-Data-Types#attributes) | String List |  | `false` |
+| `toggle` | Toggles the applied modification. | Boolean | `false` | `true` |
+
+
 
 # Example:
 
