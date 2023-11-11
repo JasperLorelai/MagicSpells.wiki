@@ -36,8 +36,8 @@ The LoopSpell allows for the caster to repeatedly cast spells at either a target
 | `skip-first-loop-target-modifiers` | If `true`, skip `loop-target-modifiers` on the first iteration of the loop. Uses the value of `skip-first` as its default. | Boolean | `skipFirst` | `true` |
 | `skip-first-loop-location-modifiers` | If `true`, skip `loop-location-modifiers` on the first iteration of the loop. Uses the value of `skip-first` as its default. | Boolean | `skipFirst` | `true` |
 | `skip-first-variable-mods-target-loop` | If `true`, skip `variable-mods-target-loop` on the first iteration of the loop. Uses the value of `skip-first` as its default. | Boolean | `skipFirst` | `true` |
-| `str-fade-self` | Message sent to the caster when the loop ends. | String |  | `true` |
-| `str-fade-target` | Message sent to the target when the loop ends. | String |  | `true` |
+| `str-fade-self` | Message sent to the caster when the loop ends. | [Rich Text](Expression#rich-text) |  | `true` |
+| `str-fade-target` | Message sent to the target when the loop ends. | [Rich Text](Expression#rich-text) |  | `true` |
 | `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) casted when the loop ends. | String |  | `false` |
 | `spells` | List of [sub-spells](Spell-chaining#sub-spells) casted on each iteration of the loop. | String List |  | `false` |
 | `variable-mods-loop` | List of [variable modifications](Variable-Modification#variable-mods-type) performed on the caster on each iteration of the loop. Performed before `loop-modifiers` and `loop-target-modifiers` are checked. | String List |  | `false` |
