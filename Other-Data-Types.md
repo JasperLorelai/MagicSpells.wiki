@@ -8,6 +8,7 @@ Types listed here:
 - [Entity Type](#entity-type)
 - [Potion Effect Type](#potion-effect-type)
 - [Projectile Types](#projectile-types)
+- [Particle](#particle)
 - [Color](#color)
 - [Vector](#vector)
 
@@ -80,6 +81,13 @@ A boolean state may either be exclusively on, exclusively off, or toggling betwe
 # Potion Effect Type:
 
 Case-insensitive [Spigot's potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary) or [Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values#Effects).
+
+
+
+---
+# Particle:
+
+Case-insensitive [Spigot's particle name](https://jd.papermc.io/paper/1.20/org/bukkit/Particle.html#enum-constant-summary) or [Vanilla ID](https://minecraft.wiki/w/Particles#Types_of_particles).
 
 
 
