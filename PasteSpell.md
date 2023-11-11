@@ -4,25 +4,32 @@
 spell-class: ".targeted.PasteSpell"
 ```
 
+
+
 # Description:
 
-Targeted Spell that pastes a WorldEdit schematic at the target location.
-Create a .schem file with WorldEdit and put it into MagicSpells/schematics folder.
+Targeted Spell that pastes a WorldEdit schematic at the target location. Create a `.schem` file with WorldEdit and put it into `MagicSpells/schematics` folder.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `schematic` | Name of the schematic file. | "none" |
-| `y-offset` | Modifies the start height location. | 0 |
-| `undo-delay` | Delay before removing the schematic. | 0 |
-| `paste-air` | Should the schematic paste air? | false |
-| `remove-paste` | Should the schematic be removed on server stop/reload? | true |
-| `paste-at-caster` | Should the schematic be pasted at the caster's location? | false |
 
-# Spell Example:
+# Configuration:
 
-```yaml
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `schematic` | Name of the schematic file. | String | `"none"` | `false` |
+| `y-offset` | Modifies the start height location. | Integer | `0` | `true` |
+| `undo-delay` | Delay before removing the schematic. | Integer | `0` | `true` |
+| `paste-air` | Should the schematic paste air? | Boolean | `false` | `true` |
+| `remove-paste` | Should the schematic be removed on server stop/reload? | Boolean | `true` | `true` |
+| `paste-at-caster` | Should the schematic be pasted at the caster's location? | Boolean | `false` | `true` |
+
+
+
+# Example:
+
+```yml
 paste:
     spell-class: ".targeted.PasteSpell"
     schematic: schematicName.schem
