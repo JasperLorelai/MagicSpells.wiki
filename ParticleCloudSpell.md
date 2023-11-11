@@ -4,38 +4,43 @@
 spell-class: ".targeted.ParticleCloudSpell"
 ```
 
+
+
 # Description:
 
 Targeted Spell that creates a particle cloud at the target location applying potion effects.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `custom-name` | Name that displays above the cloud. | null |
-| **Before Beta 13**: `particle-name`<br>**Since Beta 13**: `particle` | Particle used to make the cloud. | EXPLOSION_NORMAL |
-| `material` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) of the particle. | "" |
-| `size` | Redstone size. | 1 |
-| `dust-color` | Redstone color. | FF0000 |
-| `color` | Potion color. | 0xFF0000 |
-| `wait-time-ticks` | Wait time ticks. | 10 |
-| `duration-ticks` | Duration ticks. | 60 |
-| `duration-ticks-on-use` | Duration ticks on use. | 0 |
-| `reapplication-delay-ticks` | Reapplication delay ticks. | 60 |
-| `radius` | Radius of the cloud. | 5 |
-| `radius-on-use` | Radius on use. | 0 |
-| `radius-per-tick` | Radius per tick. | 0 |
-| `use-gravity` | Should the cloud use gravity? | false |
-| `can-target-entities` | Should the cloud target entities? | true |
-| `can-target-location` | Should the cloud target location? | true |
-| `potion-effects` | List of potion effects, check the format below | null |
 
-Format for the potion-effects:
-  - PotionType(string) durationInTicks(int) amplifier(int) ambient(boolean) particles(boolean) icon(boolean)
+# Configuration:
 
-# Spell Example:
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
-```yaml
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `custom-name` | Name that displays above the cloud. | [Rich Text](Expression#rich-text) |  | `true` |
+| **Before Beta 13**: `particle-name`<br>**Since Beta 13**: `particle` | [Particle](Other-Data-Types#particle) used to make the cloud. | String | `"explosion_normal"` | `true` |
+| `material` | [Block Data](Other-Data-Types#block-data) for particles that use it. | String |  | `true` |
+| `size` | Redstone size. | Float | `1` | `true` |
+| `dust-color` | Redstone color. | [Color](Other-Data-Types#color) | `"#FF0000"` | `true` |
+| `color` | Potion color. | Integer - hex color | `0xFF0000` | `true` |
+| `wait-time-ticks` | Wait time ticks. | Integer | `10` | `true` |
+| `duration-ticks` | Duration ticks. | Integer  `60` | `true` |
+| `duration-ticks-on-use` | Duration ticks on use. | Integer | `0` | `true` |
+| `reapplication-delay-ticks` | Reapplication delay ticks. | Integer | `60` | `true` |
+| `radius` | Radius of the cloud. | Float | `5` | `true` |
+| `radius-on-use` | Radius on use. | Float | `0` | `true` |
+| `radius-per-tick` | Radius per tick. | Float | `0` | `true` |
+| `use-gravity` | Should the cloud use gravity? | Boolean | `false` | `true` |
+| `can-target-entities` | Should the cloud target entities? | Boolean | `true` | `true` |
+| `can-target-location` | Should the cloud target location? | Boolean | `true` | `true` |
+| `potion-effects` | String list of potion effects, each following the format: `potion duration amplifier ambient particles icon`.<br>- `potion`: [potion type](Other-Data-Types#potion-effect-type)<br>- `duration`: integer defining server tick duration<br>- `amplifier`: integer<br>- `ambient`: boolean<br>- `particles`: boolean<br>- `icon`: boolean | String List |  | `false` |
+
+
+
+# Example:
+
+```yml
 particlecloud:
     spell-class: ".targeted.ParticleCloudSpell"
     particle-name: explosion_normal
