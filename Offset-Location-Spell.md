@@ -4,30 +4,40 @@
 spell-class: ".targeted.OffsetLocationSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that casts other targeted spells at an offset.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `relative-offset` | The offset to use relative to the player. | 0,0,0 |
-| `absolute-offset` | A hard offset related to the player's coordinates, not where they're looking. | 0,0,0 |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at an offset. | "" |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Supports expressions |
+|:-------|:------------|:----:|:--------------------:|
+| `relative-offset` | The offset to use relative to the player. | [Vector](Other-Data-Types#vector) | `true` |
+| `absolute-offset` | A hard offset related to the player's coordinates, not where they're looking. | [Vector](Other-Data-Types#vector) | `true` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at an offset. | String | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 Meteor:
     spell-class: ".TargetedMultiSpell"
     require-entity-target: false
     spells:
         - OffsetLocation
+
 OffsetLocation:
     spell-class: ".targeted.OffsetLocationSpell"
     relative-offset: 0,10,0
     spell: MaterializeMagma
+
 MaterializeMagma:
     spell-class: ".targeted.MaterializeSpell"
     block-type: magma_block
