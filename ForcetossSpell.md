@@ -4,14 +4,20 @@
 spell-class: ".targeted.ForcetossSpell"
 ```
 
+
+
 # Description:
 
 Targeted entity spell that throws your opponent away from the caster (or towards if negative force is used).
 
+
+
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `damage` | Defines the damage. | Integer | `0` |
 | `vertical-force` | Defines the vertical force. | Float | `10` |
 | `horizontal-force` | Defines horizontal force. | Float | `20` |
@@ -21,12 +27,13 @@ Targeted entity spell that throws your opponent away from the caster (or towards
 | `add-velocity-instead` | Defines if the velocity should be added instead of set. | Boolean | `false` |
 | `avoid-damage-modification` | Defines if damage should be modified by, for example, held items. | Boolean | `true` |
 
+
+
 # Example:
 
-```yaml
+```yml
 forcetoss:
     spell-class: ".targeted.ForcetossSpell"
-    name: forcetoss
     description: Magically throw an enemy into the air.
     cast-item: blaze_rod
     cooldown: 5
