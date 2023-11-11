@@ -4,35 +4,42 @@
 spell-class: ".targeted.NovaSpell"
 ```
 
+
+
 # Description:
 
 Creates an expanding block nova, which casts spells on its path.
 
-# Configuration Options:
 
-| Option  | Description | Default Value |
-| ------- | ----------- | ------------- |
-| `type` | [Block data](Other-Data-Types#block-data) | `water` |
-| `relative-offset`| Relative offset applied at the start location. | `0,0,0` |
-| `spell-on-end` | Spell to cast when all block waves disappear. (requires remove-previous-blocks set to false) | `""` |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at each block, when a new wave forms. | "" |
-| `spell-on-wave-remove` | [Sub-spell](Spell-chaining#sub-spells) to cast when the previous wave is removed. (requires `remove-previous-blocks` set to true) | `""` |
-| `radius` | Radius of the nova. | `3` |
-| `start-radius` | Start radius of the nova. | `0` |
-| `height-per-tick` | Height per new wave. | `0` |
-| `expand-interval` | Interval between forming a new wave. | `5` |
-| `expanding-radius-change` | Defines how big should each wave be, in blocks. | `1` |
-| `visible-range` | Visible range of the nova. | `20` |
-| `point-blank` | If set to `true`, the start location will be set to the caster's current location. | `true` |
-| `circle-shape` | If set to `true`, nova will form a circle, if set to false, a square. | `false` |
-| `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | `true` |
+
+# Configuration:
+
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option  | Description | Type | Default | Supports expressions |
+|:--------|:------------|:----:|:-------:|:--------------------:|
+| `type` | [Block data](Other-Data-Types#block-data) | String | `"water"` | `true` |
+| `relative-offset`| Relative offset applied at the start location. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
+| `spell-on-end` | Spell to cast when all block waves disappear. (requires remove-previous-blocks set to false) | String |  | `false` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at each block, when a new wave forms. | String |  | `false` |
+| `spell-on-wave-remove` | [Sub-spell](Spell-chaining#sub-spells) to cast when the previous wave is removed. (requires `remove-previous-blocks` set to true) | String |  | `false` |
+| `radius` | Radius of the nova. | Integer | `3` | `true` |
+| `start-radius` | Start radius of the nova. | Integer | `0` | `true` |
+| `height-per-tick` | Height per new wave. | Integer | `0` | `true` |
+| `expand-interval` | Interval between forming a new wave. | Integer | `5` | `true` |
+| `expanding-radius-change` | Defines how big should each wave be, in blocks. | Integer | `1` | `true` |
+| `visible-range` | Visible range of the nova. | Double | `20` | `true` |
+| `point-blank` | If set to `true`, the start location will be set to the caster's current location. | Boolean | `true` | `true` |
+| `circle-shape` | If set to `true`, nova will form a circle, if set to false, a square. | Boolean | `false` | `true` |
+| `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | Boolean | `true` | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 Fire-Nova:
     spell-class: ".targeted.NovaSpell"
-    name: "Fire Nova"
     cast-item: bone
     cooldown: 10
     cost:
@@ -48,6 +55,7 @@ Fire-Nova:
     point-blank: true
     circle-shape: true
     spell: AOE_FIRE_NOVA
+
 AOE_FIRE_NOVA:
     spell-class: ".targeted.AreaEffectSpell"
     helper-spell: true
@@ -60,6 +68,7 @@ AOE_FIRE_NOVA:
     spell-source-in-center: true
     spells:
         - COMBUST_FIRE_NOVA
+
 COMBUST_FIRE_NOVA:
     spell-class: ".targeted.CombustSpell"
     helper-spell: true
