@@ -4,21 +4,29 @@
 spell-class: ".targeted.RegrowSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that regrows sheep's wool.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `wool-color` | Color of the wool. | "" |
-| `force-wool-color` | Should it force the wool's color? | false |
-| `random-wool-color` | Should it make the wool color random? | false |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `wool-color` | Color of the wool. | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `force-wool-color` | Should it force the wool's color? | Boolean | `false` |
+| `random-wool-color` | Should it make the wool color random? | Boolean | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 RegrowSpell:
     spell-class: ".targeted.RegrowSpell"
     force-wool-color: true
