@@ -4,19 +4,27 @@
 spell-class: ".targeted.RiptideSpell"
 ```
 
+
+
 # Description:
 
-Targeted spell. Causes the entity to play the Riptide animation for a specified duration of time.
+Causes the entity to play the Riptide animation for a specified duration of time.
+
+
 
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `duration` | Duration specified in ticks before the Riptide animation ends. Set to 0 to define an infinite duration. | 40 (Integer) |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `duration` | Duration specified in ticks before the Riptide animation ends. Set to 0 to define an infinite duration. | Integer | `40` |
+
+
 
 # Example:
 
-```yaml
+```yml
 RiptideSpell:
     spell-class: ".targeted.RiptideSpell"
     duration: 40
