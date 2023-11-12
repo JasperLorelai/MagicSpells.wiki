@@ -4,29 +4,37 @@
 spell-class: ".targeted.PulserSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell creates a block at the targeted location, which then casts spells.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block-type` | The [type of block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the pulser will be. | diamond_block |
-| `y-offset` | The vertical offset to place the pulser block. | 0 |
-| `interval` | The time in ticks between each spellcast the pulser makes. | 30 |
-| `total-pulses` | How many times the pulser should attempt to cast its spells before expiring. | 5 |
-| `cap-per-player` | How many pulsers each player can have at once. | 10 |
-| `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | 30 |
-| `unbreakable` | Should the pulser block be unbreakable? | false |
-| `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | false |
-| `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | "" |
-| `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | null |
-| `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | "You have too many effects at once." |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `block-type` | The [type of block](Other-Data-Types#block-data) the pulser will be. | String | `"diamond_block"` | `true` |
+| `y-offset` | The vertical offset to place the pulser block. | Integer | `0` | `true` |
+| `interval` | The time in ticks between each spellcast the pulser makes. | Integer | `30` | `false` |
+| `total-pulses` | How many times the pulser should attempt to cast its spells before expiring. | Integer | `5` | `true` |
+| `cap-per-player` | How many pulsers each player can have at once. | Integer | `10` | `false` |
+| `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | Double | `30` | `true` |
+| `unbreakable` | Should the pulser block be unbreakable? | Boolean | `false` | `true` |
+| `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | Boolean | `false` | `true` |
+| `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | String |  | `false` |
+| `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | String List |  | `false` |
+| `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | [Rich Text](Expression#rich-text) | `"You have too many effects at once."` | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 HunterTrap:
     spell-class: ".targeted.PulserSpell"
     cooldown: 12
@@ -40,9 +48,10 @@ HunterTrap:
     str-at-cap: "You can only control 2 traps at once!"
     cap-per-player: 2
     modifiers:
-        - pitchabove 70 required
+        - pitch >70 required
     spells:
         - trapAoe
+
 trapAoe:
     spell-class: ".targeted.AreaEffectSpell"
     horizontal-radius: 2
@@ -50,6 +59,7 @@ trapAoe:
     can-target: players,nonplayers
     spells:
         - trapEntomb
+
 trapEntomb:
     spell-class: ".targeted.EntombSpell"
     can-target: players,nonplayers
