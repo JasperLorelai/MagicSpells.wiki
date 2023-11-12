@@ -4,27 +4,35 @@
 spell-class: ".targeted.RewindSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that rewinds the targeted entity in time after a set delay.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `tick-interval` | Interval between saving location (in ticks). | 4 |
-| `start-duration` | Duration of saving the locations (in ticks). | 200 |
-| `rewind-interval` | Interval between rewinding to the locations (in ticks). | 2 |
-| `special-effect-interval` | Interval between playing special effects. | 5 |
-| `delayed-effect-interval` | Interval between playing delayed effects. | 5 |
-| `rewind-mana` | Should the spell rewind mana? | false |
-| `rewind-health` | Should the spell rewind health? | true |
-| `allow-force-rewind` | Is the caster allowed to rewind himself faster? | true |
-| `spell-on-rewind` | [Sub-spell](Spell-chaining#sub-spells) to cast once the rewind begins. | "" |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `tick-interval` | Interval between saving location (in ticks). | Integer | `4` | `true` |
+| `start-duration` | Duration of saving the locations (in ticks). | Integer | `200` | `true` |
+| `rewind-interval` | Interval between rewinding to the locations (in ticks). | Integer | `2` | `true` |
+| `special-effect-interval` | Interval between playing special effects. | Integer | `5` | `true` |
+| `delayed-effect-interval` | Interval between playing delayed effects. | Integer | `5` | `true` |
+| `rewind-mana` | Should the spell rewind mana? | Boolean | `false` | `true` |
+| `rewind-health` | Should the spell rewind health? | Boolean | `true` | `true` |
+| `allow-force-rewind` | Is the caster allowed to rewind himself faster? | Boolean | `true` | `true` |
+| `spell-on-rewind` | [Sub-spell](Spell-chaining#sub-spells) to cast once the rewind begins. | String |  | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 rewind:
     spell-class: ".targeted.RewindSpell"
     target-self: true
