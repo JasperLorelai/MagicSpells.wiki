@@ -4,31 +4,36 @@
 spell-class: ".targeted.SkinSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that sets the player's skin.
 
-Use [this website](https://mineskin.org) to generate the skin data.
-Options (strings): `texture` & `signature`
 
-#Configuration Options:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `texture` | The value of the texture. | String | "" |
-| `signature` | The signature of the texture. | String | "" |
+# Configuration:
+
+* Use [this website](https://mineskin.org) to generate the skin data.
+* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type |
+|:-------|:------------|:----:|
+| `texture` | The value of the texture. | String |
+| `signature` | The signature of the texture. | String |
+
+
 
 # Example:
 
-```yaml
+```yml
 SkinReset:
     spell-class: ".targeted.SkinSpell"
     texture: ""
     signature: ""
     target-self: true  
 ```
-
-```yaml
+```yml
 PigMan:
     spell-class: ".targeted.SkinSpell"
     texture: "ewogICJ0aW1lc3RhbXAiIDogMTY4MjQzNTA2NTUyNCwKICAicHJvZmlsZUlkIiA6ICI3MDQ0ZDlkY2I5OGI0YzgzYWFjNjIzNjFlYTY5YmNmOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJfV2F0cnlzaGthXyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85Zjc0NDM3NzUwOTExYmY5NzdiYTA3NzMxYjljYzVkZTljNWM3OGFmZGVhM2Q2Y2FmY2U4OTQ5OTQ1NTE5N2UiCiAgICB9CiAgfQp9"
