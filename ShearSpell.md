@@ -4,24 +4,32 @@
 spell-class: ".targeted.ShearSpell"
 ```
 
+
+
 # Description:
 
-Targeted Spell. Shears the targeted sheep.
+Shears the targeted sheep.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `wool-color` | Color of the wool. | "" |
-| `min-wool-drop` | Minimal amount of wool to drop. | 1 |
-| `max-wool-drop` | Maximum amount of wool to drop | 3 |
-| `drop-offset` | Offset of the drop | 1 |
-| `force-wool-color` | Should wool's color be forced? | false |
-| `random-wool-color` | Should the wool's color be random | false |
 
-# Spell Example:
+# Configuration:
 
-```yaml
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `wool-color` | Color of the wool. | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `min-wool-drop` | Minimal amount of wool to drop. | Integer | `1` |
+| `max-wool-drop` | Maximum amount of wool to drop. | Integer | `3` |
+| `drop-offset` | Offset of the drop. | Double | `1` |
+| `force-wool-color` | Should wool's color be forced? | Boolean | `false` |
+| `random-wool-color` | Should the wool's color be random. | Boolean | `false` |
+
+
+
+# Example:
+
+```yml
 shear: 
     spell-class: ".targeted.ShearSpell"
     cooldown: 15
