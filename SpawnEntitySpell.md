@@ -4,57 +4,63 @@
 spell-class: ".targeted.SpawnEntitySpell"
 ```
 
+
+
 # Description:
 
-Targeted Spell. Spawns an entity at the targeted location.
+Spawns an entity at the targeted location.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `entity` | [[Entity Data]] config section. | - |
-| `main-hand` | Item in the main hand. | air |
-| `off-hand` | Item in off-hand. | air |
-| `helmet` | Helmet. | air |
-| `chestplate` | Chestplate. | air |
-| `leggings` | Leggings. | air |
-| `boots` | Boots. | air |
-| `main-hand-drop-chance` | Chance of dropping an item in the main hand. | 0 |
-| `off-hand-drop-chance` | Chance of dropping an item in off-hand. | 0 |
-| `helmet-drop-chance` | Chance of dropping helmet. | 0 |
-| `chestplate-drop-chance` | Chance of dropping chestplate. | 0 |
-| `leggings-drop-chance` | Chance of dropping leggings. | 0 |
-| `boots-drop-chance` | Chance of dropping boots. | 0 |
-| `y-offset` | Modifies mob's spawn height location | 0.1 |
-| `duration` | Duration of the mob (in ticks). | 0 |
-| `fire-ticks` | Amount of fire ticks applied to the mob | 0 |
-| `target-interval` | Interval between targeting. | -1 |
-| `target-range` | Target range. | 20 |
-| `retarget-range` | Retarget range. | 50 |
-| `location` | Location where the mob should be spawned (`focus`, `target`, `caster`, `random`, `casteroffset:y`), random will spawn the mob randomly in a radius (radius determined by spell power) | target |
-| `nameplate-text` | Name above the mob | "" |
-| `no-ai` | Should the mob spawn with no ai? | false |
-| `gravity` | Should the mob use gravity? | true |
-| `remove-ai` | Should the mob's ai be removed on spawn? | false |
-| `invulnerable` | **Since Beta 13.** When true, makes the entity invulnerable to all kinds of damage. | false |
-| `remove-mob` | Removes some of the mob's mechanics when it dies (set it to true if you don't know what you're doing) | true |
-| `use-caster-name` | Should the mob use the caster's name? | false |
-| `center-location` | **Since Beta 13.** Centers the spawn location for the entity. | true |
-| `add-look-at-player-ai` | Should the mob constantly look at players? Requires `remove-ai`. | false |
-| `allow-spawn-in-midair` | Can the mob spawn in midair? | false |
-| `nameplate-formatting` | Allow nameplate formatting? | false |
-| `cancel-attack` | **Since Beta 13.** Determines whether or not the attacks done by a spawned entity are canceled when `attack-spell` is specified. | true |
-| `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | "" |
-| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is cast on spawn with the entity or its location as the target if applicable. |  |  
-| `attributes` | [Attribute list](Other-Data-Types#attributes) for the mob. |  |
-| `potion-effects` | Potion effect list for the mob |  |
+
+# Configuration:
+
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `entity` |  | [[Entity Data]] config section |  | `false` |
+| `main-hand` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
+| `off-hand` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
+| `helmet` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
+| `chestplate` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
+| `leggings` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
+| `boots` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
+| `main-hand-drop-chance` |  | Float | `0` | `true` |
+| `off-hand-drop-chance` |  | Float | `0` | `true` |
+| `helmet-drop-chance` |  | Float | `0` | `true` |
+| `chestplate-drop-chance` |  | Float | `0` | `true` |
+| `leggings-drop-chance` |  | Float | `0` | `true` |
+| `boots-drop-chance` |  | Float | `0` | `true` |
+| `y-offset` | Modifies mob's spawn height location. | Float | `0.1` | `true` |
+| `duration` | Duration of the mob (in ticks). | Integer | `0` | `true` |
+| `fire-ticks` | Amount of fire ticks applied to the mob. | Integer | `0` | `true` |
+| `target-interval` |  | Integer | `-1` | `true` |
+| `target-range` |  | Double | `20` | `true` |
+| `retarget-range` |  | Double | `50` | `true` |
+| `location` | Location where the mob should be spawned. May be: `casteroffset:<y>`, `offset:<y>`, `caster`, `target`, `focus` (for a target location spell, the location will be the target), or `random` (will spawn the mob randomly in a radius determined by spell power). | String | `target` | `true` |
+| `nameplate-text` |  | [Rich Text](Expression#rich-text) |  | `true` |
+| `no-ai` |  | Boolean  `false` |
+| `gravity` | Defines if the mob should obey gravity. | Boolean | `true` | `true` |
+| `remove-ai` | Defines if the mob's ai be removed on spawn. | Boolean | `false` | `true` |
+| `invulnerable` | **Since Beta 13.** When true, makes the entity invulnerable to all kinds of damage. | Boolean | `false` | `true` |
+| `remove-mob` | Removes the mob after MS reload. | Boolean | `true` | `true` |
+| `use-caster-name` |  | Boolean | `false` | `true` |
+| `center-location` | **Since Beta 13.** Centers the spawn location for the entity. | Boolean | `true` | `true` |
+| `add-look-at-player-ai` | Adds mob goal where the mob constantly looks at players. Requires `remove-ai`. | Boolean | `false` | `true` |
+| `allow-spawn-in-midair` |  | Boolean | `false` | `true` |
+| `cancel-attack` | **Since Beta 13.** Determines whether or not the attacks done by a spawned entity are canceled when `attack-spell` is specified. | Boolean | `true` | `true` |
+| `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | String |  | `false` |
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is cast on spawn with the entity or its location as the target if applicable. | String |  | `false` |  
+| `attributes` | [Attribute list](Other-Data-Types#attributes) for the mob. | String List |  | `false` |
+| `potion-effects` | Potion effect list for the mob. Each follows format `potion duration strength ambient`.<br>- `potion`: potion type<br>- `duration`: integer duration in server ticks (600 if unspecified)<br>- `strength`: integer (0 if unspecified)<br>- `ambient`: write `ambient` for ambient particles (false if unspecified) | String List |  | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 Summon-Wolf:
     spell-class: ".targeted.SpawnEntitySpell"
-    name: Summon-Wolf
     cooldown: 60
     location: caster
     entity:
