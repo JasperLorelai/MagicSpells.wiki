@@ -4,21 +4,29 @@
 spell-class: ".targeted.SlimeSizeSpell"
 ```
 
+
+
 # Description:
 
-Targeted Spell. Sets slime's size.
+Sets slime's size.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `size` | Modifies the Slime's size through [Assignment](Variable-Modification#assignment) as if it was a numeric variable. | `=5` |
-| `min-size` | Minimum size. | `0` |
-| `max-size` | Maximum size | `20` |
 
-# Spell Example:
+# Configuration:
 
-```yaml
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `size` | Modifies the Slime's size through [Assignment](Variable-Modification#assignment) as if it was a numeric variable. | String | `=5` |
+| `min-size` | Minimum size. | Integer | `0` |
+| `max-size` | Maximum size. | Integer | `20` |
+
+
+
+# Example:
+
+```yml
 slime: 
     spell-class: ".targeted.SlimeSizeSpell"
     cast-item: stick
