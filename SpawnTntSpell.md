@@ -4,25 +4,33 @@
 spell-class: ".targeted.SpawnTntSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that spawns TNT at the target location.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `fuse` | Fuse time (in ticks). | 20 |
-| `velocity` | Velocity of the tnt. | 0 |
-| `up-velocity` | Up velocity of the tnt. | 0 |
-| `cancel-gravity` | Should the tnt cancel gravity? | false |
-| `cancel-explosion` | Should the tnt cancel its explosion? | false |
-| `prevent-block-damage` | Prevent block damage? | false |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the TNT's explode location. | "" |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `fuse` | Fuse time (in ticks). | Integer | `20` | `true` |
+| `velocity` | Velocity of the tnt. | Float | `0` | `true` |
+| `up-velocity` | Up velocity of the tnt. | Float | `0` | `true` |
+| `cancel-gravity` | Defines if the tnt should cancel gravity. | Boolean | `false` | `true` |
+| `cancel-explosion` | Defines if the tnt should cancel its explosion. | Boolean | `false` | `true` |
+| `prevent-block-damage` | Defines if block damage should be prevented. | Boolean | `false` | `true` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the TNT's explode location. | String |  | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 tnt:
     spell-class: ".targeted.SpawnTntSpell"
     range: 20
