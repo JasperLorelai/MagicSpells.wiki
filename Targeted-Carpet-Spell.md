@@ -4,22 +4,30 @@
 spell-class: ".targeted.CarpetSpell"
 ```
 
+
+
 # Description:
 
 Summon a carpet at the targeted block.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `block` | [Block material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) the platform is made of. | `white_carpet` |
-| `radius` | Radius of the platform (in blocks). | `1` |
-| `duration` | Duration of the platform (int ticks). | `0` |
-| `touch-check-interval` | How often should it check players touching the carpet? (int ticks) | `3` |
-| `circle` | Whether the carpets should form a circle. | `false` |
-| `remove-on-touch` | Whether the carpets should disappear when someone touches it. | `true` |
-| `power-affects-radius` | Self-explanatory. | `true` |
-| `spell-on-touch` | [Sub-spell](Spell-chaining#sub-spells) to cast when someone touches the carpet. | `""` |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `block` | [Block material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) the platform is made of. | String | `"white_carpet"` | `true` |
+| `radius` | Radius of the platform (in blocks). | Integer | `1` | `true` |
+| `duration` | Duration of the platform (int ticks). | Integer | `0` | `true` |
+| `touch-check-interval` | Defines how often in server ticks it should check players touching the carpet. | Integer | `3` | `false` |
+| `circle` | Defines whether the carpets should form a circle. | Boolean | `false` | `true` |
+| `remove-on-touch` | Defines whether the carpets should disappear when someone touches it. | Boolean | `true` | `true` |
+| `power-affects-radius` |  | Boolean | `true` | `true` |
+| `spell-on-touch` | [Sub-spell](Spell-chaining#sub-spells) to cast when someone touches the carpet. | String | `""` | `false` |
+
+
 
 # Example:
 
