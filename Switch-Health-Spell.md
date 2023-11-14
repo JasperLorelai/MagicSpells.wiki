@@ -4,20 +4,28 @@
 spell-class: ".targeted.SwitchHealthSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that allows you to switch health with an enemy.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `require-greater-health-percent` | Whether to require that the caster have a higher health percentage than the target. | false |
-| `require-lesser-health-percent` | Whether to require that the caster have a lower health percentage than the target. | false |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `require-greater-health-percent` | Defines whether to require that the caster have a higher health percentage than the target. | Boolean | `false` |
+| `require-lesser-health-percent` | Defines whether to require that the caster have a lower health percentage than the target. | Boolean | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 switchhealth:
     spell-class: ".targeted.SwitchHealthSpell"
     range: 10
