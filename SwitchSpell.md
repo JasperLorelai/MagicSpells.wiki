@@ -4,20 +4,28 @@
 spell-class: ".targeted.SwitchSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that switches you with your target.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `switch-back` | Defines should caster swaps back with target after some time. Defines in ticks. | 0 |
+
+# Configuration:
+
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `switch-back` | Defines should caster swap back with target after some time. Defines in ticks. | Integer | `0` |
+
+
 
 # Example:
 
 ```yaml
 switchspell:
-    spell-class: ".targeted.SwitchSpell"
-    switch-back: 0
+  spell-class: ".targeted.SwitchSpell"
+  switch-back: 0
 ```
