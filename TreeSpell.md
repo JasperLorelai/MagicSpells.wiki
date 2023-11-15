@@ -4,39 +4,28 @@
 spell-class: ".targeted.TreeSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that makes a tree grow at the targeted location.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `tree-type` | [Type of the tree](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/TreeType.html) | tree |
-| `animation-speed` | Speed of the tree grow animation. | 20 |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
-Tree types:
-  - tree
-  - big_tree
-  - redwood
-  - tall_redwood
-  - birch
-  - jungle
-  - small_jungle
-  - cocoa_tree
-  - jungle_bush
-  - red_mushroom
-  - brown_mushroom
-  - swamp
-  - acacia
-  - dark_oak
-  - mega_redwood
-  - tall_birch
-  - chorus_plant
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `tree-type` |  | [Type of the tree](https://jd.papermc.io/paper/1.20/org/bukkit/TreeType.html#enum-constant-summary) | `tree` |
+| `animation-speed` | Speed of the tree grow animation. | Integer | `20` |
+
+
 
 # Example:
 
-```yaml
+```yml
 growtree:
     spell-class: ".targeted.TreeSpell"
     tree-type: redwood
