@@ -4,23 +4,29 @@
 spell-class: ".targeted.TelekinesisSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that allows you to manipulate levers, pressure plates and buttons.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `check-plugins` | Check block related plugins? | true |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `check-plugins` | Alert other plugins about block changes. | Boolean | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 telekinesis:
     spell-class: ".targeted.TelekinesisSpell"
-    name: telekinesis
-    spell-icon: lever
     description: Manipulate switches and buttons remotely.
     cast-item: stick
     cooldown: 15
