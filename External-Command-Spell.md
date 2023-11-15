@@ -4,54 +4,46 @@
 spell-class: ".ExternalCommandSpell"
 ```
 
+
+
 # Description:
 
 Spell executes the specified commands. Can be specified to execute as the caster, targeted player, or as the console. Supports up to 10 custom parameters that can be used in commands.
 
-# Spell Options:
-
-| Option | Description | Default value |
-|---|---|---|
-| `command-to-block` | List of commands to be blocked. Leave out the first forward slash. The command is blocked if it starts with a listed item. |  |
-| `command-to-execute` | List of commands to be executed. Leave out the first forward slash. Supports parameters specified [here](#parameters). |  |
-| `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier though. |  |
-| `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | 0 |
-| `temporary-op` | Self-explanatory. It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped. | false |
-| `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken since 1.19 for versions below Beta 13.* | false |
-| `str-blocked-output` | A custom message. The option above describes when this message will be sent. Due to a limitation, it has to be sent even if it's an empty line. | "" |
-| `require-player-target` | Self-explanatory. | false |
-| `do-variable-replacement` | Lets you use `%var` and `%playervar` parameters in commands. | false |
-| `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | false |
-| `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. For some reason, the `%var` and `%playervar` parameters don't work with this option. |  |
-| `execute-on-console-instead` | Self explanatory. | false |
-| `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` is set to true, it will parse targeted player's variable values for the `%var` parameter. | false |
-| `str-cant-use-command` | String that gets sent when the player doesn't have permissions to execute specified commands. | &4You don't have permission to do that. |
 
 
+# Configuration:
 
-## Parameters:
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
-The commands can use these parameters to fill in certain values inside them. The parameters are ordered in the order they are replaced.
-
-| Parameter | Description |
-|---|---|
-| `%arg:(indwx):(defaultValue)%` | This refers to string arguments passed in the cast command `/c (spell) (...args)`. |
-| `%var:(varName):[optionalPrecision]%` | `optionalPrecision` refers to decimal precision, and it is optional. Rounda number with 0 precision. |
-| `%playervar:(username):(varName):(optionalPrecision)%` |  |
-| `%1`, `%2`, ..., `%(argsLength - 1)` | This refers to string arguments passed in the cast command `/c (spell) (...args)`. `argsLength` refers to number of arguments passed. |
-| `%a` | Username of the caster. |
-| `%t` | If `require-player-target` is true, it fills out the targeted player's username. |
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `command-to-block` | Leave out the first `/`. The command is blocked if it starts with a listed item. | String List |  | `false` |
+| `command-to-execute` | Leave out the first `/`. You may list `DELAY <ticks>` to delay afterward listed commands. It always supports placeholders:<br>- `%a` for the caster's name<br>- `%t` for the target's name if they exist<br>- Passed spell arguments can be recalled using `%<index>` starting from `%1` | String List |  | Depends on `do-variable-replacement` |
+| `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. The only placeholders this option supports is `%a` for the caster's name, and `%t` for the targets if it exists. | String List |  | `false` |
+| `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier. | String List |  | `false` |
+| `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | Integer | `0` | `true` |
+| `temporary-op` | It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped.  | Boolean | `false` | `true` |
+| `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken since 1.19 for versions below Beta 13.* | Boolean | `false` | `false` |
+| `require-player-target` |  | Boolean | `false` | `false` |
+| `do-variable-replacement` | Lets you use [string expressions](Expression#string) in commands. | Boolean | `false` | `true` |
+| `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | Boolean | `false` | `true` |
+| `execute-on-console-instead` |  | Boolean | `false` | `true` |
+| `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` is set to true, it will parse targeted player's variable values for the `%var` parameter. | Boolean | `false` | `true` |
+| `str-blocked-output` | `block-chat-output` describes when this message will be sent. Due to a limitation, it has to be sent even if it's an empty line. | String |  | `false` |
+| `str-cant-use-command` | Message that gets sent when the player attempts to execute a command from `command-to-block`. | [Rich Text](Expression#rich-text) | `"&4You don't have permission to do that."` | `true` |
 
 
 
 # Example:
-```yaml
+
+```yml
 console:
     spell-class: ".ExternalCommandSpell"
     execute-on-console-instead: true
     command-to-execute: ["say %a casted an External Command spell!"]
 ```
-```yaml
+```yml
 version:
     spell-class: ".ExternalCommandSpell"
     temporary-op: true
@@ -59,7 +51,7 @@ version:
     command-delay: 20
     command-to-execute-later: [version Effectlib]
 ```
-```yaml
+```yml
 maxhp:
     # Set max health to a value with:
     # /c maxhp (number)
