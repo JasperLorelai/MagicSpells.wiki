@@ -1,19 +1,23 @@
 # Description
 
-* These spells have no exclusive configuration options but can be used in a variety of ways because of that.
-* For example, using the `instant_dummy` spell to change [[variables]].
+These spells have no exclusive configuration options but can be used in a variety of ways because of that (E.g. using the `instant_dummy` spell to change [[variables]]).
+
+
 
 ## Variable Example:
-```yaml
+
+This is handy because it changes the variable and has no other effects on the player or its surroundings, a nifty way to optimise your spell!
+```yml
 variablechangedummyspell:
     spell-class: ".instant.DummySpell"
     variable-mods-cast:
         - variable +1
 ```
-* This is handy because it changes the variable and has no other effects on the player or its surroundings, a nifty way to optimise your spell!
+
 
 ## Type Examples:
-```yaml
+
+```yml
 instant_dummy:
     spell-class: ".instant.DummySpell"
 
