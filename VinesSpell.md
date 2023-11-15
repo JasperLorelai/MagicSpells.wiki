@@ -4,22 +4,30 @@
 spell-class: ".targeted.VinesSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that makes vines grow on the targeted block.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `up` | How far to spread the vines up. | 3 |
-| `down` | How far to spread the vines down. | 1 |
-| `width` | How far to spread the vines horizontally. | 1 |
-| `animate-interval` | Interval between spawning vines. | 0 |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `up` | Defines how far to spread the vines up. | Integer | `3` |
+| `down` | Defines how far to spread the vines down. | Integer | `1` |
+| `width` | Defines how far to spread the vines horizontally. | Integer | `1` |
+| `animate-interval` | Interval between spawning vines. | Integer | `0` |
+
+
 
 # Example:
 
-```yaml
+```yml
 vines:
     spell-class: ".targeted.VinesSpell"
     up: 3
