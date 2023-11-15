@@ -4,28 +4,35 @@
 spell-class: ".targeted.ZapSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that instantly breaks the block the caster is looking at.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `allowed-block-types` | A list of allowed [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) to break. | null |
-| `disallowed-block-types` | A list of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) not allowed to be broken. | "bedrock, lava, water" |
-| `str-cant-zap` | Message to send when the caster is unable to zap the targeted block. | "" |
-| `drop-block` | Whether to drop the block or not. | false |
-| `drop-normal` | Whether to drop the normal type of that block. | true |
-| `check-plugins` | Check block-related plugins? | true |
-| `play-break-effect` | Whether to play the block break effect when cast. | true |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `allowed-block-types` | A list of allowed [block types](Other-Data-Types#block-data) to break. | String List |  | `false` |
+| `disallowed-block-types` | A list of [block types](Other-Data-Types#block-data) not allowed to be broken. | String List | `[bedrock, lava, water]` | `false` |
+| `str-cant-zap` | Message to send when the caster is unable to zap the targeted block. | [Rich Text](Expression#rich-text) |  | `true` |
+| `drop-block` | Defines whether to drop the block or not. | Boolean | `false` | `true` |
+| `drop-normal` | Defines whether to drop the normal type of that block. | Boolean | `true` | `true` |
+| `check-plugins` | Alert other plugins of this change. | Boolean | `true` | `true` |
+| `play-break-effect` | Whether to play the block break effect when cast. | Boolean | `true` | `true` |
+
+
 
 # Example:
 
-```yaml
+```yml
 zap:
     spell-class: ".targeted.ZapSpell"
-    name: zap
     cast-item: stick
     cooldown: 1
     allowed-block-types: []
