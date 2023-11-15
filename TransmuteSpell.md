@@ -4,20 +4,28 @@
 spell-class: ".targeted.TransmuteSpell"
 ```
 
+
+
 # Description:
 
 A targeted spell that sets the targeted block to another material.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `transmute-type` | What [block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) should it change to? | gold_block |
-| `transmutable-types` | List of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) which this spell can target. | null |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `transmute-type` | [Block](Other-Data-Types#block-data) to change to. | String | `"gold_block"` | `true` |
+| `transmutable-types` | List of [blocks](Other-Data-Types#block-data) which this spell can target. | String | `["iron_block"]` | `false` |
+
+
 
 # Example:
 
-```yaml
+```yml
 transmute:
     spell-class: ".targeted.TransmuteSpell"
     transmutable-types:
