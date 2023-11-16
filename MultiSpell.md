@@ -4,27 +4,33 @@
 spell-class: ".MultiSpell"
 ```
 
+
+
 # Description:
 
 MultiSpells can be used to combine spells to form new spells, to cast more than one spell at once, or to randomly cast one of several spells.
 
-# Configuration Options:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `cast-random-spell-instead` | Whether to cast a random spell from the list instead of casting all the spells. | false |
-| `enable-custom-spell-cast-chance` | Whether to use custom spell weighting indicated next to a spell (ex: `Fireball:2`) instead of weighting each spell equally in the random selection. | false |
-| `enable-individual-chances` | If this is true, each spell will be handled individually, meaning its random chance will be calculated separately, and it will be possible for each spell to be cast. If this is false, the spells will be handled together, so only one of the spells will be cast. | false |
-| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) the MultiSpell should cast. By default, spells will all be cast at the same time, but you can use the special “DELAY #” fake spell to add a delay between spell casts (see below). | empty |
 
-## Delays:
-You can add a delay between spells by using the special “DELAY #” fake spell, where # is a number of server ticks to delay (1 second = 20 ticks). Please keep in mind that this simply delays the cast of the spells and does not maintain any state from when the multispell was cast. If the player moves or turns, a delayed spell will target whatever they are looking at when it actually fires, not what they were looking at when they first cast the spell.
+# Configuration:
+
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `enable-custom-spell-cast-chance` | Defines whether to use custom spell cast chances. | Boolean | `false` | `true` |
+| `cast-random-spell-instead` | Whether to cast a random spell from the list instead of casting all the spells. | Boolean | `false` | `true` |
+| `enable-individual-chances` | If this is true, each spell will be handled individually, meaning its random chance will be calculated separately, and it will be possible for each spell to be cast. If this is false, the spells will be handled together, so only one of the spells will be cast. | Boolean | `false` | `true` |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) the MultiSpell should cast. By default, spells will all be cast at the same time. You can use sub-spell cast modes to apply spell cast chances and delay. Alternatively, for delay you may list `DELAY <delay>` or the ranged variant `DELAY <minDelay> <maxDelay>` after which all subsequent spells will be cast after that delay. For spell chances, if `enable-custom-spell-cast-chance` is set to true, you can specify the chance by listing the spell like this: `subSpell:<chance>`. | String List |  | `false` |
+
+
 
 # Examples:
 
 ## Example 1:
+
 With `DELAY`:
-```yaml
+```yml
 froghop:
     spell-class: ".MultiSpell"
     spells:
@@ -48,18 +54,19 @@ froghop_leap3:
     spell-class: ".instant.LeapSpell"
     forward-velocity: 6
     upward-velocity: 6
-
 ```
 
+
 ## Example 2:
+
 With `cast-random-spell-instead`:
-```yaml
+```yml
 coinflip:
     spell-class: ".MultiSpell"
     cast-random-spell-instead: true
     spells:
-        - coinflip_heads(mode=hard)
-        - coinflip_tails(mode=hard)
+        - coinflip_heads(mode=full)
+        - coinflip_tails(mode=full)
 
 coinflip_heads:
     spell-class: ".instant.DummySpell"
@@ -70,16 +77,18 @@ coinflip_tails:
     str-cast-self: "The coin came up tails!"
 ```
 
+
 ## Example 3:
+
 With `enable-custom-spell-cast-chance`:
-```yaml
+```yml
 rigged_coinflip:
     spell-class: ".MultiSpell"
     cast-random-spell-instead: true
     enable-custom-spell-cast-chance: true
     spells:
-        - rigged_coinflip_heads(mode=hard):1
-        - rigged_coinflip_tails(mode=hard):10
+        - rigged_coinflip_heads(mode=full):1
+        - rigged_coinflip_tails(mode=full):10
 
 rigged_coinflip_heads:
     spell-class: ".instant.DummySpell"
@@ -91,17 +100,18 @@ rigged_coinflip_tails:
 ```
 
 ## Example 4:
+
 With `enable-individual-chances`:
-```yaml
+```yml
 flowergarden:
     spell-class: ".MultiSpell"
     cast-random-spell-instead: true
     enable-individual-chances: true
     str-cast-self: "----------"
     spells:
-        - flower1(mode=hard):75 #(75% chance to be cast, regardless of the other two spells)
-        - flower2(mode=hard):50 #(50% chance to be cast, regardless of the other two spells)
-        - flower3(mode=hard):25 #(25% chance to be cast, regardless of the other two spells)
+        - flower1(mode=full):75 #(75% chance to be cast, regardless of the other two spells)
+        - flower2(mode=full):50 #(50% chance to be cast, regardless of the other two spells)
+        - flower3(mode=full):25 #(25% chance to be cast, regardless of the other two spells)
 
 flower1:
     spell-class: ".instant.DummySpell"
