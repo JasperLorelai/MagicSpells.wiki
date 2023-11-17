@@ -12,21 +12,23 @@ Based on the trigger specified the sub-spells cast can target entities that have
 
 
 
-# Configuration Options:
+# Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `chance` | The likelihood that the passive spell will cast its sub-spells. | Float | `100` |
-| `delay` | The amount of time in ticks the passive spell will wait before casting spells. | Integer | -1 |
-| `can-trigger` | [Target list](Valid-Target-List#mixed) | String List | `players` |
-| `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | Boolean | `true` |
-| `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | Boolean | `false` |
-| `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | Boolean | `false` |
-| `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | Boolean | `false` |
-| `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` |
-| `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | Boolean | `false` |
-| `triggers` | A list of triggers that the passive spell will attach itself to. | String List | Empty |
-| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. | String List | Empty |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Supports expression |
+|:-------|:------------|:----:|:-------:|:-------------------:|
+| `chance` | The likelihood that the passive spell will cast its sub-spells. | Float | `100` | `true` |
+| `delay` | The amount of time in ticks the passive spell will wait before casting spells. | Integer | `-1` | `true` |
+| `can-trigger` | [Target list](Valid-Target-List#mixed) | String List | `players` | `false` |
+| `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | Boolean | `true` | `false` |
+| `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | Boolean | `false` | `false` |
+| `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | Boolean | `false` | `false` |
+| `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | Boolean | `false` | `false` |
+| `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` | `false` |
+| `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | Boolean | `false` | `false` |
+| `triggers` | A list of triggers that the passive spell will attach itself to. | String List |  | `false` |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. | String List |  | `false` |
 
 
 
@@ -43,7 +45,7 @@ triggers:
 ```
 
 | Listener Name | Description | TriggerVar | Cancellable | Has Entity Target | Has Location Target |
-|---------------|-------------|------------|-------------|-------------------|---------------------|
+|:--------------|:------------|:-----------|:-----------:|:-----------------:|:-------------------:|
 | `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items with the [[Cast Items]] format separated by a `\|`. | `true` | `false` | `false` |
 | `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). | `true` | `false` | `true` |
@@ -64,7 +66,7 @@ triggers:
 | `grindstone` | Fires whenever a player puts an item in a grindstone slot. | `(upperItems) (lowerItems) (resultItems)` where arguments can be `any` or items using the [[Cast items]] format separated by a `\|`. | `true` | `false` | `false` |
 | `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
 | `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
-| `hotbarselect` | Fires whenever a player selects an item on their hotbar. |  `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `hotbarselect` | Fires whenever a player selects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format.  | `true` | `false` | `false` |
 | `inventoryaction` | Fires whenever a player opens or closes an inventory (excluding opening the player inventory). | Comma-separated list of `OPEN` or `CLOSE`. Only the opening action can be cancelled. | `true` | `false` | `false` |
 | `inventoryclick` | Fires whenever a player performs an inventory action. | `<inventory action> <magic item> <magic item>` - `<inventory action>` can either be `null` (all inventory actions) or an action as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/inventory/InventoryAction.html). The first item (defined using the [[Cast Items]] format) filters the item in the clicked inventory slot (if any), and the second filters the item on the player's cursor (if any). Use `null` in either case to match any item. | `true` | `false` | `false` |
 | `inventoryclose` | Fires whenever a player closes an inventory. | Comma-separated list of valid inventory names. | `false` | `false` | `false` |
@@ -82,7 +84,7 @@ triggers:
 | `mount` | Fires whenever the caster mounts an entity. | Comma-separated list of mountable entities | `true` | `false` | `false` |
 | `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | | `true` | `false` | `false` |
 | `pickupitem` | Fires whenever a player picks up an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
-| `playeranimate` | Fires whenever a player's arm animates due to performing an action. |  `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `playeranimate` | Fires whenever a player's arm animates due to performing an action. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format.  | `true` | `false` | `false` |
 | `playermove` | Fires whenever a player moves. | Tolerance value that dictates how big a movement has to be to activate the passive trigger. | `true` | `false` | `false` |
 | `playermovetoblock` | Fires whenever a player moves from one block location to another. | | `true` | `false` | `false` |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. | `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), `action` is a list of [actions](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html) that caused the change in status of the potion effect and `cause` is the [cause](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | `true` | `false` | `false` |
@@ -126,7 +128,7 @@ triggers:
 An event priority can be appended to your **TriggerVar**. This will let your server know in which order of priority to handle all event listeners (not just PassiveSpells, but events from other sources too). E.g. `dismount_highestpriority`
 
 | Priority | Description |
-|----------|-------------|
+|:---------|:------------|
 | `highpriority` | Event call is of high importance. |
 | `highestpriority` | Event call is critical and must have the final say in what happens to the event. |
 | `lowpriority` | Event call is of low importance. |
