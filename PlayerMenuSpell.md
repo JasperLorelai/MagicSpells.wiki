@@ -4,33 +4,41 @@
 spell-class: ".PlayerMenuSpell"
 ```
 
+
+
 # Description:
 
 This spell opens a menu with player heads of the current online players. Spells can be cast targeting selected players. Most options are "optional", as in they aren't required. For instance, you can specifically use the function of the spell to store the clicked player's name in a variable. You can limit who shows up in the menu using special modifiers or ranges.
 
-# Configuration Options:
 
-| Options | Description | Default Value |
-|---|---|---|
-| `title` | Supports color codes, variable replacement, and replaces `%a` with caster's username. |  |
-| `delay` | Delay in server ticks. | 1 |
-| `radius` | When set to 0, shows all online players, otherwise all in radius. | 0 |
-| `stay-open` | When a player is selected in the menu, this defines if the menu should close. | false |
-| `skull-name` | Supports color codes, variable replacement, replaces %a with caster's name, and %t with target's name. |  |
-| `skull-lore` | String list. Supports the above. |  |
-| `skull-name-radius` | Skull name displayed if the player is outside of the radius if `radius` is used. |  |
-| `skull-name-offline` | Supports the above, except `%t` replacement. |  |
-| `spell-offline` | [Sub-spell](Spell-chaining#sub-spells) cast if the selected player is offline. |  |
-| `spell-range` | [Sub-spell](Spell-chaining#sub-spells) casted if selected player is out of range. |  |
-| `spell-on-left` | [Sub-spell](Spell-chaining#sub-spells) casted when skull is left clicked. If they are targeted spells, they will target the selected player. Otherwise, they'll be cast normally. |  |
-| `spell-on-right` | Same as above, but for right-click. |  |
-| `spell-on-middle` | Same as above, but for the middle click. |  |
-| `spell-on-sneak-left` | Same as above, but for sneak left click. |  |
-| `spell-on-sneak-right` | Same as above, but for sneak right click. |  |
-| `player-modifiers` | If these [[modifiers]] don't pass, the player won't be shown in the menu. |  |
-| `variable-target` | Stores the selected player's username in this variable. |  |
-| `previous-page-item` | **Since Beta 13.** [Magic Item in string form](Cast-Items) for the "previous page" button when multiple pages of the menu are displayed. | `green_wool{name: "<gold>Previous Page</gold>"}` |
-| `next-page-item` | **Since Beta 13.** [Magic Item in string form](Cast-Items) for the "next page" button when multiple pages of the menu are displayed. | `green_wool{name: "<gold>Next Page</gold>"}` | 
+
+# Configuration:
+
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Options | Description | Type | Default | Supports expressions |
+|:--------|:------------|:----:|:-------:|:--------------------:|
+| `title` |  | [Rich Text](Expression#rich-text) | `"PlayerMenuSpell '<internalName>'"` | `true` |
+| `skull-name` |  | [Rich Text](Expression#rich-text) | `"&6%t"` | `true` |
+| `variable-target` | Stores the selected player's username in this variable. | String |  | `true` |
+| `skull-name-radius` | Skull name displayed if the player is outside of the radius if `radius` is used. | [Rich Text](Expression#rich-text) |  | `true` |
+| `skull-name-offline` |  | [Rich Text](Expression#rich-text) |  | `true` |
+| `skull-lore` |  | List of [Rich Text](Expression#rich-text) |  | `true` |
+| `delay` | Delay in server ticks. | Integer | `1` | `true` |
+| `radius` | When set to 0, shows all online players, otherwise all in radius. | Double | `0` | `true` |
+| `stay-open` | When a player is selected in the menu, this defines if the menu should close. | Boolean | `false` | `true` |
+| `spell-range` | [Sub-spell](Spell-chaining#sub-spells) casted if selected player is out of range. | String |  | `false` |
+| `spell-on-left` | [Sub-spell](Spell-chaining#sub-spells) casted when skull is left-clicked. If they are targeted spells, they will target the selected player. Otherwise, they'll be cast normally. | String |  | `false` |
+| `spell-offline` | [Sub-spell](Spell-chaining#sub-spells) cast if the selected player is offline. | String |  | `false` |
+| `spell-on-right` | Same as above, but for right-click. | String |  | `false` |
+| `spell-on-middle` | Same as above, but for the middle click. | String |  | `false` |
+| `spell-on-sneak-left` | Same as above, but for sneak left click. | String |  | `false` |
+| `spell-on-sneak-right` | Same as above, but for sneak right click. | String |  | `false` |
+| `player-modifiers` | If these [[modifiers]] don't pass, the player won't be shown in the menu. | String List |  | `false` |
+| `previous-page-item` | **Since Beta 13.** [Magic Item in string form](Cast-Items) for the "previous page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Previous Page</gold>"}'` | `false` |
+| `next-page-item` | **Since Beta 13.** [Magic Item in string form](Cast-Items) for the "next page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Next Page</gold>"}'` | `false` | 
+
+
 
 # Examples:
 
@@ -66,7 +74,8 @@ teleport:
 ```
 ```yml
 variables:
-    username: {type: playerstring}
+    username:
+      type: playerstring
 
 selectPlayerMenu:
     spell-class: ".PlayerMenuSpell"
