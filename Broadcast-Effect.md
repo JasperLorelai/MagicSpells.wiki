@@ -14,11 +14,13 @@ Broadcasts a message.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
-| `message` | Text to be sent. Supports color codes and these placeholders: `%a` - caster's name, `%t` - target's name, `%n` - entity's name. | "" |
-| `range` | Range of the broadcast. (0 is global) | 0 |
-| `targeted` | Defines whether the message should be broadcast to the target instead. | false |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `message` | Aside from other placeholders, `%n` can be used for the entity's name. | [Rich Text](Expression#rich-text) |  |
+| `range` | Range of the broadcast. (0 is global) | Double | `0` |
+| `targeted` | Defines whether the message should be broadcast to the target instead. | Boolean | `false` |
 
 
 
