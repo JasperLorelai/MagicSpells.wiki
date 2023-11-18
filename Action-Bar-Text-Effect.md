@@ -14,6 +14,8 @@ Shows a message on your action bar.
 
 # Configuration:
 
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `message` |  | [Rich Text](Expression#rich-text) |  |
