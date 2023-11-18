@@ -14,21 +14,24 @@ Shows a message on the boss bar.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
-| `title` | Title of the boss bar. | "" |
-| `color` | Case insensitive. Valid colors: `Pink`, `blue`, `red`, `green`, `yellow`, `purple` and `white`. | red |
-| `style` | Case insensitive. Valid style values: `solid`, `segmented_6`, `segmented_10`, `segmented_12`, and `segmented_20`. | solid |
-| `variable` | Name of the variable to display on the boss bar. | "" |
-| `max-value` | Max value for the variable. | 100 |
-| `duration` | Duration of the boss bar in server ticks. 0 is indefinite. | 60 |
-| `progress` | Progress of the boss bar. | 1 |
-| `broadcast` | Defines if this boss bar should be broadcast to all players. | false |
-| `use-listener-as-target` | **Since Beta 13.** Determines the recipient of variable replacement. | false |
-| `use-listener-as-default` | **Since Beta 13.** Determines the recipient of variable replacement. | true |
-| `remove` | If true, instead remove the boss bar associated with the namespace key. | false |
-| `visible` | Defines if the boss bar is visible. | true |
-| `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time. | "" |
+**Since Beta 13** these options (except for `namespace-key` before `4.0-Beta-13-patch-1`) support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `namespace-key` | Defines boss bar namespace to allow for multiple bars to be present at a time. | String |  |
+| `title` | Title of the boss bar. | [Rich Text](Expression#rich-text) |  |
+| `remove` | If true, instead remove the boss bar associated with the namespace key. | Boolean | `false` |
+| `visible` | Defines if the boss bar is visible. | Boolean | `true` |
+| `broadcast` | Defines if this boss bar should be broadcast to all players. | Boolean | `false` |
+| `use-viewer-as-target` | **Since Beta 13.** Determines the recipient of variable replacement. | Boolean | `false` |
+| `use-viewer-as-default` | **Since Beta 13.** Determines the recipient of variable replacement. | Boolean | `true` |
+| `duration` | Duration of the boss bar in server ticks. 0 is indefinite. | Integer | `60` |
+| `progress` | Progress of the boss bar. | Double | `1` |
+| `max-value` | Max value for the bossbar. | Double | `100` |
+| `max-variable` | Max value fetched from a variable. | [Variable name](Variables) |  |
+| `color` |  | [Bar Color](https://jd.papermc.io/paper/1.20/org/bukkit/boss/BarColor.html#enum-constant-summary) | `"red"` |
+| `style` |  | [Bar Style](https://jd.papermc.io/paper/1.20/org/bukkit/boss/BarStyle.html#enum-constant-summary) | `"solid"` |
+| `variable` | Name of the variable to display on the boss bar. | [Variable name](Variables) |  |
 
 
 
