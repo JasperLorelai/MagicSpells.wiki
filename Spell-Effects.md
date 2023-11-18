@@ -25,32 +25,38 @@ The map keys `1` and `2` are the names of the effects. The name of the effect do
 
 
 
-# Configuration
+# Configuration:
 
 For a spell effect to load successfully, it needs to have at least a defined [`position`](#effect-positions-and-their-options) and [`effect`](#effect-types) with valid values.
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
 
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
 
 ## General Configuration:
 
-| Option | Description | Default value |
-|---|---|---|
-| `delay` | Defines delay in ticks before the effect is played. | 0 |
-| `chance` | Defines the chance of the effect playing. | -1 (basically 100%) |
-| `z-offset` | Defines offset of the effect location on the Z axis. | 0 |
-| `height-offset` | Same as above, but for the Y axis. | 0 |
-| `forward-offset` | Same as above, but for the X-axis. | 0 |
-| `offset` | Vector offset instead of the above properties. Format: "x,y,z". | "0,0,0" |
-| `relative-offset` | Same as above, but it's relative. | "0,0,0" |
-| `modifiers` | [[Modifiers]] which determine whether the spell effect should be played or not. |  |
-| `location-modifiers` | Same as above but the conditions check location. |  |
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `delay` | Defines delay in ticks before the effect is played. | Integer | `0` | `true` |
+| `chance` | Defines the chance of the effect playing. | Double | 100% | `true` |
+| `z-offset` | Defines offset of the effect location on the Z axis. | Double | `0` | `true` |
+| `height-offset` | Same as above, but for the Y axis. | Double | `0` | `true` |
+| `forward-offset` | Same as above, but for the X-axis. | Double | `0` | `true` |
+| `offset` | Vector offset instead of the above properties. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
+| `relative-offset` | Same as above, but it's relative. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
+| `modifiers` | [[Modifiers]] which determine whether the spell effect should be played or not. |  |  | `false` |
+| `caster-modifiers` | Same as above, but it exclusively checks against the caster of the spell. |  |  | `false` |
+| `target-modifiers` | Same as above, but it exclusively checks against the target of the spell. |  |  | `false` |
+| `location-modifiers` | Same as above, but it exclusively checks against the targeted location of the spell. |  |  | `false` |
 
 
 ## Effect Positions (and their options):
 
-| The configuration name | Description |
-|---|---|
+TODO: Not all spells are listed
+
+| Position | Description |
+|:---------|:------------|
 | `start` or `startcast` | Plays when the spell starts casting. This position does not wait for `cast-time` to finish. |
 | `pos1`, `position1`, `caster` or `actor` | Plays the effect at the caster's position on the successful cast. |
 | `pos2`, `position2` or `target` | Plays the effect at the target's position or targeted location if either found. |
@@ -65,36 +71,39 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 
 ### Line position-specific options:
 
-| Options | Description | Default Value |
-|---|---|---|
-| `max-distance` | If the distance between the two points is greater than the max distance defined by this option the effect will not play. | 100 (Blocks) |
-| `distance-between` | Defines the distance before the next effect should be played - until the second point is reached. | 1.0 (Block distance, double value) |
-| `start-location-height-offset` | **Since Beta 13.** | 0 |
-| `end-location-height-offset` | **Since Beta 13.** | 0 |
+| Options | Description | Type | Default | Supports expressions |
+|:--------|:------------|:----:|:-------:|:--------------------:|
+| `max-distance` | If the distance between the two points is greater than the max distance defined by this option the effect will not play. | Double | `100` | `true` |
+| `distance-between` | Defines the distance before the next effect should be played - until the second point is reached. | Double | `1` | `true` |
+| `start-location-height-offset` | **Since Beta 13.** | Double | `0` | `true` |
+| `end-location-height-offset` | **Since Beta 13.** | Double | `0` | `true` |
 
 
 ### Buff position-specific options:
 
-| Options | Description | Default Value |
-|---|---|---|
-| `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends. | 20 |
-| `drag-entity` | **Since Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the buff ends. | false |
+| Options | Description | Type | Default | Supports expressions |
+|:--------|:------------|:----:|:-------:|:--------------------:|
+| `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends. | Integer | `20` | `true` |
+| `drag-entity` | **Since Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the buff ends. | Boolean | `false` | `true` |
 
 
 ### Orbit position-specific options:
 
-| Options | Description | Default Value |
-|---|---|---|
-| `orbit-radius` | The starting radius of the orbit. | 1.0 (Block distance) |
-| `orbit-y-offset` | The starting height offset. | 0.0 (Block distance) |
-| `orbit-horiz-offset` | The starting horizontal offset. | 0.0 (Block distance) |
-| `orbit-horiz-expand-radius` | The horizontal radius to expand on interval defined by ` orbit-horiz-expand-delay`. | 0.0 (Block distance) |
-| `orbit-horiz-expand-delay` | The interval in ticks at which to expand the horizontal radius of the orbit - distance is defined by `orbit-horiz-expand-radius`. | 0 ticks |
-| `orbit-vert-expand-radius` | The vertical radius to expand on interval defined by `orbit-vert-expand-delay`. | 0.0 (Block distance) |
-| `orbit-vert-expand-delay` | The interval in ticks at which to expand the vertical radius of the orbit. Distance is defined by `orbit-vert-expand-radius`. | 0 ticks |
-| `orbit-seconds-per-revolution` | Duration of one full cycle of the orbit defined in seconds. | 3.0s |
-| `orbit-tick-interval` | The interval in ticks for the orbit effect task. | 0 ticks |
-| `drag-entity` | **Since Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the orbit ends. | false |
+These options extend [Buff position options](#buff-position-specific-options).
+
+| Options | Description | Type | Default | Supports expressions |
+|:--------|:------------|:----:|:-------:|:--------------------:|
+| `orbit-x-axis` | Rotate orbit around this angle on the x axis. | Float | `0` | `true` |
+| `orbit-y-axis` | Rotate orbit around this angle on the y axis. | Float | `0` | `true` |
+| `orbit-z-axis` | Rotate orbit around this angle on the z axis. | Float | `0` | `true` |
+| `orbit-radius` | The starting radius of the orbit. | Float | `1` | `true` |
+| `orbit-y-offset` | The starting height offset. | Float | `0` | `true` |
+| `orbit-horiz-offset` | The starting horizontal offset. | Float | `0` | `true` |
+| `orbit-horiz-expand-radius` | The horizontal radius to expand on interval defined by ` orbit-horiz-expand-delay`. | Float | `0` | `true` |
+| `orbit-horiz-expand-delay` | The interval in ticks at which to expand the horizontal radius of the orbit - distance is defined by `orbit-horiz-expand-radius`. | Integer | `0` | `true` |
+| `orbit-vert-expand-radius` | The vertical radius to expand on interval defined by `orbit-vert-expand-delay`. | Float | `0` | `true` |
+| `orbit-vert-expand-delay` | The interval in ticks at which to expand the vertical radius of the orbit. Distance is defined by `orbit-vert-expand-radius`. | Integer | `0` | `true` |
+| `orbit-seconds-per-revolution` | Duration of one full cycle of the orbit defined in seconds. | Float | `3` | `true` |
 
 
 ## Effect Types:
