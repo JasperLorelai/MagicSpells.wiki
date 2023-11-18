@@ -14,16 +14,16 @@ Shows a message on your action bar.
 
 # Configuration:
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
-| `message` | Text to display. Supports color code and variable replacement. | null |
-| `broadcast` | Defines if this message should be broadcast to all players. | false |
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `message` |  | [Rich Text](Expression#rich-text) |  |
+| `broadcast` | Defines if this message should be broadcast to all players. | Boolean | `false` |
 
 
 
 # Example:
 
-```yaml
+```yml
 actionbar:
     spell-class: ".instant.DummySpell"
     effects:
