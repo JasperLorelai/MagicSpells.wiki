@@ -14,21 +14,21 @@ This effect only works on the `projectile` effect position. The effect spawns an
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|---|---|---|---|
-| `armorstand` | A configuration section holding [[Entity Data]]. | Section | null |
-| `gravity` | Defines the armor stand's gravity state. | Boolean | false |
-| `custom-name` | Defines the armor stand's custom name. | String | "" |
-| `custom-name-visible` | Defines the armor stand's custom name visibility. | Boolean | false |
-| `head` | Defines the magic item placed on the armor stand's head. | String | "" |
-| `mainhand` | Defines the magic item placed on the armor stand's main hand. | String | "" |
-| `offhand` | Defines the magic item placed on the armor stand's offhand. | String | "" |
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `armorstand` | A configuration section holding [[Entity Data]]. | Section |  |
+| `gravity` |  | Boolean | `false` |
+| `custom-name` |  | [Rich Text](Expression#rich-text) |  |
+| `custom-name-visible` |  | Boolean | `false` |
+| `head` |  | [Magic Item in string form](Cast-Items) |  |
+| `mainhand` |  | [Magic Item in string form](Cast-Items) |  |
+| `offhand` |  | [Magic Item in string form](Cast-Items) |  |
 
 
 
 # Example:
 
-```yaml
+```yml
 effects:
     eff1:
         position: projectile
