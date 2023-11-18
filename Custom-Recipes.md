@@ -99,7 +99,7 @@ Recipe Choice defines what items are allowed as ingredients for a recipe in a sp
 
 ## Material Tags:
 
-You can find material tag names [here](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/MaterialTags.html).
+You can find material tag names [here](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/MaterialTags.html#field-summary).
 
 ### Singular:
 
