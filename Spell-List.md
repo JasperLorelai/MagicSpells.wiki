@@ -216,7 +216,7 @@
 * [Dodge Spell](DodgeSpell)
 * [[Empower Spell]]
 * [Flamewalk Spell](FlamewalkSpell)
-* [Frostwalk Spell](Frost-Walk)
+* [[Frost Walk Spell]]
 * [[Gills Spell]]
 * [[Haste Spell]]
 * [[Impact Record Spell]]
