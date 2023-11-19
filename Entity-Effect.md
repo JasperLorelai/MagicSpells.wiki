@@ -14,24 +14,25 @@ This effect only works on the `projectile` effect position. The effect spawns an
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|--------|-------------|---------------|---------------|
-| `entity` | A configuration section holding [[Entity Data]]. | Section | null |
-| `duration` | **Since Beta 13.** Determine after how long should the entity be removed. 0 means until the spell controlling the effect ends. | Integer | 0 |
-| `silent` | Defines the entity's silent state. | Boolean | false |
-| `gravity` | Defines the entity's gravity state. | Boolean | false |
-| `ai` | Defines the entity's AI state. | Boolean | true |
+You must specify an `entity` configuration section holding [[Entity Data]], which can include the options below. **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `duration` | **Since Beta 13.** Determine after how long should the entity be removed. 0 means until the spell controlling the effect ends. | Integer | `0` |
+| `silent` | Defines the entity's silent state. | Boolean | `false` |
+| `gravity` | Defines the entity's gravity state. | Boolean | `false` |
+| `ai` | Defines the entity's AI state. | Boolean | `true` |
 
 
 
 # Example:
 
-```yaml
+```yml
 effects:
     eff1:
         position: projectile
         effect: entity
-        silent: true
         entity:
             entity: pig
+            silent: true
 ```
