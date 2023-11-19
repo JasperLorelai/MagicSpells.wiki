@@ -8,29 +8,32 @@ effect: particlecloud
 
 # Description:
 
-Creates a 'cloud' of particles.
+Creates a cloud of particles.
 
 
 
 # Configuration:
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
-| `duration` | How long should the cloud last (in ticks) | 60 |
-| `radius-per-tick` | How much bigger should the radius get every tick? | 0 |
-| `particle` | The particle name to use for the cloud. [List of particle names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) | EXPLOSION_NORMAL |
-| `radius` | The initial radius for the cloud | 5 |
-| `y-offset` | the starting y offset of the effect | 0 |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|--------|-------------|-----|---------|
+| `particle-name` |  | [Particle](Other-Data-Types#particle) |  |
+| `color` | Will be applied as a tint to its particles. | Integer | `FF0000` |
+| `duration` | Defines how long should the cloud last (in ticks). | Integer | `60` |
+| `y-offset` | The starting y offset of the effect. | Float | `0` |
+| `radius` | The initial radius for the cloud. | Float | `5` |
+| `radius-per-tick` | Defines how much bigger should the radius get for every tick. | Float | `0` |
 
 
 
 # Example:
 
-```yaml
+```yml
 cloud:
     spell-class: .instant.DummySpell
     effects:
-        '1':
+        1:
             position: caster
             effect: particlecloud
             duration: 200
