@@ -14,7 +14,7 @@ Plays a particle effect only on a select target.
 
 # Configuration:
 
-Extends configuration from the [[Particles Effect]].
+Extends configuration from the [[Particles Effect]]. **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Default Value |
 |--------|-------------|---------------|
