@@ -14,18 +14,20 @@ Plays a particle effect.
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|--------|-------------|---------------|---------------|
-| `particle-name` | The name of the particle that is displayed. [List of particle names.](https://minecraft.wiki/w/Particles) | String | "" |
-| `count` | The number of particles that are displayed in the effect. | Integer | 5 |
-| `radius` | **Since Beta 13.** Particles are only shown to players in that radius. | Integer | 50 |
-| `speed` | The speed of the particle | Double | 0.2 |
-| `horiz-spread` | Defines how much the particle is spread horizontally. | Double | 0.2 |
-| `vert-spread` | Defines how much the particle is spread vertically. | Double | 0.2 |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `particle-name` | The name of the particle that is displayed. [List of particle names.](https://minecraft.wiki/w/Particles) | String |  |
+| `count` | The number of particles that are displayed in the effect. | Integer | `5` |
+| `radius` | **Since Beta 13.** Particles are only shown to players in that radius. | Integer | `50` |
+| `speed` | The speed of the particle | Double | `0.2` |
+| `horiz-spread` | Defines how much the particle is spread horizontally. | Double | `0.2` |
+| `vert-spread` | Defines how much the particle is spread vertically. | Double | `0.2` |
 | `x-spread` | X axis spread. Takes priority over `horiz-spread`. | Double | `horiz-spread` |
 | `y-spread` | Y axis spread. Takes priority over `vert-spread`. | Double | `vert-spread` |
 | `z-spread` | Z axis spread. Takes priority over `horiz-spread`. | Double | `horiz-spread` |
-| `force` | Whether to send the particle to players within an extended range and encourage their client to render it regardless of settings. Normally it's within 32 blocks, with this enabled it's within 512 blocks. | Boolean | False |
+| `force` | Whether to send the particle to players within an extended range and encourage their client to render it regardless of settings. Normally it's within 32 blocks, with this enabled it's within 512 blocks. | Boolean | `False` |
 
 
 ## Dumb formats:
@@ -85,8 +87,8 @@ Some particles have motion. You apply it by having:
 
 ### `redstone`:
 
-| Option | Type | Default Value |
-|--------|------|---------------|
+| Option | Type | Default |
+|:-------|:----:|:-------:|
 | `color` | [Color](Other-Data-Types#color) | `ff0000` (red) |
 | `size` | Integer | `1` |
 
@@ -94,21 +96,21 @@ Some particles have motion. You apply it by having:
 ### `item_crack`:
 
 | Option | Type |
-|--------|------|
-| `material` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) |
+|:-------|:----:|
+| `material` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
 
 
 ### `block_crack`, `falling_dust`, and `block_marker`:
 
 | Option | Type |
-|--------|------|
+|:-------|:----:|
 | `material` | [Block Data](Other-Data-Types#block-data) |
 
 
 ### `dust_color_transition`:
 
-| Option | Type | Default Value |
-|--------|------|---------------|
+| Option | Type | Default |
+|:-------|:----:|:-------:|
 | `color` | [Color](Other-Data-Types#color) | `ff0000` (red) |
 | `to-color` | [Color](Other-Data-Types#color) | `000000` (black) |
 | `size` | Integer | `1` |
@@ -116,8 +118,8 @@ Some particles have motion. You apply it by having:
 
 ### `vibration`:
 
-| Option | Type | Default Value |
-|--------|------|---------------|
+| Option | Type | Default |
+|:-------|:----:|:-------:|
 | `vibration-origin` | Can be: `caster`, `target`, or `position` (effect's `position`). | `position` |
 | `vibration-relative-offset` | [Vector](Other-Data-Types#vector) |  |
 | `vibration-offset` | [Vector](Other-Data-Types#vector) |  |
@@ -128,15 +130,15 @@ Some particles have motion. You apply it by having:
 
 ### `sculk_charge`:
 
-| Option | Type | Default Value |
-|--------|------|---------------|
+| Option | Type | Default |
+|:-------|:----:|:-------:|
 | `sculk-charge-rotation` | Float | `0` |
 
 
 ### `shriek`:
 
-| Option | Type | Default Value |
-|--------|------|---------------|
+| Option | Type | Default |
+|:-------|:----:|:-------:|
 | `shriek-delay` | Integer | `0` |
 
 
