@@ -14,18 +14,20 @@ Plays a Minecraft sound. You can use [the Soundboard resource](https://jasperlor
 
 # Configuration:
 
-| Option | Description | Variable Type | Default Value |
-|--------|-------------|---------------|---------------|
-| `sound` | Sound name. Can be a resource pack's sound name. | String | random.pop |
+**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `sound` | Sound name. Can be a resource pack's sound name. | String | `entity.llama.spit` |
 | `volume` | The volume of the sound. | Float | `1` |
 | `pitch` | The pitch of the sound. (0-2) | Float | `1` |
-| `category` | Define a [sound category](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/SoundCategory.html). | String | master |
+| `category` | Define a [sound category](https://jd.papermc.io/paper/1.20/org/bukkit/SoundCategory.html#enum-constant-summary). | String | `"master"` |
 
 
 
 # Example:
 
-```yaml
+```yml
 sound:
     spell-class: ".instant.DummySpell"
     effects:
