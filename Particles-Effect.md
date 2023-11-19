@@ -18,7 +18,7 @@ Plays a particle effect.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `particle-name` | The name of the particle that is displayed. [List of particle names.](https://minecraft.wiki/w/Particles) | String |  |
+| `particle-name` | The name of the particle that is displayed. [List of particle names.](Other-Data-Types#particle) | String |  |
 | `count` | The number of particles that are displayed in the effect. | Integer | `5` |
 | `radius` | **Since Beta 13.** Particles are only shown to players in that radius. | Integer | `50` |
 | `speed` | The speed of the particle | Double | `0.2` |
