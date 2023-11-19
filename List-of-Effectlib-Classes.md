@@ -1,51 +1,51 @@
 # Effectlib Effect Classes:
 
-* [[Animated Ball Effect]]
-* [[Arc Effect]]
-* [[Atom Effect]]
-* [[Big Bang Effect]]
-* [[Bleed Effect]]
-* [[Circle Effect]]
-* [[Cloud Effect]]
-* [[Colored Image]]
-* [[Cone Effect]]
-* [[Cube Effect]]
-* [[Cuboid Effect]]
-* [[Cylinder Effect]]
-* [[Disco Ball]]
-* [[Dna Effect]]
-* [[Donut Effect]]
-* [[Dragon Effect]]
-* [[Earth Effect]]
-* [[Equation Effect]]
-* [[Explode Effect]]
-* [[Flame Effect]]
-* [[Fountain Effect]]
-* [[Grid Effect]]
-* [[Heart Effect]]
-* [[Helix Effect]]
-* [[Hill Effect]]
-* [[Icon Effect]]
-* [[Image Effect]]
-* [[Jump Effect]]
-* [[Line Effect]]
-* [[Love Effect]]
-* [[Modified Effect]]
-* [[Music Effect]]
-* [[Particle Effect]]
-* [[Plot Effect]]
-* [[Pyramid Effect]]
-* [[Shield Effect]]
-* [[Sky Rocket Effect]]
-* [[Smoke Effect]]
-* [[Effectlib Sound Effect]]
-* [[Sphere Effect]]
-* [[Square Effect]]
-* [[Star Effect]]
-* [[Text Effect]]
-* [[Tornado Effect]]
-* [[Trace Effect]]
-* [[Turn Effect]]
-* [[Vortex Effect]]
-* [[Warp Effect]]
-* [[Wave Effect]]
+* [Animated Ball](EffectLib-Animated-Ball)
+* [Arc](EffectLib-Arc)
+* [Atom](EffectLib-Atom)
+* [Big Bang](EffectLib-Big-Bang)
+* [Bleed](EffectLib-Bleed)
+* [Circle](EffectLib-Circle)
+* [Cloud](EffectLib-Cloud)
+* [Colored Image](EffectLib-Colored-Image)
+* [Cone](EffectLib-Cone)
+* [Cube](EffectLib-Cube)
+* [Cuboid](EffectLib-Cuboid)
+* [Cylinder](EffectLib-Cylinder)
+* [Disco Ball](EffectLib-Disco-Ball)
+* [Dna](EffectLib-Dna)
+* [Donut](EffectLib-Donut)
+* [Dragon](EffectLib-Dragon)
+* [Earth](EffectLib-Earth)
+* [Equation](EffectLib-Equation)
+* [Explode](EffectLib-Explode)
+* [Flame](EffectLib-Flame)
+* [Fountain](EffectLib-Fountain)
+* [Grid](EffectLib-Grid)
+* [Heart](EffectLib-Heart)
+* [Helix](EffectLib-Helix)
+* [Hill](EffectLib-Hill)
+* [Icon](EffectLib-Icon)
+* [Image](EffectLib-Image)
+* [Jump](EffectLib-Jump)
+* [Line](EffectLib-Line)
+* [Love](EffectLib-Love)
+* [Modified](EffectLib-Modified)
+* [Music](EffectLib-Music)
+* [Particle](EffectLib-Particle)
+* [Plot](EffectLib-Plot)
+* [Pyramid](EffectLib-Pyramid)
+* [Shield](EffectLib-Shield)
+* [Sky Rocket](EffectLib-Sky-Rocket)
+* [Smoke](EffectLib-Smoke)
+* [Sound](Effectlib-Sound)
+* [Sphere](EffectLib-Sphere)
+* [Square](EffectLib-Square)
+* [Star](EffectLib-Star)
+* [Text](EffectLib-Text)
+* [Tornado](EffectLib-Tornado)
+* [Trace](EffectLib-Trace)
+* [Turn](EffectLib-Turn)
+* [Vortex](EffectLib-Vortex)
+* [Warp](EffectLib-Warp)
+* [Wave](EffectLib-Wave)
