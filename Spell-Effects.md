@@ -116,26 +116,26 @@ The effect types that have a hyperlink include special options that are specific
 * [`blockbreak`](Block-Break-Effect)
 * [`bossbar`](Boss-Bar-Effect)
 * [`broadcast`](Broadcast-Effect)
-* `cloud`- Creates a cloud of smoke, has the `radius` option.
+* [`cloud`](Cloud-Effect)
 * `dragondeath` - Creates the visual of an ender dragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
 * [`entity`](Entity-Effect)
 * `explosion` - Creates a small explosion.
 * [`fireworks`](Firework-Effect)
-* `itemcooldown` - Displays item cooldown (like the ender pearl cooldown) for the set `duration` on the set `item` material type.
+* [`itemcooldown`](Item-Cooldown-Effect)
 * [`itemspray`](Item-Spray-Effect)
 * `lightning` - Creates a lightning strike.
 * [`nova`](Nova-Effect)
 * [`particles`](Particles-Effect)
 * [`particlespersonal`](Particles-Personal-Effect)
 * [`particlecloud`](Particle-Cloud-Effect)
-* `potion` - Creats a potion effect particles. Has `duration` in ticks and `color` - hex format.
-* `smoketrail` - Creates a trail of smoke. Has the `duration` and `interval` options.
-* `smokeswirl` - Creates an orbiting swirl of smoke. Has the `duration` option.
+* [`potion`](Potion-Effect)
+* [`smokeswirl`](Smoke-Swirl-Effect)
+* [`smoketrail`](Smoke-Trail-Effect)
 * [`sound`](Sound-Effect)
 * [`soundpersonal`](Sound-Personal-Effect)
 * `spawn` - Plays the effect when a spawner spawns a mob.
-* `splash` - Plays the effect when a splash potion is thrown.
+* [`splash`](Splash-Potion-Effect)
 * [`title`](Title-Effect)
 * [`toast`](Toast-Effect)
 * [`effectlib`](Effectlib-Effect) - Plays the effect on `position` like normal.
