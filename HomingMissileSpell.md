@@ -43,10 +43,10 @@ A targeted spell that shoots a homing missile made of particles or other effects
 | `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-hit-air` each defined ticks | Integer | `20` | `true` |
 | `special-effect-interval` | How often to play the particle effects (in ticks) | Integer | `2` | `true` |
 | `intermediate-special-effect-locations` | How often to play the particle effects between travelled locations (in ticks) | Integer | `0` | `true` |
-| `projectile-horiz-offset` | **Since Beta 14.** An offset of the direction the projectile initially moves in degrees | Float | `0` | `true` |
-| `projectile-vert-offset` | **Since Beta 14.** An offset of the direction the projectile initially moves vertically in tangent values. | Float | `0` | `true` |
-| `projectile-horiz-spread` | **Since Beta 14.** Effectively the opposite of horizontal accuracy. A higher number means less accuracy. | Float | `0` | `true` |
-| `projectile-vert-spread` | **Since Beta 14.** Effectively the opposite of vertical accuracy. A higher number means less accuracy. | Float | `0` | `true` |
+| `projectile-horiz-offset` | **Since 4.0 Beta 13 patch 1.** An offset of the direction the projectile initially moves in degrees | Float | `0` | `true` |
+| `projectile-vert-offset` | **Since 4.0 Beta 13 patch 1.** An offset of the direction the projectile initially moves vertically in tangent values. | Float | `0` | `true` |
+| `projectile-horiz-spread` | **Since 4.0 Beta 13 patch 1.** Effectively the opposite of horizontal accuracy. A higher number means less accuracy. | Float | `0` | `true` |
+| `projectile-vert-spread` | **Since 4.0 Beta 13 patch 1.** Effectively the opposite of vertical accuracy. A higher number means less accuracy. | Float | `0` | `true` |
 
 
 
