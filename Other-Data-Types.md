@@ -17,7 +17,7 @@ Types listed here:
 ---
 # Block Data:
 
-Block data is a pair of [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html) and its possible [block states](https://minecraft.wiki/w/Block_states). The material part is case insensitive, meaning it could be lowercase. Format:
+Block data is a pair of [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) and its possible [block states](https://minecraft.wiki/w/Block_states). The material part is case insensitive, meaning it could be lowercase. Format:
 ```yml
 material[state_1=value_1, state_2=value_2, ...]
 ```
@@ -36,9 +36,9 @@ block_with_state: "quartz_stairs[waterlogged=true]"
 
 * A list of strings representing attribute modifications.
 * Format: `<attribute> <value> [operation]`.
-* Attributes can be any case and are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html).
-* Operations can also be any case, are as listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html), and are by default `add_number`.
-* When defined on [[Magic Items]], you can also add a [`[slot]`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html) after `[operation]`, which by default applies the attribute modifier to all slot types.
+* Attributes can be any case and are as listed [here](https://jd.papermc.io/paper/1.20/org/bukkit/attribute/Attribute.html#enum-constant-summary).
+* Operations can also be any case, are as listed [here](https://jd.papermc.io/paper/1.20/org/bukkit/attribute/AttributeModifier.Operation.html#enum-constant-summary), and are by default `add_number`.
+* When defined on [[Magic Items]], you can also add a [`[slot]`](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/EquipmentSlot.html#enum-constant-summary) after `[operation]`, which by default applies the attribute modifier to all slot types.
 
 ## Example:
 
@@ -55,7 +55,7 @@ attributes:
 * Costs represent a string list of reagents of the spell.
 * Follows format: `<type> <data>`
 * `type` can be: `health`, `mana`, `hunger`, `experience`, `levels`, `variable`, `durability`, or `money` (if Vault plugin is present).
-* `data` for all types should be the quantity required (double value, 1 by default), except for `variable` where it should be the variable name before quantity. (e.g. `variable varName 10`)
+* `data` for all types should be the quantity required (double value, 1 by default), except for `variable`, which should be the variable name before quantity. (e.g. `variable varName 10`)
 * You can also require items as costs. Format for that is `<item> <quantity>`, where `item` should follow [[Cast Items]] format, and quantity is 1 by default.
 
 
@@ -63,7 +63,7 @@ attributes:
 ---
 # Boolean State:
 
-A boolean state may either be exclusively on, exclusively off, or toggling between either states. Use the following values for:
+A boolean state may either be exclusively on, exclusively off, or toggling between either state. Use the following values for:
 - **on**: `on`, `yes`, `true`, `enable`, or `enabled`
 - **off**: `off`, `no`, `false`, `disable`, or `disabled`
 - **toggle**: `toggle`, or `switch`
@@ -141,7 +141,7 @@ color_3: #ff0000
 
 ## Config:
 
-Each component may be in range `[0, 255]`.
+Each component may be in the range `[0, 255]`.
 
 ```yml
 color:
