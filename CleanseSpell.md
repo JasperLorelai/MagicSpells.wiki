@@ -22,10 +22,11 @@ Removes debuffs/buffs and Spells like buffs, stuns, etc.
   * `dot:spellName`
   * `stun:spellName`
   * `buff:spellName`
+  * `loop:spellName`
   * `orbit:spellName`
   * `silence:spellName`
   * `levitate:spellName`
-  * `loop:spellName`
+  * `totem:spellName` - **Since 4.0 Beta 13 patch 1**
 * If you want to remove all spells of a certain type use `*` instead of the spell name.
 
 
