@@ -66,7 +66,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 
 | Option | Description | Variable Type | Default |
 |--------|-------------|---------------|---------|
-| `type` | Material name, as listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
+| `type` | Material name, as listed [here](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
 | `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [[Menu Spell]], they will be parsed. | String | - |
 | `amount` | The amount of the item. | Integer | 1 |
 | `lore` | A list of strings representing the item's lore. Its capabilities are the same as above. | List | - |
@@ -154,9 +154,9 @@ magic-items:
 
 | Option | Description | Variable Type |
 |---|---|---|
-| `potion-effects` | A string list of status effects from. Format: `<potion effect type> (level) [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List |
+| `potion-effects` | A string list of status effects from. Format: `<potion effect type> (level) [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
 | `potion-color` | Color (hex code) of the potion. | String |
-| `potion-data` | Base potion data of the potion. Format: `<potion type> [extended/upgraded]`. A list of potion types can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html). | String |
+| `potion-data` | Base potion data of the potion. Format: `<potion type> [extended/upgraded]`. A list of potion types can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary). | String |
 
 ```yml
 magic-items:
@@ -174,7 +174,7 @@ magic-items:
 
 | Option | Description | Variable Type |
 |---|---|---|
-| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). | List |
+| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
 
 ```yml
 magic-items:
@@ -190,7 +190,7 @@ magic-items:
 
 | Option | Description | Variable Type | Default |
 |---|---|---|---|
-| `firework-type` | Type of the firework, as defined [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). | String | - |
+| `firework-type` | Type of the firework, as defined [here](https://jd.papermc.io/paper/1.20/org/bukkit/FireworkEffect.Type.html#enum-constant-summary). | String | - |
 | `trail` | Should the firework have a trail? | Boolean | false |
 | `flicker` | Should the firework flicker? | Boolean | false |
 | `colors` | Colors (hex codes) of the firework, separated by a comma. | String | - |
@@ -292,7 +292,7 @@ magic-items:
 
 | Option | Description |
 |---|---|
-| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) for valid banner patterns, and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". |
+| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://jd.papermc.io/paper/1.20/org/bukkit/block/banner/PatternType.html#enum-constant-summary) for valid banner patterns, and [here](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". |
 
 
 ```yml
