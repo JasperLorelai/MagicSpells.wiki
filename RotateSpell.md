@@ -64,11 +64,11 @@ Charm_Loop:
         - DELAY 1
         - Charm_Loop
     modifiers:
-        - variableequals Charm_Counter:60 denied
+        - variable Charm_Counter=60 denied
     variable-mods-cast:
         - Charm_Counter +1
 
 Charm: 
     spell-class: ".targeted.RotateSpell"
-    face-caster: true
+    face: caster
 ```
