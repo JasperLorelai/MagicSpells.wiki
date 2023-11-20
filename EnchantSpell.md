@@ -8,7 +8,7 @@ spell-class: ".instant.EnchantSpell"
 
 #  Description:
 
-This spell allows the caster to enchant an item with the provided enchantments. You can find a list of enchantment names [here.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
+This spell allows the caster to enchant an item with the provided enchantments.
 
 
 
