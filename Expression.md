@@ -3,7 +3,7 @@
 An expression is syntax that evaluates to a final value when executed. Some examples of this are:
 - Messages with placeholders that are replaced with different values before being used. (e.g. `"%a casted a spell"`, `"Health: %var:meta_current_health:0%"`, etc.)
 - [[Variable Modification]] being triggered, where the value is stored back in the same variable.
-- [[SlimeSizeSpell]] spell, where the expression evaluated uses the slime's original size to then apply the evaluated value to its size.
+- [[SlimeSizeSpell]] spell, where the expression evaluated uses the slime's original size to apply the evaluated value to its size.
 
 
 
@@ -21,19 +21,19 @@ Here's a list of MS placeholders:
 | `%var:<varName>:[precision]%` | Return the recipient's variable value. `precision` defines decimal places. |
 | `%castervar:<varName>:[precision]%` | Same as above, but the recipient is always the caster. |
 | `%targetvar:<varName>:[precision]%` | Same as above, but the recipient is always the target. |
-| `%playervar:<player>:<varName>:[precision]%` | `player` can be a username of a player. |
+| `%playervar:<player>:<varName>:[precision]%` | `player` can be the username of a player. |
 | `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). |
 | `%papi:<placeholder>%` | **Since Beta 13.** Return the placeholder's value parsed against the recipient. Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
 | `%casterpapi:<placeholder>%` | **Since Beta 13.** Same as above, but the recipient is always the caster. |
 | `%targetpapi:<placeholder>%` | **Since Beta 13.** Same as above, but the recipient is always the target. |
-| `%playerpapi:<player>:<placeholder>%` | `player` can be a username of a player. |
+| `%playerpapi:<player>:<placeholder>%` | `player` can be the username of a player. |
 
 
 
 ---
 # String:
 
-String expressions support [placeholder](#placeholders) text replacement. Additional placeholders that can be used in string expressions are `%a` for the caster's name, and `%t` for the target's.
+String expressions support [placeholder](#placeholders) text replacement. Additional placeholders used in string expressions are `%a` for the caster's name, and `%t` for the target's.
 
 
 
@@ -52,9 +52,9 @@ String expressions support [placeholder](#placeholders) text replacement. Additi
 # Function:
 
 > [!WARNING]
-> This is only possible **since Beta 13**. In older versions, it has to be an unchanging "constant" value.
+> This is only possible **since Beta 13**. It has to be an unchanging "constant" value in older versions.
 
-Function expression evaluates into one numeric output. Note: we use [exp4j](https://www.objecthunter.net/exp4j/) for this.
+Function expression evaluates into one numeric output. They support [placeholder](#placeholders) value replacement. Note: we use [exp4j](https://www.objecthunter.net/exp4j/) for this.
 An additional `power` [placeholder](#placeholders) is possible to use in these expressions, which refers to spell power (e.g. `damage: "4 * power"`).
 
 
