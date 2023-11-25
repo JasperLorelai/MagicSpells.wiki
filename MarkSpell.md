@@ -26,15 +26,18 @@ Marks the caster's location, used with other spells. MarkSpell implements "Targe
 # Example:
 
 ```yml
-mark:
+Mark:
     spell-class: ".instant.MarkSpell"
-    cast-item: stick
-    cooldown: 60
+    cast-item: paper 
+    cooldown: 20
     description: Marks your location.
-    permanent-marks: true
+    permanent-marks: false 
+    enable-default-marks: false 
+    use-as-respawn-location: false 
+    default-mark: "world,0,0,0"
     cost:
-        - mana 75
+        - torch 1
         - redstone 5
-    str-cost: 75 mana, 5 redstone dust.
+    str-cost: 1 torch, 5 redstone dust.
     str-cast-self: You have marked your location.
 ```
