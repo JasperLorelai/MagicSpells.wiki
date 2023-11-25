@@ -28,9 +28,11 @@ A targeted spell that removes marks near a targeted location.
 # Example:
 
 ```yml
-removemarks:
+RemoveMarks:
     spell-class: ".targeted.RemoveMarksSpell"
     radius: 20
-    point-blank: true
-    mark-spell: "mark"
+    power-affects-radius: false 
+    point-blank: true 
+    mark-spell: Mark
+    str-cast-self: You have removed your mark. 
 ```
