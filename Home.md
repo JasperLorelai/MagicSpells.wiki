@@ -20,4 +20,4 @@ Here's a list of versions we offer support for
 - [4.0 Beta 12](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/7e23bad82a)
 - [4.0 Beta 13](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/d8c0381)
 - [4.0 Beta 13 patch 1](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/1507fdf)
-- 4.0 Beta 14 - Development in progress. No test builds are available.
+- 4.0 Beta 14 - Development in progress - test builds are available.
