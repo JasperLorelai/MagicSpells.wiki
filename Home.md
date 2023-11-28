@@ -1,7 +1,7 @@
 # Welcome to the MagicSpells wiki! 
 
 > [!WARNING]
-> MagicSpells only works with [PaperMC](https://papermc.io/) or its forks. Join our [Discord server](https://discord.magicspells.dev/) for help!
+> MagicSpells only works with [PaperMC](https://papermc.io/) or its forks. We have a list of [[Supported Versions]]. Join our [Discord server](https://discord.magicspells.dev/) for help!
 
 ## Where to start:
 - MagicSpells is configured in [[YAML\|YAML-Guide]].
@@ -11,13 +11,3 @@
 - Learn how to [[chain spells here\|Spell-chaining]].
 - Reload the server using the `/ms reload` [[command\|Commands]].
 - Read the rest of our documentation on the Sidebar to the right.
-
-## Currently Supported Versions:
-
-Here's a list of versions we offer support for
- The earliest version is documented on the Wiki without version notices.
-- [4.0 Beta 11](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/ba2ed2a43d)
-- [4.0 Beta 12](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/7e23bad82a)
-- [4.0 Beta 13](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/d8c0381)
-- [4.0 Beta 13 patch 1](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/1507fdf)
-- 4.0 Beta 14 - Development in progress - test builds are available.
