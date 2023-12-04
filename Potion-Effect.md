@@ -8,7 +8,7 @@ effect: potion
 
 # Description:
 
-Creats a potion effect particles.
+Creates a potion effect particles.
 
 
 
