@@ -51,22 +51,39 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `location-modifiers` | Same as above, but it exclusively checks against the targeted location of the spell. |  |  | `false` |
 
 
-## Effect Positions (and their options):
+## Effect Positions:
 
-TODO: Not all spells are listed
+- General positions:
 
 | Position | Description |
 |:---------|:------------|
 | `start` or `startcast` | Plays when the spell starts casting. This position does not wait for `cast-time` to finish. |
-| `pos1`, `position1`, `caster` or `actor` | Plays the effect at the caster's position on the successful cast. |
-| `pos2`, `position2` or `target` | Plays the effect at the target's position or targeted location if either found. |
+| `caster` or `actor` | Plays the effect at the caster's position on the successful cast. |
+| `target` | Plays the effect at the target's position or targeted location if either found. |
 | `line` or `trail` ([Options](#line-position-specific-options)) | If a target or targeted location is present, this position plays the effect as a trail between the caster and the target (or targeted location) in that order. |
 | `reverse_line`, `reverseline` or `rline` ([Options](#line-position-specific-options)) | A reverse version of the above. |
-| `disabled` | Plays when: a [Beam](BeamSpell) or [BlockBeam](BlockBeamSpell) spell hits a non-transparent block, a Buff spell fades, the entity has an active [Haste spell](Haste-Spell) and they stop sprinting, the entity dismounts from a [Steed spell](Steed-Spell), a [Totem spell](TotemSpell) ends (at it's location), etc. |
-| `delayed` | Plays when a spell ends at the location - when projectiles land or hit something when pulsers or totem spells end, etc. |
-| `special` | Plays the effect instantly at the center of an [AreaEffect spell](AreaEffectSpell).  It can also play at the location of these spells: *[Beam](BeamSpell), [BlockBeam](BlockBeamSpell), [Bomb](BombSpell), [HomingMissile](HomingMissileSpell), [HomingProjectile](HomingProjectileSpell), [ItemProjectile](ItemProjectileSpell), [Orbit](OrbitSpell), [ParticleProjectile](Particle-Projectile-Spell), [Projectile](Projectile-Spell)* - on the interval defined by the specific spell option on these spells, until they land or hit something.  Or it can play at the location of entities created by the types of conjure spells until they are picked up or despawned. The interval is also specified by their specific spell options. |
-| `buff` or `active`([Options](#buff-position-specific-options)) | Plays the effect at the affected entity until the buff ends. |
+| `buff` or `active` ([Options](#buff-position-specific-options)) | Plays the effect at the affected entity until the buff ends. |
+| `buffeffectlib` | For EffectLib `effect` types, using this position istead of the one above is highly recommenced because instead of recreating the effect every iteration, it asyncronously creates the effect once and updates its location. |
 | `orbit` ([Options](#orbit-position-specific-options)) | Plays the effect at the orbit's location until the buff ends. |
+| `orbiteffectlib` | For EffectLib `effect` types, using this position istead of the one above is highly recommenced because instead of recreating the effect every iteration, it  asyncronously creates the effect once and updates its location. |
+| `cooldown` | Played if the spell is on cooldown. |
+| `missingreagents` | Played if the caster is missing reagents for the spell. |
+| `chargeuse` | Played when the spell's `charges` are consumed. |
+
+
+- Spell-specific positions (supported ones are listed on spell pages):
+
+| Position | Description |
+|:---------|:------------|
+| `startposition`, `startpos`, `pos1`, `position1` | Start position of a spell which might not be the caster's location. |
+| `endposition`, `endpos`, `pos2`, `position2` | Start position of a spell which might not be the target's location. |
+| `disabled` |  |
+| `delayed` |  |
+| `special` |  |
+| `projectile` |  |
+| `casterprojectile`, `casterprojectileline` |  |
+| `blockdestroy`, `blockdestruction` |  |
+
 
 
 ### Line position-specific options:
@@ -139,5 +156,5 @@ The effect types that have a hyperlink include special options that are specific
 * [`title`](Title-Effect)
 * [`toast`](Toast-Effect)
 * [`effectlib`](Effectlib-Effect) - Plays the effect on `position` like normal.
-* `effectlibline` - Use this when you're using `position: line`.
+* [`effectlibline`](Effectlib-Line-Effect)
 * `effectlibentity` - Use this effect when you want the effect to follow the entity while playing.
