@@ -22,7 +22,7 @@ Based on the trigger specified the sub-spells cast can target entities that have
 | `delay` | The amount of time in ticks the passive spell will wait before casting spells. | Integer | `-1` | `true` |
 | `can-trigger` | [Target list](Valid-Target-List#mixed) | String List | `players` | `false` |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | Boolean | `true` | `false` |
-| `cast-without-target` | Permits the passive spell to cast targeted spells even when a target isn't available. | Boolean | `false` | `false` |
+| `cast-without-target` | When `true`, any targeted spells casted by the passive are casted without a target, even if one is available. | Boolean | `false` | `false` |
 | `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | Boolean | `false` | `false` |
 | `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | Boolean | `false` | `false` |
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` | `false` |
