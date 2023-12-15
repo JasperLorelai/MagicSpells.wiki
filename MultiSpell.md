@@ -18,10 +18,10 @@ MultiSpells can be used to combine spells to form new spells, to cast more than 
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `enable-custom-spell-cast-chance` | Defines whether to use custom spell cast chances. | Boolean | `false` | `true` |
-| `cast-random-spell-instead` | Whether to cast a random spell from the list instead of casting all the spells. | Boolean | `false` | `true` |
-| `enable-individual-chances` | If this is true, each spell will be handled individually, meaning its random chance will be calculated separately, and it will be possible for each spell to be cast. If this is false, the spells will be handled together, so only one of the spells will be cast. | Boolean | `false` | `true` |
-| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) the MultiSpell should cast. By default, spells will all be cast at the same time. You can use sub-spell cast modes to apply spell cast chances and delay. Alternatively, for delay you may list `DELAY <delay>` or the ranged variant `DELAY <minDelay> <maxDelay>` after which all subsequent spells will be cast after that delay. For spell chances, if `enable-custom-spell-cast-chance` is set to true, you can specify the chance by listing the spell like this: `subSpell:<chance>`. | String List |  | `false` |
+| `cast-random-spell-instead` | If no `enable-x` option is used, this selects a random spell to cast. | Boolean | `false` | `true` |
+| `enable-custom-spell-cast-chance` | Requires `cast-random-spell-instead`. If this is true, a random spell from the list is picked based on each spell's weights (`spell:<weight>`). For example, if two spells are listed, one with weight 3 and one with weight 1, the first will have 3 times as much chance to cast compared to the second spell. | Boolean | `false` | `true` |
+| `enable-individual-chances` | Requires `cast-random-spell-instead`. If this is true, each spell's chance to cast is defined by the chance listed after the spell name (`spell:<chance>`). NOTE: This can already be achieved with the [`chance` subspell cast argument](Cast-arguments#chance). | Boolean | `false` | `true` |
+| `spells` | A list of actions: either a [sub-spell](Spell-chaining#sub-spells), `DELAY <delay>`, or a ranged variant `DELAY <minDelay> <maxDelay>`. If `cast-random-spell-instead` is set to true, `spells` must only contain spells, and if one of the `enable-x` options is set to true, a spell's chance/weight can be specified with `spell:<chance/weight>`. | String List |  | `false` |
 
 
 
@@ -88,7 +88,7 @@ rigged_coinflip:
     enable-custom-spell-cast-chance: true
     spells:
         - rigged_coinflip_heads(mode=full):1
-        - rigged_coinflip_tails(mode=full):10
+        - rigged_coinflip_tails(mode=full):5 # 5 times as likely
 
 rigged_coinflip_heads:
     spell-class: ".instant.DummySpell"
@@ -107,11 +107,13 @@ flowergarden:
     spell-class: ".MultiSpell"
     cast-random-spell-instead: true
     enable-individual-chances: true
-    str-cast-self: "----------"
     spells:
-        - flower1(mode=full):75 #(75% chance to be cast, regardless of the other two spells)
-        - flower2(mode=full):50 #(50% chance to be cast, regardless of the other two spells)
-        - flower3(mode=full):25 #(25% chance to be cast, regardless of the other two spells)
+        # First spell will always cast.
+        - flower1(mode=full):100
+        # Second spell has a 75% chance to cast.
+        - flower2(mode=full):75
+        # Second spell has a 50% chance to cast.
+        - flower3(mode=full):50
 
 flower1:
     spell-class: ".instant.DummySpell"
