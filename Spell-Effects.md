@@ -81,7 +81,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | `delayed` |  |
 | `special` |  |
 | `projectile` |  |
-| `casterprojectile`, `casterprojectileline` |  |
+| `casterprojectile`, `casterprojectileline` | This position only works with the `effectlibline` effect. |
 | `blockdestroy`, `blockdestruction` |  |
 
 
