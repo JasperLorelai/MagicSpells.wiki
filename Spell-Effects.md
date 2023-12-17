@@ -155,6 +155,6 @@ The effect types that have a hyperlink include special options that are specific
 * [`splash`](Splash-Potion-Effect)
 * [`title`](Title-Effect)
 * [`toast`](Toast-Effect)
-* [`effectlib`](Effectlib-Effect) - Plays the effect on `position` like normal.
-* [`effectlibline`](Effectlib-Line-Effect)
+* [`effectlib`](Effectlib-Effect)
+* [`effectlibline`](Effectlib-Line-Effect) - Use this when you're using `position: line` or `casterprojectile`.
 * `effectlibentity` - Use this effect when you want the effect to follow the entity while playing.
