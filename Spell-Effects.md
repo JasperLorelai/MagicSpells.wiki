@@ -1,8 +1,8 @@
 # Description:
 
-Spell effects can be played at selected positions to make the effect play at the start, during or after a spell is cast. For example, you could make lightning strike you when you cast a particle projectile, you could make it cast at the position of the projectile all throughout its flight at a set interval, you could make it strike where the projectile lands, etc.
+Spell effects can be played at selected positions to make the effect play at the start, during or after a spell is cast. For example, you could make lightning strike you when you cast a particle projectile, you could make it cast at the position of the projectile throughout its flight at a set interval, you could make it strike where the projectile lands, etc.
 
-You can define spell effects in the spell option `effects`. This is not where the effect options go, but the effect name section which includes all of the effect options.
+You can define spell effects in the spell option `effects`. This is not where the effect options go, but the effect name section includes all the effect options.
 
 ```yml
 spell:
@@ -59,30 +59,27 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 |:---------|:------------|
 | `start` or `startcast` | Plays when the spell starts casting. This position does not wait for `cast-time` to finish. |
 | `caster` or `actor` | Plays the effect at the caster's position on the successful cast. |
-| `target` | Plays the effect at the target's position or targeted location if either found. |
+| `target` | Plays the effect at the target's position or targeted location if either is found. |
+| `startposition`, `startpos`, `pos1`, `position1` | Start the position of a spell which might not be the caster's location. |
+| `endposition`, `endpos`, `pos2`, `position2` | Start the position of a spell which might not be the target's location. |
 | `line` or `trail` ([Options](#line-position-specific-options)) | If a target or targeted location is present, this position plays the effect as a trail between the caster and the target (or targeted location) in that order. |
 | `reverse_line`, `reverseline` or `rline` ([Options](#line-position-specific-options)) | A reverse version of the above. |
 | `buff` or `active` ([Options](#buff-position-specific-options)) | Plays the effect at the affected entity until the buff ends. |
-| `buffeffectlib` | For EffectLib `effect` types, using this position istead of the one above is highly recommenced because instead of recreating the effect every iteration, it asyncronously creates the effect once and updates its location. |
+| `buffeffectlib` | For EffectLib `effect` types, using this position instead of the one above is highly recommended because instead of recreating the effect every iteration, it asynchronously creates the effect once and updates its location. |
 | `orbit` ([Options](#orbit-position-specific-options)) | Plays the effect at the orbit's location until the buff ends. |
-| `orbiteffectlib` | For EffectLib `effect` types, using this position istead of the one above is highly recommenced because instead of recreating the effect every iteration, it  asyncronously creates the effect once and updates its location. |
+| `orbiteffectlib` | For EffectLib `effect` types, using this position instead of the one above is highly recommended because instead of recreating the effect every iteration, it asynchronously creates the effect once and updates its location. |
 | `cooldown` | Played if the spell is on cooldown. |
 | `missingreagents` | Played if the caster is missing reagents for the spell. |
 | `chargeuse` | Played when the spell's `charges` are consumed. |
 
 
 - Spell-specific positions (supported ones are listed on spell pages):
-
-| Position | Description |
-|:---------|:------------|
-| `startposition`, `startpos`, `pos1`, `position1` | Start position of a spell which might not be the caster's location. |
-| `endposition`, `endpos`, `pos2`, `position2` | Start position of a spell which might not be the target's location. |
-| `disabled` |  |
-| `delayed` |  |
-| `special` |  |
-| `projectile` |  |
-| `casterprojectile`, `casterprojectileline` | This position only works with the `effectlibline` effect. |
-| `blockdestroy`, `blockdestruction` |  |
+  - `disabled`
+  - `delayed`
+  - `special`
+  - `projectile`
+  - `casterprojectile`/`casterprojectileline` - This position only works with the `effectlibline` effect.
+  - `blockdestroy`/`blockdestruction`
 
 
 
@@ -90,7 +87,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 
 | Options | Description | Type | Default | Supports expressions |
 |:--------|:------------|:----:|:-------:|:--------------------:|
-| `max-distance` | If the distance between the two points is greater than the max distance defined by this option the effect will not play. | Double | `100` | `true` |
+| `max-distance` | If the distance between the two points is greater than the distance defined by this option the effect will not play. | Double | `100` | `true` |
 | `distance-between` | Defines the distance before the next effect should be played - until the second point is reached. | Double | `1` | `true` |
 | `start-location-height-offset` | **Since Beta 13.** | Double | `0` | `true` |
 | `end-location-height-offset` | **Since Beta 13.** | Double | `0` | `true` |
@@ -110,9 +107,9 @@ These options extend [Buff position options](#buff-position-specific-options).
 
 | Options | Description | Type | Default | Supports expressions |
 |:--------|:------------|:----:|:-------:|:--------------------:|
-| `orbit-x-axis` | Rotate orbit around this angle on the x axis. | Float | `0` | `true` |
-| `orbit-y-axis` | Rotate orbit around this angle on the y axis. | Float | `0` | `true` |
-| `orbit-z-axis` | Rotate orbit around this angle on the z axis. | Float | `0` | `true` |
+| `orbit-x-axis` | Rotate the orbit around this angle on the x-axis. | Float | `0` | `true` |
+| `orbit-y-axis` | Rotate the orbit around this angle on the y-axis. | Float | `0` | `true` |
+| `orbit-z-axis` | Rotate the orbit around this angle on the z-axis. | Float | `0` | `true` |
 | `orbit-radius` | The starting radius of the orbit. | Float | `1` | `true` |
 | `orbit-y-offset` | The starting height offset. | Float | `0` | `true` |
 | `orbit-horiz-offset` | The starting horizontal offset. | Float | `0` | `true` |
@@ -125,9 +122,6 @@ These options extend [Buff position options](#buff-position-specific-options).
 
 ## Effect Types:
 
-The effect types that have a hyperlink include special options that are specific to that effect. Click on the hyperlink to see the configuration of these options.
-
-**Types:**
 * [`armorstand`](Armorstand-Effect)
 * [`actionbartext`](Action-Bar-Text-Effect)
 * [`blockbreak`](Block-Break-Effect)
