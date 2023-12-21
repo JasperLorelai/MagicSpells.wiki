@@ -4,9 +4,17 @@
 spell-class: ".instant.MagnetSpell"
 ```
 
+
+
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `projectile` - Plays the effect at the item's position.
+
+
+
 # Description:
 
-Instant spell. A spell that pulls nearby items to you.
+A spell that pulls nearby items to you.
 
 
 
@@ -15,7 +23,7 @@ Instant spell. A spell that pulls nearby items to you.
 **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
-|--------|-------------|------|---------|
+|:-------|:------------|:----:|:-------:|
 | `radius` | Radius of the magnet spell. | Double | `5` |
 | `power-affects-radius` | **Since Beta 13.** | Boolean | `true` |
 | `velocity` | The velocity the items are being pulled at. | Double | `1` |
