@@ -6,6 +6,13 @@ spell-class: ".targeted.FireballSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `projectile` - Plays the effect at the fireball's position.
+* `casterprojectile` - Plays the effect from the caster towards the fireball's location.
+
+
+
 # Description:
 
 A targeted spell that launches a fireball from the player.
@@ -19,14 +26,14 @@ A targeted spell that launches a fireball from the player.
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `explosion-size` | How large the explosion should be. Typical use won't require a number higher than 3. | Float | `0` |
-| `damage-multiplier` | How much damage the fireball should do. Not a set number, actual amount of damage scales exponentially with the number. | Double | `0` |
+| `damage-multiplier` | Defines how much damage the fireball should do. Not a set number, the actual amount of damage scales exponentially with the number. | Double | `0` |
 | `power-affects-damage-multiplier` | **Since Beta 13.** | Boolean | `true` |
-| `no-explosion-damage` | How much damage to do if the explosion has been disabled. | Double | `5` |
+| `no-explosion-damage` | Defines how much damage to do if the explosion has been disabled. | Double | `5` |
 | `power-affects-no-explosion-damage` | **Since Beta 13.** | Boolean | `true` |
 | `no-explosion-damage-range` | The area to deal the damage of the no-explosion-damage option. | Double | `3` |
 | `no-fire` | Whether the fireball should cause fires where it hits. | Boolean | `true` |
 | `no-explosion` | Whether the fireball should cause an explosion where it hits. | Boolean | `true` |
-| `check-plugins` | Whether the spell should check damage related plugins. | Boolean | `true` |
+| `check-plugins` | Whether the spell should check damage-related plugins. | Boolean | `true` |
 | `small-fireball` | If true, will use a blaze fireball instead of a ghast fireball. | Boolean | `false` |
 | `gravity` | Whether or not to apply gravity to the fireball. | Boolean | `false` |
 | `no-explosion-effect` | Whether to completely disable the resulting explosion from the fireball. | Boolean | `true` |
