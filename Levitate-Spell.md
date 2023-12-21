@@ -6,9 +6,15 @@ spell-class: ".targeted.LevitateSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `casterprojectile` - Plays the effect from the caster towards the target's location.
+
+
+
 # Description:
 
-A targeted spell that levitates the targeted player, following your mouse movements. Can be set to pull the target in as well.
+A targeted spell that levitates the targeted entity, following your mouse movements. Can be set to pull the target in as well.
 
 
 
