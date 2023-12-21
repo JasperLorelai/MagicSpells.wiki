@@ -16,8 +16,8 @@ Spawns in a spray of items. The items cannot be picked up. They are removed afte
 
 **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
-| Option | Description | Variable Type | Default Value |
-|--------|-------------|---------------|---------------|
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `type` | A material to drop. | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |  |
 | `amount` | Defines the number of items to drop. | Integer | `15` |
 | `duration` | Defines the lifetime of the dropped items. | Integer | `10` |
