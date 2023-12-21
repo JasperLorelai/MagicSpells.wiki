@@ -6,6 +6,12 @@ spell-class: ".ExternalCommandSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `disabled` - Plays the effect at the caster's position after all commands in `command-to-execute-later` are executed.
+
+
+
 # Description:
 
 Spell executes the specified commands. Can be specified to execute as the caster, targeted player, or as the console. Supports up to 10 custom parameters that can be used in commands.
@@ -19,9 +25,9 @@ Spell executes the specified commands. Can be specified to execute as the caster
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `command-to-block` | Leave out the first `/`. The command is blocked if it starts with a listed item. | String List |  | `false` |
-| `command-to-execute` | Leave out the first `/`. You may list `DELAY <ticks>` to delay afterward listed commands. It always supports placeholders:<br>- `%a` for the caster's name<br>- `%t` for the target's name if they exist<br>- Passed spell arguments can be recalled using `%<index>` starting from `%1` | String List |  | Depends on `do-variable-replacement` |
-| `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. The only placeholders this option supports is `%a` for the caster's name, and `%t` for the targets if it exists. | String List |  | `false` |
-| `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permissions to execute. Using `temporary-op` is easier. | String List |  | `false` |
+| `command-to-execute` | Leave out the first `/`. You may list `DELAY <ticks>` to delay afterwards listed commands. It always supports placeholders:<br>- `%a` for the caster's name<br>- `%t` for the target's name if they exist<br>- Passed spell arguments can be recalled using `%<index>` starting from `%1` | String List |  | Depends on `do-variable-replacement` |
+| `command-to-execute-later` | Works just like `command-to-execute` but the commands are executed after the delay specified in the `command-delay` option. The only placeholders this option supports is `%a` for the caster's name, and `%t` for the targets if they exist. | String List |  | `false` |
+| `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permission to execute. Using `temporary-op` is easier. | String List |  | `false` |
 | `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | Integer | `0` | `true` |
 | `temporary-op` | It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped.  | Boolean | `false` | `true` |
 | `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken since 1.19 for versions below Beta 13.* | Boolean | `false` | `false` |
@@ -29,7 +35,7 @@ Spell executes the specified commands. Can be specified to execute as the caster
 | `do-variable-replacement` | Lets you use [string expressions](Expression#string) in commands. | Boolean | `false` | `true` |
 | `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | Boolean | `false` | `true` |
 | `execute-on-console-instead` |  | Boolean | `false` | `true` |
-| `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` is set to true, it will parse targeted player's variable values for the `%var` parameter. | Boolean | `false` | `true` |
+| `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` are set to true, it will parse the targeted player's variable values for the `%var` parameter. | Boolean | `false` | `true` |
 | `str-blocked-output` | `block-chat-output` describes when this message will be sent. Due to a limitation, it has to be sent even if it's an empty line. | String |  | `false` |
 | `str-cant-use-command` | Message that gets sent when the player attempts to execute a command from `command-to-block`. | [Rich Text](Expression#rich-text) | `"&4You don't have permission to do that."` | `true` |
 
