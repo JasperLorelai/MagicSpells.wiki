@@ -6,9 +6,16 @@ spell-class: ".targeted.EntombSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at the center of every block making up the tomb when the tomb is placed.
+* `blockdestruction` - Plays the effect at the center of every block making up the tomb when the spell ends.
+
+
+
 # Description:
 
-Targeted Spell. Entombs the target.
+Targeted Spell which entombs the target.
 
 
 
