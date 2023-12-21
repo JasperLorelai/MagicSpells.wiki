@@ -6,6 +6,14 @@ spell-class: ".instant.BeamSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `disabled` - Plays the effect at the block the beam collided on.
+* `delayed` - Plays the effect at the block the beam collided on if it landed in a no-magic zone that fizzled the beam.
+* `special` - Plays the effect at the projectile's location as it flies per `interval`.
+
+
+
 # Description:
 
 A ranged mechanic that shoots in a line that travels instantly to its end destination.
