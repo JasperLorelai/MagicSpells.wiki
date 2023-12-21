@@ -6,6 +6,13 @@ spell-class: ".targeted.MaterializeSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the block's location when and if the block is reset.
+* `blockdestruction` - Plays the effect at the block's location after `reset-delay` (if it was used).
+
+
+
 # Description:
 
 Materialize a block or pattern of blocks.
@@ -28,7 +35,7 @@ Materialize a block or pattern of blocks.
 | `use-pattern` | Enables the use of patterns. | Boolean | `false` |
 | `patterns` | Define a list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to be used per row. If there are more rows than pattern lists, it will repeat. It will go through until the pattern lists are all used up. | String List |  |
 | `restart-pattern-each-row` | Explanation listed below the config option boxes, as it's too long to fit in here. | Boolean | `false` |
-| `randomize-pattern` | Literally randomize a row's pattern. | Boolean | `false` |
+| `randomize-pattern` | Randomize a row's pattern. | Boolean | `false` |
 | `stretch-pattern` | Generates 1 floor, then stretches that result until the height is reached. | Boolean | `false` |
 | `area` | Define an area of blocks to materialize. | String | `"1x1"` |
 | `height` | Define the area's height to materialize. | Integer | `1` |
