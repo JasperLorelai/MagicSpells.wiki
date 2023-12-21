@@ -6,6 +6,12 @@ spell-class: ".instant.ConjureFireworkSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at the dropped item's location.
+
+
+
 # Description:
 
 The spell conjures a firework formatted by the configuration.
