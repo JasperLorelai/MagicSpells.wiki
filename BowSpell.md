@@ -6,6 +6,13 @@ spell-class: ".BowSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `projectile` - Plays the effect at the projectile's location.
+* `casterprojectile` - Plays the effect from the caster towards the projectile's location.
+
+
+
 # Description:
 
 A spell that fires when a player shoots a bow or crossbow. Options exist for casting a spell on shooting, hitting an entity or hitting a block.
