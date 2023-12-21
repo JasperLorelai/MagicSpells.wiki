@@ -6,6 +6,13 @@ spell-class: ".instant.FlightPathSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the caster's location when they land.
+* `special` - Plays the effect at the caster's location on `interval`.
+
+
+
 # Description:
 
 A spell that makes the player mount an entity and travels to the specified location.
