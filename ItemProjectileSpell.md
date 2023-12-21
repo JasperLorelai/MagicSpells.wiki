@@ -4,40 +4,57 @@
 spell-class: ".instant.ItemProjectileSpell"
 ```
 
+
+
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the projectile's location when the spell ends.
+* `special` - Plays the effect at the projectile's location during flight, every `special-effect-interval`.
+* `projectile` - Plays the effect at the projectile's position.
+* `casterprojectile` - Plays the effect from the caster towards the projectile's location.
+
+
+
 # Description:
 
 A spell throws an item like a projectile, for example, throwing a block of ice as a projectile.
 
+
+
 # Configuration:
 
-| Option | Description | Default Value |
-|---|---|---|
-| `item` | Type of the item. Supports [[Magic Items]] and [[Cast Items]] format. | iron_sword |
-| `spell-delay` | Delay before casting the spell-on-delay. | 40 |
-| `pickup-delay` | Delay before entities are able to pick up the item. | 100 |
-| `remove-delay` | Delay before the item is removed. | 100 |
-| `tick-interval` | How often to play the particle effect and check hitboxes. It will check every X ticks. | 1 |
-| `spell-interval` | Interval between casting spell-on-tick. | 2 |
-| `item-name-delay` | Delay before applying the name to the item. | 10 |
-| `special-effect-interval` | Interval between playing effects. | 2 |
-| `speed` | Speed the projectile launches at. | 1 |
-| `y-offset` | From what y coordinate, relative to the caster, the projectile launches from. | 0 |
-| `hit-radius` | The hit-radius of the projectile. | 1 |
-| `vert-speed` | How fast upwards the projectile is launched. | 0 |
-| `vertical-hit-radius` | The vertical-hit-radius of the projectile. | 1.5 |
-| `rotation-offset` | Turns the start location around a specified angle. | 0 |
-| `stop-on-hit-ground` | Whether the projectile should stop when it hits ground. | true |
-| `gravity` | Whether or not the item eventually falls to the ground. | true |
-| `relative-offset` | Relative offset applied at the start location. | "0,0,0" |
-| `item-name` | Name of the item. | "" |
-| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile continues flying. | "" |
-| `spell-on-delay` | [Sub-spell](Spell-chaining#sub-spells) to cast after a delay. | "" |
-| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits an entity. | "" |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits ground. | "" |
+**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+| Option | Description | Type | Default | Support expressions |
+|:-------|:------------|:----:|:-------:|:-------------------:|
+| `item` | Type of the item. | [Magic Item in string format](Cast-Items) | `"iron_sword"` | `true` |
+| `spell-delay` | Delay before casting the spell-on-delay. | Integer | `40` | `true` |
+| `pickup-delay` | Delay before entities can pick up the item. | Integer | `100` | `true` |
+| `remove-delay` | Delay before the item is removed. | Integer | `100` |   |
+| `tick-interval` | How often to play the particle effect and check hitboxes. It will check every X ticks. | Integer | `1` | `true` |
+| `spell-interval` | Interval between casting spell-on-tick. | Integer | `2` | `true` |
+| `item-name-delay` | Delay before applying the name to the item. | Integer | `10` | `true` |
+| `special-effect-interval` | Interval between playing `special` Spell Effects. | Integer | `2` | `true` |
+| `speed` | Speed the projectile launches at. | Float | `1` | `true` |
+| `y-offset` | From what y coordinate, relative to the caster, the projectile launches from. | Float | `0` | `true` |
+| `hit-radius` | The hit-radius of the projectile. | Float | `1` | `true` |
+| `vert-speed` | How fast upwards the projectile is launched. | Float | `0` | `true` |
+| `vertical-hit-radius` | The vertical-hit-radius of the projectile. | Float | `1.5` | `true` |
+| `rotation-offset` | Turns the start location around a specified angle. | Float | `0` | `true` |
+| `stop-on-hit-ground` | Whether the projectile should stop when it hits the ground. | Boolean | `true` | `true` |
+| `gravity` | Whether or not the item eventually falls to the ground. | Boolean | `true` | `true` |
+| `relative-offset` | Relative offset applied at the start location. |   | `"0,0,0"` | `true` |
+| `item-name` | Name of the item. | [Rich Text](Expression#rich-text) |  | `true` |
+| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile continues flying. | String |  | `false` |
+| `spell-on-delay` | [Sub-spell](Spell-chaining#sub-spells) to cast after a delay. | String |  | `false` |
+| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits an entity. | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits ground. | String |  | `false` |
  
+
+
 # Example:
 
-```yaml
+```yml
 itemprojectilepainspell:
     spell-class: ".targeted.PainSpell"
     range: 5
