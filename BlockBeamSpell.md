@@ -6,9 +6,17 @@ spell-class: ".instant.BlockBeamSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `disabled` - Plays the effect at the block the beam collided on.
+* `delayed` - Plays the effect at the block the beam collided on if it landed in a no-magic zone that fizzled the beam.
+* `special` - Plays the effect at the projectile's location as it flies per `interval`.
+
+
+
 # Description:
 
-A ranged mechanic which shoots in a line that travels instantly to its end destination, using a block effect.  
+A ranged mechanic shoots in a line that travels instantly to its end destination, using a block effect.  
 
 
 
@@ -27,8 +35,8 @@ A ranged mechanic which shoots in a line that travels instantly to its end desti
 | `max-distance` | Max distance it will travel before removal. | Double | `30` | `true` |
 | `vertical-hit-radius` | Radius of the vertical collision. | Double | `2` | `true` |
 | `gravity` | How fast the beam falls, roughly in blocks per travelled distance. | Float | `0` | `true` |
-| `y-offset` | Starting position of the beam according to caster's location. (Overrides `relative-offset`) | Float | `0` | `true` |
-| `interval` | How often it will play the spell's listed effects in ticks. | Float | `1` | `true` |
+| `y-offset` | Starting position of the beam according to the caster's location. (Overrides `relative-offset`) | Float | `0` | `true` |
+| `interval` | Defines how often it will play the spell's listed effects in ticks. | Float | `1` | `true` |
 | `rotation` | Rotation of the beam over time and distance to the degree given. | Float | `0` | `true` |
 | `rotation-x` | Rotation of the beam around its x-axis | Float | `0` | `true` |
 | `rotation-y` | Rotation of the beam around its y-axis | Flaot | `0` | `true` |
@@ -40,7 +48,7 @@ A ranged mechanic which shoots in a line that travels instantly to its end desti
 | `beam-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides `beam-spread`) | Float | `0` | `true` |
 | `small` | Whether the blocks should be smaller. | Boolean | `false` | `true` |
 | `use-hp-fix` | Whether to use the hp fix. | Boolean | `false` | `true` |
-| `change-pitch` | Whether to change start location's pitch. | Boolean | `true` | `true` |
+| `change-pitch` | Whether to change the start location's pitch. | Boolean | `true` | `true` |
 | `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | Boolean | `false` | `true` |
 | `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | Boolean | `false` | `true` |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | String |  | `false` |
