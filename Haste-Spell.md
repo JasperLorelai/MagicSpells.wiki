@@ -6,6 +6,12 @@ spell-class: ".buff.HasteSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `disabled` - Plays the effect at caster's location when they stop sprinting.
+
+
+
 # Targeting:
 
 This spell can only be cast by/on players.
