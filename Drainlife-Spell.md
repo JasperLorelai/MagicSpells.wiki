@@ -6,9 +6,16 @@ spell-class: ".targeted.DrainlifeSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the caster's location every animation tick.
+* `special` - Plays the effect at the caster's location at the current location of the animation every tick.
+
+
+
 # Description:
 
-Spell used to drain resources from the target.
+This spell is used to drain resources from the target.
 
 
 
@@ -19,7 +26,7 @@ Spell used to drain resources from the target.
 | Option | Description | Type | Default | Supports Expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `take-type` | Valid values: `health`, `mana`, `hunger`, `experience`. | String | `"health"` | `true` |
-| `give-type` | What should be given to the caster. | String | `"health"` | `true` |
+| `give-type` | Defines what should be given to the caster. | String | `"health"` | `true` |
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  | `true` |
 | `take-amt` | Amount to take from the target. | Float | `2` | `true` |
 | `give-amt` | The amount to give to the caster. | Float | `2` | `true` |
