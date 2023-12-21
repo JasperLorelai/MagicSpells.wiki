@@ -6,6 +6,13 @@ spell-class: ".targeted.DestroySpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `projectile` - Plays the effect at the falling block's position.
+* `casterprojectile` - Plays the effect from the caster towards the falling block's location.
+
+
+
 # Description:
 
 Targeted spell. This spell causes major destruction at the target location by throwing blocks into the air. If you are concerned about players destroying your world, do NOT use this spell. This spell does NOT obey plugin restrictions such as WorldGuard. Again, this spell is VERY, VERY DESTRUCTIVE. Use at your own risk.
@@ -22,7 +29,7 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `horiz-radius` | Horizontal radius | Integer | `3` | `true` |
 | `falling-block-damage` | The amount of damage caused when a falling block lands on a player. | Float | `0` | `true` |
 | `resolve-damage-per-block` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
-| `falling-block-max-height` | **Since Beta 13.** The max amount of damage caused. | Integer | `0` | `true` |
+| `falling-block-max-height` | **Since Beta 13.** The maximum amount of damage caused. | Integer | `0` | `true` |
 | `resolve-max-height-per-block` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
 | `velocity` | Velocity | Double | `0` | `true` |
 | `resolve-velocity-per-block` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
