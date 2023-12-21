@@ -6,6 +6,14 @@ spell-class: ".targeted.HomingMissileSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the missile's location when the missile ends.
+* `special` - Plays the effect at the missile's location as it travels, every `special-effect-interval`.
+* `projectile` - Plays the effect at the missile's position as it travels, every `tick-interval`. On this spell, this position only works for EffectLib effects, `entity` effects, and `armorstand` effects.
+
+
+
 # Description:
 
 A targeted spell that shoots a homing missile made of particles or other effects.
@@ -19,7 +27,7 @@ A targeted spell that shoots a homing missile made of particles or other effects
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `homing-modifiers` | [[Modifiers]] for the missile, if the modifier checks won't pass, the missile will stop flying. | String List |  | `false` |
-| `effect-offset` | Offset applied to effects from the missle. | [Vector](Other-Data-Types#vector) | `"0,0.6,0"` | `true` |
+| `effect-offset` | Offset applied to effects from the missile. | [Vector](Other-Data-Types#vector) | `"0,0.6,0"` | `true` |
 | `relative-offset` | Relative offset applied at the start location. | [Vector](Other-Data-Types#vector) | `"0,0.6,0"` | `true` |
 | `target-relative-offset` | Relative offset applied at the target location. | [Vector](Other-Data-Types#vector) | `"0,0.6,0"` | `true` |
 | `hit-ground` | Whether the missile should trigger the spell upon running into the ground. | Boolean | `false` | `true` |
@@ -41,7 +49,7 @@ A targeted spell that shoots a homing missile made of particles or other effects
 | `projectile-velocity` | How fast the missile moves, roughly in blocks per second. | Float | `5` | `true` |
 | `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | Integer | `2` | `true` |
 | `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-hit-air` each defined ticks | Integer | `20` | `true` |
-| `special-effect-interval` | How often to play the particle effects (in ticks) | Integer | `2` | `true` |
+| `special-effect-interval` | How often to play Spell Effects on the `special`˙position (in ticks) | Integer | `2` | `true` |
 | `intermediate-special-effect-locations` | How often to play the particle effects between travelled locations (in ticks) | Integer | `0` | `true` |
 | `projectile-horiz-offset` | **Since 4.0 Beta 13 patch 1.** An offset of the direction the projectile initially moves in degrees | Float | `0` | `true` |
 | `projectile-vert-offset` | **Since 4.0 Beta 13 patch 1.** An offset of the direction the projectile initially moves vertically in tangent values. | Float | `0` | `true` |
