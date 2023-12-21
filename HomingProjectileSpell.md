@@ -6,6 +6,15 @@ spell-class: ".targeted.HomingProjectileSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the missile's location when the missile ends.
+* `special` - Plays the effect at the missile's location as it travels, every `special-effect-interval`.
+* `projectile` - Plays the effect at the missile's position as it travels, every `tick-interval`.
+* `casterprojectile` - Plays the effect from the caster towards the missile's location.
+
+
+
 # Description:
 
 A targeted spell that shoots a homing missile made of a projectile.
