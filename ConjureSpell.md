@@ -6,6 +6,12 @@ spell-class: ".instant.ConjureSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at the dropped item's location.
+
+
+
 # Description:
 
 Spawns items in different ways.
