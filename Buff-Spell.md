@@ -4,6 +4,13 @@ A spell that once activated stays active for a set duration. The options below e
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* Buff spells can play Spell Effects on some specific positions repeatedly with a [configurable interval](Spell-Effects#Buff-position-specific-options) while the buff is active. When using EffectLib effects, the recommended position is `buffeffectlib`, otherwise `buff`/`active` may be used.
+* Once buff spells end, an effect is played on the `disabled` position.
+
+
+
 # Configuration:
 
 This spell supports [Spell Filter](Spell-Filter#config) options used with the option `cancel-on-spell-cast`.
