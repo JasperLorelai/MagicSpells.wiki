@@ -6,6 +6,12 @@ spell-class: ".targeted.DotSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the target's location every damage interval.
+
+
+
 # Description:
 
 A targeted spell that deals damage over time to a specified target.
