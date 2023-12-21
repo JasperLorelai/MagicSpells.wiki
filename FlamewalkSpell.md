@@ -6,6 +6,12 @@ spell-class: ".buff.FlamewalkSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the caster's location every `tick-interval`.
+
+
+
 # Targeting:
 
 This spell can be cast by/on all living entities.
