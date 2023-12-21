@@ -6,9 +6,15 @@ spell-class: ".instant.ConjureBookSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at the dropped item's location.
+
+
+
 # Description:
 
-Spell conjures a book formatted by the configuration.
+The spell conjures a book formatted by the configuration.
 
 
 
@@ -20,7 +26,7 @@ Spell conjures a book formatted by the configuration.
 |:-------|:------------|:----:|:-------:|
 | `pickup-delay` | If `add-to-inventory` is set to false, this will determine the pickup delay in server ticks. | Integer | `0` |
 | `gravity` | Defines whether the dropped item should float. | Boolean | `true` |
-| `open-instead` | Whether the book should be opened when the spell is casted. If this option is set to `true`, the book will not be added to the caster's inventory or dropped. | Boolean | `false` |
+| `open-instead` | Whether the book should be opened when the spell is cast. If this option is set to `true`, the book will not be added to the caster's inventory or dropped. | Boolean | `false` |
 | `add-to-inventory` | Defines if the book should be dropped or spawned in the next free slot. | Boolean | `true` |
 | `title` |  | [Rich Text](Expression#rich-text) | `"Book"` |
 | `author` |  | [Rich Text](Expression#rich-text) | `"Steve"` |
