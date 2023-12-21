@@ -6,6 +6,13 @@ spell-class: ".targeted.BombSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the bomb's location when the bomb spell ends.
+* `special` - Plays the effect at the bomb's location every tick before the bomb ends.
+
+
+
 # Description:
 
 Spawns a block which disappears after a delay, casting a spell at its location.
