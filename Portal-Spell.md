@@ -6,6 +6,13 @@ spell-class: ".instant.PortalSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at both portal's locations.
+* `delayed` - Plays the effect at the start and end portal locations when the portal duration ends.
+
+
+
 # Description:
 
 Opens a portal to your Mark spell's location for a short time, which can be used multiple times by other players.
