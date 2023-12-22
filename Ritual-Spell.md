@@ -6,9 +6,15 @@ spell-class: ".instant.RitualSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the caster's location when the channel is complete.
+
+
+
 # Description:
 
-The ritual spell allows you to create spells that must be cast by more than one person. It works well for spells that might be normally too powerful. A person casts the spell to begin the ritual, then anyone nearby can right click on the caster to join the ritual. Movement by any participant will interrupt the ritual. Once the ritual is complete, if there were enough participants the spell will be activated. This spell does nothing on its own, it just casts another spell upon completion.
+The ritual spell allows you to create spells that must be cast by more than one person. It works well for spells that might be normally too powerful. A person casts the spell to begin the ritual, and then anyone nearby can right-click on the caster to join the ritual. Movement by any participant will interrupt the ritual. Once the ritual is complete, if there are enough participants the spell will be activated. This spell does nothing on its own, it just casts another spell upon completion.
 
 
 
@@ -24,7 +30,7 @@ The ritual spell allows you to create spells that must be cast by more than one 
 | `req-participants` | The number of ritual participants required for the ritual to be successful. | Integer | `3` |
 | `set-cooldown-for-all` | If this is true, all players who participate in the ritual will have their cooldown set for the ritual spell as well. | Boolean | `true` |
 | `show-progress-on-exp-bar` | Whether to show the ritual's progress on the experience bar. | Boolean | `true` |
-| `set-cooldown-immediately` | If this is true, the cooldown for the spell will begin at the beginning of the ritual. If this is false, the cooldown will not start until the end of the ritual, and only if the spell was successful. | Boolean | `true` |
+| `set-cooldown-immediately` | If this is true, the cooldown for the spell will begin at the beginning of the ritual. If this is false, the cooldown will not start until the end of the ritual, and only if the spell is successful. | Boolean | `true` |
 | `need-spell-to-participate` | Whether a participant needs to know the spell to participate in the ritual. | Boolean | `false` |
 | `charge-reagents-immediately` | If this is true, the reagents for the spell will be removed from the caster at the beginning of the ritual. If this is false, they will be removed at the end, and only if the spell was successful. | Boolean | `true` |
 | `spell` | The internal name of the spell to cast when the ritual is complete. | String |  |
@@ -49,7 +55,7 @@ summon_helper:
     accept-command: accept
     str-usage: |
         Usage: /cast summon <playername>, or /cast summon 
-        while looking at a sign with a player name on the first line.
+        while looking at a sign with a player's name on the first line.
     str-no-target: Target player not found.
     str-summon-pending: You are being summoned! Type /accept to teleport.
     str-summon-accepted: You have been summoned.
