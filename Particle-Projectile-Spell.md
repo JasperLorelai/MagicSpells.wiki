@@ -6,6 +6,14 @@ spell-class: ".instant.ParticleProjectileSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the projectile's location when the spell ends.
+* `special` - Plays the effect at the projectile's location during flight, every `special-effect-interval`.
+* `projectile` - Plays the effect at the projectile's position as it travels, every `tick-interval`. On this spell, this position only works for EffectLib effects, `entity` effects, and `armorstand` effects.
+
+
+
 # Description:
 
 Fires a projectile that aims to hit a target with spells. You can configure it to have effects.
