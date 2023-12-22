@@ -6,9 +6,17 @@ spell-class: ".instant.ThrowBlockSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `projectile` - Plays the effect at the block's location.
+* `casterprojectile` - Plays the effect from the caster towards the block's location.
+* `blockdestruction` - Plays the effect at the block's position when the spell ends.
+
+
+
 # Description:
 
-Instant spell. Throws a block of the given type (anvil by default), which turns into a regular block when it lands.
+Throws a block of the given type (anvil by default), which turns into a regular block when it lands.
 
 
 
@@ -18,7 +26,7 @@ Instant spell. Throws a block of the given type (anvil by default), which turns 
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `block-type` | The [block](Other-Data-Types#block-data) to throw. You can instead use `"primedtnt:<fuseTicks>"`, which also spports expressions. | String | `"anvil"` | `true` |
+| `block-type` | The [block](Other-Data-Types#block-data) to throw. You can instead use `"primedtnt:<fuseTicks>"`, which also supports expressions. | String | `"anvil"` | `true` |
 | `velocity` | The velocity of the thrown block. | Float | `1.0` | `true` |
 | `y-offset` | The y-offset of the start location. | Float | `0` | `true` |
 | `vertical-adjustment` | An adjustment to how high the block flies. | Float | `0.5` | `true` |
@@ -29,10 +37,10 @@ Instant spell. Throws a block of the given type (anvil by default), which turns 
 | `remove-blocks` | If this is true, the thrown blocks will be removed shortly after they have landed. | Boolean | `false` | `true` |
 | `prevent-blocks` | Completely prevents blocks from spawning. | Boolean | `false` | `true` |
 | `call-target-event` | Whether being hit by a falling block should count as being targeted by this spell. | Boolean | `true` | `true` |
-| `check-plugins` | Whether to attempt to alert other plugins that this damage is actually being caused by the casting player. | Boolean | `false` | `true` ||
-| `ensure-spell-cast` | If this is true, the plugin will constantly monitor the thrown block to make sure the spell goes off. This may have a negative effect on performance, so if you don't need this feature you can turn it off. | Boolean | `true` | `true` |
+| `check-plugins` | Whether to attempt to alert other plugins that this damage is being caused by the casting player. | Boolean | `false` | `true` ||
+| `ensure-spell-cast` | If this is true, the plugin will constantly monitor the thrown block to make sure the spell goes off. This may harm performance, so if you don't need this feature you can turn it off. | Boolean | `true` | `true` |
 | `power-affects-damage` | **Since Beta 13.** | Boolean | `true` | `true` |
-| `sticky-blocks` | If this is true, it will cause blocks to “stick” to walls, rather than hit them and fall down. | Boolean | `false` | `true` |
+| `sticky-blocks` | If this is true, it will cause blocks to “stick” to walls, rather than hit them and fall. | Boolean | `false` | `true` |
 | `spell-on-land` | [Sub-spell](Spell-chaining#sub-spells) to cast when the block lands. | Boolean | `false` | `false` |
 
 
