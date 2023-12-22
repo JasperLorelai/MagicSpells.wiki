@@ -6,6 +6,12 @@ spell-class: ".targeted.ProjectileModifySpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at the modifying location.
+
+
+
 # Description:
 
 `ProjectileModifySpell` modifies all nearby [Particle Projectiles](Particle-Projectile-Spell).
@@ -46,7 +52,7 @@ spell-class: ".targeted.ProjectileModifySpell"
 | `max-entities-hit` | Modifies `max-entities-hit`. | Integer | `0` |     |
 | `hit-radius` | Modifies `hit-radius`. | Float | `1.5` | `true` |
 | `vertical-hit-radius` | Modifies `vertical-hit-radius`. | Float | `1.5` | `true` |
-| `ground-hit-radius` | Modifies `ground-hit-radius`. | Integer | 1 | `true` |
+| `ground-hit-radius` | Modifies `ground-hit-radius`. | Integer | `1` | `true` |
 | `ground-vertical-hit-radius` | Modifies `ground-vertical-hit-radius`. | Integer | `1` | `true` |
 | `hug-surface` | Modifies `hug-surface`. | Boolean | `false` | `true` |
 | `height-from-surface` | Modifies `height-from-surface`. | Float | `0.6` | `true` |
