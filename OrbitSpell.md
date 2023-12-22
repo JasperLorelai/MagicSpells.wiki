@@ -6,6 +6,14 @@ spell-class: ".targeted.OrbitSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the orbit's location when the orbit ends.
+* `special` - Plays the effect at the orbit's location as it travels, every `tick-interval`.
+* `projectile` - Plays the effect at the orbit's position as it travels, every `tick-interval`. On this spell, this position only works for EffectLib effects, `entity` effects, and `armorstand` effects.
+
+
+
 # Description:
 
 A targeted spell that creates an orbit rotating around the target.
