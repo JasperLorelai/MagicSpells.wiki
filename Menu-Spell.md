@@ -6,6 +6,12 @@ spell-class: ".MenuSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at the caster's location when they open a menu.
+
+
+
 # Description:
 
 A spell that opens an inventory GUI with options.
@@ -19,7 +25,7 @@ A spell that opens an inventory GUI with options.
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `title` | The title of the menu. Supports variable replacement. | [Rich Text](Expression#rich-text) | `"Window Title <spellName>"` | `true` |
-| `delay` | Delay the open event by server ticks. You should set this to at least 1 when chaining menu spells. | Delay | `0` | `true` |
+| `delay` | Delays the open event by server ticks. You should set this to at least 1 when chaining menu spells. | Delay | `0` | `true` |
 | `require-entity-target` | If set to true targets entities to cast a spell on. | Boolean | `false` | `true` |
 | `require-location-target` | If set to true target locations to cast the spell at. | Boolean | `false` | `true` |
 | `target-opens-menu-instead` | If set to true, open the GUI for the targeted entity if `require-entity-target` is true. | Boolean | `false` | `true` |
