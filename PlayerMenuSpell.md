@@ -6,6 +6,12 @@ spell-class: ".PlayerMenuSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `disabled` - Plays the effect at the caster's location when their menu is force-closed.
+
+
+
 # Description:
 
 This spell opens a menu with player heads of the current online players. Spells can be cast targeting selected players. Most options are "optional", as in they aren't required. For instance, you can specifically use the function of the spell to store the clicked player's name in a variable. You can limit who shows up in the menu using special modifiers or ranges.
@@ -49,7 +55,7 @@ damagePlayerMenu:
     title: "L - Smite | R - Teleport"
     # Menu opens for the target. We need the caster to open it here.
     target-self: true
-    # If false, closes the menu on click.
+    # If false, close the menu on click.
     stay-open: true
     spell-on-left: lightning
     # Click spells don't have to be specified. If they aren't, that click won't do anything.
