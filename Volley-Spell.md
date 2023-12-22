@@ -6,6 +6,13 @@ spell-class: ".targeted.VolleySpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `projectile` - Plays the effect at every arrow's position.
+* `casterprojectile` - Plays the effect from the caster towards the arrow's location.
+
+
+
 # Description:
 
 A targeted spell that shoots a large number of arrows at a targeted block.
@@ -41,7 +48,7 @@ A targeted spell that shoots a large number of arrows at a targeted block.
 ```yml
 volley:
     spell-class: ".targeted.VolleySpell"
-    description: Send a volley of arrows at your targeted location.
+    description: Send a volley of arrows to your targeted location.
     cast-item: blaze_rod
     cooldown: 45
     range: 30
