@@ -6,6 +6,12 @@ spell-class: ".instant.SteedSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `disabled` - Plays the effect at the caster's location when they dismount.
+
+
+
 # Description:
 
 Summons a rideable entity.
@@ -26,7 +32,7 @@ Summons a rideable entity.
 | `style` | [Horse Style](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Horse.Style.html#enum-constant-summary) | String |  | `true` |
 | `armor` | Armor of the horse defined as a [magic item in string format](Cast-Items). | String |  | `false` |
 | `str-invalid-type` | Message sent to the caster when the `type` is not an [Entity Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary). | [Rich Text](Expression#rich-text) | `"Invalid entity type."` | `true` |
-| `str-already-mounted` | Message sent to the caster when they tries to use this spell while riding an entity. | [Rich Text](Expression#rich-text) | `"You are already mounted!"` | `true` |
+| `str-already-mounted` | Message sent to the caster when they try to use this spell while riding an entity. | [Rich Text](Expression#rich-text) | `"You are already mounted!"` | `true` |
 | `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is cast on spawn with the entity or its location as the target if applicable. | String |  | `false` |
 
 
