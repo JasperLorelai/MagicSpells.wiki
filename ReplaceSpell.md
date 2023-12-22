@@ -6,6 +6,13 @@ spell-class: ".targeted.ReplaceSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at every block placed.
+* `blockdestruction` - Plays the effect at the block's location after `duration` (if it was used).
+
+
+
 # Description:
 
 A targeted spell - replaces the targeted block.
