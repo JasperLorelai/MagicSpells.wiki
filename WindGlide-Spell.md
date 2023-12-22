@@ -6,6 +6,12 @@ spell-class: ".buff.WindGlideSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at the caster's location on `interval`.
+
+
+
 # Targeting:
 
 This spell can be cast by/on all living entities.
