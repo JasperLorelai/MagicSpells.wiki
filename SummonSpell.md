@@ -6,9 +6,15 @@ spell-class: ".targeted.SummonSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect on the player that accepts a teleportation request.
+
+
+
 # Description:
 
-If spell cast are passed either with [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args), the player who's username is passed as the first argument will be teleported to the caster. If no arguments are passed, then the caster has to target a sign block with the username of a player that should be teleported to the sign.
+This spell teleports players. If spell cast arguments are passed either with [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args), the player whose username is passed as the first argument will be teleported to the caster. If no arguments are passed, then the caster has to target a sign block with the username of a player that should be teleported to the sign.
 
 
 
@@ -22,7 +28,7 @@ If spell cast are passed either with [the cast command](Commands#ms-cast-self-sp
 | `require-exact-name` | Defines if the spell should require the exact player name. | Boolean | `false` | `true` |
 | `require-acceptance` | Defines if the spell requires the player's acceptance. | Boolean | `true` | `true` |
 | `accept-command` | Accept command - what they write after a `/`. | String | `"accept"` | `false` |
-| `str-usage` | Message sent to the caster when he uses the spell in a wrong way. | [Rich Text](Expression#rich-text) | `"Usage: /cast summon , or /cast summon while looking at a sign with a player name on the first line."` | `true` |
+| `str-usage` | Message sent to the caster when he uses the spell in the wrong way. | [Rich Text](Expression#rich-text) | `"Usage: /cast summon, or /cast summon while looking at a sign with a player name on the first line."` | `true` |
 | `str-summon-pending` | Message sent to the caster. | [Rich Text](Expression#rich-text) | `"You are being summoned! Type /accept to teleport."` | `true` |
 | `str-summon-expired` | Message sent when the summon expires. | [Rich Text](Expression#rich-text) | `"The summon has expired."` | `true` |
 | `str-summon-accepted` | Message sent when the target accepts the summon. | [Rich Text](Expression#rich-text) | `"You have been summoned."` | `true` |
