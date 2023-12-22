@@ -6,6 +6,12 @@ spell-class: ".targeted.TreeSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at every block placed during the tree growth animation.
+
+
+
 # Description:
 
 A targeted spell that makes a tree grow at the targeted location.
