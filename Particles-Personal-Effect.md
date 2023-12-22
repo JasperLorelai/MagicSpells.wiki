@@ -16,6 +16,6 @@ Plays a particle effect only on a select target.
 
 Extends configuration from the [[Particles Effect]]. **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
-| Option | Description | Default Value |
-|--------|-------------|---------------|
+| Option | Description | Default |
+|:-------|:------------|:-------:|
 | `target` | Can be: `caster`, `target`, or `position`. | `position` |
