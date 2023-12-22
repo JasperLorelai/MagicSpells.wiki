@@ -6,6 +6,14 @@ spell-class: ".targeted.SpawnTntSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `projectile` - Plays the effect at the TNT's position.
+* `casterprojectile` - Plays the effect from the caster towards the projectile's location.
+* `blockdestruction` - Plays the effect on every block destroyed by the TNT.
+
+
+
 # Description:
 
 A targeted spell that spawns TNT at the target location.
@@ -19,7 +27,7 @@ A targeted spell that spawns TNT at the target location.
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `fuse` | Fuse time (in ticks). | Integer | `20` | `true` |
-| `velocity` | Velocity of the tnt. | Float | `0` | `true` |
+| `velocity` | Velocity of the TNT. | Float | `0` | `true` |
 | `up-velocity` | Up velocity of the tnt. | Float | `0` | `true` |
 | `cancel-gravity` | Defines if the tnt should cancel gravity. | Boolean | `false` | `true` |
 | `cancel-explosion` | Defines if the tnt should cancel its explosion. | Boolean | `false` | `true` |
