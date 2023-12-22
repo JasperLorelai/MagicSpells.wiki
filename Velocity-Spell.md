@@ -6,6 +6,12 @@ spell-class: ".instant.VelocitySpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `special` - Plays the effect at the target's location every tick as they jump.
+
+
+
 # Description:
 
 Instant spell. A spell that sets your velocity upon the direction you are looking at. Spell power affects this spell.
