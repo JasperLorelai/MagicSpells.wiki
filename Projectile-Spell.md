@@ -6,6 +6,15 @@ spell-class: ".instant.ProjectileSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the projectile's location when the spell ends.
+* `special` - Plays the effect at the projectile's location during flight, every `special-effect-interval`.
+* `projectile` - Plays the effect at the projectile's position as it travels, every `tick-interval`. On this spell, this position only works for EffectLib effects and `entity` effects.
+* `casterprojectile` - Plays the effect from the caster towards the projectile's location.
+
+
+
 # Description:
 
 Projectile Spell that shoots a normal entity projectile.
@@ -26,7 +35,7 @@ Projectile Spell that shoots a normal entity projectile.
 | `spell-interval` | Casts the `spell-on-tick` each defined ticks. | Integer | `20` | `true` |
 | `special-effect-interval` | How often to play the particle effects (in ticks). | Integer | `0` | `true` |
 | `intermediate-effects` | **Since Beta 13.** Defines how often in ticks to play spell effects between travelled locations. | Integer | `0` | `true` |
-| `intermediate-hitboxes` | **Since Beta 13.** Defines how often in ticks to check hitboxes between travelled locations. | Integer | `0` | `true` |
+| `intermediate-hitboxes` | **Since Beta 13.** Defines how often it ticks to check hitboxes between travelled locations. | Integer | `0` | `true` |
 | `rotation` | Rotation of the start direction in angles. | Float | `0` | `true` |
 | `velocity` | The velocity of the projectile. | Float | `1` | `true` |
 | `hit-radius` | How far from the center of the particle to look for entities to hit. | Float | `2` | `true` |
