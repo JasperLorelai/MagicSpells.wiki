@@ -6,6 +6,13 @@ spell-class: ".targeted.PulserSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* `delayed` - Plays the effect at the pulser's location whenever a pulse happens.
+* `blockdestruction` - Plays the effect at the pulser's location when the spell ends.
+
+
+
 # Description:
 
 A targeted spell creates a block at the targeted location, which then casts spells.
@@ -21,11 +28,11 @@ A targeted spell creates a block at the targeted location, which then casts spel
 | `block-type` | The [type of block](Other-Data-Types#block-data) the pulser will be. | String | `"diamond_block"` | `true` |
 | `y-offset` | The vertical offset to place the pulser block. | Integer | `0` | `true` |
 | `interval` | The time in ticks between each spellcast the pulser makes. | Integer | `30` | `false` |
-| `total-pulses` | How many times the pulser should attempt to cast its spells before expiring. | Integer | `5` | `true` |
+| `total-pulses` | Defines how many times the pulser should attempt to cast its spells before expiring. | Integer | `5` | `true` |
 | `cap-per-player` | How many pulsers each player can have at once. | Integer | `10` | `false` |
 | `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | Double | `30` | `true` |
 | `unbreakable` | Should the pulser block be unbreakable? | Boolean | `false` | `true` |
-| `only-count-on-success` | If true, only successfully casted spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | Boolean | `false` | `true` |
+| `only-count-on-success` | If true, only successfully cast spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | Boolean | `false` | `true` |
 | `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) the pulser should cast if it is broken. | String |  | `false` |
 | `spells` | The [sub-spells](Spell-chaining#sub-spells) the pulser should cast. Must be able to target a radius or the ground. | String List |  | `false` |
 | `str-at-cap` | String message for if the player has the maximum amount of pulsers out already. | [Rich Text](Expression#rich-text) | `"You have too many effects at once."` | `true` |
