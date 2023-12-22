@@ -6,6 +6,14 @@ spell-class: ".targeted.StunSpell"
 
 
 
+# [Spell Effect Positions](Spell-Effects#effect-positions):
+
+* [`orbit`](Spell-Effects#Orbit-position-specific-options) - Plays the effect on the target's location while the stun is active.
+* [`buff`](Spell-Effects#Buff-position-specific-options) - Same as above.
+* [`buffeffectlib`](Spell-Effects#Buff-position-specific-options) - Same as above, but it's highly recommended to be used for a position with EffectLib effects.
+
+
+
 # Description:
 
 A targeted spell that stuns the target both from moving and looking around.
