@@ -383,7 +383,7 @@ Either in:
 
 | Option | Description |
 |--------|-------------|
-| `item` | [Block Data](Other-Data-Types#block-data) |
+| `item` | [Magic Item](Cast-Items) |
 | `item-display-transform` | [Item Display Transform](https://jd.papermc.io/paper/1.20/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html#enum-constant-summary) |
 </details>
 
