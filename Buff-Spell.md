@@ -34,7 +34,6 @@ This spell supports [Spell Filter](Spell-Filter#config) options used with the op
 | `end-spell-from-target` | Defines caster of the `spell-on-end`. If the spell isn't `targeted`, the "target" is technically the caster, so they cast the spell. | Boolean | `true` |
 | `str-fade` | Message sent after the buff ends. | [Rich Text](Expression#rich-text) | `true` |
 | `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell reaches the end of its duration. | String |  |
-| `spell-on-cost` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell tries to charge cost. | String |  |
 
 
 
@@ -48,3 +47,4 @@ Most buff spells have special events that define when a buff **Use** happened. S
 | `use-cost-interval` | Interval defines after how many **Uses** the spell can charge `use-cost`. | Integer | `0` |
 | `use-cost` | A string list of [reagents](Other-Data-Types#reagents) required for the buff to remain active. The cost will be charged only when the buff spell's **Uses** is incremented. | String List |  |
 | `spell-on-use-increment` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell **Uses** has been incremented (depends on the buff spell type). This spell will be cast once even if `num-uses` is set to 0. | String |  |
+| `spell-on-cost` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell tries to charge use cost. | String |  |
