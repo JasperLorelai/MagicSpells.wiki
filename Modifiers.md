@@ -121,7 +121,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `playercount` | Checks the server's player count. | [`[operator]`](#operator)`[number]` | `false` (not needed) | `false` (not needed) |
 | `playeronline` | Passes if an online player's username matches the **ConditionVar**. | In Description | `false` (not needed) | `false` (not needed) |
 | `pluginenabled` | Passes if a presently enabled plugin's name matches **ConditionVar**. | In Description | `false` (not needed) | `false` (not needed) |
-| `potioneffect` | Passes if the entity has an active potion effect that matches. | `effectType` or `effectType:potency`<br>**Since Beta 13** potion type and potency can be separated by an [operator for comparison](#operator). | `true` | `false` |
+| `potioneffect` | Passes if the entity has an active potion effect that matches. | [`effectType`](Other-Data-Types#potion-effect-type) or `effectType:potency`<br>**Since Beta 13** potion type and potency can be separated by an [operator for comparison](#operator). | `true` | `false` |
 | `power` | Checks the spell's power. | [`[operator]`](#operator)`[number]` | `true` | `true` |
 | `raining` | Passes if it's raining at the entity's location or targeted location. |  | `true` | `true` |
 | `receivingredstone` | Checks the targeted location's redstone signal of power. | [`[operator]`](#operator)`[number]` | `true` | `true` |
