@@ -26,7 +26,7 @@ The ritual spell allows you to create spells that must be cast by more than one 
 |:-------|:------------|:----:|:-------:|
 | `ritual-duration` | The duration of the ritual, in server ticks. | Integer | `200` |
 | `tick-interval` | How often the ritual updates, in server ticks. This affects how often the experience bar updates and how often it checks for player movement. | Integer | `5` |
-| `effect-interval` | How often to apply spell effects, in server ticks. This should be a multiple of tick-interval to work properly. | Integer | `20` |
+| `effect-interval` | Defines the interval of playing effects. Note that this interval is every `tick-interval * effect-interval` ticks. | Integer | `20` |
 | `req-participants` | The number of ritual participants required for the ritual to be successful. | Integer | `3` |
 | `set-cooldown-for-all` | If this is true, all players who participate in the ritual will have their cooldown set for the ritual spell as well. | Boolean | `true` |
 | `show-progress-on-exp-bar` | Whether to show the ritual's progress on the experience bar. | Boolean | `true` |
