@@ -31,9 +31,9 @@ Projectile Spell that shoots a normal entity projectile.
 | `projectile-name` |  | [Rich Text](Expression#rich-text) |  | `true` |
 | `relative-offset` | Relative offset applied at the start location. | [Vector](Other-Data-Types#vector) | `"0,1.5,0"` | `true` |
 | `effect-offset` | **Since Beta 13.** Offset for the effects from the projectile. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
-| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks). | Integer | `1` | `true` |
-| `spell-interval` | Casts the `spell-on-tick` each defined ticks. | Integer | `20` | `true` |
-| `special-effect-interval` | How often to play the particle effects (in ticks). | Integer | `0` | `true` |
+| `tick-interval` | Defines how often (in server ticks) the projectile ticks to check hitboxes, modifiers, play effects, etc. | Integer | `1` | `true` |
+| `spell-interval` | Casts the `spell-on-tick` each defined interval. Note that one interval of this passes every `tick-interval * spell-interval` ticks. | Integer | `20` | `true` |
+| `special-effect-interval` | How often to play the `special` effect. Note that one interval of this passes every `tick-interval * special-effect-interval` ticks. | Integer | `0` | `true` |
 | `intermediate-effects` | **Since Beta 13.** Defines how often in ticks to play spell effects between travelled locations. | Integer | `0` | `true` |
 | `intermediate-hitboxes` | **Since Beta 13.** Defines how often it ticks to check hitboxes between travelled locations. | Integer | `0` | `true` |
 | `rotation` | Rotation of the start direction in angles. | Float | `0` | `true` |
