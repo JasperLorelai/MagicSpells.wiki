@@ -31,10 +31,10 @@ A spell throws an item like a projectile, for example, throwing a block of ice a
 | `spell-delay` | Delay before casting the spell-on-delay. | Integer | `40` | `true` |
 | `pickup-delay` | Delay before entities can pick up the item. | Integer | `100` | `true` |
 | `remove-delay` | Delay before the item is removed. | Integer | `100` |   |
-| `tick-interval` | How often to play the particle effect and check hitboxes. It will check every X ticks. | Integer | `1` | `true` |
-| `spell-interval` | Interval between casting spell-on-tick. | Integer | `2` | `true` |
+| `tick-interval` | Defines (in server ticks) how often the projectile ticks to check hitboxes, play effects, etc. | Integer | `1` | `true` |
+| `spell-interval` | Interval between casting `spell-on-tick`. Note that this interval is every `tick-interval * spell-interval` ticks. | Integer | `2` | `true` |
 | `item-name-delay` | Delay before applying the name to the item. | Integer | `10` | `true` |
-| `special-effect-interval` | Interval between playing `special` Spell Effects. | Integer | `2` | `true` |
+| `special-effect-interval` | Interval between playing `special` Spell Effects. Note that this interval is every `tick-interval * special-effect-interval` ticks. | Integer | `2` | `true` |
 | `speed` | Speed the projectile launches at. | Float | `1` | `true` |
 | `y-offset` | From what y coordinate, relative to the caster, the projectile launches from. | Float | `0` | `true` |
 | `hit-radius` | The hit-radius of the projectile. | Float | `1` | `true` |
@@ -43,7 +43,7 @@ A spell throws an item like a projectile, for example, throwing a block of ice a
 | `rotation-offset` | Turns the start location around a specified angle. | Float | `0` | `true` |
 | `stop-on-hit-ground` | Whether the projectile should stop when it hits the ground. | Boolean | `true` | `true` |
 | `gravity` | Whether or not the item eventually falls to the ground. | Boolean | `true` | `true` |
-| `relative-offset` | Relative offset applied at the start location. |   | `"0,0,0"` | `true` |
+| `relative-offset` | Relative offset applied at the start location. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
 | `item-name` | Name of the item. | [Rich Text](Expression#rich-text) |  | `true` |
 | `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile continues flying. | String |  | `false` |
 | `spell-on-delay` | [Sub-spell](Spell-chaining#sub-spells) to cast after a delay. | String |  | `false` |
