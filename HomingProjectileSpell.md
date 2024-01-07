@@ -30,9 +30,9 @@ A targeted spell that shoots a homing missile made of a projectile.
 | `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | String | `"arrow"` | `true` |
 | `relative-offset` | Relative offset applied at the start location. | [Vector](Other-Data-Types#vector) | `"0.5,0.5,0"` | `true` |
 | `target-relative-offset` | Relative offset applied at the target location. | [Vector](Other-Data-Types#vector) | `"0.5,0.5,0"` | `true` |
-| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | Integer | `1` | `true` |
-| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-hit-air` each defined ticks | Integer | `20` | `true` |
-| `special-effect-interval` | How often to play the particle effects (in ticks) | Integer | `0` | `true` |
+| `tick-interval` | Defines (in server ticks) how often the missile ticks to check modifiers, check hitboxes, play effects, etc. | Integer | `1` | `true` |
+| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-hit-air` each defined interval. Note that this interval is every `tick-interval * spell-interval` ticks. | Integer | `20` | `true` |
+| `special-effect-interval` | Defines how often to play the particle effects. Note that this interval is every `tick-interval * special-effect-interval` ticks. | Integer | `0` | `true` |
 | `intermediate-special-effect-locations` | How often to play the particle effects between travelled locations (in ticks) | Integer | `0` | `true` |
 | `velocity` | The velocity of the missile. | Float | `1` | `true` |
 | `power-affects-velocity` | **Since Beta 13.** | Boolean | `true` | `true` |
@@ -40,12 +40,12 @@ A targeted spell that shoots a homing missile made of a projectile.
 | `vertical-hit-radius` | How far vertically from the center of the missile to look for entities to hit. | Float | `2` | `true` |
 | `stop-on-modifier-fail` | Whether the missile should disappear if `homing-modifiers` will fail | Boolean | `true` | `true` |
 | `max-duration` | The maximum duration this missile is allowed to exist. (in seconds) | Double | `20` | `true` |
-| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
-| `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `spell-interval`) | String |  | `false` |
+| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
+| `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `spell-interval`) | String |  | `false` |
 | `projectile-name` | Name of the projectile | [Rich Text](Expression#rich-text) |  | `true` |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile hits ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | String |  | `false` |
-| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `homing-modifiers`) | String |  | `false` |
-| `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile reaches its max-duration. Must be a targeted spell that can hit the ground, depending on how the options above are set up. | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile hits ground. It must be a targeted spell that can hit the ground, depending on how the options above are set up. | String |  | `false` |
+| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile's modifier list fails. It must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `homing-modifiers`) | String |  | `false` |
+| `spell-after-duration` | [Sub-spell](Spell-chaining#sub-spells) to cast when the missile reaches its max-duration. It must be a targeted spell that can hit the ground, depending on how the options above are set up. | String |  | `false` |
 | `homing-modifiers` | [[Modifiers]] for the missile, if the modifier check won't pass, the missile will stop flying. | String List |  | `false` |
 
 
