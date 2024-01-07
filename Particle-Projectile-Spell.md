@@ -45,11 +45,11 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `projectile-spread` | Effectively the opposite of accuracy. A higher number means less accuracy. | Float | `0` | `true` |
 | `projectile-vertical-spread` | Effectively the opposite of vertical accuracy. A higher number means less accuracy. (overrides `projectile-spread`) | Float | `0` | `true` |
 | `projectile-horizontal-spread` | Effectively the opposite of horizontal accuracy. A higher number means less accuracy. (overrides `projectile-spread`) | Float | `0` | `true` |
-| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | Integer | `2` | `true` |
-| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-tick` each defined ticks | Integer | `20` | `true` |
+| `tick-interval` | Defines how often in ticks the projectile moves to check modifiers, hitboxes, play effects, etc. | Integer | `2` | `true` |
+| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-tick` on each `spell-interval`. Note that one interval of this runs every `tick-interval * spell-interval` ticks. | Integer | `20` | `true` |
 | `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` | `true` |
 | `intermediate-hitboxes` | How often to check hitboxes between travelled locations | Integer | `0` | `true` |
-| `special-effect-interval` | How often to play the particle effects (in ticks) | Integer | `1` | `true` |
+| `special-effect-interval` | How often to play the particle effects. Note that one interval of this runs every `tick-interval * special-effect-interval` ticks. | Integer | `1` | `true` |
 | `max-distance` | The maximum distance this particle is allowed to travel away from the start location. | Double | `15` | `true` |
 | `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` | `true` |
 | `hit-radius` | How far from the center of the projectile to look for entities to hit. | Float | `1.5` | `true` |
@@ -81,15 +81,15 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `can-target` | Target list for the projectile. (overrides `hit-self`, `hit-players`, `hit-non-players`) | String List |  | `true` |
 | `projectile-modifiers` | [[Modifiers]] for the projectile, if the modifier check won't pass, the projectile will stop flying. | String List |  | `false` |
 | `interactions` | A string list of interactions formatted like this: `projectileToCollideWith spellOnCollision` | String List |  | `false` |
-| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
-| `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-air-at-end`) | String |  | `false` |
-| `spell-on-hit-self` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the caster. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-self`) | String |  | `false` |
-| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile flies. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-during` and `spell-interval`) | String |  | `false` |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the ground. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-ground`) | String |  | `false` |
-| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. Must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-players` or `hit-non-players` or `can-target` list) | String |  | `false` |
-| `spell-on-duration-end` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its `max-duration`. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-after-duration`) | String |  | `false` |
-| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. Must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | String |  | `false` |
-| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. Must be a targeted spell that can hit the ground. | String |  | `false` |
+| `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
+| `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-air-at-end`) | String |  | `false` |
+| `spell-on-hit-self` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the caster. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-self`) | String |  | `false` |
+| `spell-on-tick` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile flies. It must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-during` and `spell-interval`) | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the ground. It must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-ground`) | String |  | `false` |
+| `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-players` or `hit-non-players` or `can-target` list) | String |  | `false` |
+| `spell-on-duration-end` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile reaches its `max-duration`. It must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `hit-air-after-duration`) | String |  | `false` |
+| `spell-on-modifier-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile's modifier list fails. It must be a targeted spell that can hit the ground, depending on how the options above are set up. (requires `projectile-modifiers`) | String |  | `false` |
+| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits a target. It must be a targeted spell that can hit the ground. | String |  | `false` |
 
 
 
