@@ -47,9 +47,9 @@ A targeted spell that shoots a homing missile made of particles or other effects
 | `vertical-hit-radius` | How far vertically from the center of the missile to look for entities to hit. | Float | `1.5` | `true` |
 | `projectile-inertia` | Missile's inertia. | Float | `1.5` | `true` |
 | `projectile-velocity` | How fast the missile moves, roughly in blocks per second. | Float | `5` | `true` |
-| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks) | Integer | `2` | `true` |
-| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-hit-air` each defined ticks | Integer | `20` | `true` |
-| `special-effect-interval` | How often to play Spell Effects on the `special`˙position (in ticks) | Integer | `2` | `true` |
+| `tick-interval` | Defines (in server ticks) how often the missile ticks to check modifiers, check hitboxes, play effects, etc. | Integer | `2` | `true` |
+| `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-hit-air` each defined interval. This interval is every `tick-interval * spell-interval` ticks. | Integer | `20` | `true` |
+| `special-effect-interval` | How often to play Spell Effects on the `special` position. This interval is every `tick-interval * special-effect-interval` ticks. | Integer | `2` | `true` |
 | `intermediate-special-effect-locations` | How often to play the particle effects between travelled locations (in ticks) | Integer | `0` | `true` |
 | `projectile-horiz-offset` | **Since 4.0 Beta 13 patch 1.** An offset of the direction the projectile initially moves in degrees | Float | `0` | `true` |
 | `projectile-vert-offset` | **Since 4.0 Beta 13 patch 1.** An offset of the direction the projectile initially moves vertically in tangent values. | Float | `0` | `true` |
