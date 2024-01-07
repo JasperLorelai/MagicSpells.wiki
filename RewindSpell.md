@@ -28,8 +28,8 @@ A targeted spell that rewinds the targeted entity in time after a set delay.
 | `tick-interval` | Interval between saving location (in ticks). | Integer | `4` | `true` |
 | `start-duration` | Duration of saving the locations (in ticks). | Integer | `200` | `true` |
 | `rewind-interval` | Interval between rewinding to the locations (in ticks). | Integer | `2` | `true` |
-| `special-effect-interval` | Interval between playing `special` effects. | Integer | `5` | `true` |
-| `delayed-effect-interval` | Interval between playing `delayed` effects. | Integer | `5` | `true` |
+| `special-effect-interval` | Interval between playing `special` effects. Note that this interval is every `tick-interval * special-effect-interval` ticks. | Integer | `5` | `true` |
+| `delayed-effect-interval` | Interval between playing `delayed` effects. Note that this interval is every `rewind-interval * delayed-effect-interval` ticks. | Integer | `5` | `true` |
 | `rewind-mana` | Should the spell rewind mana? | Boolean | `false` | `true` |
 | `rewind-health` | Should the spell rewind health? | Boolean | `true` | `true` |
 | `allow-force-rewind` | Is the caster allowed to rewind himself faster? | Boolean | `true` | `true` |
