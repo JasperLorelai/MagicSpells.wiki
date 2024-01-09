@@ -29,7 +29,7 @@ The spell conjures a firework formatted by the configuration.
 | `pickup-delay` | If `add-to-inventory` is set to false, this will determine the pickup delay in server ticks. | Integer | `0` | `true` |
 | `gravity` | Defines whether the dropped item should obey gravity. | Boolean | `true` | `true` |
 | `add-to-inventory` | Defines if the firework should be dropped or spawned in the next free slot. | Boolean | `true` | `true` |
-| `firework-name` | This supports [Rich Text](Expression#rich-text), but without string expressions. It only supports formatting without placeholders. | String |  | `false` |
+| `firework-name` |  | [Formatted Text](Expression#formatted-text) |  | `false` |
 | `firework-effects` | String list of [Firework effects](#firework-effect) applied to the firework. | String List |  | `false` |
 
 
