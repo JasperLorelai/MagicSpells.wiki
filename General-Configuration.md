@@ -63,9 +63,9 @@
 | `str-on-cooldown` | The default cooldown message. | [Rich Text](Expression#rich-text) | `"That spell is on cooldown (%c seconds remaining)."` |
 | `str-missing-reagents` | The string message for when a player does not have the right reagents available to cast a spell. | [Rich Text](Expression#rich-text) | `"You do not have the required reagents for that spell."` |
 | `str-cant-cast` | The string message sent if a player is unable to cast a spell for some reason. | [Rich Text](Expression#rich-text) | `"You can't cast that spell right now."` |
-| `str-cant-bind` | The string message sent if a player is unable to bind a spell to the held item. | [Rich Text](Expression#rich-text)  `"You cannot bind that spell to that item."` |
-| `str-wrong-world` | The string message for when a player attempts to cast a spell that is not permitted in that world by the spell's config. | [Rich Text](Expression#rich-text)  `"You cannot cast that spell here."` |
-| `str-xp-auto-learned` | The string message sent when the player auto learned a spell due to MagicXP. | [Rich Text](Expression#rich-text)  `"You cannot bind that spell to that item."` | `"You have learned the %s spell!"` |
+| `str-cant-bind` | The string message sent if a player is unable to bind a spell to the held item. | [Rich Text](Expression#rich-text) | `"You cannot bind that spell to that item."` |
+| `str-wrong-world` | The string message for when a player attempts to cast a spell that is not permitted in that world by the spell's config. | [Rich Text](Expression#rich-text) | `"You cannot cast that spell here."` |
+| `str-xp-auto-learned` | The string message sent when the player auto learned a spell due to MagicXP. | [Rich Text](Expression#rich-text) | `"You have learned the %s spell!"` |
 | `console-name` | The name to use for the console in any string arguments. | String | `"Admin"` |
 | `allow-anticheat-integrations` | If enabled, will allow compatible anti-cheat plugins to hook into magicspells for better usage. | Boolean | `false` |
 | `buff-check-interval` | Defines the interval of the buff spell monitor - expiration checker. | Integer | `100` |
