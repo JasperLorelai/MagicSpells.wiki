@@ -17,7 +17,7 @@ Types listed here:
 ---
 # Block Data:
 
-Block data is a pair of [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) and its possible [block states](https://minecraft.wiki/w/Block_states). The material part is case insensitive, meaning it could be lowercase. Format:
+Block data is a pair of [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) and its possible [block states](https://minecraft.wiki/w/Block_states). The material part is case-insensitive, meaning it could be lowercase. Format:
 ```yml
 material[state_1=value_1, state_2=value_2, ...]
 ```
