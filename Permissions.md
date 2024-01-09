@@ -28,7 +28,7 @@ magicspells.silent - The player will not broadcast the cast messages (str-cast-s
 magicspells.learn.spellname
 magicspells.learn.*
 ```
-A player with the `magicspells.learn.spellname` node will be able to learn the specified spell (from teach spell, a spellbook, a tome, etc). If they don't have this permission, they will not be able to learn the spell. This permission does not give them the spell, it just allows them to learn it. This defaults to true for all players. The `magicspells.learn.*` node will give permission to learn all spells. Example: `magicspells.learn.blink`
+A player with the `magicspells.learn.spellname` node will be able to learn the specified spell (from teach spell, a spellbook, a tome, etc.). If they don't have this permission, they will not be able to learn the spell. This permission does not give them the spell, it just allows them to learn it. This defaults to true for all players. The `magicspells.learn.*` node will permit you to learn all spells. Example: `magicspells.learn.blink`
 
 
 
@@ -37,7 +37,7 @@ A player with the `magicspells.learn.spellname` node will be able to learn the s
 magicspells.grant.spellname
 magicspells.grant.*
 ```
-You can automatically grant spells to a user (so they don't have to learn them) by giving them the `magicspells.grant.spellname` permission. A player with this permission will be taught the spell permanently the moment they log in. If a player gains this permission node while logged in it will not automagically give them the spell. Removing this permission node will not unlearn the spell. This will override the learn permission (this will give them the spell even if they don't have the learn permission for that spell). This defaults to false for all players. The `magicspells.grant.*` node will grant all spells. Example: `magicspells.grant.blink`
+You can automatically grant spells to a user (so they don't have to learn them) by giving them the `magicspells.grant.spellname` permission. A player with this permission will be taught the spell permanently the moment they log in. If a player gains this permission node while logged in it will not automatically give them the spell. Removing this permission node will not unlearn the spell. This will override the learn permission (this will give them the spell even if they don't have the learn permission for that spell). This defaults to false for all players. The `magicspells.grant.*` node will grant all spells. Example: `magicspells.grant.blink`
 
 
 
@@ -56,14 +56,14 @@ This permission node is pretty much the same as the `grant` node, except the pla
 magicspells.cast.spellname
 magicspells.cast.*
 ```
-A player must have the magicspells.cast.spellname permission in order to cast a spell. This permission does not give them the spell, it just allows them to cast it (if they already have it). For many servers, modifying this permission node will not be necessary. It can be used if you want to deny access to certain spells on certain worlds. This defaults to true for all players. The `magicspells.cast.*` node will give permission to cast all spells. Example: `magicspells.cast.blink`
+A player must have the magicspells.cast.spellname permission to cast a spell. This permission does not give them the spell, it just allows them to cast it (if they already have it). For many servers, modifying this permission node will not be necessary. It can be used if you want to deny access to certain spells on certain worlds. This defaults to true for all players. The `magicspells.cast.*` node will permit you to cast all spells. Example: `magicspells.cast.blink`
 
 ## Teaching:
 ```yaml
 magicspells.teach.spellname
 magicspells.teach.*
 ```
-The magicspells.teach.spellname permission is required if a player needs to teach a spell to another player. This also affects creating spellbooks and (optionally) scrolls. Keep in mind that even if a player has this permission, they will not be able to teach spells unless they have learned the teach spell themselves. This defaults to true for all players. The `magicspells.teach.*` node will give permission to teach all spells. Example: `magicspells.teach.blink`
+The magicspells.teach.spellname permission is required if a player needs to teach a spell to another player. This also affects the creation of spellbooks and (optionally) scrolls. Keep in mind that even if a player has this permission, they will not be able to teach spells unless they have learned the "teach" spell themselves. This defaults to true for all players. The `magicspells.teach.*` node will permit you to teach all spells. Example: `magicspells.teach.blink`
 
 ## Mana Ranks:
 Mana ranks can be assigned using the permission `magicspells.rank.(rank)`
