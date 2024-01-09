@@ -64,7 +64,7 @@ Meta variables are special variables that help you access or modify special data
 <details>
 <summary><code>player</code></summary>
 
-The `player` variable type is bound to players. All other properties of this variable type are shared with the [`global` variable type](#global-type).
+The `player` variable type is bound to players. All other properties of this variable type are shared with the `global` variable type.
 </details>
 
 
@@ -82,7 +82,7 @@ The `player` variable type is bound to players. All other properties of this var
 <details>
 <summary><code>playerstring</code></summary>
 
-The `playerstring` is player-bound. All other properties are shared with the [`globalstring` variable type](#globalstring-type).
+The `playerstring` is player-bound. All other properties are shared with the `globalstring` variable type.
 </details>
 
 
@@ -106,5 +106,5 @@ The `playerstring` is player-bound. All other properties are shared with the [`g
 <details>
 <summary><code>squareddistancetolocation</code></summary>
 
-* The `squareddistancetolocation` variable type shares the same properties as the [`distancetolocation` variable type](#distancetolocation-type), but the result is distance squared.
+* The `squareddistancetolocation` variable type shares the same properties as the `distancetolocation` variable type, but the result is distance squared.
 </details>
