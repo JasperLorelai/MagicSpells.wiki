@@ -38,11 +38,17 @@ String expressions support [placeholder](#placeholders) text replacement. Additi
 
 
 ---
+# Formatted Text:
+
+* Formatted Text add the [MiniMessage](https://docs.advntr.dev/minimessage/format.html) format with which you can add colors to your text (hex too), hover text, click actions, and some other features.
+* You can also color text with legacy color codes [Minecraft uses](https://minecraft.wiki/w/Formatting_codes#Usage), or Spigot's where the code starts with `&` instead of `§`. You can specify legacy hex colors (e.g. `#c0ffee`) by using `&x&c&0&f&f&e&e` or `&#c0ffee` (but in MiniMessage that would look like `<color:#c0ffee>Text</color:#c0ffee>`).
+
+
+
+---
 # Rich Text:
 
-* Rich Text extends [string expressions](#string) by adding the [MiniMessage](https://docs.advntr.dev/minimessage/format.html) format with which you can add colors to your text (hex too), hover text, click actions, and some other features.
-* You can also color text with legacy color codes [Minecraft uses](https://minecraft.wiki/w/Formatting_codes#Usage), or Spigot's where the code starts with `&` instead of `§`. You can specify legacy hex colors (e.g. `#c0ffee`) by using `&x&c&0&f&f&e&e` or `&#c0ffee`.
-* An example of Rich Text is: `str-cast-self: "<aqua>Health<white>: <red>%var:meta_current_health:0%<black>/</black>%var:meta_current_health:0%</red>"`
+Rich Text extends [string expressions](#string) by adding [Formatted Text](#formatted-text) to them. An example of Rich Text is: `str-cast-self: "<aqua>Health<white>: <red>%var:meta_current_health:0%<black>/</black>%var:meta_current_health:0%</red>"`
 
 ![Rich Text](https://cdn.discordapp.com/attachments/1079904377571131433/1167789417193291829/image.png?ex=654f67a5&is=653cf2a5&hm=557fdade3d62509d892b801ef8d174a926fe51511f199d26068a10ea2b6bae75 "Rich Text")
 
