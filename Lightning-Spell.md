@@ -6,6 +6,16 @@ spell-class: ".targeted.LightningSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 A targeted spell that casts a lightning strike on the targeted block or player.
