@@ -6,6 +6,16 @@ spell-class: ".targeted.CustomNameVisibilitySpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 A targeted spell that sets entity's custom name visibility.
