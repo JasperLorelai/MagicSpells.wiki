@@ -6,6 +6,16 @@ spell-class: ".instant.PurgeSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 An instant spell that kills all monsters and animals around you.
