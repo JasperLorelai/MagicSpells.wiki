@@ -6,6 +6,16 @@ spell-class: ".targeted.CloseInventorySpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Closes the target's inventory or menu.
