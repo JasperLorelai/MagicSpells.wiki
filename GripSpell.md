@@ -6,6 +6,16 @@ spell-class: ".targeted.GripSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `true` |
+
+
+
 # Description:
 
 Teleports the targeted entity to your location.
