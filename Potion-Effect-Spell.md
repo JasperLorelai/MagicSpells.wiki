@@ -6,6 +6,16 @@ spell-class: ".targeted.PotionEffectSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 A targeted spell that applies a potion effect to a target or the caster.
