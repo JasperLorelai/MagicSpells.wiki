@@ -168,13 +168,15 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 ---
 ## Other Message Options:
 
-| Option | Description | Type | Default | Supports expressions |
-|:-------|:------------|:----:|:-------:|:--------------------:|
-| `str-cast-self` | String sent to the caster on the successful cast. | [Rich Text](Expression#rich-text) |  | `true` |
-| `str-cast-others` | String sent to the other players nearby. The range is defined by the `broadcast-range` option which, if not defined, will assume the value specified in `general.yml` instead. | [Rich Text](Expression#rich-text) |  | `true` |
-| `str-cant-cast` | String sent to the caster if the spell cannot be cast (e.g. if no target is found, etc.) | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
-| `str-wrong-world` | String sent to the caster if the world the caster is in is not defined in `restrict-to-worlds`. | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
-| `str-cast-start` | String sent to the caster on the successful cast. | [Rich Text](Expression#rich-text) |  | `true` |
-| `str-on-teach` | When a spell with this option set is taught with a TeachSpell, The `str-on-teach` is sent instead of the TeachSpell's `str-cast-target`. | [Rich Text](Expression#rich-text) |  | `true` |
+All options are of type [Rich Text](Expression#rich-text).
+
+| Option | Description |
+|:-------|:------------|
+| `str-cast-self` | String sent to the caster on the successful cast. |
+| `str-cast-others` | String sent to the other players nearby. The range is defined by the `broadcast-range` option which, if not defined, will assume the value specified in `general.yml` instead. |
+| `str-cant-cast` | String sent to the caster if the spell cannot be cast (e.g. if no target is found, etc.). Default value is defined in `general.yml`. |
+| `str-wrong-world` | String sent to the caster if the world the caster is in is not defined in `restrict-to-worlds`. Default value is defined in `general.yml`. |
+| `str-cast-start` | String sent to the caster on the successful cast. |
+| `str-on-teach` | When a spell with this option set is taught with a TeachSpell, The `str-on-teach` is sent instead of the TeachSpell's `str-cast-target`. |
 
 #### [**Back To Top**](#general-spell-options)
