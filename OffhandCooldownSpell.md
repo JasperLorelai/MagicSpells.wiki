@@ -16,7 +16,7 @@ This spell displays the cooldown of the configured spell as item amount in the p
 
 | Option | Description | Default |
 |:-------|:------------|:-------:|
-| `item` | The item is placed in the slot and used to display the cooldown. Can be in string format using the [[Cast Items]] format or a configuration section using the [[Magic Items]] format. | `"stone"` |
+| `item` | The item is placed in the slot and used to display the cooldown. Can be [[Magic Item String]] or [[Magic Item Config]]. | `"stone"` |
 | `spell` | The spell to display the cooldown of. |  |
 
 
