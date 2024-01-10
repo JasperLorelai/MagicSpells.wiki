@@ -6,6 +6,16 @@ spell-class: ".targeted.EntityEditSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 You can edit the entity's attributes using this spell.
