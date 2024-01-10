@@ -6,6 +6,16 @@ spell-class: ".targeted.ExplodeSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Targeted Spell. Creates an explosion at the targeted location.
