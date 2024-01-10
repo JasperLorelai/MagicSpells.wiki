@@ -1,6 +1,7 @@
 # Table Of Contents:
 
 Types listed here:
+- [Cast Items](#cast-items)
 - [Block Data](#block-data)
 - [Attributes](#attributes)
 - [Reagents](#reagents)
@@ -15,9 +16,18 @@ Types listed here:
 
 
 ---
+# Cast Items:
+
+* Cast items are defined the same as a [[Magic Item String]].
+* You can instead reference one of your predefined [[Magic Items]].
+* You can control what properties of Cast Items are ignored globally with [general options](General-Configuration#cast-item-configuration).
+
+
+
+---
 # Block Data:
 
-Block data is a pair of [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) and its possible [block states](https://minecraft.wiki/w/Block_states). The material part is case-insensitive, meaning it could be lowercase. Format:
+Block data is a pair of [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) and its possible [block states](https://minecraft.wiki/w/Block_states). The material part is case insensitive, meaning it could be lowercase. Format:
 ```yml
 material[state_1=value_1, state_2=value_2, ...]
 ```
@@ -56,7 +66,7 @@ attributes:
 * Follows format: `<type> <data>`
 * `type` can be: `health`, `mana`, `hunger`, `experience`, `levels`, `variable`, `durability`, or `money` (if Vault plugin is present).
 * `data` for all types should be the quantity required (double value, 1 by default), except for `variable`, which should be the variable name before quantity. (e.g. `variable varName 10`)
-* You can also require items as costs. Format for that is `<item> <quantity>`, where `item` should follow [[Cast Items]] format, and quantity is 1 by default.
+* You can also require items as costs. Format for that is `<item> <quantity>`, where `item` should follow [[Magic Item String]] format, and quantity is 1 by default.
 
 
 
