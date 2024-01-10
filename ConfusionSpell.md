@@ -6,6 +6,16 @@ spell-class: ".instant.ConfusionSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Instant spell. Causes nearby monsters to attack each other.
