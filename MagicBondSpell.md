@@ -6,6 +6,16 @@ spell-class: ".targeted.MagicBondSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 It creates a bond between the caster and the targeted entity. Every spell cast (attempt) by the caster, that is not on cooldown, will be cast by the target.
