@@ -6,6 +6,16 @@ spell-class: ".targeted.ParticleCloudSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Targeted Spell that creates a particle cloud at the target location applying potion effects.
