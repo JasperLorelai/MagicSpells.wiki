@@ -33,12 +33,12 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the minion changes targets
 | `mob-chances` | A list of the possible entity types and a chance to spawn them, in the format `type chance`:<br>- `type` must be an [Entity Type](Other-Data-Types#entity-type)<br>- `chance` must be an integer from 0 to 100 | String List | `[zombie 100]` | `false` |
 | `potion-effects` | A list of potion effects to apply to the summoned minion. Follows the format: `potionType duration strength ambient`.<br>- `potionType` should be a [potion effect type](Other-Data-Types#potion-effect-type)<br>- `duration` should be an integer for server ticks duration. It is optional with a default value of 600 ticks.<br>- `strength` should be an integer. It is optional with a default value of 0.<br>- `ambient` is for ambient particles and it is also optional. To enable it you write `ambient` at that parameter position, omit it to disable it. | String List |  | `false` |
 | `attributes` | [Attribute list](Other-Data-Types#attributes) to apply to the summoned minion. | String List |  | `false` |
-| `main-hand` | The [magic item](Cast-Items) to be held in the minion's main hand. | String |  | `false` |
-| `off-hand` | The [magic item](Cast-Items) to be held in the minion's off-hand. | String |  | `false` |
-| `helmet` | The [magic item](Cast-Items) armor piece to show up in the helmet slot. | String |  | `false` |
-| `chestplate` | The [magic item](Cast-Items) armor piece to show up in the chestplate slot. | String |  | `false` |
-| `leggings` | The [magic item](Cast-Items) armor piece to show up in the leggings slot. | String |  | `false` |
-| `boots` | The [magic item](Cast-Items) armor piece to show up in the boots slot. | String |  | `false` |
+| `main-hand` | The [Magic Item](Magic-Item-String) to be held in the minion's main hand. | String |  | `false` |
+| `off-hand` | The [Magic Item](Magic-Item-String) to be held in the minion's off-hand. | String |  | `false` |
+| `helmet` | The [Magic Item](Magic-Item-String) armor piece to show up in the helmet slot. | String |  | `false` |
+| `chestplate` | The [Magic Item](Magic-Item-String) armor piece to show up in the chestplate slot. | String |  | `false` |
+| `leggings` | The [Magic Item](Magic-Item-String) armor piece to show up in the leggings slot. | String |  | `false` |
+| `boots` | The [Magic Item](Magic-Item-String) armor piece to show up in the boots slot. | String |  | `false` |
 | `minion-targets` | [Target list](Valid-Target-List#list-based) | String List |  | `false` |
 | `main-hand-drop-chance` | The chance to drop the item in the minion's main hand. | Float | `0` | `false` |
 | `off-hand-drop-chance` | The chance to drop the item in the minion's off-hand. | Float | `0` | `false` |
