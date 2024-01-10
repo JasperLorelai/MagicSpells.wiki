@@ -23,7 +23,7 @@ Instant Spell that repairs durability on items and armor.
 | `to-repair` | A list of inventory slots to repair. Valid values: `held`, `mainhand`, `offhand`, `hotbar`, `inventory`, `helmet`, `chestplate`, `leggings`, or `boots`. | String List |  | `false` |
 | `ignore-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to ignore. | String List |  | `false` |
 | `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to repair. | String List |  | `false` |
-| `str-nothing-to-repair` | The message that appears when there is nothing to repair. | [Rich Text](Expression#rich-text) | `"Nothing to repair."` | `false` |
+| `str-nothing-to-repair` | The message that appears when there is nothing to repair. | [Rich Text](Expression#rich-text) | `"Nothing to repair."` | `true` |
 
 
 
