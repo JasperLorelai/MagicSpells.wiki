@@ -29,9 +29,9 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | [Formatted Text](Expression#formatted-text) |  | `false` |
 | `disallowed-bow-names` | When defined, any bows with names contained in this list cannot trigger the bow spell. | String List of [Formatted Text](Expression#formatted-text) |  | `false` |
 | `can-trigger` |  | [Target list](Valid-Target-List#mixed) | `"players"` | `false` |
-| `bow-items` | When defined, only bows that match one of the listed items (using the [[Cast Items]] format) can trigger the spell. | String List |  | `false` |
+| `bow-items` | When defined, only bows that match one of the listed items (using the [[Magic Item String]] format) can trigger the spell. | String List |  | `false` |
 | `ammo-items` | When defined, only ammo (items used to fire a projectile) that match one of the listed magic items can trigger the spell. | String List |  | `false` |
-| `disallowed-bow-items` | When defined, only bows that do not match one of the list items (using the [[Cast Items]] format) can trigger the spell. This option takes precedence over the option `bow-items`. | String List |  | `false` |
+| `disallowed-bow-items` | When defined, only bows that do not match one of the list items (using the [[Magic Item String]] format) can trigger the spell. This option takes precedence over the option `bow-items`. | String List |  | `false` |
 | `disallowed-ammo-items` | When defined, only ammo (items used to fire a projectile) that do not match one of the list magic items can trigger the spell. This option takes precedence over the option `ammo-items`. | String List |  | `false` |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) casted when the bow is initially shot. | String |  | `false` |
 | `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits an entity. | String |  | `false` |
