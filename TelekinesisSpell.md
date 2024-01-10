@@ -6,6 +6,16 @@ spell-class: ".targeted.TelekinesisSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 A targeted spell that allows you to manipulate levers, pressure plates and buttons.
