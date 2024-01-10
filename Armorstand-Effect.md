@@ -20,9 +20,9 @@ This effect only works on the `projectile` effect position. The effect spawns an
 | `gravity` |  | Boolean | `false` |
 | `custom-name` |  | [Rich Text](Expression#rich-text) |  |
 | `custom-name-visible` |  | Boolean | `false` |
-| `head` |  | [Magic Item in string form](Cast-Items) |  |
-| `mainhand` |  | [Magic Item in string form](Cast-Items) |  |
-| `offhand` |  | [Magic Item in string form](Cast-Items) |  |
+| `head` |  | [[Magic Item String]] |  |
+| `mainhand` |  | [[Magic Item String]] |  |
+| `offhand` |  | [[Magic Item String]] |  |
 
 
 
