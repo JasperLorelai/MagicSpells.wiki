@@ -46,29 +46,29 @@ triggers:
 
 | Listener Name | Description | TriggerVar | Cancellable | Has Entity Target | Has Location Target |
 |:--------------|:------------|:-----------|:-----------:|:-----------------:|:-------------------:|
-| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items with the [[Cast Items]] format separated by a `\|`. | `true` | `false` | `false` |
+| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items with the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
 | `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
 | `buff` | Ensures the buff spells specified in `spells` are always active. **Since Beta 13** non-buff spells listed are also cast on enable.<br><br>Enables spells on:<br>- MagicSpells reloads<br>- Entity caster spawns<br>- Chunk where the entity caster is is loaded<br>- GameMode is switched to `survival` or `adventure`<br>- Player caster joins<br>- Player caster respawns<br>- Player caster learns this passive spell<br><br>Disables buffs on: chunk where entity caster is is unloaded<br>- GameMode of the player caster is switched to `creative` or `spectator`<br>- Player caster leaves<br>- Player caster dies<br>- Caster is forced to forget this passive spell | | `false` | `false` | `false` |
-| `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Cast Items]] format. | `true` | `false` | `false` |
+| `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
-| `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
-| `enchant` | | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
+| `enchant` | | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html#enum-constant-summary). | `true` | `true` | `false` |
 | `enterbed` | Fires whenever a player enters a bed. | | `true` | `false` | `false` |
-| `equip/unequip` | Fires whenever a player equips or removes their armor. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `false` | `false` |
+| `equip/unequip` | Fires whenever a player equips or removes their armor. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `false` | `false` | `false` |
 | `fataldamage` | Fires whenever an entity is dealt fatal damage. | **Since Beta 13**, you can optionally list [damage causes](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary): `cause_1\|cause_2\|...` | `true` | `false` | `false` |
 | `fish` | Fires whenever a player is fishing. | Comma separated list of [fishing states](https://jd.papermc.io/paper/1.20/org/bukkit/event/player/PlayerFishEvent.State.html#enum-constant-summary) or [entity types](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary). | `true` | `true` | `true` |
-| `foodlevelchange` | Fires whenever a player's food level changes. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
+| `foodlevelchange` | Fires whenever a player's food level changes. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `true` | `false` |
 | `gamemodechange` | Fires whenever a player's game mode changes. | Comma-separated list of [game modes](https://jd.papermc.io/paper/1.20/org/bukkit/GameMode.html#enum-constant-summary). | `true` | `false` | `false` |
-| `givedamage` | Fires whenever an entity deals damage to another entity. | `item1\|item2\|...` (where `item` follows the [[Cast Items]] format). Along with items you can put [damage causes](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) too. | `true` | `true` | `false` |
-| `grindstone` | Fires whenever a player puts an item in a grindstone slot. | `(upperItems) (lowerItems) (resultItems)` where arguments can be `any` or items using the [[Cast items]] format separated by a `\|`. | `true` | `false` | `false` |
-| `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `true` | `false` |
-| `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
-| `hotbarselect` | Fires whenever a player selects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format.  | `true` | `false` | `false` |
+| `givedamage` | Fires whenever an entity deals damage to another entity. | `item1\|item2\|...` (where `item` follows the [[Magic Item String]] format). Along with items you can put [damage causes](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) too. | `true` | `true` | `false` |
+| `grindstone` | Fires whenever a player puts an item in a grindstone slot. | `(upperItems) (lowerItems) (resultItems)` where arguments can be `any` or items using the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
+| `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `true` | `false` |
+| `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
+| `hotbarselect` | Fires whenever a player selects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
 | `inventoryaction` | Fires whenever a player opens or closes an inventory (excluding opening the player inventory). | Comma-separated list of `OPEN` or `CLOSE`. Only the opening action can be cancelled. | `true` | `false` | `false` |
-| `inventoryclick` | Fires whenever a player performs an inventory action. | `<inventory action> <magic item> <magic item>` - `<inventory action>` can either be `null` (all inventory actions) or action as listed [here](https://jd.papermc.io/paper/1.20/org/bukkit/event/inventory/InventoryAction.html#enum-constant-summary). The first item (defined using the [[Cast Items]] format) filters the item in the clicked inventory slot (if any), and the second filters the item on the player's cursor (if any). Use `null` in either case to match any item. | `true` | `false` | `false` |
+| `inventoryclick` | Fires whenever a player performs an inventory action. | `<inventory action> <magic item> <magic item>` - `<inventory action>` can either be `null` (all inventory actions) or action as listed [here](https://jd.papermc.io/paper/1.20/org/bukkit/event/inventory/InventoryAction.html#enum-constant-summary). The first item (defined using the [[Magic Item String]] format) filters the item in the clicked inventory slot (if any), and the second filters the item on the player's cursor (if any). Use `null` in either case to match any item. | `true` | `false` | `false` |
 | `inventoryclose` | Fires whenever a player closes an inventory. | Comma-separated list of valid inventory names. | `false` | `false` | `false` |
 | `inventoryopen` | Fires whenever a player opens an inventory (excluding the player's inventory). | Comma-separated list of valid inventory names. | `true` | `false` | `false` |
 | `join` | Fires whenever a player logs in to the server. | | `false` | `false` | `false` |
@@ -77,18 +77,18 @@ triggers:
 | `leavebed` | Fires whenever a player leaves a bed. | `true` | `false` | `false` |
 | `leftclickblockcoord` | Fires whenever a player left-clicks a block at a specified location. | Semicolon-separated list of locations to listen to, with the format  `worldname,x,y,z`. | `true` | `false` | `true` |
 | `leftclickblocktype` | Fires whenever a player left-clicks a block. | Comma-separated list of block [materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
-| `leftclickitem` | Fires whenever a player left-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `leftclickitem` | Fires whenever a player left-clicks. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `magicspellsloaded` | Fires whenever the plugin finishes loading. | | `false` | `false` | `false` |
 | `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
-| `missarrow` | Fires whenever an entity misses an arrow shot. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `false` | `true` | `false` |
+| `missarrow` | Fires whenever an entity misses an arrow shot. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `false` | `true` | `false` |
 | `mount` | Fires whenever the caster mounts an entity. | Comma-separated list of mountable entities | `true` | `false` | `false` |
 | `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | | `true` | `false` | `false` |
-| `pickupitem` | Fires whenever a player picks up an item. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
-| `playeranimate` | Fires whenever a player's arm animates due to performing an action. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format.  | `true` | `false` | `false` |
+| `pickupitem` | Fires whenever a player picks up an item. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
+| `playeranimate` | Fires whenever a player's arm animates due to performing an action. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
 | `playermove` | Fires whenever a player moves. | Tolerance value that dictates how big a movement has to be to activate the passive trigger. | `true` | `false` | `false` |
 | `playermovetoblock` | Fires whenever a player moves from one block location to another. | | `true` | `false` | `false` |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. | `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary), `action` is a list of [actions](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html#enum-constant-summary) that caused the change in status of the potion effect and `cause` is the [cause](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html#enum-constant-summary) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | `true` | `false` | `false` |
-| `prepareenchant` | Fires whenever a player puts an item in an enchantment table slot. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `prepareenchant` | Fires whenever a player puts an item in an enchantment table slot. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `quit` | Fires whenever a player logs off the server. | | `false` | `false` | `false` |
 | `regainhealth` | Fires whenever an entity regenerates health. | Comma-separated list of [health regain reasons](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityRegainHealthEvent.RegainReason.html#enum-constant-summary) | `true` | `false` | `false` |
 | `resourcepack` | Fires whenever a player's resource pack status changes. | Comma-separated list of [resource pack statuses](https://jd.papermc.io/paper/1.20/org/bukkit/event/player/PlayerResourcePackStatusEvent.Status.html#enum-constant-summary) | `false` | `false` | `false` |
@@ -96,11 +96,11 @@ triggers:
 | `rightclickblockcoord` | Fires whenever a player right-clicks a block at a specified location. | Semi-colon-separated list of locations to listen to, with the format  `worldname,x,y,z`. | `true` | `false` | `true` |
 | `rightclickblocktype` | Fires whenever a player right-clicks a block. | Comma-separated list of block [materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to listen to. | `true` | `false` | `true` |
 | `rightclickentity` | Fires whenever a player right-clicks an entity. | Comma-separated list of [entity types](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary) to listen to. | `true` | `true` | `true` |
-| `rightclickitem` | Fires whenever a player right-clicks. | `item1\|item2\|...` where `item` follows the [[Cast Items]] format. | `true` | `false` | `false` |
+| `rightclickitem` | Fires whenever a player right-clicks. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `sheepshear` | Fires whenever a player shears a sheep. | Comma-separated list of [dye colors](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary). | `true` | `true` | `false` |
 | `shoot` | Fires whenever an entity shoots a bow. | | `true` | `false` | `false` |
 | `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the edited book contains a page specified in the **TriggerVar**. | `true` | `false` | `false` |
-| `smith` | Fires whenever a player puts an item in a smithing table slot. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items following the [[Cast items]] format separated by a `\|`. | `true` | `false` | `false` |
+| `smith` | Fires whenever a player puts an item in a smithing table slot. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items following the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
 | `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
 | `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#string). |`false` | `false` | `false` |
 | `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. | String-based [Spell Filter](Spell-Filter#string). | `false` | `false` | `false` |
@@ -116,7 +116,7 @@ triggers:
 | `stopsneak` | Fires whenever a player stops sneaking. | | `true` | `false` | `false` |
 | `stopsprint` | Fires whenever a player stops sprinting. | | `true` | `false` | `false` |
 | `stopswim` | Fires whenever an entity stops swimming. | | `false` | `false` | `false` |
-| `takedamage` | Fires whenever an entity takes damage from another entity. | `item1\|item2\|...` (where `item` follows the [[Cast Items]] format). Among items you can put [damage causes](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | `true` | `true` | `false` |
+| `takedamage` | Fires whenever an entity takes damage from another entity. | `item1\|item2\|...` (where `item` follows the [[Magic Item String]] format). Among items you can put [damage causes](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | `true` | `true` | `false` |
 | `teleport` | Fires whenever a player teleports. | Comma separated list of [teleport causes](https://jd.papermc.io/paper/1.20/org/bukkit/event/player/PlayerTeleportEvent.TeleportCause.html#enum-constant-summary). | `true` | `false` | `false` |
 | `ticks` | Fires on a tick interval defined. | Server ticks | `false` | `false` | `false` |
 | `worldchange` | Fires whenever a player teleports to another world. | Comma-separated list of world names. | `true` | `false` | `false` |
