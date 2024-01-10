@@ -9,6 +9,16 @@ spell-class: ".targeted.AreaScanSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Capable of searching for blocks within a certain radius and casting spells on them.
