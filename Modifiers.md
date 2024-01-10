@@ -51,7 +51,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `buffactive` | Passes if an entity has an active buff spell. | Internal name of a buff spell. | `true` | `false` |
 | `canpickupitems` | If the target can pick up items. |  | `true` | `false` |
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. | In Description | `false` (not needed) | `false` (not needed) |
-| `chestcontains` | Passes if the chest at the defined location contains the defined magic item. | `world,x,y,z,item`. `item` should be written using the [[Cast Items]] format. | `false` (not needed) | `false` (not needed) |
+| `chestcontains` | Passes if the chest at the defined location contains the defined magic item. | `world,x,y,z,item`. `item` should be written using the [[Magic Item String]] format. | `false` (not needed) | `false` (not needed) |
 | `collection` |  | [modifier collection](Modifier-Collections) name |  |  |
 | `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "\_\_" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. | In Description | `true` | `false` |
 | `customnamevisible` | Passes if the entity's custom name is visible. |  | `true` | `false` |
@@ -69,17 +69,17 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `gamemode` | | [Game Mode](https://jd.papermc.io/paper/1.20/org/bukkit/GameMode.html#enum-constant-summary) | `true` | `false` |
 | `gliding` | If the entity is gliding (elytra flight can be enabled without them being equipped). |  | `true` | `false` |
 | `griefpreventionisowner` | If the claim the player is in recognises them as its owner. |  | `true` | `true` |
-| `hasitemamount` | Checks the entity's item quantity of an item using the [[Cast Items]] format specified in **ConditionVar**. | [`[operator]`](#operator)`[number];[magicItem]` | `true` | `true` (for [inventory blocks](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/class-use/InventoryHolder.html#org.bukkit.block)) |
+| `hasitemamount` | Checks the entity's item quantity of an item using the [[Magic Item String]] format specified in **ConditionVar**. | [`[operator]`](#operator)`[number];[magicItem]` | `true` | `true` (for [inventory blocks](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/class-use/InventoryHolder.html#org.bukkit.block)) |
 | `hasitem` | Passes if the entity is holding the item specified in **ConditionVar**. | `material:durability\|customName`.<br>`material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary)<br>`durability` can be omitted or you can put `*`.<br>If `customName` has spaces, replace them with `__`. | `true` | `true` (for [inventory blocks](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/class-use/InventoryHolder.html#org.bukkit.block)) |
-| `hasitemprecise` | If the entity has the item specified in their inventory. | [Cast Items] | `true` | `true` (for [inventory blocks](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/class-use/InventoryHolder.html#org.bukkit.block)) |
+| `hasitemprecise` | If the entity has the item specified in their inventory. | [Magic Item](Magic-Item-String) | `true` | `true` (for [inventory blocks](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/class-use/InventoryHolder.html#org.bukkit.block)) |
 | `hasmark` | If the player has a mark set specified. | Mark spell internal name | `true` | `false` |
 | `hasscoreboardtag` | Passes if the entity has the scoreboard tag specified in **ConditionVar**. Supports variable replacement. | In Description | `true` | `false` |
 | `hasspell` | Passes if the player has the spell defined. | Spell's internal name | `true` | `false` |
 | `hastarget` | Passes if the entity has a target. |  | `true` | `false` |
 | `health` | Checks the entity's health. | [`[operator]`](#operator)`[number](%)` | `true` | `false` |
 | `holding` | Passes if the entity is holding the items specified. | `itemFormat,itemFormat,...`<br>`itemFormat` follows format: `material:durability\|customName`<br>`material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary),<br>`durability` can be omitted or you can put `*`.<br>If `customName` has spaces, replace them with `__`. | `true` | `false` |
-| `holdingprecise` | Passes if the entity is holding the item specified. | [[Cast Items]] | `true` | `false` |
-| `hoveringwith` | Passes if the entity is hovering with an item specified in an open inventory. | [[Cast Items]] | `true` | `false` |
+| `holdingprecise` | Passes if the entity is holding the item specified. | [Magic Item](Magic-Item-String) | `true` | `false` |
+| `hoveringwith` | Passes if the entity is hovering with an item specified in an open inventory. | [Magic Item](Magic-Item-String) | `true` | `false` |
 | `inblock` | If the entity is inside the [block or blocks](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one or multiple blocks, separated by a comma, with no space after. | In Description | `true` | `true` |
 | `incuboid` | Passes if the entity is inside the cuboid location specified. A cuboid region is a region between two opposite corner locations. | `world,x1,y1,z1,x2,y2,z2` | `true` | `true` |
 | `innomagiczone` | Passes if the entity is inside the [[No Magic Zones]] specified in **ConditionVar**. | In Description | `true` | `true` |
@@ -101,7 +101,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `namepattern` | Passes if the entity's name, or the player's username or display name matches the regex pattern specified in the **ConditionVar**. | In Description | `true` | `false` |
 | `night` | Passes if time is greater than `13000 ` and less than `23000`. |  | `true` | `true` |
 | `offhand` | Passes if the entity is holding, in the offhand slot, the item specified. | `type:durability\|name` - `__` can be used to replace spaces. Multiple items like these can be specified, separated by a comma. | `true` | `false` |
-| `offhandprecise` | Passes if the entity is holding, in the offhand slot, the item specified in **ConditionVar** using the [[Cast Items]] format. This can be one item or multiple separated by a comma, with no space after. | In Description | `true` | `false` |
+| `offhandprecise` | Passes if the entity is holding, in the offhand slot, the item specified in **ConditionVar** using the [[Magic Item String]] format. This can be one item or multiple separated by a comma, with no space after. | In Description | `true` | `false` |
 | `onblock` | Passes if the entity is standing on the [block or blocks](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one item or multiple separated by a comma, with no space after. | In Description | `true` | `true` |
 | `oncooldown` | Passes if the player has the spell specified is currently on cooldown. | Spell internal name | `true` | `false` |
 | `onfire` | Passes if the entity is presently on fire. |  | `true` | `true` |
@@ -153,7 +153,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `velocityactive` | **Since Beta 13.** Passes if the entity is in the air because its velocity was changed by the Velocity spell specified. | Velocity spell internal name | `true` | `false` |
 | `wearing` | Passes if the player has any of the items specified in any wearable slots. | `itemFormat,itemFormat,...`<br>`itemFormat` follows format: `material:durability\|customName`<br>`material` refers to [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary)<br>`durability` can be omitted or you can put `*`<br>If `customName` has spaces, replace them with `__`. | `true` | `false` |
 | `wearinginslot` | Passes if the player has the item specified in the specific wearable slot. | `slot=itemType`<br>Valid slot types: `helm` (`hat`, `head`), `chest` (`tunic`), `leg` (`pant`), `boot` (`shoe`, `feet`).<br>`itemType` refers to [material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` |
-| `wearingprecise` | Passes if the player is wearing the item specified in any of their wearable slots. | [[Cast Items]] | `true` | `false` |
+| `wearingprecise` | Passes if the player is wearing the item specified in any of their wearable slots. | [Magic Item](Magic-Item-String) | `true` | `false` |
 | `world` | Passes if the entity or targeted location is in the world specified. | World name | `true` | `true` |
 | `worldguardbooleanflag` | Passes if the top-level region the player is standing in has the **boolean** flag specified set to **TRUE**. | Flag name | `true` | `true` |
 | `worldguardmembership` | Passes if the player has membership status in the top-level region the player is standing in. | Type of membership: `owner`, `member`, or `member_only` | `true` | `true` |
