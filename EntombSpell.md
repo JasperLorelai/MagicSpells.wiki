@@ -6,6 +6,16 @@ spell-class: ".targeted.EntombSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `special` - Plays the effect at the center of every block making up the tomb when the tomb is placed.
