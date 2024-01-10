@@ -6,6 +6,16 @@ spell-class: ".targeted.TransmuteSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 A targeted spell that sets the targeted block to another material.
