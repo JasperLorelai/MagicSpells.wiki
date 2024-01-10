@@ -6,6 +6,16 @@ spell-class: ".targeted.PasteSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Targeted Spell that pastes a WorldEdit schematic at the target location. Create a `.schem` file with WorldEdit and put it into `MagicSpells/schematics` folder.
