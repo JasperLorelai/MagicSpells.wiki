@@ -1,5 +1,6 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/MenuSpell.java)
 
+> This spell extends its options from [[Instant Spell]].
 ```yml
 spell-class: ".MenuSpell"
 ```
@@ -9,6 +10,16 @@ spell-class: ".MenuSpell"
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `special` - Plays the effect at the caster's location when they open a menu.
+
+
+
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
 
 
 
