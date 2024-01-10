@@ -6,6 +6,16 @@ spell-class: ".targeted.NovaSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Creates an expanding block nova, which casts spells on its path.
