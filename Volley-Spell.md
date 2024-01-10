@@ -6,6 +6,16 @@ spell-class: ".targeted.VolleySpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `true` |
+
+
+
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `projectile` - Plays the effect at every arrow's position.
