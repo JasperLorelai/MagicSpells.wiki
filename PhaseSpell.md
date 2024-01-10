@@ -23,7 +23,7 @@ Targeted Spell. Phase through blocks.
 | `non-phasable-blocks` | A list of [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) that cannot be phased through. | String List |  | `false` |
 | `max-distance` | The maximum distance the caster can travel through solid matter to reach open air. This includes the distance leading up to the wall (the range). | Integer | `15` | `true` |
 | `power-affects-max-distance` | **Since Beta 13.** | Boolean | `true` | `true` |
-| `str-cant-phase` | The message that appears if the spell fails. | [Rich Text](Expression#rich-text) | `"Unable to find a place to phase to."` | `false` |
+| `str-cant-phase` | The message that appears if the spell fails. | [Rich Text](Expression#rich-text) | `"Unable to find a place to phase to."` | `true` |
 
 
 
