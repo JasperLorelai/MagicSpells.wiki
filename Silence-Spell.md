@@ -6,6 +6,16 @@ spell-class: ".targeted.SilenceSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 A targeted spell that takes away the target's ability to cast spells.
