@@ -30,7 +30,7 @@ A spell that opens an inventory GUI with options.
 | `require-location-target` | If set to true target locations to cast the spell at. | Boolean | `false` | `true` |
 | `target-opens-menu-instead` | If set to true, open the GUI for the targeted entity if `require-entity-target` is true. | Boolean | `false` | `true` |
 | `bypass-normal-cast` | If set to false, all sub-spells in all options will not be cast as a [sub-spell](Spell-chaining#sub-spells), but as a [main spell](Spell-chaining#main-spells). By default, sub-spells are cast in [partial mode](Cast-arguments#mode), ignoring cooldowns and other things listed. Using this spell option ignores all other [cast arguments](Cast-arguments), and it is the equivalent of configuring all sub-spells to be cast in [full mode](Cast-arguments#mode). | Boolean | `true` | `true` |
-| `filler` | An item to fill slots without items. Uses the [[Cast Items]] format. | String |  | `false` |
+| `filler` | An item to fill slots without items. Uses the [[Magic Item String]] format. | String |  | `false` |
 | `stay-open-non-option` | If set to true, when empty slots or fillers are clicked, the menu will stay open. | Boolean | `false` | `true` |
 | `min-rows` | The spell usually resizes the GUI to fit in all options. You can alternatively set a minimum amount of set rows. | Integer | `0` | `true` |
 | `options` | A config section with keys that may be random, and values which follow [Menu Option](#option-configuration) configuration. | Config Section |  |  |
@@ -42,8 +42,8 @@ A spell that opens an inventory GUI with options.
 |:-------|:------------|
 | `slot` | The slot to put this item in. The latest will override the previous item if two items have the same slot. Option modifiers can control this and have a specific item appear based on the condition. |
 | `slots` | A list of slots to put the item in. The behaviour is the same as above. If both `slot` and `slots` are defined, `slot` will be ignored. |
-| `item` | Magic item to display. Can be in string format using the [[Cast Items]] format or a configuration section using the [[Magic Items]] format. Custom name and lore support variable replacement. |
-| `items` | List of magic items, using the [[Cast Items]] format, to pick one random item from. If this is defined, it will ignore `item`. |
+| `item` | Magic item to display. Can be in string format using the [[Magic Item String]] or [[Magic Item Config]] format. Custom name and lore support variable replacement. |
+| `items` | List of magic items, using the [[Magic Item String]] format, to pick one random item from. If this is defined, it will ignore `item`. |
 | `quantity` | Quantity of the specified `item`. This can be a variable name. |
 | `modifiers` | [[Modifiers]] which determine whether the item is displayed in the slot. |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is left clicked. |
