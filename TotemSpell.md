@@ -25,12 +25,12 @@ Totem spell spawns an armor stand which can pulse spells.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `helmet` |  | [Magic Item in string form](Cast-Items) |  | `false` |
-| `chestplate` |  | [Magic Item in string form](Cast-Items) |  | `false` |
-| `leggings` |  | [Magic Item in string form](Cast-Items) |  | `false` |
-| `boots` |  | [Magic Item in string form](Cast-Items) |  | `false` |
-| `off-hand` |  | [Magic Item in string form](Cast-Items) |  | `false` |
-| `main-hand` |  | [Magic Item in string form](Cast-Items) | `false` |
+| `helmet` |  | [[Magic Item String]] |  | `false` |
+| `chestplate` |  | [[Magic Item String]] |  | `false` |
+| `leggings` |  | [[Magic Item String]] |  | `false` |
+| `boots` |  | [[Magic Item String]] |  | `false` |
+| `off-hand` |  | [[Magic Item String]] |  | `false` |
+| `main-hand` |  | [[Magic Item String]] | `false` |
 | `y-offset` |  | Integer | `0` | `true` |
 | `interval` | The time in ticks between each spell cast the totem makes. | Integer | `30` | `false` |
 | `total-pulses` | Defines how many times the totem should attempt to cast its spells before expiring. | Integer | `5` | `true` |
