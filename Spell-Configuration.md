@@ -15,7 +15,7 @@ You can also make something called "mini spell config", but it's highly restrict
 ## Default Options:
 
 > [!WARNING]
-> The Defaults file is available **since Beta 13**.
+> The "Defaults" file is available **since Beta 13**.
 
 Inside the `defaults.yml` file you can override the hardcoded spell default option values. The spell should be defined as a configuration section, the spell class is the section key. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisivin.spells` may be omitted. Example:
 ```yml
@@ -59,7 +59,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `broadcast-range` | Distance that spells messages are broadcast from the casting player to other players nearby. This option overwrites the default range specified in your `general.yml` file. | Integer | Defined in `general.yml` | `true` |
 | `effects` | Configuration section for [[Spell Effects]]. | Config section |  | `false` |
 | `cost` | A string list of [reagents](Other-Data-Types#reagents) required for the spell to be cast. | String List |  | `false` |
-| `str-cost` | String that gets displayed under Cost on the Help spell. | [Rich Text](Expression#rich-text) |  | `true` |
+| `str-cost` | String that gets displayed under Cost on the Help spell. | [Rich Text](Expression#rich-text) |  | `false` |
 | `str-missing-reagents` | String sent to the caster if the caster does not have the reagents required for the spell to cast successfully. | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
 | `cooldown` | Defines in seconds and it is applied post cast. You can even apply a random cooldown from a range using the format: `min-max` (e.g. `0-5`). It can be modified using the `cooldown` modifier action and the [[Modify Cooldown spell]]. `general.yml` includes an option that defines whether the cooldown is reset on plugin reload. It can also be reset using the command `/ms resetcd`. | Float | `0` | `false` |
 | `server-cooldown` | Same as above but the cooldown is applied to everyone on the cast. Doesn't support ranged cooldown. | Float | `0` | `false` |
@@ -126,23 +126,25 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 ---
 ## Cast Item Options:
 
-| Option | Description | Type | Default | Supports expressions |
-|:-------|:------------|:----:|:-------:|:--------------------:|
-| `cast-item` | Item Type that would make the spell cast whenever it is left-clicked. This option accepts one item or multiple of them separated by commas. Learn more about cast items [here](Cast-Items). | String |  | `false` |
-| `cast-items` | Same as above, but each Item Type is defined as an element of the string list. | String List |  | `false` |
-| `right-click-cast-item` | Item Type that would make the spell cast whenever it is right-clicked. This option accepts one item or multiple of them separated by commas. | String |  | `false` |
-| `right-click-cast-items` | Same as above, but each Item Type is defined as an element of the string list. | String List |  | `false` |
-| `consume-cast-item` | Item Type that would make the spell cast whenever it is consumed. This option accepts one Item Type or multiple of them separated by commas. Examples of these items are potions, food, etc. | String |  | `false` |
-| `consume-cast-items` | Same as above, but defined as a list of strings. | String List |  | `false` |
-| `cast-with-left-click` | Defines whether the spell is castable on left click with the cast item thereof or on the bound item. | Boolean | Defined in `general.yml` | `false` |
-| `cast-with-right-click` | Defines whether the spell is castable on right-click with the cast item thereof. | Boolean | Defined in `general.yml` | `false` |
-| `dance-cast-sequence` | A series of characters that represent actions for the dance-casting sequence. This isn't documented entirely because the feature is broken and unmaintained. | String |  | `false` |
-| `require-cast-item-on-command` | When true the player must be holding the cast item even when casting with the `/cast` command. | Boolean | `false` | `false` |
-| `bindable` | Defines whether this spell can be bound on an item. There is a difference between cast item methods and items spells have been bound on. | Boolean | `true` | `false` |
-| `bindable-items` | A list of items this spell can be bound to using the Bind Spell. Leaving this option undefined makes the spell bindable to all types of items. | String List |  | `false` |
-| `str-cant-bind` | String sent to the caster if the spell is not bindable (e.g. if `bindable` is defined as false) | [Rich Text](Expression#rich-text) |  | `true` |
-| `str-wrong-cast-item` | String sent to the caster if `require-cast-item-on-command` is set to true and they are not holding the cast item. | [Rich Text](Expression#rich-text) | Value of `str-cant-cast` | `true` |
-| `spell-icon` | An item that represents this spell for the Spell Icon feature. Format: `item:data\|name`. | String |  | `false` |
+| Option | Description | Type | Supports expressions |
+|:-------|:------------|:----:|:--------------------:|
+| `cast-item` | Casts the spell whenever it is left-clicked. | [Cast Item](Other-Data-Types#cast-items) | `false` |
+| `cast-items` | Same as above. | [Cast Item](Other-Data-Types#cast-items) List | `false` |
+| `left-click-cast-item` |  | [Cast Item](Other-Data-Types#cast-items) | `false` |
+| `left-click-cast-items` |  | [Cast Item](Other-Data-Types#cast-items) List | `false` |
+| `right-click-cast-item` |  | [Cast Item](Other-Data-Types#cast-items) | `false` |
+| `right-click-cast-items` |  | [Cast Item](Other-Data-Types#cast-items) List | `false` |
+| `consume-cast-item` | Casts the spell whenever it is consumed. Examples of these items are potions, food, etc. | [Cast Item](Other-Data-Types#cast-items) | `false` |
+| `consume-cast-items` | Same as above. | [Cast Item](Other-Data-Types#cast-items) List | `false` |
+| `cast-with-left-click` | Defines whether the spell is castable on left click with the cast item thereof or on the bound item. Default value is defined in `general.yml`. | Boolean | `false` |
+| `cast-with-right-click` | Defines whether the spell is castable on right-click with the cast item thereof. Default value is defined in `general.yml`. | Boolean | `false` |
+| `dance-cast-sequence` | A series of characters that represent actions for the dance-casting sequence. This isn't documented entirely because the feature is broken and unmaintained. | String | `false` |
+| `require-cast-item-on-command` | When true the player must be holding the cast item even when casting with the `/cast` command. | Boolean (def: `false`) | `false` |
+| `bindable` | Defines whether this spell can be bound on an item. There is a difference between cast item methods and items spells have been bound on. | Boolean (def: `true`) | `false` |
+| `bindable-items` | A list of items this spell can be bound to using the Bind Spell. Leaving this option undefined makes the spell bindable to all types of items. | [Cast Item](Other-Data-Types#cast-items) List | `false` |
+| `str-cant-bind` | String sent to the caster if the spell is not bindable (e.g. if `bindable` is defined as false) | [Rich Text](Expression#rich-text) | `true` |
+| `str-wrong-cast-item` | String sent to the caster if `require-cast-item-on-command` is set to true and they are not holding the cast item. Defaults to the value of `str-cant-cast`. | [Rich Text](Expression#rich-text) | `true` |
+| `spell-icon` | An item that represents this spell for the Spell Icon feature. | [[Magic Item String]] | `false` |
 
 
 
@@ -166,13 +168,15 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 ---
 ## Other Message Options:
 
-| Option | Description | Type | Default | Supports expressions |
-|:-------|:------------|:----:|:-------:|:--------------------:|
-| `str-cast-self` | String sent to the caster on the successful cast. | [Rich Text](Expression#rich-text) |  | `true` |
-| `str-cast-others` | String sent to the other players nearby. The range is defined by the `broadcast-range` option which, if not defined, will assume the value specified in `general.yml` instead. | [Rich Text](Expression#rich-text) |  | `true` |
-| `str-cant-cast` | String sent to the caster if the spell cannot be cast (e.g. if no target is found, etc.) | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
-| `str-wrong-world` | String sent to the caster if the world the caster is in is not defined in `restrict-to-worlds`. | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
-| `str-cast-start` | String sent to the caster on the successful cast. | [Rich Text](Expression#rich-text) |  | `true` |
-| `str-on-teach` | When a spell with this option set is taught with a TeachSpell, The `str-on-teach` is sent instead of the TeachSpell's `str-cast-target`. | [Rich Text](Expression#rich-text) |  | `true` |
+All options are of type [Rich Text](Expression#rich-text).
+
+| Option | Description |
+|:-------|:------------|
+| `str-cast-self` | String sent to the caster on the successful cast. |
+| `str-cast-others` | String sent to the other players nearby. The range is defined by the `broadcast-range` option which, if not defined, will assume the value specified in `general.yml` instead. |
+| `str-cant-cast` | String sent to the caster if the spell cannot be cast (e.g. if no target is found, etc.). Default value is defined in `general.yml`. |
+| `str-wrong-world` | String sent to the caster if the world the caster is in is not defined in `restrict-to-worlds`. Default value is defined in `general.yml`. |
+| `str-cast-start` | String sent to the caster on the successful cast. |
+| `str-on-teach` | When a spell with this option set is taught with a TeachSpell, The `str-on-teach` is sent instead of the TeachSpell's `str-cast-target`. |
 
 #### [**Back To Top**](#general-spell-options)
