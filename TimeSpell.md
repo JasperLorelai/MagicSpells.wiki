@@ -6,6 +6,16 @@ spell-class: ".instant.TimeSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 This spell changes the time of the world the caster is in. Spell Power does not affect this spell.
