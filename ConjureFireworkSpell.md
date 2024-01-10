@@ -6,6 +6,16 @@ spell-class: ".instant.ConjureFireworkSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `special` - Plays the effect at the dropped item's location.
