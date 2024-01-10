@@ -6,6 +6,16 @@ spell-class: ".instant.ItemProjectileSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `delayed` - Plays the effect at the projectile's location when the spell ends.
