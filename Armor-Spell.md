@@ -32,7 +32,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the entity receives damage
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `permanent` | Whether the armor is permanent, or temporary. If permanent, it will be removable, and if temporary, it will not be able to be taken off for the duration. | Boolean | `false` | `true` |
 | `replace` | Whether the conjured armor should replace any armor the caster currently has on. If this is not enabled, and there is ANY armor currently equipped, the spell will not be able to be cast. | Boolean | `false` | `true` |
-| `helmet` | The helmet to conjure to the player. Supports [[Magic Items]] and [[Cast-Items]] format. | String |  | `false` |
+| `helmet` | The helmet to conjure to the player. Supports [[Magic Item String]] and [[Magic Item Config]] format. | String |  | `false` |
 | `chestplate` | The chestplate to conjure to the player. | String |  | `false` |
 | `leggings` | The leggings to conjure to the player. | String |  | `false` |
 | `boots` | The boots to conjure to the player. | String |  | `false` |
