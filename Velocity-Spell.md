@@ -6,6 +6,16 @@ spell-class: ".instant.VelocitySpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `true` |
+
+
+
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `special` - Plays the effect at the target's location every tick as they jump.
@@ -15,9 +25,6 @@ spell-class: ".instant.VelocitySpell"
 # Description:
 
 Instant spell. A spell that sets your velocity upon the direction you are looking at. Spell power affects this spell.
-
-While not officially a targeted spell, VelocitySpell implements "TargetedEntitySpell" and "TargetedEntityFromLocationSpell", so it can
-be cast on entities through the use of other targeted spells.
 
 
 
