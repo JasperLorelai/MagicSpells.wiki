@@ -1,4 +1,6 @@
-**This section details the [`general.yml`](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/resources/general.yml) file and all the options within it.**
+# Configuration:
+
+This section details the [`general.yml`](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/resources/general.yml) file and all the options within it.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
@@ -10,9 +12,9 @@
 | `terminate-effectlib-instances` | Whether it should terminate all effectlib effect instances when the `effectlib-instance-limit` is reached, otherwise it just won't play further effectlib effects. | Boolean | `true` |
 | `enable-error-logging` | This will turn on or off the error logging feature. While on, any errors that occur will generate a file in an errors folder. You may want to turn this off if you run into a spell generating errors at incredibly fast speeds, as it can cause a massive amount of error files to pile up if you don't take care of the issue fast. | Boolean | `true` |
 | `enable-profiling` | Defines if MagicSpells should run the profiler tasks. | Boolean | `false` |
-| `error-log-limit` | Defaults to -1. If greater than 0, limits the total size of the errors folder to the specified file limit | Integer | `-1` |
-| `text-color` | The default color code for MagicSpells messages. | String | `3` |
-| `broadcast-range` | The range in blocks that certain string messages in spells should broadcast, such as str-cast-others. | Integer | `20` |
+| `error-log-limit` | Defaults to `-1`. If greater than `0`, limits the total size of the errors folder to the specified file limit | Integer | `-1` |
+| `text-color` | The default color code for MagicSpells messages. Follows [Minecraft Color Codes](https://minecraft.wiki/w/Formatting_codes#Color_codes) but without the `§` symbol prefix. | String | `3` |
+| `broadcast-range` | The range in blocks that certain string messages in spells should broadcast, such as `str-cast-others`. | Integer | `20` |
 | `effectlib-instance-limit` | It's the limit for effectlib effect instances. | Integer | `20000` |
 | `ops-have-all-spells` | Whether to give opped players all the spells in the game. | Boolean | `true` |
 | `default-all-perms-false` | Whether to negate all permissions by default so that you can set which ones you'd like to have given to all players yourself. | Boolean | `false` |
@@ -25,7 +27,7 @@
 | `reverse-bow-cycle-buttons` | Defines, if cycling spells while holding a bow, should function with reverse buttons - left to cycle, right to cast. | Boolean | `true` |
 | `cast-bound-bow-spells-from-offhand` | Disables casting triggered by shooting a bow in the offhand. | Boolean | `false` |
 | `bow-cycle-spells-sneaking` | Defines if bows should cycle spells while the player is sneaking instead. | Boolean | `true` |
-| `always-show-message-on-cycle` | The option to always show str-spell-change when cycling through spells. | Boolean | `false` |
+| `always-show-message-on-cycle` | The option to always show `str-spell-change` when cycling through spells. | Boolean | `false` |
 | `only-cycle-to-castable-spells` | This option determines whether the player will be able to scroll through all spells bound to that item, or only the ones that they know. | Boolean | `true` |
 | `spell-icon-slot` | Defines the slot where to display the spell icon on. | Integer | `-1` |
 | `allow-cast-with-fist` | This allows players to bind things to their fist. | Boolean | `false` |
@@ -33,18 +35,6 @@
 | `cast-with-right-click` | This option, if true, will force default casting to be done through right-clicking. | Boolean | `false` |
 | `cycle-spells-with-offhand-action` | Defines if MagicSpells should cycle spells with the offhand action instead. | Boolean | `false` |
 | `ignore-default-bindings` | Whether to ignore all set cast-item options in spells. | Boolean | `false` |
-| `ignore-cast-item-enchants` | If true, cast items will be used regardless of what enchantments are on them. If cast-item is a stick, all sticks will work, even if they have enchantments on them. | Boolean | `true` |
-| `ignore-cast-item-names` | Whether to ignore named cast items. If cast-item is a stick, all sticks, regardless of their name, will work. If disabled, you can use colored names to differentiate cast items. | Boolean | `false` |
-| `ignore-cast-item-amount` | Whether to ignore the number of cast items. | Boolean | `true` |
-| `ignore-cast-item-name-colors` | Whether to ignore the name colors of cast items. | Boolean | `false` |
-| `ignore-cast-item-breakability` | Whether to ignore the breakability of cast items. | Boolean | `true` |
-| `ignore-cast-item-color` | Whether to ignore the color of cast items. | Boolean | `true` |
-| `ignore-cast-item-potion-types` | Whether to ignore the potion types of cast items. | Boolean | `true` |
-| `ignore-cast-item-title` | Whether to ignore the book title of cast items. | Boolean | `true` |
-| `ignore-cast-item-author` | Whether to ignore the book author of cast items. | Boolean | `true` |
-| `ignore-cast-item-lore` | Whether to ignore the lore of cast items. | Boolean | `true` |
-| `ignore-cast-item-custom-model-data` | Whether to ignore the custom model data of cast items. | Boolean | `true` |
-| `ignore-cast-item-durability` | A list of [Materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to ignore durability on when looking at cast items. | String List | |
 | `check-world-pvp-flag` | Whether to check if PVP is enabled in a world before harming another player. | Boolean | `true` |
 | `check-scoreboard-teams` | Defines if MagicSpells should check for scoreboard teams friendly fire before while looking for a target. | Boolean | `false` |
 | `show-str-cost-on-missing-reagents` | Defines if MagicSpells should send info of missing reagents. | Boolean | `true` |
@@ -54,7 +44,7 @@
 | `cast-on-animate` | Defines if MagicSpells cast items should activate on arm animation instead of real clicks. | Boolean | `false` |
 | `use-exp-bar-as-cast-time-bar` | Whether to use the exp bar as a cast time bar. When waiting for a cast time to go through, the bar will slowly move from left to right as if being filled with exp. It will revert to its normal state after the spell has been cast. | Boolean | `true` |
 | `cooldowns-persist-through-reload` | Whether to force cooldowns to remain as they were through a reload of the plugin. | Boolean | `true` |
-| `entity-names` | Documented below. | String List |  |
+| `entity-names` | [Documented below.](#entity-names) |  |  |
 | `sound-on-cooldown` | Defines the sound to be played when a spell fails to be casted because of active cooldown. | String |  |
 | `sound-missing-reagents` | Defines the sound to be played when a spell fails to be casted because of missing reagents. | String |  |
 | `str-unknown-spell` | The string message sent if a player attempts to cast a spell they don't know. | [Rich Text](Expression#rich-text) | `"You do not know a spell with that name."` |
@@ -77,7 +67,28 @@
 | `enable-dance-casting` | Defines if dance casting should be enabled. | Boolean | `true` |
 | `enable-logging` | Defines if the MagicSpells logger should be enabled - the logger writes to log files in root. | Boolean | `false` |
 
-**The section below is a list of `entity-names`. They are used in strings to represent names of entities by default.**
+
+## Cast Item Configuration:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `ignore-cast-item-enchants` | If true, cast items will be used regardless of what enchantments are on them. If cast-item is a stick, all sticks will work, even if they have enchantments on them. | Boolean | `true` |
+| `ignore-cast-item-names` | Whether to ignore named cast items. If cast-item is a stick, all sticks, regardless of their name, will work. If disabled, you can use colored names to differentiate cast items. | Boolean | `false` |
+| `ignore-cast-item-amount` | Whether to ignore the number of cast items. | Boolean | `true` |
+| `ignore-cast-item-name-colors` | Whether to ignore the name colors of cast items. | Boolean | `false` |
+| `ignore-cast-item-breakability` | Whether to ignore the breakability of cast items. | Boolean | `true` |
+| `ignore-cast-item-color` | Whether to ignore the color of cast items. | Boolean | `true` |
+| `ignore-cast-item-potion-types` | Whether to ignore the potion types of cast items. | Boolean | `true` |
+| `ignore-cast-item-title` | Whether to ignore the book title of cast items. | Boolean | `true` |
+| `ignore-cast-item-author` | Whether to ignore the book author of cast items. | Boolean | `true` |
+| `ignore-cast-item-lore` | Whether to ignore the lore of cast items. | Boolean | `true` |
+| `ignore-cast-item-custom-model-data` | Whether to ignore the custom model data of cast items. | Boolean | `true` |
+| `ignore-cast-item-durability` | A list of [Materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to ignore durability on when looking at cast items. | String List | |
+
+
+## Entity Names:
+
+The section below is a list of `entity-names`. They are used in strings to represent names of entities by default.
 ```yml
 entity-names:
     zombie: an ugly zombie
