@@ -6,6 +6,16 @@ spell-class: ".targeted.ConversationSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Opens a chat prompt that can be used to store the target's response in a variable. This is a targeted spell, so remember to use `target-self: true` to capture the caster's response instead.
