@@ -6,6 +6,16 @@ spell-class: ".targeted.SpawnEntitySpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `true` |
+
+
+
 # Description:
 
 Spawns an entity at the targeted location.
