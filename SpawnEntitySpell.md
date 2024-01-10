@@ -19,12 +19,12 @@ Spawns an entity at the targeted location.
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `entity` |  | [[Entity Data]] config section |  | `false` |
-| `main-hand` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
-| `off-hand` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
-| `helmet` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
-| `chestplate` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
-| `leggings` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
-| `boots` |  | [Magic Item in string form](Cast-Items) | `air` | `false` |
+| `main-hand` |  | [[Magic Item String]] | `air` | `false` |
+| `off-hand` |  | [[Magic Item String]] | `air` | `false` |
+| `helmet` |  | [[Magic Item String]] | `air` | `false` |
+| `chestplate` |  | [[Magic Item String]] | `air` | `false` |
+| `leggings` |  | [[Magic Item String]] | `air` | `false` |
+| `boots` |  | [[Magic Item String]] | `air` | `false` |
 | `main-hand-drop-chance` |  | Float | `0` | `true` |
 | `off-hand-drop-chance` |  | Float | `0` | `true` |
 | `helmet-drop-chance` |  | Float | `0` | `true` |
