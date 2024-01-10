@@ -59,7 +59,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `broadcast-range` | Distance that spells messages are broadcast from the casting player to other players nearby. This option overwrites the default range specified in your `general.yml` file. | Integer | Defined in `general.yml` | `true` |
 | `effects` | Configuration section for [[Spell Effects]]. | Config section |  | `false` |
 | `cost` | A string list of [reagents](Other-Data-Types#reagents) required for the spell to be cast. | String List |  | `false` |
-| `str-cost` | String that gets displayed under Cost on the Help spell. | [Rich Text](Expression#rich-text) |  | `false` |
+| `str-cost` | String that gets displayed under Cost on the Help spell. | [Rich Text](Expression#rich-text) |  | `true` |
 | `str-missing-reagents` | String sent to the caster if the caster does not have the reagents required for the spell to cast successfully. | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
 | `cooldown` | Defines in seconds and it is applied post cast. You can even apply a random cooldown from a range using the format: `min-max` (e.g. `0-5`). It can be modified using the `cooldown` modifier action and the [[Modify Cooldown spell]]. `general.yml` includes an option that defines whether the cooldown is reset on plugin reload. It can also be reset using the command `/ms resetcd`. | Float | `0` | `false` |
 | `server-cooldown` | Same as above but the cooldown is applied to everyone on the cast. Doesn't support ranged cooldown. | Float | `0` | `false` |
