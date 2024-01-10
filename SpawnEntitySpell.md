@@ -39,7 +39,7 @@ Spawns an entity at the targeted location.
 | `retarget-range` |  | Double | `50` | `true` |
 | `location` | Location where the mob should be spawned. May be: `casteroffset:<y>`, `offset:<y>`, `caster`, `target`, `focus` (for a target location spell, the location will be the target), or `random` (will spawn the mob randomly in a radius determined by spell power). | String | `target` | `true` |
 | `nameplate-text` |  | [Rich Text](Expression#rich-text) |  | `true` |
-| `no-ai` |  | Boolean  `false` |
+| `no-ai` |  | Boolean | `false` |
 | `gravity` | Defines if the mob should obey gravity. | Boolean | `true` | `true` |
 | `remove-ai` | Defines if the mob's ai be removed on spawn. | Boolean | `false` | `true` |
 | `invulnerable` | **Since Beta 13.** When true, makes the entity invulnerable to all kinds of damage. | Boolean | `false` | `true` |
