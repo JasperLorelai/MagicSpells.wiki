@@ -27,7 +27,7 @@ A spell throws an item like a projectile, for example, throwing a block of ice a
 
 | Option | Description | Type | Default | Support expressions |
 |:-------|:------------|:----:|:-------:|:-------------------:|
-| `item` | Type of the item. | [Magic Item in string format](Cast-Items) | `"iron_sword"` | `true` |
+| `item` | Type of the item. | [[Magic Item String]] | `"iron_sword"` | `true` |
 | `spell-delay` | Delay before casting the spell-on-delay. | Integer | `40` | `true` |
 | `pickup-delay` | Delay before entities can pick up the item. | Integer | `100` | `true` |
 | `remove-delay` | Delay before the item is removed. | Integer | `100` |   |
