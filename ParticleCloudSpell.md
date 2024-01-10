@@ -25,7 +25,7 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 | `dust-color` | Redstone color. | [Color](Other-Data-Types#color) | `"#FF0000"` | `true` |
 | `color` | Potion color. | Integer - hex color | `0xFF0000` | `true` |
 | `wait-time-ticks` | Wait time ticks. | Integer | `10` | `true` |
-| `duration-ticks` | Duration ticks. | Integer  `60` | `true` |
+| `duration-ticks` | Duration ticks. | Integer | `60` | `true` |
 | `duration-ticks-on-use` | Duration ticks on use. | Integer | `0` | `true` |
 | `reapplication-delay-ticks` | Reapplication delay ticks. | Integer | `60` | `true` |
 | `radius` | Radius of the cloud. | Float | `5` | `true` |
