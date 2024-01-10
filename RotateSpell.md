@@ -6,6 +6,16 @@ spell-class: ".targeted.RotateSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Rotates the target's yaw or pitch by a specified amount. Other options allow the caster to make the target face them and vice versa.
