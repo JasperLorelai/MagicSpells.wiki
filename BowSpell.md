@@ -25,9 +25,9 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | String List of [Rich Text](Expression#rich-text) |  | `false` |
-| `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | [Rich Text](Expression#rich-text) |  | `false` |
-| `disallowed-bow-names` | When defined, any bows with names contained in this list cannot trigger the bow spell. | String List of [Rich Text](Expression#rich-text) |  | `false` |
+| `bow-names` | When defined, only bows with names contained in this list can trigger the bow spell. | String List of [Formatted Text](Expression#formatted-text) |  | `false` |
+| `bow-name` | When defined, only bows with names that match this value exactly can trigger the bow spell. | [Formatted Text](Expression#formatted-text) |  | `false` |
+| `disallowed-bow-names` | When defined, any bows with names contained in this list cannot trigger the bow spell. | String List of [Formatted Text](Expression#formatted-text) |  | `false` |
 | `can-trigger` |  | [Target list](Valid-Target-List#mixed) | `"players"` | `false` |
 | `bow-items` | When defined, only bows that match one of the listed items (using the [[Cast Items]] format) can trigger the spell. | String List |  | `false` |
 | `ammo-items` | When defined, only ammo (items used to fire a projectile) that match one of the listed magic items can trigger the spell. | String List |  | `false` |
@@ -41,8 +41,8 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `require-bind` | Requires bow spell to be bound to be cast. | Boolean | `false` | `false` |
 | `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | Boolean | `true` | `true` |
 | `deny-offhand` | If `true`, the bow spell will not be cast if the arrow is being shot from a bow in the offhand. | Boolean | `false` | `true` |
-| `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | Boolean  `false` | `true` |
-| `use-bow-force` | Uses the bow's force when shot as the power for the spells being cast. 0 force translates to 0 power; 1 force translates to 1 power. Spells by default have 1 power. | Boolean  `true` | `true` |
+| `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | Boolean | `false` | `true` |
+| `use-bow-force` | Uses the bow's force when shot as the power for the spells being cast. 0 force translates to 0 power; 1 force translates to 1 power. Spells by default have 1 power. | Boolean | `true` | `true` |
 | `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | Boolean | `true` | `true` |
 | `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0 to 1 | Boolean | `0` | `true` |
 | `maximum-force` | Maximum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0 to 1 | Boolean | `1` | `true` |
