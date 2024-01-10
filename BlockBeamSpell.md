@@ -26,7 +26,7 @@ A ranged mechanic shoots in a line that travels instantly to its end destination
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `block-type` | Block used in the beam. Must be a [magic item in string form](Cast-Items). | String | `"stone"` | `false` |
+| `block-type` | Item used in the beam. | [[Magic Item String]] | `"stone"` | `false` |
 | `relative-offset` | Modifies the start location of the beam by the defined vector. | [Vector](Other-Data-Types#vector) | `"0,0.5,0"` | Depends on vector format. |
 | `target-relative-offset` | Modifies the entity target location of the beam by the defined vector. | [Vector](Other-Data-Types#vector) | `"0,0.5,0"` | Depends on vector format. |
 | `remove-delay` | Delay before removing the blocks | Integer | `40` | `true` |
