@@ -17,7 +17,7 @@ recipes:
 |--------|-------------|
 | `type` | See [Recipe types below](#recipe-types). |
 | `group` | A string. This can be used to group recipes in the Recipe Book. For example, all dye recipes are grouped. |
-| `result` | Magic Item in [string](Cast-Items) or [configuration](Magic-Items) format. |
+| `result` | [[Magic Item String]] or [[Magic Item Config]] |
 | `quantity` | Quantity of the result. |
 | `namespace-key` | This key is a string which makes the recipe unique from all other recipes. It has to be lowercase. |
 
@@ -122,7 +122,7 @@ ingredient:
 
 ## Items:
 
-Accepts [Magic Items in string format](Cast-Items) and [Magic Item in configuration format](Magic-Items).
+Accepts [[Magic Item String]] and [[Magic Item Config]].
 
 ### Singular:
 
@@ -139,7 +139,7 @@ ingredient: 'stick{name: "<gold>Magic Twig"}'
 
 ### List:
 
-Example of an ingredient which may be a stick named "Magic Twig", **colored gold or red**.
+An example of an ingredient may be a stick named "Magic Twig", **colored gold or red**.
 ```yml
 type: stonecutter
 # 
