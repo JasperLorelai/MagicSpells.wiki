@@ -6,6 +6,16 @@ spell-class: ".targeted.DotSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `delayed` - Plays the effect at the target's location every damage interval.
