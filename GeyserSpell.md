@@ -6,6 +6,16 @@ spell-class: ".targeted.GeyserSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Targeted spell. Create a block geyser that shoots your enemy into the air.
