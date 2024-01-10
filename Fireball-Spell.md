@@ -6,6 +6,16 @@ spell-class: ".targeted.FireballSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `false` |
+| `entity_from_location` | `true` |
+
+
+
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `projectile` - Plays the effect at the fireball's position.
