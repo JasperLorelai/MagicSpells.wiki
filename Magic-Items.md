@@ -1,125 +1,62 @@
-Magic Items can be defined in any spell file, but they can also be defined in `general.yml`. This lets you use the same item in multiple places throughout the plugin's configuration without having to define the full [[Cast Items]] format every time.
+# Description:
 
-If you want to define general magic items, the options for it can be found [here](Magic-Items#general-configuration-options). You can define it under the `magic-items` configuration section in `general.yml` or any spell file.
+* Predefined Magic Items can be defined in any spell file, but they can also be defined in `general.yml`. This lets you use the same item configuration in multiple places throughout the plugin without having to write the same full item multiple times.
+* You can pre-define them under the `magic-items` configuration section:
 ```yml
 magic-items:
-    <internal name>:
+    <internal name>: . . .
+        . . .
 ```
-
-You can give yourself magic items using the `/ms magicitem` command.
-
-
-
-# Formats:
-
-## String Format:
-
-You can put a [[Cast Items]] configuration (string) to predefine a magic item. **Note that since Beta 13** the material name could be a different magic item's name you can extent options from.
-
+* Aside from spells like [[ConjureSpell]], you can give yourself predefined magic items using the `/ms magicitem` command.
+* You can define them with:
+### [[Magic Item String]]:
 ```yml
 magic-items:
-    <internal name>: 'stone{itemData, itemData, ...}'
+    golden_stick: 'stick{name: "<gold>Golden Stick"}'
 ```
-
-
-## Config Format:
-
+### [[Magic Item Config]]:
 ```yml
 magic-items:
-    <internal name>:
-        # This is where the options go.
-        name: "..."
-        lore:
-            - line 1
-            - line 2
-            - ...
-```
-
-
-## Spigot's ItemStack Serialization Format:
-
-If you want to use Spigot's ItemStack serialization then the specification can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can also generate magic items as ItemStack objects from handheld items using the [[Item Serialize Spell]].
-
-The configuration will go like this:
-```yml
-magic-items:
-    <internal name>:
-        type: "external::spigot"
-        data:
-            # This is where the options go.
+    golden_stick:
+        type: stick
+        name: "<gold>Golden Stick"
+        # . . .
 ```
 
 
 
-# Formatting:
-
-Certain options support formatting codes, using the format `&<formatting code>`. The formatting codes can be found [here](https://minecraft.gamepedia.com/Formatting_codes). Hex color codes are also supported, by substituting `#RRGGBB` for `<formatting code>`.
-Examples: `&c`, `&#66ff00`.
-
-When options specify a format, arguments indicated with angle brackets (`<>`) are required. Optional arguments are indicated with square brackets (`[]`); when specifying an optional argument, all arguments prior to it must be specified.
-
-* **Note:** Magic items (names, lore, book pages) can now make use of the MiniMessage format. Documentation about the MiniMessage format can be found [here](https://docs.adventure.kyori.net/minimessage/)!
-
-
-
-# General Configuration Options:
-
-| Option | Description | Variable Type | Default |
-|--------|-------------|---------------|---------|
-| `type` | Material name, as listed [here](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary). As mentioned above, `type` can also be the string "`external::spigot`" to serialise the item from an ItemStack YAML object defined in `data`. This option is required either way. | String | - |
-| `name` | The display name for the item. Supports color codes. You can't parse variables using the `%var` parameters on the item directly, but if this item is an item option on a [[Menu Spell]], they will be parsed. | String | - |
-| `amount` | The amount of the item. | Integer | 1 |
-| `lore` | A list of strings representing the item's lore. Its capabilities are the same as above. | List | - |
-| `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | List | - |
-| `custom-model-data` | The item's custom model data. | Integer | 0 |
-| `hide-tooltip` | Defines whether all the item's flags should be hidden. | Boolean | false |
-| `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | false |
-| `repair-cost` | The item's repair cost. | Integer | 0 |
-| `unbreakable` | Whether the item is unbreakable. | Boolean | false |
-| `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | List | - |
-| `ignored-attributes` | As defined [here](Magic-Items#ignored-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
-| `blacklisted-attributes` | As defined [here](Magic-Items#blacklisted-attributes). Can also be defined when using [Spigot's ItemStack serialization format](Magic-Items#spigots-itemstack-serialization-format). | List | - |
-| `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String | - |
-| `strict-enchants` | **Since Beta 13.** When false, enchantments other than those specified on the magic item no longer cause the match to fail. | Boolean | true |
-| `strict-enchant-level` | **Since Beta 13.** With false, items being matched require at least the level of enchantments specified on the magic item, rather than the exact level. | Boolean | true |
-| `strict-durability` | **Since Beta 13.** When false, the magic item requires at least the specified durability, instead of exactly the same amount. | Boolean | true |
-| `strict-block-data` | **Since Beta 13.** When false, the magic item uses `BlockData#matches` instead of strict equality. | Boolean | true |
-
-
+# Attributes:
 
 ## Ignored Attributes:
 
-Magic items can sometimes be used as item filters, such as in [modifiers conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example:
+Magic items can sometimes be used as item filters, such as in [modifier conditions](Magic-Items#modifiers) and [passive triggers](Magic-Items#passive-triggers). Options that have been explicitly defined (and in the case of lists, not empty) are used when comparing an item matches a magic item. If the item has an attribute that differs from what is defined in an option, the item does not match the magic item. Options listed in `ignored-attributes` are ignored in this comparison. For example, the following item would match any stone sword with 20 durability damage, ignoring any other attribute.
 ```yml
 magic-items:
     broken-sword:
         type: "stone_sword"
         durability: 20
 ```
-
-Would match any stone sword with 20 durability damage, ignoring any other attribute. However,
+However, the following would match any sword, regardless of durability.
 ```yml
 magic-items:
     broken-sword:
         type: "stone_sword"
         durability: 20
         ignored-attributes:
-            - DURABILITY
+            - durability
 ```
-
-Would match any stone sword, regardless of durability damage.
 
 
 ## Blacklisted Attributes:
 
-Similar to `ignored-attributes`, except that any option defined in `blacklisted-attributes` is not allowed to exist on an item when it is compared to a magic item. For example:
+Similar to `ignored-attributes`, except that any option defined in `blacklisted-attributes` is not allowed to exist on an item when it is compared to a magic item. For example, the following would match any redstone item, regardless of name, lore or enchantments.
 ```yml
 magic-items:
     redstone-cost:
         type: "redstone"
 ```
 
-Would match any redstone item, regardless of name, lore or enchantments. However,
+However, the following would only match redstone items that do **not** have a custom name, lore or enchantments.
 ```yml
 magic-items:
     redstone-cost:
@@ -130,200 +67,11 @@ magic-items:
             - enchants
 ```
 
-Would only match redstone items that do **not** have a custom name, lore or enchantments.
-
-
-## Specific Configuration Options:
-
-### Items with Durability:
-
-| Option | Description |
-|---|---|
-| `durability` | The item's durability damage; items with full durability have a damage of 0. |
-
-```yml
-magic-items:
-    dull-blade:
-        type: "stone_sword"
-        name: "&8Dull Blade"
-        durability: 20
-```
-
-
-### Potions:
-
-| Option | Description | Variable Type |
-|---|---|---|
-| `potion-effects` | A string list of status effects from. Format: `<potion effect type> (level) [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
-| `potion-color` | Color (hex code) of the potion. | String |
-| `potion-data` | Base potion data of the potion. Format: `<potion type> [extended/upgraded]`. A list of potion types can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary). | String |
-
-```yml
-magic-items:
-    healing-potion:
-        type: "splash_potion"
-        name: "&#66ff00Healing Potion"
-        potion-color: "66ff00"
-        potion-effects:
-            - "regeneration 1 100 false"
-            - "instant_health 1 0"
-```
-
-
-### Suspicious Stew:
-
-| Option | Description | Variable Type |
-|---|---|---|
-| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
-
-```yml
-magic-items:
-    healing-stew:
-        type: "suspicious_stew"
-        name: "&aHealing Stew"
-        potion-effects:
-            - "regeneration 100"
-```
-
-
-### Firework Stars:
-
-| Option | Description | Variable Type | Default |
-|---|---|---|---|
-| `firework-type` | Type of the firework, as defined [here](https://jd.papermc.io/paper/1.20/org/bukkit/FireworkEffect.Type.html#enum-constant-summary). | String | - |
-| `trail` | Should the firework have a trail? | Boolean | false |
-| `flicker` | Should the firework flicker? | Boolean | false |
-| `colors` | Colors (hex codes) of the firework, separated by a comma. | String | - |
-| `fade-colors` | Fade colors (hex codes) of the firework, separated by a comma. | String | - |
-
-```yml
-magic-items:
-    sun-firework-star:
-        type: "firework_star"
-        name: "&eSun Firework Star"
-        trail: true
-        flicker: false
-        colors: "FFE484, FFCC33, FC9601"
-        fade-colors: "B72C3C, D14009"
-```
-
-
-### Fireworks:
-
-| Option | Description | Variable Type | Default |
-|---|---|---|---|
-| `firework-effects` | Firework effects of the rocket. Format: `<type> <trail> <flicker> <colors> [fade-colors]`. | List | - |
-| `power` | Power of the firework rocket (0 - 128). | Integer | 0 |
-
-```yml
-magic-items:
-    sun-firework:
-        type: "firework_rocket"
-        name: "&rFirework - &ESun"
-        power: 2
-        firework-effects:
-            - "ball_large true false FFE484,FFCC33,FC9601 B72C3C,D14009"
-            - "ball false false B72C3C,D14009"
-```
-
-### Leather Armor:
-
-| Option | Description | Variable Type |
-|---|---|---|
-| `color` | Color (hex code) of the leather armor. | String |
-
-```yml
-magic-items:
-    bloodied-vest:
-        type: "leather_chestplate"
-        name: "&#8A0303Bloodied Vest"
-        color: "8A0303"
-```
-
-
-### Skulls:
-
-You can use this website to find these values from a username: https://mineskin.org/
-| Option | Description |
-|---|---|
-| `skull-owner` | The name of the skull's owner. Must be defined if `uuid` is not defined for texture to apply. |
-| `uuid` | The UUID of the skull owner. Must be defined if `skull-owner` is not defined for texture to apply. |
-| `texture` | The skull's texture. |
-| `signature` | The signature for the skull's texture. |
-
-```yml
-magic-items:
-    jeb-head:
-        type: "player_head"
-        skull-owner: "jeb_"
-        uuid: "853c80ef-3c37-49fd-aa49-938b674adae6"
-        texture: "ewogICJ0aW1lc3RhbXAiIDogMTYxMzkzOTQ5NTg2NCwKICAicHJvZmlsZUlkIiA6ICI4NTNjODBlZjNjMzc0OWZkYWE0OTkzOGI2NzRhZGFlNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJqZWJfIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdmZDliYTQyYTdjODFlZWVhMjJmMTUyNDI3MWFlODVhOGUwNDVjZTBhZjVhNmFlMTZjNjQwNmFlOTE3ZTY4YjUiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU3ODZmZTk5YmUzNzdkZmI2ODU4ODU5ZjkyNmM0ZGJjOTk1NzUxZTkxY2VlMzczNDY4YzVmYmY0ODY1ZTcxNTEiCiAgICB9CiAgfQp9"
-        signature: "XWHSTMXVrh2GWxJx8PX0kedO4t7SS6zpg7aTcslbo4WzKXufuE8DiO61sQm0LbQhMmrP9Zw9jCbkKtYtsruddC+jc5FYbHbpU9+dXLSJ2rWfAHRDbcw6IfrjyAEYPB3IyhoCPGaOitQrGoWIINvdYiipXbPOA3KuOBYdvsLSu30QTtVdujQ/RMCXrA6SIk1YeoVhsztjbWNnzevTe/C2WTSyVFYHNm618HudZbNM2qbDLwOMu0Ddzla+pf9roT3V0jZstStldIptZMOooIUmr57MfIZ6MQ8/76ZSBeaM/KDZu4w3VmyN18sTY+jDWzVm7onw+O3H3FRmJe0oWAofqoA3CoYH52YrkYSsCRo4CDojcX8SXv9DzsudAPnSL3gZ69LKP8VCqRY75TroclFMmptseS57yV9aJCAlFsccstveilefpCSUrVUoM8g/gzhuZwrQCBsVKlzVEQAcwvagxckHj2VqFHBrLoKrJDlG1ZFfHw9qMYvRkEnpHjlvV/CaVchWTeJ4MLt7xuGQM4CbldQELwl6ApwvWNvKLn3uPMJmyrAci3bZHIao9txXbRyn5M2EYMw1ftjDhAqrY982LkDK1WBcFgzTvzhlvBiLHbwLAjGUmdpBYKHfj2c4YPRz8wpnlvhwup81nDta90Lk+a6M1wXpj/V14FxNdWmypww="
-```
-
-
-### Written Books:
-
-| Option | Description | Variable Type |
-|---|---|---|
-| `title` | Book title. | String |
-| `author` | Book author. | String |
-| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. Supports multi-line strings, a built-in feature of YAML, as mentioned [here](https://yaml-multiline.info/)). | List |
-
-
-```yml
-magic-items:
-    rule-book:
-        type: "written_book"
-        title: "&4Rule Book"
-        author: "&cAdmin"
-        pages:
-          - "Read the rules, they are important."
-          - "This is page two. It has more rules on it."
-          - |
-            This is page three.
-            It has multiple lines.
-
-            Here's another line.
-```
-
-
-### Banners:
-
-| Option | Description |
-|---|---|
-| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://jd.papermc.io/paper/1.20/org/bukkit/block/banner/PatternType.html#enum-constant-summary) for valid banner patterns, and [here](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". |
-
-
-```yml
-magic-items:
-    pillager-banner:
-        type: "white_banner"
-        patterns:
-            - "rhombus_middle cyan"
-            - "stripe_bottom light_gray"
-            - "stripe_center gray"
-            - "stripe_middle black"
-            - "half_horizontal light_gray"
-            - "circle_middle light_gray"
-            - "border black"
-    pillager-banner-short:
-        type: "white_banner"
-        patterns:
-            - "mr cyan"
-            - "bs light_gray"
-            - "cs gray"
-            - "ms black"
-            - "hh light_gray"
-            - "mc light_gray"
-            - "bo black"
-```
-
 
 
 # Uses:
 
-In most cases where magic items can be specified, usage of the inline [[Cast Items]] format is also supported. Some major uses of magic items are shown below.
+In most cases where magic items can be specified, usage of the inline [[Magic Item String]] format is also supported. Some major uses of magic items are shown below.
 
 
 ## Reagent Costs:
