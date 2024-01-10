@@ -6,6 +6,16 @@ spell-class: ".targeted.ShadowstepSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Teleports the caster to the target.
