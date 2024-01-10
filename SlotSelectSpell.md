@@ -6,6 +6,16 @@ spell-class: ".targeted.SlotSelectSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 This is a targeted spell that forces the target to select the slot configured by the options below.
