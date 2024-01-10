@@ -6,6 +6,16 @@ spell-class: ".targeted.ParseSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 This spell is used to edit a string variable.
