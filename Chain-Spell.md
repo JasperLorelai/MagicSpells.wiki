@@ -6,6 +6,16 @@ spell-class: ".targeted.ChainSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `true` |
+
+
+
 # Description:
 
 A targeted spell that will bounce from target to target.
