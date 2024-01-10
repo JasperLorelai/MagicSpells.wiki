@@ -12,6 +12,16 @@ spell-class: ".targeted.SummonSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `true` |
+
+
+
 # Description:
 
 This spell teleports players. If spell cast arguments are passed either with [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args), the player whose username is passed as the first argument will be teleported to the caster. If no arguments are passed, then the caster has to target a sign block with the username of a player that should be teleported to the sign.
