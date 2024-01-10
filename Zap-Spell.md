@@ -6,6 +6,16 @@ spell-class: ".targeted.ZapSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 A targeted spell that instantly breaks the block the caster is looking at.
