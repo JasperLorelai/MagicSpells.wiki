@@ -6,6 +6,16 @@ spell-class: ".targeted.CrippleSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 A targeted spell that prevents the target from moving. It's a potion effect spell with fewer lines and specifically for slowness effect
