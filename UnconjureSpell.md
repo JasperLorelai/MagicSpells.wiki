@@ -16,7 +16,7 @@ Removes specified items from the caster's inventory including the hovered item.
 
 | Option | Description |
 |:-------|:------------|
-| `items` | A string list of items written using the [[Cast Items]] format that should be unconjured. Quantity can be specified by separating it by a space from the item to make it match against stacks instead. |
+| `items` | A string list of items written using the [[Magic Item String]] format that should be unconjured. Quantity can be specified by separating it by a space from the item to make it match against stacks instead. |
 
 
 
