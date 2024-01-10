@@ -41,8 +41,8 @@ This spell opens a menu with player heads of the current online players. Spells 
 | `spell-on-sneak-left` | Same as above, but for sneak left click. | String |  | `false` |
 | `spell-on-sneak-right` | Same as above, but for sneak right click. | String |  | `false` |
 | `player-modifiers` | If these [[modifiers]] don't pass, the player won't be shown in the menu. | String List |  | `false` |
-| `previous-page-item` | **Since Beta 13.** [Magic Item in string form](Cast-Items) for the "previous page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Previous Page</gold>"}'` | `false` |
-| `next-page-item` | **Since Beta 13.** [Magic Item in string form](Cast-Items) for the "next page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Next Page</gold>"}'` | `false` | 
+| `previous-page-item` | **Since Beta 13.** [Magic Item](Magic-Item-String) for the "previous page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Previous Page</gold>"}'` | `false` |
+| `next-page-item` | **Since Beta 13.** [Magic Item](Magic-Item-String) for the "next page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Next Page</gold>"}'` | `false` | 
 
 
 
