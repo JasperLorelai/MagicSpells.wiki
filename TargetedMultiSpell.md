@@ -1,8 +1,19 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedMultiSpell.java)
 
+> This spell extends its options from [[Instant Spell]].
 ```yml
 spell-class: ".TargetedMultiSpell"
 ```
+
+
+
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `true` |
+| `entity_from_location` | `true` |
 
 
 
