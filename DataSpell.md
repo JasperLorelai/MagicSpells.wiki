@@ -6,6 +6,16 @@ spell-class: ".targeted.DataSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Fetches a specific data element and places it in a variable. Only players can cast this spell. **Since Beta 13** non-players can cast it too if the variable is of a "global" type.
