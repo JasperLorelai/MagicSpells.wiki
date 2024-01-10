@@ -1,5 +1,6 @@
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/ExternalCommandSpell.java)
 
+> This spell extends its options from [[Instant Spell]].
 ```yml
 spell-class: ".ExternalCommandSpell"
 ```
@@ -9,6 +10,16 @@ spell-class: ".ExternalCommandSpell"
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `disabled` - Plays the effect at the caster's position after all commands in `command-to-execute-later` are executed.
+
+
+
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
 
 
 
