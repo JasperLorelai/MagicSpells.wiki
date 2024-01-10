@@ -6,6 +6,16 @@ spell-class: ".targeted.ForcetossSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Targeted entity spell that throws your opponent away from the caster (or towards if negative force is used).
