@@ -6,6 +6,16 @@ spell-class: ".instant.BeamSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `true` |
+| `entity_from_location` | `true` |
+
+
+
 # [Spell Effect Positions](Spell-Effects#effect-positions):
 
 * `disabled` - Plays the effect at the block the beam collided on.
