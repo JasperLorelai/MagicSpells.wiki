@@ -38,7 +38,7 @@ Totem spell spawns an armor stand which can pulse spells.
 | `max-distance` | The maximum amount of blocks the player can be from their totem before it vanishes. | Double | `30` | `true` |
 | `allow-caster-target` | Whether the caster should be able to target the totem with his spells. | Boolean | `false` | `true` |
 | `marker` | When set to true the armor stand's hitbox is set to 0 and the interaction with it is disabled. | Boolean | `false` | `true` |
-| `gravity` | Should gravity be applied to the armor stand? | Boolean  `false` | `true` |
+| `gravity` | Should gravity be applied to the armor stand? | Boolean | `false` | `true` |
 | `visible` | Should the armor stand be visible? | Boolean | `true` | `true` |
 | `targetable` | Should the armor stand be targetable? | Boolean | `true` | `true` |
 | `totem-name-visible` | This toggles the visibility of the custom name - in case the totem is named for targeting purposes (modifiers). | Boolean | `true` | `true` |
