@@ -18,7 +18,6 @@
 * [[Spell Effects]]
 * [[Variables]]
 * [[Magic Items]]
-* [[Cast Items]]
 * [[Custom Recipes]]
 * [[Entity Data]]
 
