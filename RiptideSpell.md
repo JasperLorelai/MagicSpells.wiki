@@ -6,6 +6,16 @@ spell-class: ".targeted.RiptideSpell"
 
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `true` |
+| `location` | `false` |
+| `entity_from_location` | `false` |
+
+
+
 # Description:
 
 Causes the entity to play the Riptide animation for a specified duration of time.
