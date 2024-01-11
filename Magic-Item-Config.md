@@ -96,8 +96,9 @@ magic-items:
 | Option | Description | Type |
 |:-------|:------------|:----:|
 | `potion-effects` | A string list of status effects from. Format: `<potion effect type> [level] [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
-| `potion-color` | Color (hex code) of the potion. | String |
-| `potion-data` | Base potion data of the potion. Format: `<potion type> [extended/upgraded]`. A list of potion types can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary). | String |
+| **Before Beta 14:** `potion-color`<br>**Since Beta 14:** `color` | Color (hex code) of the potion. | String |
+| `potion-data` | **Before Beta 14.** [Potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary) of the item. It may be followed up by `extended` or `upgraded` keywords. | String |
+| `potion-type` | **Since Beta 14.** | [Potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary) |
 
 ```yml
 magic-items:
