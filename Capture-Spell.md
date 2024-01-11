@@ -28,11 +28,17 @@ A targeted spell that allows the caster to capture a mob and a Mob Egg is droppe
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `item-name` | The name of the spawned item. Use `%name%` to fill in the entity's name from the `entity-names` option in `general.yml`. | [Rich Text](Expression#rich-text) |  |
-| `item-lore` | The lore (tooltip) of the spawned item. Use `%name%` to fill in the entity's name from the `entity-names` option in `general.yml`. | [Rich Text](Expression#rich-text) List |  |
+| `item-name` | The name of the spawned item. | [Rich Text](Expression#rich-text) |  |
+| `item-lore` | The lore (tooltip) of the spawned item. | [Rich Text](Expression#rich-text) List |  |
 | `gravity` | Whether gravity should be enabled | Boolean | `true` |
 | `add-to-inventory` | Whether to add the egg to the caster's inventory rather than dropping it on the ground. | Boolean | `false` |
 | `power-affects-quantity` | Whether the Spell Power can affect the quantity of eggs dropped. | Boolean | `true` |
+
+
+## Additional Placeholders:
+
+* `item-name` & `item-lore`:
+  - `%name%`: Returns target's [Entity Name](Expression#entity-name).
 
 
 
