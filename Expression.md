@@ -33,7 +33,18 @@ Here's a list of MS placeholders:
 ---
 # String:
 
-String expressions support [placeholder](#placeholders) text replacement. Additional placeholders used in string expressions are `%a` for the caster's name, and `%t` for the target's.
+* String expressions support [placeholder](#placeholders) text replacement.
+* Additional placeholders used in string expressions are:
+  - `%a` for the caster's [Entity Name](#entity-name).
+  - `%t` for the target's [Entity Name](#entity-name).
+
+
+## Entity Name:
+
+* If the entity is a player, this will return their username.
+* **Since Beta 14** if it's a non-player, it will return the entity's custom name first.
+* If they don't have a custom name, it will return their configured name from `entity-names` in `general.yml`.
+* If they don't have a configured name, it will return their custom name or vanilla entity name (e.g. `Zombie`).
 
 
 
