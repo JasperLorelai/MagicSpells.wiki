@@ -20,8 +20,24 @@
     # . . .
 ```
 Further options depend on the format used:
+  - [Vanilla Format](#vanilla-format)
   - [Spigot's ItemStack Serialization Format](#spigots-itemstack-serialization-format)
   - [MagicSpells Format](#magicspells-format)
+
+
+
+---
+# Vanilla Format:
+
+> [!WARNING]
+> Since Beta 14.
+
+To use this format, set `type` to `external::vanilla`.
+
+| Option | Description | Type |
+|:-------|:------------|:----:|
+| `data` | [Data like it is passed to the `/give` command.](https://minecraft.wiki/w/Argument_types#item_stack) | String |
+| `amount` |  | Integer |
 
 
 
