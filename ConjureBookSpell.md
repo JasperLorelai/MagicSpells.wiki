@@ -44,6 +44,14 @@ The spell conjures a book formatted by the configuration.
 | `lore` | Item's lore. | String list of [Rich Text](Expression#rich-text) |  |
 
 
+## Additional Placeholders:
+
+* `title`, `author`, `pages`, and `lore`:
+    - `{{name}}`: Caster's name.
+    - `{{disp}}`: Caster's display name.
+    - `{{<index>}}` starting from `{{1}}`: Passed spell cast arguments.
+
+
 
 # Example:
 
