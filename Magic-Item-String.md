@@ -18,19 +18,20 @@
 | `unbreakable` | Make the item unbreakable. | Boolean | `stone_sword{unbreakable:true}` |
 | `hide-tooltip` | Hide [item tooltip](https://minecraft.wiki/w/Tooltip#Item_tooltips). | Boolean | `stone_sword{hide_tooltip:true}` |
 | `color` | Hex color of the item. | String | `leather_boots{color:#214365}` |
-| `potion-data` | Potion type of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
+| `potion-data` | **Before Beta 14.** [Potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary) of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
+| `potion-type` | **Since Beta 14.** [Potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary) | String | `potion{potion-type:mundane}` |
 | `potion-effects` | A list of potion effects following the format: `type strength duration ambient particles icon`. Aside from type, all options are optional. `duration` should be in server ticks. `ambient`, `particles`, and `icon` must either be that word, `true` or, `false`. | String list | `potion{potion-effects:["speed 1 600"]}` |
 | `skull-owner` | Player username of a skull (`player_head`). This (or `uuid`) and `texture` are required for the skull to be generated. | String | |
 | `uuid` | UUID of the skull owner - used instead of `skull-owner` username. | String | |
 | `texture` | You can find this and `signature` from a player's username using [this tool](https://mineskin.org/). | String | |
 | `signature` | Look above | String | |
-| `title` | Title of the item. | String | `written_book{title:"Interesting Book"}` |
-| `author` | Author of the item. | String | `written_book{author:"God"}` |
-| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. | String list | `written_book{pages=["Page 1:\n\nparagraph 1<br><br>paragraph 2<br><br>paragraph 3", "Page 2"]}` |
+| `title` | Title of the item. | **Before Beta 14:** String<br>**Since Beta 14:** [Formatted Text](Expression#formatted-text) | `written_book{title:"Interesting Book"}` |
+| `author` | Author of the item. | **Before Beta 14:** String<br>**Since Beta 14:** [Formatted Text](Expression#formatted-text) | `written_book{author:"God"}` |
+| `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. | [Formatted Text](Expression#formatted-text) List | `written_book{pages=["Page 1:\n\nparagraph 1<br><br>paragraph 2<br><br>paragraph 3", "Page 2"]}` |
 | `enchants` | Enchants of the item. | `enchantName:enchantLevel` | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
 | `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | String list | |
-| `lore` | Lore of the item. | String list | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
+| `lore` | Lore of the item. | [Formatted Text](Expression#formatted-text) List | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
 | `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://jd.papermc.io/paper/1.20/org/bukkit/block/banner/PatternType.html#enum-constant-summary) for valid banner patterns, and [here](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". | String list | |
 | `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
 | `blacklisted-attributes` | Documented [here](Magic-Items#blacklisted-attributes). | String list | |
