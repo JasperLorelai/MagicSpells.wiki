@@ -169,7 +169,7 @@
 * [Rewind Spell](RewindSpell)
 * [Riptide Spell](RiptideSpell)
 * [Rotate Spell](RotateSpell)
-* [[ScoreboardDataSpell]]
+* [[Scoreboard Data Spell]]
 * [Shadowstep Spell](ShadowstepSpell)
 * [Shear Spell](ShearSpell)
 * [[Silence Spell]]
