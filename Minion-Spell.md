@@ -63,6 +63,12 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the minion changes targets
 | `prevent-sun-burn` | Whether to prevent the minions from taking burn damage in the sun. | Boolean | `true` | `false` |
 
 
+## Additional Placeholders:
+
+* `minion-name`:
+    - `%c`: Returns the buff target's name.
+
+
 
 # Example:
 
