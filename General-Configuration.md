@@ -48,14 +48,14 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `sound-on-cooldown` | Defines the sound to be played when a spell fails to be casted because of active cooldown. | String |  |
 | `sound-missing-reagents` | Defines the sound to be played when a spell fails to be casted because of missing reagents. | String |  |
 | `str-unknown-spell` | The string message sent if a player attempts to cast a spell they don't know. | [Rich Text](Expression#rich-text) | `"You do not know a spell with that name."` |
-| `str-spell-change` | The string message sent when a player switches between spells on a bound item. | [Rich Text](Expression#rich-text) | `"You are now using the %s spell."` |
+| `str-spell-change` | The string message sent when a player switches between spells on a bound item. Additional placeholder `%s` can be used to return the spell's name. | [Rich Text](Expression#rich-text) | `"You are now using the %s spell."` |
 | `str-spell-change-empty` | The string message sent when the player switches to no spell at all. Requires `allow-cycle-to-no-spell` to be set to true. | [Rich Text](Expression#rich-text) | `"You are no longer using a spell."` |
-| `str-on-cooldown` | The default cooldown message. | [Rich Text](Expression#rich-text) | `"That spell is on cooldown (%c seconds remaining)."` |
+| `str-on-cooldown` | Additional placeholders:<br>- `%s`: Spell's name.<br>- `%c`: Spell's rounded cooldown. | [Rich Text](Expression#rich-text) | `"That spell is on cooldown (%c seconds remaining)."` |
 | `str-missing-reagents` | The string message for when a player does not have the right reagents available to cast a spell. | [Rich Text](Expression#rich-text) | `"You do not have the required reagents for that spell."` |
 | `str-cant-cast` | The string message sent if a player is unable to cast a spell for some reason. | [Rich Text](Expression#rich-text) | `"You can't cast that spell right now."` |
 | `str-cant-bind` | The string message sent if a player is unable to bind a spell to the held item. | [Rich Text](Expression#rich-text) | `"You cannot bind that spell to that item."` |
 | `str-wrong-world` | The string message for when a player attempts to cast a spell that is not permitted in that world by the spell's config. | [Rich Text](Expression#rich-text) | `"You cannot cast that spell here."` |
-| `str-xp-auto-learned` | The string message sent when the player auto learned a spell due to MagicXP. | [Rich Text](Expression#rich-text) | `"You have learned the %s spell!"` |
+| `str-xp-auto-learned` | The string message sent when the player auto learned a spell due to MagicXP. Additional placeholder `%s` can be used to return the spell's name. | [Rich Text](Expression#rich-text) | `"You have learned the %s spell!"` |
 | `console-name` | The name to use for the console in any string arguments. | String | `"Admin"` |
 | `allow-anticheat-integrations` | If enabled, will allow compatible anti-cheat plugins to hook into magicspells for better usage. | Boolean | `false` |
 | `buff-check-interval` | Defines the interval of the buff spell monitor - expiration checker. | Integer | `100` |
