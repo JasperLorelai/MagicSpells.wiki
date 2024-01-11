@@ -8,7 +8,7 @@ spell-class: ".instant.RecallSpell"
 
 # Description:
 
-An instant spell that teleports the caster to the location they marked with the Mark Spell.
+An instant spell that teleports the caster to the location they marked with the Mark Spell. If the player has the permission `magicspells.advanced.<internalSpellName>` and spell cast arguments are passed either with [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args) then the player is instead teleported to the player who's name is passed as the first argument.
 
 
 
