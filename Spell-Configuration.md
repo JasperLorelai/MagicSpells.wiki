@@ -108,6 +108,10 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `spell-power-affects-range` | Defines if the range is affected by Spell Power. | Boolean | `false` | `true` |
 | `obey-los` | Defines whether the target handler should obey the caster's line of sight. | Boolean | `true` | `false` |
 | `can-target` | Overrides `target-players` and `target-non-players`. Follows [valid target list](Valid-Target-List#mixed) format. | String List or String |  | `false` |
+| `los-transparent-blocks` | A list of blocks that count as "transparent" in line of sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | String List | Defined in `general.yml`. | `false` |
+| `los-ray-size` | **Since Beta 14.** Determines the size of the ray used for checking line of sight to entities when retrieving an entity target. | Double | Defined in `general.yml`. | `true` |
+| `los-ignore-passable-blocks` | **Since Beta 14.** When `true`, passable blocks (blocks that do not have any colliding parts that stop movement) are ignored for entity/location targeting. For example, air and tall grass are passable. | Boolean | Defined in `general.yml`. | `true` |
+| `los-fluid-collision-mode` | **Since Beta 14.** Determines whether or not fluids are collided with when retrieving entity/location targets. | [Fluid Collision Mode](https://jd.papermc.io/paper/1.20/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | Defined in `general.yml`. | `true` |
 | `target-self` | Forces the targeting handler to target the caster instead. | Boolean | `false` | `true` |
 | `target-players` | Overridden by `can-target`. Defines if the target handler should target players. | Boolean | `true` | `false` |
 | `target-non-players` | Overridden by `can-target`. Same as above for entities that aren't players. | Boolean | `true` | `false` |
@@ -117,8 +121,8 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `always-activate` | Defines if the spell's reagents will be charged and the cooldown activated even if the spell fails to find a valid target. | Boolean | `false` | `true` |
 | `play-fizzle-sound` | Defines if the spell should play the fire extinguished sound if the spell fails to find a valid target. | Boolean | `false` | `true` |
 | `spell-on-fail` | [Sub-spell](Spell-chaining#sub-spells) to cast if the spell fails to cast (e.g. if it fails to find a target). | String |  | `false` |
-| `str-cast-target` | String to send to the target if the target is a player. | String | [Rich Text](Expression#rich-text) |  | `true` |
-| `str-no-target` | String to send to the caster if the target handler fails to find a valid target. | String | [Rich Text](Expression#rich-text) |  | `true` |
+| `str-cast-target` | String to send to the target if the target is a player. | [Rich Text](Expression#rich-text) |  | `true` |
+| `str-no-target` | String to send to the caster if the target handler fails to find a valid target. | [Rich Text](Expression#rich-text) |  | `true` |
 
 
 
