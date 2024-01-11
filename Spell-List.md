@@ -38,7 +38,6 @@
 * [[Item Serialize Spell]]
 * [[Keybind Spell]]
 * [[List Spell]]
-* [[Reset Spell]]
 * [[Scroll Spell]]
 * [[Spellbook Spell]]
 * [[Sublist Spell]]
@@ -122,8 +121,8 @@
 * [Collision Spell](CollisionSpell)
 * [[Combust Spell]]
 * [Conversation Spell](ConversationSpell)
-* [[Cripple Spell]]
 * [Creature Target Spell](CreatureTargetSpell)
+* [[Cripple Spell]]
 * [Custom Name Visibility Spell](CustomNameVisibilitySpell)
 * [Data Spell](DataSpell)
 * [[Destroy Spell]]
@@ -170,6 +169,7 @@
 * [Rewind Spell](RewindSpell)
 * [Riptide Spell](RiptideSpell)
 * [Rotate Spell](RotateSpell)
+* [[ScoreboardDataSpell]]
 * [Shadowstep Spell](ShadowstepSpell)
 * [Shear Spell](ShearSpell)
 * [[Silence Spell]]
