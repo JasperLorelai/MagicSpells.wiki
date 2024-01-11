@@ -41,6 +41,8 @@ The 'Area of Effect' spell is used for converting or applying all spells listed 
 | `horizontal-cone` | **Since Beta 13.** Same as above, but this checks the horizontal cone instead. | Double | `0` | `true` |
 | `vertical-radius` | Vertical hit radius for the AOE. | Double | `5` | `true` |
 | `horizontal-radius` | Horizontal hit radius for the AOE. | Double | `10` | `true` |
+| `min-horizontal-radius` | **Since Beta 14.** Minimal horizontal hit radius for the AOE. | Double | `0` | `true` |
+| `min-vertical-radius` | **Since Beta 14.** Minimal vertical hit radius for the AOE. | Double | `0` | `true` |
 | `use-proximity` | Defines if the AOE should select targets by proximity. This is only useful if you have defined `max-targets`. | Boolean | `false` | `true` |
 | `ignore-radius` | **Since Beta 13.** When `true`, it makes the AOE target all entities in all worlds instead of having a radius constraint. Use other options to limit the target list, including `target-modifiers` like usual. | Boolean | `false` | `true` | 
 | `reverse-proximity` | Defines reverse proximity, if `use-proximity` is enabled. This makes the AOE look for further away targets instead. | Boolean | `false` | `true` |
