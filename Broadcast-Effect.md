@@ -18,9 +18,15 @@ Broadcasts a message.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `message` | Aside from other placeholders, `%n` can be used for the entity's name. | [Rich Text](Expression#rich-text) |  |
+| `message` |  | [Rich Text](Expression#rich-text) |  |
 | `range` | Range of the broadcast. (0 is global) | Double | `0` |
 | `targeted` | Defines whether the message should be broadcast to the target instead. | Boolean | `false` |
+
+
+## Additional Placeholders:
+
+* `message`:
+    - `%n`: Receiver's name.
 
 
 
