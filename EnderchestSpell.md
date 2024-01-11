@@ -8,8 +8,7 @@ spell-class: ".instant.EnderchestSpell"
 
 # Description:
 
-* The EnderChest spell is an instant spell that Opens the enderchest inventory of the caster.
-* If the caster has the `magicspells.advanced.enderchest` permission, they can specify a player name to open that player's ender chest instead. Example: `/cast enderchest Yu_Tah`
+The EnderChest spell is an instant spell that Opens the enderchest inventory of the caster. the player has the permission `magicspells.advanced.<internalSpellName>` and spell cast arguments are passed either with [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args) then the caster will open the enderchest of the player passed as the first argument.
 
 
 
