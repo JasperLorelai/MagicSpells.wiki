@@ -32,6 +32,12 @@ Based on the trigger specified the sub-spells cast can target entities that have
 | `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. | String List |  | `false` |
 
 
+## Additional Placeholders:
+
+* `str-on-cooldown`:
+    - `%c`: Returns rounded cooldown.
+
+
 
 ## Triggers:
 
