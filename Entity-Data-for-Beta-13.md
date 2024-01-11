@@ -17,7 +17,7 @@ All options aren't forced to be constants but may be expressions instead - [func
 
 
 
-# Entity Specific Configuration:
+# Entity-Specific Configuration:
 
 Note that [Display Entities](#display-entities) are documented separately.
 
@@ -319,6 +319,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 | Option | Description |
 |--------|-------------|
 | `transformation` | Config section with options from the [Transformation config](#transformation-config) below. |
+| `teleport-duration` | **Since Beta 14.** Integer |
 | `interpolation-duration` | Integer |
 | `interpolation-delay` | Integer |
 | `view-range` | Float |
