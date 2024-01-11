@@ -49,10 +49,13 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `beneficial` | Passes if the spell was marked as a beneficial spell. |  | `true` | `true` |
 | `blocking` | Passes if the player is blocking with a shield. |   | `true` | `false` |
 | `buffactive` | Passes if an entity has an active buff spell. | Internal name of a buff spell. | `true` | `false` |
+| `buildable` | **Since Beta 14.** Passes if this block is solid. Determined by Minecraft, typically a block a player can use to place a new block to build things. An example of a non buildable block would be: liquids, flowers, or fire. |  | `false` | `true` |
+| `burnable` | **Since Beta 14.** Passes if this block is a block that fire can destroy. |  | `false` | `true` |
 | `canpickupitems` | If the target can pick up items. |  | `true` | `false` |
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. | In Description | `false` (not needed) | `false` (not needed) |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. | `world,x,y,z,item`. `item` should be written using the [[Magic Item String]] format. | `false` (not needed) | `false` (not needed) |
 | `collection` |  | [modifier collection](Modifier-Collections) name |  |  |
+| `collidable` | **Since Beta 14.** Passes if this block is collidable. |  | `false` | `true` |
 | `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "\_\_" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. | In Description | `true` | `false` |
 | `customnamevisible` | Passes if the entity's custom name is visible. |  | `true` | `false` |
 | `data` | Checks if the specified data element in **ConditionVar** is lesser than, greater than or equal to the value supplied. `__` can be used to substitute for spaces in the value. Supports variable replacement, including targeted variable replacement using `%castervar` and `%targetvar`. | In Description | `true` | `true` (checks caster's `modifiers`) |
@@ -96,7 +99,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `mana` | Checks the player's mana. | [`[operator]`](#operator)`[number](%)` | `true` | `false` |
 | `maxmana` | Checks the player's max mana. | [`[operator]`](#operator)`[number](%)` | `true` | `false` |
 | `money` | Checks the player's money. | [`[operator]`](#operator)`[number]` | `true` | `false` |
-| `moonphase` | Passes if the entity's location present moon phase matches the one specified. | `full`, `new`, `waning`, `waxing`, `waning_gibbous`, `last_quarter`, `waning_crescent`, `waxing_crescent`, `first_quarter`, or `waxing_gibbous` | `true` | `true` |
+| `moonphase` | Passes if the entity's location present moon phase matches the one specified. | **Since Beta 14**: [MoonPhase](https://jd.papermc.io/paper/1.20/io/papermc/paper/world/MoonPhase.html#enum-constant-summary)<br>**Before Beta 14**: `full`, `new`, `waning`, `waxing`, `waning_gibbous`, `last_quarter`, `waning_crescent`, `waxing_crescent`, `first_quarter`, or `waxing_gibbous` | `true` | `true` |
 | `name` | Passes if the player's username or display name is equal to the **ConditionVar**. This does work with other entities and it does not support the space character - use the `customname` condition instead. | In Description | `true` | `false` |
 | `namepattern` | Passes if the entity's name, or the player's username or display name matches the regex pattern specified in the **ConditionVar**. | In Description | `true` | `false` |
 | `night` | Passes if time is greater than `13000 ` and less than `23000`. |  | `true` | `true` |
@@ -116,6 +119,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `ownedbuffactive` | Passes if the entity has a buff spell active cast by the caster of this modifier. | Buff spell internal name | `true` | `false` |
 | `ownedloopactive` | Checks if the target currently has a loop active that was cast by the caster. | Loop spell internal name | `true` | `false` |
 | `oxygen` | Check's the entity's oxygen level. | [`[operator]`](#operator)`[number]` | `true` | `false` |
+| `passable` | **Since Beta 14.** Passes for blocks if it has no colliding parts that would prevent players from moving through it. |  | `false` | `true` |
 | `permission` | Passes if the player has the permission specified. This passes anyway if they have the wildcard permission. | Permission | `true` | `false` |
 | `pitch` | Checks the entity's pitch. | [`[operator]`](#operator)`[number]` | `true` | `false` |
 | `playercount` | Checks the server's player count. | [`[operator]`](#operator)`[number]` | `false` (not needed) | `false` (not needed) |
@@ -125,15 +129,17 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `power` | Checks the spell's power. | [`[operator]`](#operator)`[number]` | `true` | `true` |
 | `raining` | Passes if it's raining at the entity's location or targeted location. |  | `true` | `true` |
 | `receivingredstone` | Checks the targeted location's redstone signal of power. | [`[operator]`](#operator)`[number]` | `true` | `true` |
+| `replaceable` | **Since Beta 14.** Passes if this block is replaceable. Determined by Minecraft, representing a block that is not AIR that you can still place a new block at, such as flowers. |  | `false` | `true` |
 | `richerthan` | Passes if the player is richer than the targeted player. |  | `true` | `false` |
 | `riding` | Passes if the entity is riding the entity type specified. | [Entity Type](Other-Data-Types#entity-type) | `true` | `false` |
 | `riptiding` | Passes if the entity is in the Riptide animation. |  | `true` | `false` |
 | `roof` | Passes if the entity has a block, that isn't air, above them. You can specify a height to check for in **ConditionVar**, the default is 10. | In Description | `true` | `true` |
 | `rotation` | Check's player's yaw (but supports negative degrees). | [`[operator]`](#operator)`[number]` | `true` | `true` |
 | `saturation` | Checks the player's saturation level. | [`[operator]`](#operator)`[number]` | `true` | `false` |
-| `signtext` | Passes if the sign at the defined location contains the defined text. | `world,x,y,z,signLines`<br>`signLines` is a list of lines connected by `\n`, with spaces replaced by `__`.<br>Example: `world,0,1,0,&6line1\nline__2` | `false` (not needed) | `false` (not needed) |
+| `signtext` | Passes if the sign at the defined location contains the defined text. | **Before Beta 14:** `world,x,y,z,line__1\nline__2`<br>**Since Beta 14:** `side;world,x,y,z,line__1,line__2` (`side;` is optional and can be `front;` or `back;`, `world,x,y,z` is also optional)<br>Example: `world,0,1,0,<gold>Hello__there` | `false` (not needed) | `false` (not needed) |
 | `slotselected` |  | [`[operator]`](#operator)`[number]` | `true` | `false` |
 | `sneaking` | Passes if the player is sneaking. |  | `true` | `false` |
+| `solid` | **Since Beta 14.** Check if this block is solid. Determined by Minecraft, typically a block a player can stand on and can't be passed through. |  | `false` | `true` |
 | `spellcaststate` | Passes if this spell's cast state matches the one specified. | `normal`, `on_cooldown`, `missing_reagents`, `cant_cast`, `no_magic_zone`, or `wrong_world` | `false` | `false` |
 | `spellselected` | Passes if the currently selected spell of the player's cast/bound item passes the filter. | [Spell Filter](Spell-Filter#string) | `true` | `true` (checks caster's `modifiers`) |
 | `spelltag` | Passes if this spell's tag matches **ConditionVar**. | Tag name | `false` | `false` |
@@ -191,7 +197,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `cast` | If the condition passes, the spell specified in **Value** will be cast. | Internal Spell Name | `false` |
 | `castinstead` | If the condition passes, the spell specified in **Value** will be cast instead of this spell. | Internal Spell Name | `false` |
 | `variable` | If the condition passes, the variable modification specified in **Value** will be done. | [[VarMod\|Variable-Modification#variable-modifier-action]] | `true` |
-| `string` | If the condition passes, the string variable specified in **Value** will be set to the new value. | Format: `stringVar newValue`. | `false` |
+| `string` | If the condition passes, the string variable specified in **Value** will be set to the new value. | Format: `stringVar newValue`. | **Since Beta 14** |
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
