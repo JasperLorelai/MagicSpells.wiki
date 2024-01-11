@@ -1,12 +1,17 @@
-### Description:
-On this page, we will document how to add custom **spells**, modifier **conditions**, passive **listeners**, **variables**, and **spell effects** to MagicSpells.
+# Description:
+
+On this page, we will document how to add custom **spells**, modifier **conditions**, passive **listeners**, etc. to MagicSpells.
 
 Jump to section:
 * [Adding the dependency](#adding-the-dependency)
 * [Custom **spell** classes](#custom-spells)
 * [Custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**](#other-managers)
+* [Custom **CleanseSpell** cleansers](#custom-cleansers)
 
-### Adding the dependency
+
+
+# Adding the dependency
+
 MagicSpells uses jitpack.io as its repository-service.  
 You can find guides on how to add MagicSpells as a dependency for your build-environment [here](https://jitpack.io/#TheComputerGeek2/MagicSpells/main-SNAPSHOT).  
 Or use the example below:
@@ -20,7 +25,10 @@ dependencies {
 }
 ```
 
-### Custom Spells:
+
+
+# Custom Spells:
+
 * Custom spell classes can be placed in the root folder of the plugin or in any folder in the root starting with "classes".
 * Custom spell classes are loaded by MagicSpells if a spell uses the classified path in its `spell-class` property.
 * All you have to do is to extend either the [Spell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/Spell.java), [CommandSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/CommandSpell.java), [InstantSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/InstantSpell.java), [TargetedSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedSpell.java), or [BuffSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/BuffSpell.java) classes.
@@ -162,22 +170,37 @@ roll_dice:
 ```
 #### [Back to top](#description)
 
-### Other managers:
-This section includes the creation of custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**.
 
-If you would like to add these features, you can use the API from your own custom plugin, but if you don't want to add a separate plugin, you could utilise a custom spell class in order to achieve this.
 
-If you are using a custom plugin to load these modules, you could use [this resource](https://gist.github.com/JasperLorelai/4ea62ae3fb6f648c5108cfacbbe193a8) in order to load these classes in a simpler way. It could also serve as an example for what follows.
+# Other managers:
 
-If you are using a custom plugin to load these modules, the plugin must "soft depend" on "MagicSpells".
-
-You have to create an event handler for the module you want to add, then add it through its manager there. The events are: `ConditionsLoadingEvent`, `PassiveListenersLoadingEvent`, `VariablesLoadingEvent`, and `SpellEffectsLoadingEvent`. You can fetch the specific manager from static methods in the MagicSpells class. Each of these managers includes a method to add the module you want.
-
-This example shows how to add a custom variable class. For the sakes of this tutorial, we're adding an existing variable under a different name.
+* This section includes the creation of custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**.
+* If you would like to add these features, you can use the API from your own custom plugin. However, if you don't want to add a separate plugin, you could utilise a custom spell class to achieve this.
+* If you are using a custom plugin to load these modules, you could use [this resource](https://gist.github.com/JasperLorelai/4ea62ae3fb6f648c5108cfacbbe193a8) in order to load these classes in a simpler way. It could also serve as an example for what follows. If you are using a custom plugin to load these modules, the plugin must "soft depend" on "MagicSpells".
+* You have to create an event handler for the module you want to add, then add it through its manager there. The events are: `ConditionsLoadingEvent`, `PassiveListenersLoadingEvent`, `VariablesLoadingEvent`, and `SpellEffectsLoadingEvent`. You can fetch the specific manager from static methods in the MagicSpells class. Each of these managers includes a method to add the module you want. This example shows how to add a custom variable class. For the sakes of this tutorial, we're adding an existing variable under a different name.
 ```java
 @EventHandler
 public void onVariableLoad(VariablesLoadingEvent event) {
 	MagicSpells.getVariableManager().addVariable("altitude", new AltitudeVariable());
+}
+```
+
+#### [Back to top](#description)
+
+
+
+# Custom Cleansers:
+
+> [!WARNING]
+> Since Beta 14.
+
+It's possible to register custom cleansers for the [Cleanse Spell](CleanseSpell) to list under its `remove` option. You can find some examples of how to implement a cleanser [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/cleanse).
+```java
+import com.nisovin.magicspells.spells.targeted.cleanse.util.Cleansers;
+. . .
+@EventHandler
+public void onLoading(MagicSpellsLoadingEvent event) {
+	Cleansers.addCleanserClass(/* <Class which extends Cleanser>*/);
 }
 ```
 
