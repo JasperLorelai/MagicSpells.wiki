@@ -8,7 +8,7 @@ spell-class: ".instant.DowseSpell"
 
 # Description:
 
-Instant spell. Finds blocks or entities in a certain radius
+Instant spell. Finds blocks or entities in a certain radius.
 
 
 
@@ -26,6 +26,12 @@ Instant spell. Finds blocks or entities in a certain radius
 | `power-affects-radius` | **Since Beta 13.** | Boolean | `true` | `true` |
 | `set-compass` | Whether to set the compass target to the found block/entity. | Boolean | `true` | `true` |
 | `rotate-player` | Whether to rotate the player to face the found block/entity. | Boolean | `true` | `true` |
+
+
+## Additional Placeholders:
+
+* `str-cast-self/target/others`:
+    - `%d`: Returns rounded block distance between the caster and target.
 
 
 
