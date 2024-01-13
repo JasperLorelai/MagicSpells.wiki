@@ -1,27 +1,44 @@
-# Donut Effect
-
 [Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/DonutEffect.java)
 
-**Description:** This effect creates a torus shape.
+```yml
+class: Donut
+```
 
-## Configuration:
-| Option | Description | Type | Default Value |
-|---|---|---|---|
-| `particle` | The name of the particle that is displayed. (uses different particle names compared to general MagicSpells). The list of these particles can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | String | `FLAME` |
-| `particles` | The number of particles displayed in each row. | Integer | `8` |
-| `circles` | The number of particles displayed in each row. | Integer | `36` |
-| `particlesCircle` | The number of particles displayed in each circle. | Integer | `10` |
+
+
+# Description:
+
+This effect creates a torus shape.
+
+
+
+# Configuration:
+
+## [Overridden](Effectlib-effect#commonly-overridden):
+
+| Option | Default |
+|:-------|:-------:|
+| `type`| `"repeating"` |
+| `particles` | `"flame"` |
+| `period` | `10` |
+| `iterations` | `20` |
+
+
+## Other:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `particlesCircle` | Amount of particles inside of a single vertical circle. | Integer | `10` |
+| `circles` | Amount of circles to build the torus. | Integer | `36` |
 | `radiusDonut` | The radius of the torus. | Float | `2` |
 | `radiusTube` | The radius of the tube (the circles on the inside of the torus). | Float | `0.5` |
-| `xRotation` | The rotation of the torus around the x-axis. | Double | `0` |
-| `yRotation` | The rotation of the torus around the y-axis. | Double | `0` |
-| `zRotation` | The rotation of the torus around the z-axis. | Double | `0` |
-| `type` | The type of effect used. The three types are `DELAYED`, `INSTANT`, and `REPEATING`. | String | `REPEATING` |
-| `period` | How long to wait, in ticks, between each iteration. | Integer | `10` |
-| `iterations` | Number of times to repeat the effect. | Integer | `20` |
+| `xRotation`/`yRotation`/`zRotation` | The rotation of the torus around its axis. | Double | `0` |
 
-### Example:
-```yaml
+
+
+# Example:
+
+```yml
 DonutExample:
     spell-class: ".instant.DummySpell"
     effects:
