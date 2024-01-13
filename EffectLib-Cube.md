@@ -1,27 +1,47 @@
-# Cube Effect
-
 [Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/CubeEffect.java)
 
-**Description:** This effect creates a wireframe cube.
+```yml
+class: Cube
+```
 
-## Configuration:
-| Option | Description | Type | Default Value |
-|---|---|---|---|
-| `particle` | The name of the particle that is displayed. (uses different particle names compared to general MagicSpells). The list of these particles can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | String | `FLAME` |
-| `particles` | The number of particles displayed in each row. | Integer | `8` |
+
+
+# Description:
+
+This effect creates a wireframe cube.
+
+
+
+# Configuration:
+
+## [Overridden](Effectlib-effect#commonly-overridden):
+
+| Option | Default |
+|:-------|:-------:|
+| `type`| `"repeating"` |
+| `particle` | `"flame"` |
+| `period` | `5` |
+| `iterations` | `200` |
+
+
+## Other:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `edgeLength` | Length of the edges of the cube. | Float | `3` |
-| `angularVelocityX` | Turns the cube by this angle each iteration around the x-axis. | Double | `0.015708` |
-| `angularVelocityY` | Turns the cube by this angle each iteration around the y-axis. | Double | `0.018480` |
-| `angularVelocityZ` | Turns the cube by this angle each iteration around the z-axis. | Double | `0.020268` |
+| `angularVelocityX` | Turns the cube by this angle each iteration around the x-axis. | Double | `PI / 200` |
+| `angularVelocityY` | Turns the cube by this angle each iteration around the y-axis. | Double | `PI / 170` |
+| `angularVelocityZ` | Turns the cube by this angle each iteration around the z-axis. | Double | `PI / 155` |
+| `particles` | The number of particles displayed in each row. | Integer | `8` |
 | `enableRotation` | Whether or not the cube should rotate. | Boolean | `true` |
 | `outlineOnly` | Whether only the outline of the cubes are drawn. | Boolean | `true` |
 | `orient` | Whether the effect should orient pitch and yaw. | Boolean | `false` |
-| `type` | The type of effect used. The three types are `DELAYED`, `INSTANT`, and `REPEATING`. | String | `REPEATING` |
-| `period` | How long to wait, in ticks, between each iteration. | Integer | `5` |
-| `iterations` | Number of times to repeat the effect. | Integer | `200` |
 
-### Example:
-```yaml
+
+
+# Example:
+
+```yml
 CubeExample:
     spell-class: ".instant.DummySpell"
     effects:
