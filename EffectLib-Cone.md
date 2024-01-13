@@ -1,26 +1,46 @@
-# Cone Effect
-
 [Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/ConeEffect.java)
 
-**Description:** This effect creates a swirly cone extending out from the source location.
+```yml
+class: Cone
+```
 
-## Configuration:
-| Option | Description | Type | Default Value |
-|---|---|---|---|
-| `particle` | The name of the particle that is displayed. (uses different particle names compared to general magicspells). The list of these particles can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | String | `FLAME` |
-| `particles` | The number of cone-particles that are displayed. | Integer | `10` |
+
+
+# Description:
+
+This effect creates a swirly cone extending out from the source location.
+
+
+
+# Configuration:
+
+## [Overridden](Effectlib-effect#commonly-overridden):
+
+| Option | Default |
+|:-------|:-------:|
+| `type`| `"repeating"` |
+| `particle` | `"flame"` |
+| `period` | `1` |
+| `iterations` | `200` |
+
+
+## Other:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `lengthGrow` | Growing per iteration in the length. | Float | `0.05` |
-| `angularVelocity` | Turns the effect by this angle each iteration around the y-axis. | Double | `0.19635` |
+| `angularVelocity` | Turns the effect by this angle each iteration around the y-axis. | Double | `PI / 16` |
+| `particles` | The number of cone-particles that are displayed. | Integer | `10` |
 | `radiusGrow` | Growth in blocks per iteration on the radius. | Float | `0.006` |
 | `particlesCone` | Conesize in particles per cone. | Integer | `180` |
 | `rotation` | Start-angle or rotation of the cone. | Double | `0` |
 | `randomize` | Whether the rotation and angle of the cone should be random on creation. | Boolean | `false` |
-| `type` | The type of effect used. The three types are `DELAYED`, `INSTANT`, and `REPEATING`. | String | `REPEATING` |
-| `period` | How long to wait, in ticks, between each iteration. | Integer | `1` |
-| `iterations` | Number of times to repeat the effect. | Integer | `200` |
 
-### Example:
-```yaml
+
+
+# Example:
+
+```yml
 ConeExample:
     spell-class: ".instant.DummySpell"
     effects:
