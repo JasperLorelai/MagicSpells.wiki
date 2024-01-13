@@ -1,21 +1,41 @@
-# Trace Effect
-
 [Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/TraceEffect.java)
 
-**Description:** This effect creates a trail of particles behind the target entity.
+```yml
+class: Trace
+```
 
-## Configuration:
-| Option | Description | Type | Default Value |
-|---|---|---|---|
-| `particle` | The name of the particle that is displayed. (uses different particle names compared to general magicspells). The list of these particles can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | String | `FLAME` |
+
+
+# Description:
+
+This effect creates a trail of particles behind the target entity.
+
+
+
+# Configuration:
+
+## [Overridden](Effectlib-effect#commonly-overridden):
+
+| Option | Default |
+|:-------|:-------:|
+| `type`| `"repeating"` |
+| `particle` | `"flame"` |
+| `period` | `1` |
+| `iterations` | `600` |
+
+
+## Other:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
 | `refresh` | The number of iterations to wait before refreshing particles. | Integer | `5` |
 | `maxWayPoints` | The maximum number of way points created by the effect. | Integer | `30` |
-| `type` | The type of effect used. The three types are `DELAYED`, `INSTANT`, and `REPEATING`. | String | `REPEATING` |
-| `period` | How long to wait, in ticks, between each iteration. | Integer | `1` |
-| `iterations` | Number of times to repeat the effect. | Integer | `600` |
 
-### Example:
-```yaml
+
+
+# Example:
+
+```yml
 TraceExample:
     spell-class: ".instant.DummySpell"
     effects:
