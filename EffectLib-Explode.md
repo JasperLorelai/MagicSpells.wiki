@@ -1,21 +1,41 @@
-# Explode Effect
-
 [Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/ExplodeEffect.java)
 
-**Description:** This effect creates a large explosion.
+```yml
+class: Explode
+```
 
-## Configuration:
-| Option | Description | Type | Default Value |
-|---|---|---|---|
-| `particle1` | The name of the first particle that is displayed in the explosion. (uses different particle names compared to general magicspells). The list of these particles can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | String | `EXPLOSION_NORMAL` |
-| `particle2` | The name of the second particle that is displayed in the explosion. (uses different particle names compared to general magicspells). The list of these particles can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html). | String | `EXPLOSION_HUGE` |
+
+
+# Description:
+
+This effect creates a large explosion.
+
+
+
+# Configuration:
+
+## [Overridden](Effectlib-effect#commonly-overridden):
+
+| Option | Default |
+|:-------|:-------:|
+| `type`| `"instant"` |
+| `speed` | `0.5` |
+
+
+## Other:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:-----|:-------:|
+| `particle1` | The first particle that is displayed in the explosion. | [Particle](Other-Data-Types#particle) | `"explosion_normal"` |
+| `particle2` | The second particle that is displayed in the explosion. | [Particle](Other-Data-Types#particle) | `"explosion_huge"` |
 | `amount` | The number of smoke-sparks spawned by the explosion. | Integer | `25` |
-| `sound` | The sound effect played by the explosion. This can be either be a vanilla sound or a custom sound from a resource pack. | Sound | `ENTITY_GENERIC_EXPLOSION` |
-| `type` | The type of effect used. The three types are `DELAYED`, `INSTANT`, and `REPEATING`. | String | `INSTANT` |
-| `speed` | The speed of the explosion particles.| Float | `0.5` |
+| `sound` | The sound effect played by the explosion. | [Sound](https://jd.papermc.io/paper/1.20/org/bukkit/Sound.html#enum-constant-summary) | `"entity_generic_explosion"` |
 
-### Example:
-```yaml
+
+
+# Example:
+
+```yml
 ExplodeExample:
     spell-class: ".instant.DummySpell"
     effects:
