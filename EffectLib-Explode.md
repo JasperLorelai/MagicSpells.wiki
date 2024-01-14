@@ -25,7 +25,7 @@ This effect creates a large explosion.
 ## Other:
 
 | Option | Description | Type | Default |
-|:-------|:------------|:-----|:-------:|
+|:-------|:------------|:----:|:-------:|
 | `particle1` | The first particle that is displayed in the explosion. | [Particle](Other-Data-Types#particle) | `"explosion_normal"` |
 | `particle2` | The second particle that is displayed in the explosion. | [Particle](Other-Data-Types#particle) | `"explosion_huge"` |
 | `amount` | The number of smoke-sparks spawned by the explosion. | Integer | `25` |
