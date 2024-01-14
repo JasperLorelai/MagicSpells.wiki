@@ -14,7 +14,8 @@ Use this when you're using `position: line` or `casterprojectile`.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* This effect extends its options from the [[Effectlib Effect]].
+* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
