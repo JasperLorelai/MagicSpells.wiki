@@ -90,7 +90,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `power-affects-velocity` | Whether the spell power affects the velocity of the projectile. | Boolean | `true` | `true` |
 | `can-target` | Target list for the projectile. (overrides `hit-self`, `hit-players`, `hit-non-players`) | String List |  | `true` |
 | `projectile-modifiers` | [[Modifiers]] for the projectile, if the modifier check won't pass, the projectile will stop flying. | String List |  | `false` |
-| `interactions` | A string list of interactions formatted like this: `projectileToCollideWith spellOnCollision` | String List |  | `false` |
+| `interactions` | Define a spell to be cast when this projectile collides with another by making a string list of interactions formatted like this: `projectileToCollideWith spellOnCollision` | String List |  | `false` |
 | `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
 | `spell-on-hit-air` | [Sub-spell](Spell-chaining#sub-spells) to cast when it reaches max distance. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-air-at-end`) | String |  | `false` |
 | `spell-on-hit-self` | [Sub-spell](Spell-chaining#sub-spells) to cast when the projectile hits the caster. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. (requires `hit-self`) | String |  | `false` |
