@@ -7,45 +7,45 @@
 * [Bleed](EffectLib-Bleed)
 * [Circle](EffectLib-Circle)
 * [Cloud](EffectLib-Cloud)
-* Colored Image
+* [Colored Image](EffectLib-Colored-Image)
 * [Cone](EffectLib-Cone)
 * [Cube](EffectLib-Cube)
-* Cuboid
+* [Cuboid](EffectLib-Cuboid)
 * [Cylinder](EffectLib-Cylinder)
-* Disco Ball
-* DNA
+* [Disco Ball](EffectLib-Disco-Ball)
+* [DNA](EffectLib-Dna)
 * [Donut](EffectLib-Donut)
-* Dragon
-* Earth
-* Equation
+* [Dragon](EffectLib-Dragon)
+* [Earth](EffectLib-Earth)
+* [Equation](EffectLib-Equation)
 * [Explode](EffectLib-Explode)
 * [Flame](EffectLib-Flame)
-* Fountain
-* Grid
-* Heart
-* Helix
-* Hill
+* [Fountain](EffectLib-Fountain)
+* [Grid](EffectLib-Grid)
+* [Heart](EffectLib-Heart)
+* [Helix](EffectLib-Helix)
+* [Hill](EffectLib-Hill)
 * [Icon](EffectLib-Icon)
-* Image
-* Jump
-* Line
+* [Image](EffectLib-Image)
+* [Jump](EffectLib-Jump)
+* [Line](EffectLib-Line)
 * [Love](EffectLib-Love)
-* Modified
-* Music
+* [Modified](EffectLib-Modified)
+* [Music](EffectLib-Music)
 * [Particle](EffectLib-Particle)
-* Plot
-* Pyramid
-* Shield
-* Sky Rocket
+* [Plot](EffectLib-Plot)
+* [Pyramid](EffectLib-Pyramid)
+* [Shield](EffectLib-Shield)
+* [Sky Rocket](EffectLib-Sky-Rocket)
 * [Smoke](EffectLib-Smoke)
-* Sound
+* [Sound](EffectLib-Sound)
 * [Sphere](EffectLib-Sphere)
 * [Square](EffectLib-Square)
-* Star
-* Text
-* Tornado
+* [Star](EffectLib-Star)
+* [Text](EffectLib-Text)
+* [Tornado](EffectLib-Tornado)
 * [Trace](EffectLib-Trace)
-* Turn
-* Vortex
-* Warp
-* Wave
+* [Turn](EffectLib-Turn)
+* [Vortex](EffectLib-Vortex)
+* [Warp](EffectLib-Warp)
+* [Wave](EffectLib-Wave)
