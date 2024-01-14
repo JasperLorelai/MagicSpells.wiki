@@ -27,7 +27,7 @@ This effect creates a 2D circle.
 ## Other:
 
 | Option | Description | Type | Default |
-|:-------|:------------|:-----|:-------:|
+|:-------|:------------|:----:|:-------:|
 | `orient` | Whether or not to orient to the direction of the source location. | Boolean | `false` |
 | `xRotation`/`yRotation`/`zRotation` | The rotation of the effect along its axis. | Double | `0` |
 | `angularVelocityX` | Turns the effect by this angle each iteration around the x-axis. | Double | `PI / 200` |
