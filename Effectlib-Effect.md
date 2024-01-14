@@ -8,14 +8,32 @@ effect: effectlib
 
 # Description:
 
-Allows you to use effectlib effects in your spells (Effectlib is a library that allows you to create things like particle spheres easily).
+Allows you to use EffectLib effects in your spells (Effectlib is a library that allows you to create things like particle spheres easily).
 
 
 
 # Configuration:
 
-* This configuration should be under the `effectlib` configuration section. `effectlib` should be on the same level as `position` and the rest of [[Spell Effects]] options.
+* The top-most EffectLib effect (they can have sub-effects) should hold its configuration under the `effectlib` configuration section. `effectlib` should be on the same level as `position` and the rest of [[Spell Effects]] options.
 * **Since Beta 13** most of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+
+## Example:
+
+```yml
+sphere:
+    spell-class: ".instant.DummySpell"
+    effects:
+      Effect1:
+        position: caster
+        effect: effectlib 
+        effectlib:
+          class: SphereEffect
+          # . . .
+          subEffect:
+            subEffectClass: Sphere
+            # . . .
+```
+
 
 ## Commonly overridden:
 
@@ -76,39 +94,3 @@ A list of classes and their specific options can be found here:
 ### Color:
 
 A string representing a hex color of a particle. The hex color may be prefixed with `#` but it must be followed by six hexadecimal digits (0-9 & a-f). You can also use `random`.
-
-
-
-# Example:
-
-```yaml
-sphere:
-    spell-class: ".instant.DummySpell"
-    effects:
-      Effect1:
-        position: caster
-        effect: effectlib 
-        effectlib:
-            class: SphereEffect
-            particle: REDSTONE
-            color: 2AB4DD
-            radius: 1
-            particles: 10
-            period: 1
-            iterations: 1
-            relativeOffset: 0,1,0
-            delay: 0
-      Effect2:
-        position: caster
-        effect: effectlib 
-        effectlib:
-            class: SphereEffect
-            particle: REDSTONE
-            color: 2AB4DD
-            radius: 1
-            particles: 10
-            period: 1
-            iterations: 1
-            relativeOffset: 0,2,0
-            delay: 0
-```
