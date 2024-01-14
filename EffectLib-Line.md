@@ -1,7 +1,7 @@
-[Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/DiscoBallEffect.java)
+[Source Code](https://github.com/Chronoken/EffectLib/blob/master/src/main/java/de/slikey/effectlib/effect/LineEffect.java)
 
 ```yml
-class: DiscoBall
+class: Line
 ```
 
 
