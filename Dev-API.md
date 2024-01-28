@@ -198,10 +198,7 @@ It's possible to register custom cleansers for the [Cleanse Spell](CleanseSpell)
 ```java
 import com.nisovin.magicspells.spells.targeted.cleanse.util.Cleansers;
 . . .
-@EventHandler
-public void onLoading(MagicSpellsLoadingEvent event) {
-	Cleansers.addCleanserClass(/* <Class which extends Cleanser>*/);
-}
+Cleansers.addCleanserClass(/* <Class which extends Cleanser>*/);
 ```
 
 #### [Back to top](#description)
