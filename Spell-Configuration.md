@@ -115,7 +115,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `target-self` | Forces the targeting handler to target the caster instead. | Boolean | `false` | `true` |
 | `target-players` | Overridden by `can-target`. Defines if the target handler should target players. | Boolean | `true` | `false` |
 | `target-non-players` | Overridden by `can-target`. Same as above for entities that aren't players. | Boolean | `true` | `false` |
-| `beneficial` | Defines if this spell is beneficial to the scoreboard team the caster is in. If this is true, then the caster won't be able to target team members. | Boolean | `false` | `false` |
+| `beneficial` | Defines if this spell is beneficial to the scoreboard team the caster is in. If the caster is targeting an enemy team, the spell will only skip targeting them if the spell is beneficial. If the caster is targeting a team they are in, they will only be allowed to do so if friendly fire is allowed or if the spell is beneficial. | Boolean | `false` | `false` |
 | `target-damage-cause` | Damage type string for fake damage cause that wouldn't be applied to the target. This option and the one below only exist to create a fake damage event for compatibility with other plugins. | String |  | `false` |
 | `target-damage-amount` | The amount of fake damage to apply. See the option above for more info. | Integer | `0` | `false` |
 | `always-activate` | Defines if the spell's reagents will be charged and the cooldown activated even if the spell fails to find a valid target. | Boolean | `false` | `true` |
