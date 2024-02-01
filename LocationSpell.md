@@ -15,9 +15,11 @@ The Location Spell casts another spell at a configured location. Rather than use
 
 # Configuration:
 
+**Since Beta 14** `location` supports dynamic values through [string](Expression#string) expressions.
+
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `location` | The location at which the spell will be cast, written as `worldname,x,y,z,yaw,pitch`. `yaw` and `pitch` is optional. | String | `"world,0,0,0"` |
+| `location` | The location at which the spell will be cast, written as `worldname,x,y,z,yaw,pitch`. `yaw` and `pitch` are optional. | String | `"world,0,0,0"` |
 | `spell` | The [sub-spell](Spell-chaining#sub-spells) to cast at the configured location. | String |  |
 
 
