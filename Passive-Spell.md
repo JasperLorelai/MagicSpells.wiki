@@ -74,6 +74,7 @@ triggers:
 | `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `true` | `false` |
 | `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `hotbarselect` | Fires whenever a player selects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
+| `insideblock` | **Since Beta 14.** Fires whenever an entity enters a block as specified [here](https://jd.papermc.io/paper/1.20/io/papermc/paper/event/entity/EntityInsideBlockEvent.html). | List of [Block Data](Other-Data-Types#block-data), separated by a comma. | `true` | `false` | `true` |
 | `inventoryaction` | Fires whenever a player opens or closes an inventory (excluding opening the player inventory). | Comma-separated list of `OPEN` or `CLOSE`. Only the opening action can be cancelled. | `true` | `false` | `false` |
 | `inventoryclick` | Fires whenever a player performs an inventory action. | `<inventory action> <magic item> <magic item>` - `<inventory action>` can either be `null` (all inventory actions) or action as listed [here](https://jd.papermc.io/paper/1.20/org/bukkit/event/inventory/InventoryAction.html#enum-constant-summary). The first item (defined using the [[Magic Item String]] format) filters the item in the clicked inventory slot (if any), and the second filters the item on the player's cursor (if any). Use `null` in either case to match any item. | `true` | `false` | `false` |
 | `inventoryclose` | Fires whenever a player closes an inventory. | Comma-separated list of valid inventory names. | `false` | `false` | `false` |
@@ -115,14 +116,16 @@ triggers:
 | `spelltargeted` | Fires whenever an entity has been targeted by another entity with a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `true` | `false` |
 | `startfly` | Fires whenever a player starts flying. | | `true` | `false` | `false` |
 | `startglide` | Fires whenever an entity starts gliding. | | `true` | `false` | `false` |
+| `startpose` | **Since Beta 14.** Fires whenever an entity starts posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
 | `startsneak` | Fires whenever a player starts sneaking. | | `true` | `false` | `false` |
 | `startsprint` | Fires whenever a player starts sprinting. | | `true` | `false` | `false` |
-| `startswim` | Fires whenever an entity starts swimming. | | `false` | `false` | `false` |
+| `startswim` | Fires whenever an entity starts swimming. | | Bugged. Removed **since Beta 14.** | `false` | `false` |
 | `stopfly` | Fires whenever a player stops flying. | | `true` | `false` | `false` |
 | `stopglide` | Fires whenever an entity stops gliding. | | `true` | `false` | `false` |
+| `stoppose` | **Since Beta 14.** Fires whenever an entity stops posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
 | `stopsneak` | Fires whenever a player stops sneaking. | | `true` | `false` | `false` |
 | `stopsprint` | Fires whenever a player stops sprinting. | | `true` | `false` | `false` |
-| `stopswim` | Fires whenever an entity stops swimming. | | `false` | `false` | `false` |
+| `stopswim` | Fires whenever an entity stops swimming. | | Bugged. Removed **since Beta 14.** | `false` | `false` |
 | `takedamage` | Fires whenever an entity takes damage from another entity. | `item1\|item2\|...` (where `item` follows the [[Magic Item String]] format). Among items you can put [damage causes](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | `true` | `true` | `false` |
 | `teleport` | Fires whenever a player teleports. | Comma separated list of [teleport causes](https://jd.papermc.io/paper/1.20/org/bukkit/event/player/PlayerTeleportEvent.TeleportCause.html#enum-constant-summary). | `true` | `false` | `false` |
 | `ticks` | Fires on a tick interval defined. | Server ticks | `false` | `false` | `false` |
