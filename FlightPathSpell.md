@@ -30,6 +30,7 @@ A spell that makes the player mount an entity and travels to the specified locat
 | `z` | The z position to travel to. | Float | `0` | `true` |
 | `interval` | Interval between traveling. | Integer | `5` | `false` |
 | `cruising-altitude` | The height the caster will fly to before flying toward the target position. | Integer | `150` | `true` |
+| `land-spell` | [Sub-spell](Spell-chaining#sub-spells) to cast upon landing. | String |  | `false` |
 
 
 
