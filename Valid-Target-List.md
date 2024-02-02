@@ -31,3 +31,4 @@ can-target: [element1,element2,element3]
 - `casterpassenger` or `selfpassenger`
 - `entitytarget` or `mobtarget`
 - [Entity Type](Other-Data-Types#entity-type)
+- [Game Mode](https://jd.papermc.io/paper/1.20/org/bukkit/GameMode.html#enum-constant-summary) - **Since Beta 14.** When listed, players in that game mode will be valid targets for these spells. This does not change the behaviour of the `player`/`players` options, which still only allow players in adventure and survival.
