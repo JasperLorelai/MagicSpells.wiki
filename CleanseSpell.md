@@ -28,16 +28,28 @@ Removes debuffs/buffs and Spells like buffs, stuns, etc.
 |:-------|:------------|:----:|:-------:|
 | `remove` | List of spells or [status effects](Other-Data-Types#potion-effect-type) to remove. | String List | `[fire, hunger, poison, wither]` |
 
-* To remove spells use those prefixes:
-  * `dot:spellName`
-  * `stun:spellName`
-  * `buff:spellName`
-  * `loop:spellName`
-  * `orbit:spellName`
-  * `silence:spellName`
-  * `levitate:spellName`
-  * `totem:spellName` - **Since 4.0 Beta 13 patch 1**
-* If you want to remove all spells of a certain type use `*` instead of the spell name.
+
+## Spell Cleansers:
+
+* **Before Beta 14** you can only list either a singular spell (e.g. `stun:stunName`) or all spells of the type (e.g. `stun:*`).
+* **Since Beta 14** you can use a [String Spell Filter](Spell-Filter#string) (e.g. `buff:*`, `buff:#orbitEffects,wing_effects`).
+* List:
+  - `buff`
+  - `dot`
+  - `levitate`
+  - `loop`
+  - `orbit`
+  - `silence`
+  - `stun`
+  - `totem` (**Since 4.0 Beta 13 patch 1**)
+
+
+## Other cleansers:
+
+List:
+  - `fire`
+  - `freeze` (**Since 4.0 Beta 14**)
+  - `potion`
 
 
 
