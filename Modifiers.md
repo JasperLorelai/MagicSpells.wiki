@@ -67,6 +67,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `entitytype` | If the entity's type matches **ConditionVar** (or if it's a list then at least one element in the list). | `player`, `monster`, `animal`, or an [entity type](Other-Data-Types#entity-type). | `true` | `false` |
 | `facing` | If the entity is facing one of the valid directions specified. | `south`, `west`, `north`, or `east`. | `true` | `true` |
 | `falling` | If the entity is falling. |  | `true` | `false` |
+| `fixedpose` | **Since Beta 14.** Passes if the target has a fixed pose. | | `true` | `false` |
 | `flying` | If the player is flying. | | `true` | `false` |
 | `food` |  | [`[operator]`](#operator)`[number]` | `true` | `false` |
 | `gamemode` | | [Game Mode](https://jd.papermc.io/paper/1.20/org/bukkit/GameMode.html#enum-constant-summary) | `true` | `false` |
@@ -137,6 +138,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `rotation` | Check's player's yaw (but supports negative degrees). | [`[operator]`](#operator)`[number]` | `true` | `true` |
 | `saturation` | Checks the player's saturation level. | [`[operator]`](#operator)`[number]` | `true` | `false` |
 | `signtext` | Passes if the sign at the defined location contains the defined text. | **Before Beta 14:** `world,x,y,z,line__1\nline__2`<br>**Since Beta 14:** `side;world,x,y,z,line__1,line__2` (`side;` is optional and can be `front;` or `back;`, `world,x,y,z` is also optional)<br>Example: `world,0,1,0,<gold>Hello__there` | `false` (not needed) | `false` (not needed) |
+| `silent` | **Since Beta 14.** Checks if the target is silent (as in, cannot make noises due to the silent tag being applied). | | `true` | `true` |
 | `slotselected` |  | [`[operator]`](#operator)`[number]` | `true` | `false` |
 | `sneaking` | Passes if the player is sneaking. |  | `true` | `false` |
 | `solid` | **Since Beta 14.** Check if this block is solid. Determined by Minecraft, typically a block a player can stand on and can't be passed through. |  | `false` | `true` |
