@@ -159,6 +159,7 @@
 * [Parse Spell](ParseSpell)
 * [Particle Cloud Spell](ParticleCloudSpell)
 * [Paste Spell](PasteSpell)
+* [[Pose Spell]]
 * [[Potion Effect Spell]]
 * [Projectile Modify Spell](ProjectileModifySpell)
 * [[Pulser Spell]]
@@ -176,6 +177,7 @@
 * [Skin Spell](SkinSpell)
 * [Slime Size Spell](SlimeSizeSpell)
 * [Slot Select Spell](SlotSelectSpell)
+* [[Sneak Spell]]
 * [Spawn Entity Spell](SpawnEntitySpell)
 * [Spawn Tnt Spell](SpawnTntSpell)
 * [Stun Spell](StunSpell)
