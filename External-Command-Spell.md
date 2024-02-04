@@ -41,7 +41,7 @@ Spell executes the specified commands. Can be specified to execute as the caster
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permission to execute. Using `temporary-op` is easier. | String List |  | `false` |
 | `command-delay` | The amount of delay in server ticks to execute the commands in `command-to-execute-later`. | Integer | `0` | `true` |
 | `temporary-op` | It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped.  | Boolean | `false` | `true` |
-| `block-chat-output` | Set to true to block chat output of specified commands. If you don't have ProtocolLib it will send `str-blocked-output` instead even if it's empty. *Note: This is broken since 1.19 for versions below Beta 13.* | Boolean | `false` | `false` |
+| `block-chat-output` | When enabled, this blocks message chat output from `command-to-execute`. There are two variants of this handler, one with the ProtocolLib plugin installed and one without. The one without is very unreliable as it only works for certain commands, and it will send `str-blocked-output` instead even if it's empty (blank chat line). The one with ProtocolLib was broken **since 1.19 for versions below Beta 13**. | Boolean | `false` | `false` |
 | `require-player-target` |  | Boolean | `false` | `false` |
 | `do-variable-replacement` | Lets you use [string expressions](Expression#string) in commands. | Boolean | `false` | `true` |
 | `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | Boolean | `false` | `true` |
