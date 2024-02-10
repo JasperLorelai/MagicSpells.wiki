@@ -11,6 +11,7 @@ Types listed here:
 - [Projectile Types](#projectile-types)
 - [Particle](#particle)
 - [Color](#color)
+- [ARGB Color](#argb-color)
 - [Vector](#vector)
 
 
@@ -132,20 +133,13 @@ One of:
 
 You can find a [color picker tool here](https://g.co/kgs/fvnExM). May be in formats:
 
-## Literal:
+## String:
 
-Hex number, from `000000` to `FFFFFF` (Red, Green, Blue).
-
-* Integer:
+Hex number, from `000000` to `ffffff` (Red, Green, Blue). May be optionally prefixed with `#`.
 ```yml
-color: 0xffaa00 
-```
-* String:
-```yml
-color_1: "#ffaa00"
-color_2: "c0ffee"
+color_1: c0ffee
 # Must be in quotes if it starts with # because it'll otherwise be a YAML comment.
-color_3: #ff0000 
+color_2: #ff0000 
 ```
 
 
@@ -159,6 +153,15 @@ color:
   green: 0
   blue: 0 
 ```
+
+
+
+---
+# ARGB Color:
+
+Very similar to [Color](#color), with an additional Alpha channel specifying color opacity. Add it to the existing Color format like so:
+- String: Two hexadecimal digits before the "RGB" section of a color. (E.g. `#c0ffee` -> `#ffc0ffee`, where `ff` is `255` decimal, or `100%` opacity)
+- Config: Additional `alpha` value in range `[0, 255]` which equates to `0-100%`.
 
 
 
