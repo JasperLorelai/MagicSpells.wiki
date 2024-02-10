@@ -326,7 +326,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 | `shadow-radius` & `shadow-strength` | Float |
 | `height` & `width` | Float |
 | `billboard` | Can be [one of these](<https://jd.papermc.io/paper/1.20/org/bukkit/entity/Display.Billboard.html>). |
-| `glow-color-override` | Color |
+| `glow-color-override` | [ARGB Color](Other-Data-Types#argb-color) |
 | `brightness` | Config section with Integer options `block` & `sky`. |
 
 
@@ -396,7 +396,7 @@ Either in:
 | Option | Description |
 |--------|-------------|
 | `line-width` | Integer |
-| `background` | Hex color, but with support for Alpha `#AARRGGBB`. |
+| `background` | [ARGB Color](Other-Data-Types#argb-color) |
 | `text-opacity` | Integer |
 | `shadow` | Boolean |
 | `see-through` | Boolean |
