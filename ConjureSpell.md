@@ -57,7 +57,8 @@ Spawns items in different ways.
 
 ## Item Formatting:
 
-* Each item in the list follows this format: `itemtype quantitymin[-quantitymax] [chance%]`
+* Each item in the list follows this format: `magicItem quantitymin[-quantitymax] [chance%]`
+* `magicItem` follows the [[Magic Item String]] format.
 * You can also conjure scrolls and tomes using this format:
   - `SCROLL:<scroll_spell_name>:<spell_name_to_put_on_scroll>:<uses>`
   - `TOME:<tome_spell_name>:<spell_name_to_put_on_tome>:<uses>`
