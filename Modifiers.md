@@ -54,6 +54,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `canpickupitems` | If the target can pick up items. |  | `true` | `false` |
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. | In Description | `false` (not needed) | `false` (not needed) |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. | `world,x,y,z,item`. `item` should be written using the [[Magic Item String]] format. | `false` (not needed) | `false` (not needed) |
+| `clientname` | **Since Beta 14.** If the client didn't send this information, the brand name will be `null`. For the Notchian client this name defaults to `vanilla`. Some modified clients report other names such as `forge` & `fabric`. | Value to compare to. | `true` | `true` (caster) |
 | `collection` |  | [modifier collection](Modifier-Collections) name |  |  |
 | `collidable` | **Since Beta 14.** Passes if this block is collidable. |  | `false` | `true` |
 | `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "\_\_" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. | In Description | `true` | `false` |
