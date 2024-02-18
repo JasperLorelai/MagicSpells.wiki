@@ -133,6 +133,8 @@ These options extend [Buff position options](#buff-position-specific-options).
 * [`entity`](Entity-Effect)
 * `explosion` - Creates a small explosion.
 * [`fireworks`](Firework-Effect)
+* [`gametestaddmarker`](Game-Test-Add-Marker-Effect)
+* [`gametestclearmarkers`](Game-Test-Clear-Markers-Effect)
 * [`itemcooldown`](Item-Cooldown-Effect)
 * [`itemspray`](Item-Spray-Effect)
 * `lightning` - Creates a lightning strike.
