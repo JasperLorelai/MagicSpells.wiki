@@ -1,4 +1,4 @@
-[(Source code)](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/commands/MagicCommand.java)
+[Source code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/commands/MagicCommand.java)
 
 * __**<> required parameter**__
 * __**[] optional parameter**__
@@ -91,6 +91,12 @@
 #### /ms util saveskin \[player\]
 - **Description:** Save a player's current skin data to a readable file.
 - **Permission:** `magicspells.command.util.saveskin`
+- **Granted by default to:** OPs
+
+#### /ms util listgoals \[uuid\]
+- **Since:** `Beta 14`
+- **Description:** List a Mob's goals.
+- **Permission:** `magicspells.command.util.listgoals`
 - **Granted by default to:** OPs
 
 #### /ms profilereport
