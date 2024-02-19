@@ -22,7 +22,7 @@ This effect creates debug markers in the world.
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `name` | Displayed text. | String |  |
-| `color` |  | [ARGB Color](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#argb-color) | `ff000000` (black) |
+| `color` |  | [ARGB Color](Other-Data-Types#argb-color) | `ff000000` (black) |
 | `viewer` | Can be: `caster`, `target`, or `position`. | String | `position` |
 | `lifetime` | In milliseconds. | Integer | `1000` |
 | `broadcast` | Sent to all players in the same world. | Boolean | `false` |
