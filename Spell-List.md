@@ -150,6 +150,7 @@
 * [Loop Spell](LoopSpell)
 * [Magic Bond Spell](MagicBondSpell)
 * [[Materialize Spell]]
+* [[Mob Goal Edit Spell]]
 * [[Modify Cooldown Spell]]
 * [Mount Spell](MountSpell)
 * [Nova Spell](NovaSpell)
@@ -180,6 +181,7 @@
 * [[Sneak Spell]]
 * [Spawn Entity Spell](SpawnEntitySpell)
 * [Spawn Tnt Spell](SpawnTntSpell)
+* [[Structure Spell]]
 * [Stun Spell](StunSpell)
 * [Summon Spell](SummonSpell)
 * [[Switch Health Spell]]
