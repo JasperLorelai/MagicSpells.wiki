@@ -19,7 +19,7 @@ This effect creates a swirling vortex.
 | Option | Default |
 |:-------|:-------:|
 | `type`| `"repeating"` |
-| `particles`| `"flame"` |
+| `particle`| `"flame"` |
 | `period` | `1` |
 | `iterations` | `200` |
 
