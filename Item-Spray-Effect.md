@@ -21,7 +21,7 @@ Spawns in a spray of items. The items cannot be picked up. They are removed afte
 | `type` | A material to drop. | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |  |
 | `amount` | Defines the number of items to drop. | Integer | `15` |
 | `duration` | Defines the lifetime of the dropped items. | Integer | `10` |
-| `force` | Defines the spread of the dropped items. | Double | `1` |
+| `force` | Multiplier by which the spread of dropped items is defined. (Velocity of each item is an `x,y,z` vector of `rand(0, 1) - 0.5` multiplied by `force`) | Double | `1` |
 | `resolve-force-per-item` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
 
 
