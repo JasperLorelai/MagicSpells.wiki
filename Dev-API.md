@@ -12,17 +12,42 @@ Jump to section:
 
 # Adding the dependency
 
-MagicSpells uses jitpack.io as its repository-service.  
-You can find guides on how to add MagicSpells as a dependency for your build-environment [here](https://jitpack.io/#TheComputerGeek2/MagicSpells/main-SNAPSHOT).  
-Or use the example below:
+MagicSpells uses jitpack.io as its repository service.  
+You can find guides on how to add MagicSpells as a dependency for your build environment [here](https://jitpack.io/#TheComputerGeek2/MagicSpells/main-SNAPSHOT) or use the example below.
+
+## Gradle:
+
 ```gradle
 repositories {
     maven {url "https://jitpack.io"}
 }
 
 dependencies {
-    implementation "com.github.TheComputerGeek2.MagicSpells:core:main-SNAPSHOT"
+    implementation("com.github.TheComputerGeek2.MagicSpells:core:main-SNAPSHOT") {transitive = false}
 }
+```
+
+
+## Maven:
+
+```xml
+<repository>
+    <id>jitpack-repo</id>
+    <url>https://jitpack.io</url>
+</repository>
+```
+```xml
+<dependency>
+    <groupId>com.github.TheComputerGeek2.MagicSpells</groupId>
+    <artifactId>core</artifactId>
+    <version>main-SNAPSHOT</version>
+    <exclusions>
+        <exclusion>
+            <groupId>*</groupId>
+            <artifactId>*</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
 ```
 
 
