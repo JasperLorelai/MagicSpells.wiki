@@ -18,8 +18,7 @@ spell-class: ".targeted.CarpetSpell"
 
 # Description:
 
-Summon a carpet at the targeted block.
-
+Summon a block at the targeted location which when stepped on will be restored and cast the spell on the target that stepped on it. It can be used to make spells like landmines. Note that the caster of this spell will not be able to trigger it.
 
 
 # Configuration:
