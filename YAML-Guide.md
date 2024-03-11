@@ -41,7 +41,7 @@ In general, YAML keys can include spaces, but in:
 * MagicSpells configuration they follow **dash case**.
 * EffectLib configuration follows any case.
 
-![image](https://media.discordapp.net/attachments/1079904377571131433/1101289797542227998/image.png "camelCase, dash-case, and snake_case")
+![image](https://files.jasperlorelai.eu/magicspells/images/case_formats.png "camelCase, dash-case, and snake_case")
 
 ## Node Values:
 
