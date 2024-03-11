@@ -61,7 +61,7 @@ Here's a list of MS placeholders:
 
 Rich Text extends [string expressions](#string) by adding [Formatted Text](#formatted-text) to them. An example of Rich Text is: `str-cast-self: "<aqua>Health<white>: <red>%var:meta_current_health:0%<black>/</black>%var:meta_current_health:0%</red>"`
 
-![Rich Text](https://cdn.discordapp.com/attachments/1079904377571131433/1167789417193291829/image.png?ex=654f67a5&is=653cf2a5&hm=557fdade3d62509d892b801ef8d174a926fe51511f199d26068a10ea2b6bae75 "Rich Text")
+![Rich Text](https://files.jasperlorelai.eu/magicspells/images/expression_rich_text_example.png "Rich Text")
 
 
 
