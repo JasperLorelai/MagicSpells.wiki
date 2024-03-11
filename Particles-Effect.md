@@ -62,7 +62,7 @@ Coloring these particles requires:
 - `z-spread: 0`
 
 
-![Notes](https://media.discordapp.net/attachments/1079904377571131433/1165806260214583336/latest.png?ex=654830b0&is=6535bbb0&hm=5492cc3803fd21aa764a18f53c8be8a9459905798641b8aab3ae7d5798e5646d "Note colors")
+![Notes](https://files.jasperlorelai.eu/magicspells/images/note_particle.png "Note colors")
 
 Example below. Note that **since Beta 13**, you don't have to calculate the color as the equation will be understood and calculated by MS.
 ```yml
