@@ -98,6 +98,42 @@ hello_world:
 ```
 </details>
 
+
+<details>
+<summary>Here's how that code should look like <bold>since Beta 13</bold>.</summary>
+
+```java
+package com.example.instant;
+
+import org.bukkit.entity.Player;
+
+import com.nisovin.magicspells.util.SpellData;
+import com.nisovin.magicspells.util.CastResult;
+import com.nisovin.magicspells.util.MagicConfig;
+import com.nisovin.magicspells.spells.InstantSpell;
+
+public class HelloWorldSpell extends InstantSpell {
+
+	public HelloWorldSpell(MagicConfig config, String spellName) {
+		super(config, spellName);
+	}
+
+	@Override
+	public CastResult cast(SpellData data) {
+		// Fail if the caster isn't a player.
+		// In our case the message is only relevant if it was sent to a player.
+		if (!(data.caster() instanceof Player caster)) return new CastResult(PostCastAction.ALREADY_HANDLED, data);
+		
+		caster.sendMessage("Hello World!");
+		playSpellEffects(data);
+		return new CastResult(PostCastAction.HANDLE_NORMALLY, data);
+	}
+	
+}
+```
+</details>
+
+
 <details>
 <summary>This example displays a basic targeted spell, and how to handle targets and spell effects in targeted spells.</summary>
 
@@ -158,6 +194,53 @@ hello_world_targeted:
 
 
 <details>
+<summary>Here's how that code should look like <bold>since Beta 13</bold>.</summary>
+
+```java
+package com.example.targeted;
+
+import org.bukkit.entity.LivingEntity;
+import org.bukkit.entity.Player;
+
+import com.nisovin.magicspells.util.CastResult;
+import com.nisovin.magicspells.util.SpellData;
+import com.nisovin.magicspells.util.TargetInfo;
+import com.nisovin.magicspells.util.MagicConfig;
+import com.nisovin.magicspells.spells.TargetedSpell;
+import com.nisovin.magicspells.spells.TargetedEntitySpell;
+
+public class HelloWorldSpell extends TargetedSpell implements TargetedEntitySpell {
+
+	public HelloWorldSpell(MagicConfig config, String spellName) {
+		super(config, spellName);
+	}
+
+	@Override
+	public CastResult cast(SpellData data) {
+		TargetInfo<LivingEntity> info = getTargetedEntity(data);
+		if (info.noTarget()) return noTarget(info);
+		return helloWorld(info.spellData());
+	}
+
+	@Override
+	public CastResult castAtEntity(SpellData data) {
+		return helloWorld(data);
+	}
+
+	private CastResult helloWorld(SpellData data) {
+		if (!(data.target() instanceof Player target)) return noTarget(data);
+		target.sendMessage("Hello World!");
+		
+		playSpellEffects(data);
+		return new CastResult(PostCastAction.HANDLE_NORMALLY, data);
+	}
+
+}
+```
+</details>
+
+
+<details>
 <summary>This example includes configuration reading.</summary>
 
 ```java
@@ -206,6 +289,48 @@ roll_dice:
 </details>
 
 
+<details>
+<summary>Here's how that code should look like <bold>since Beta 13</bold>.</summary>
+
+```java
+package com.example.instant;
+
+import org.bukkit.entity.Player;
+
+import com.nisovin.magicspells.util.CastResult;
+import com.nisovin.magicspells.util.SpellData;
+import com.nisovin.magicspells.util.MagicConfig;
+import com.nisovin.magicspells.spells.InstantSpell;
+
+public class RollDiceSpell extends InstantSpell {
+
+	private final int min;
+	private final int max;
+	private final String strMessage;
+
+	public RollDiceSpell(MagicConfig config, String spellName) {
+		super(config, spellName);
+		
+		min = getConfigInt("min", 0);
+		max = getConfigInt("max", 10);
+		strMessage = getConfigString("message", "Dice: ");
+	}
+
+	@Override
+	public CastResult cast(SpellData data) {
+		if (!(data.caster() instanceof Player caster)) return new CastResult(PostCastAction.ALREADY_HANDLED, data);
+		
+		playSpellEffects(data);
+		caster.sendMessage(strMessage + random.nextInt(min, max));
+		
+		return new CastResult(PostCastAction.HANDLE_NORMALLY, data);
+	}
+	
+}
+```
+</details>
+
+
 
 # Expressions:
 
@@ -228,7 +353,7 @@ ConfigData<String> key = getConfigDataString("key", "");
 ConfigurationSection config = /* */;
 ConfigData<String> key = ConfigDataUtil.getString(config, "key", "");
 ```
-With it you can resolve its value during runtime:
+With it, you can resolve its value during runtime:
 ```java
 @Override
 public CastResult cast(SpellData data) {
