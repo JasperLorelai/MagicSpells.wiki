@@ -2,18 +2,18 @@
 
 On this page, we will document how to add custom **spells**, modifier **conditions**, passive **listeners**, etc. to MagicSpells.
 
-Jump to section:
+Jump to a section:
 * [Adding the dependency](#adding-the-dependency)
 * [Custom **spell** classes](#custom-spells)
 * [Custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**](#other-managers)
+* [Custom **No Magic Zone** types](#custom-no-magic-zone-types)
 * [Custom **CleanseSpell** cleansers](#custom-cleansers)
 
 
 
 # Adding the dependency
 
-MagicSpells uses jitpack.io as its repository service.  
-You can find guides on how to add MagicSpells as a dependency for your build environment [here](https://jitpack.io/#TheComputerGeek2/MagicSpells/main-SNAPSHOT) or use the example below.
+MagicSpells uses [JitPack](https://jitpack.io/) as its repository service. You can find guides on how to add MagicSpells as a dependency for your build environment [here](https://jitpack.io/#TheComputerGeek2/MagicSpells/main-SNAPSHOT) or use the examples below.
 
 ## Gradle:
 
@@ -54,12 +54,15 @@ dependencies {
 
 # Custom Spells:
 
-* Custom spell classes can be placed in the root folder of the plugin or in any folder in the root starting with "classes".
-* Custom spell classes are loaded by MagicSpells if a spell uses the classified path in its `spell-class` property.
+* Custom spell classes can be placed in the root folder of the plugin or in any folder in the root starting with `"classes"`.
+* MagicSpells load custom spell classes if a spell uses the classified path in its `spell-class` property. If the spell is in the `com.nisovin.magicspells.spells` package, it may be left out (e.g. `spell-class: ".MultiSpell"`).
 * All you have to do is to extend either the [Spell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/Spell.java), [CommandSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/CommandSpell.java), [InstantSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/InstantSpell.java), [TargetedSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedSpell.java), or [BuffSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/BuffSpell.java) classes.
-* TargetedSpell classes may implement the following interfaces: [TargetedEntitySpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntitySpell.java), [TargetedEntityFromLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntityFromLocationSpell.java), or [TargetedLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedLocationSpell.java).
+* `TargetedSpell` classes may implement the following interfaces: [TargetedEntitySpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntitySpell.java), [TargetedEntityFromLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntityFromLocationSpell.java), or [TargetedLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedLocationSpell.java).
+* **Since Beta 14.** Spells may be annotated with `@DependsOn` which contains a plugin or an array of them which the spell class will depend on being enabled before being loaded.
 
-This example displays a basic instant spell.
+<details>
+<summary>This example displays a basic instant spell.</summary>
+
 ```java
 package com.example.instant;
 
@@ -91,9 +94,11 @@ public class HelloWorldSpell extends InstantSpell {
 hello_world:
     spell-class: "com.example.instant.HelloWorldSpell"
 ```
-#### [Back to top](#description)
+</details>
 
-This example displays a basic targeted spell, and how to handle targets, and spell effects in targeted spells.
+<details>
+<summary>This example displays a basic targeted spell, and how to handle targets and spell effects in targeted spells.</summary>
+
 ```java
 package com.example.targeted;
 
@@ -147,9 +152,12 @@ public class HelloWorldSpell extends TargetedSpell implements TargetedEntitySpel
 hello_world_targeted:
     spell-class: "com.example.targeted.HelloWorldSpell"
 ```
-#### [Back to top](#description)
+</details>
 
- This example includes configuration reading.
+
+<details>
+<summary>This example includes configuration reading.</summary>
+
 ```java
 package com.example.instant;
 
@@ -193,20 +201,56 @@ roll_dice:
     max: 100
     message: "You rolled: "
 ```
-#### [Back to top](#description)
+</details>
 
 
 
 # Other managers:
 
 * This section includes the creation of custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**.
-* If you would like to add these features, you can use the API from your own custom plugin. However, if you don't want to add a separate plugin, you could utilise a custom spell class to achieve this.
-* If you are using a custom plugin to load these modules, you could use [this resource](https://gist.github.com/JasperLorelai/4ea62ae3fb6f648c5108cfacbbe193a8) in order to load these classes in a simpler way. It could also serve as an example for what follows. If you are using a custom plugin to load these modules, the plugin must "soft depend" on "MagicSpells".
-* You have to create an event handler for the module you want to add, then add it through its manager there. The events are: `ConditionsLoadingEvent`, `PassiveListenersLoadingEvent`, `VariablesLoadingEvent`, and `SpellEffectsLoadingEvent`. You can fetch the specific manager from static methods in the MagicSpells class. Each of these managers includes a method to add the module you want. This example shows how to add a custom variable class. For the sakes of this tutorial, we're adding an existing variable under a different name.
+* If you would like to add these features, you can use the API from your custom plugin. However, if you don't want to add a separate plugin, you could utilise a custom spell class to achieve this.
+* If you are using a custom plugin to load these modules, you could use [this resource](https://gist.github.com/JasperLorelai/4ea62ae3fb6f648c5108cfacbbe193a8) to load these classes more simply. It could also serve as an example of what follows. The plugin must "soft depend" on "MagicSpells".
+* You have to create an event handler for the module you want to add, then add it through its manager there. The events are: `ConditionsLoadingEvent`, `PassiveListenersLoadingEvent`, `VariablesLoadingEvent`, and `SpellEffectsLoadingEvent`. You can fetch the specific manager from static methods in the MagicSpells class or from the event getters. Each of these managers includes a method to add the module you want.
 ```java
 @EventHandler
-public void onVariableLoad(VariablesLoadingEvent event) {
-	MagicSpells.getVariableManager().addVariable("altitude", new AltitudeVariable());
+public void onConditionLoad(ConditionsLoadingEvent event) {
+  MagicSpells.getConditionManager().addCondition("always", AlwaysCondition.class);
+}
+```
+* **NOTE: Since Beta 14**:
+   - You can annotate your class with `@DependsOn`, passing a plugin or an array of plugins required to be enabled before this addon is loaded.
+   - You can alternatively annotate your custom class with `@Name` and add calling the add method without the name parameter.
+```java
+@Name("always")
+public class AlwaysCondition extends Condition { . . . }
+. . .
+@EventHandler
+public void onConditionLoad(ConditionsLoadingEvent event) {
+	MagicSpells.getConditionManager().addCondition(AlwaysCondition.class);
+}
+```
+
+#### [Back to top](#description)
+
+
+
+# Custom No Magic Zone types:
+
+A class extending `NoMagicZone` can be added to the no magic zone `type` list like this:
+```java
+@EventHandler
+public void onMSLoading(MagicSpellsLoadingEvent event) {
+	MagicSpells.getNoMagicZoneManager().addZoneType("cuboid", NoMagicZoneCuboid.class);
+}
+```
+**Since Beta 14** the class may be annotated with `@DependsOn` listing required plugins that need to be loaded before the zone is and with the `@Name` annotation holding its name instead of it being passed by the add method:
+```java
+@Name("cuboid")
+public class NoMagicZoneCuboid extends NoMagicZone { . . . }
+. . .
+@EventHandler
+public void onMSLoading(MagicSpellsLoadingEvent event) {
+	MagicSpells.getNoMagicZoneManager().addZoneType(NoMagicZoneCuboid.class);
 }
 ```
 
@@ -219,7 +263,7 @@ public void onVariableLoad(VariablesLoadingEvent event) {
 > [!WARNING]
 > Since Beta 14.
 
-It's possible to register custom cleansers for the [Cleanse Spell](CleanseSpell) to list under its `remove` option. You can find some examples of how to implement a cleanser [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/cleanse).
+Registering custom cleansers for the [Cleanse Spell](CleanseSpell) to list under its `remove` option is possible. You can find some examples of how to implement a cleanser [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/cleanse).
 ```java
 import com.nisovin.magicspells.spells.targeted.cleanse.util.Cleansers;
 . . .
