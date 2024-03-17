@@ -5,9 +5,11 @@ On this page, we will document how to add custom **spells**, modifier **conditio
 Jump to a section:
 * [Adding the dependency](#adding-the-dependency)
 * [Custom **spell** classes](#custom-spells)
-* [Custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**](#other-managers)
+* [Expressions](#expressions)
+* [Custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**](#spell-addons)
 * [Custom **No Magic Zone** types](#custom-no-magic-zone-types)
 * [Custom **CleanseSpell** cleansers](#custom-cleansers)
+* [Custom **MobGoalEditSpell** goals](#custom-mob-goals)
 
 
 
@@ -205,7 +207,43 @@ roll_dice:
 
 
 
-# Other managers:
+# Expressions:
+
+> [!WARNING]
+> Since Beta 13.
+
+If you want an option to support variable replacement and other things expressions do, instead of grabbing the value using methods like:
+```java
+// In classes extending "Spell"
+String key = getConfigString("key", "");
+// Other config-reading cases:
+ConfigurationSection config = /* */;
+String key = config.getString("key", "");
+```
+You can use the `Spell#getConfigDataX`-variant methods or the `ConfigDataUtil` util class to get a `ConfigData<T>` wrapping object:
+```java
+// In classes extending "Spell"
+ConfigData<String> key = getConfigDataString("key", "");
+// Other config-reading cases:
+ConfigurationSection config = /* */;
+ConfigData<String> key = ConfigDataUtil.getString(config, "key", "");
+```
+With it you can resolve its value during runtime:
+```java
+@Override
+public CastResult cast(SpellData data) {
+	playSpellEffects(data);
+	String key = this.key.get(data);
+  . . .
+	return new CastResult(PostCastAction.HANDLE_NORMALLY, data);
+}
+```
+
+#### [Back to top](#description)
+
+
+
+# Spell Addons:
 
 * This section includes the creation of custom modifier **conditions**, passive **listeners**, **variables**, and **spell effects**.
 * If you would like to add these features, you can use the API from your custom plugin. However, if you don't want to add a separate plugin, you could utilise a custom spell class to achieve this.
@@ -268,6 +306,22 @@ Registering custom cleansers for the [Cleanse Spell](CleanseSpell) to list under
 import com.nisovin.magicspells.spells.targeted.cleanse.util.Cleansers;
 . . .
 Cleansers.addCleanserClass(/* <Class which extends Cleanser>*/);
+```
+
+#### [Back to top](#description)
+
+
+
+# Custom Mob Goals:
+
+> [!WARNING]
+> Since Beta 14.
+
+You can find some examples of how to implement a mob goal [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/util/ai/goals). The difference between PaperMC goals is that you extend `CustomGoal` instead, implement its `CustomGoal#initialize(ConfigurationSection)` method, and annotate the goal with `@Name` holding its goal key. Goals are 
+```java
+import com.nisovin.magicspells.util.ai.CustomGoals;
+. . .
+CustomGoals.addGoal(/* <Class which extends CustomGoal>*/);
 ```
 
 #### [Back to top](#description)
