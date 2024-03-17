@@ -34,7 +34,7 @@ Custom goals are removed from entities during server restart and sometimes durin
 Options:
 | Option | Description | Type |
 |:-------|:------------|:----:|
-| `remove-all` | Max blocks to scan. | Boolean, `false` by default |
+| `remove-all` |  | Boolean, `false` by default |
 | `remove-types` | | List of [GoalType](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/entity/ai/GoalType.html#enum-constant-summary) |
 | `remove-vanilla` | While you could use `remove` with the appropriate namespaced key (`minecraft:...`), the key sometimes differs from the VanillaGoal field name. This option also throws errors on invalid VanillaGoals listed - goals are often removed or renamed between minecraft versions. | List of [VanillaGoal](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/entity/ai/VanillaGoal.html#field-summary) |
 | `remove` | `magicspells` is the default namespace if left unspecified. | List of [NamespacedKey strings](https://jd.papermc.io/paper/1.20/org/bukkit/NamespacedKey.html) |
