@@ -5,6 +5,15 @@ spell-class: ".instant.RecallSpell"
 ```
 
 
+# [`targeting` cast argument values](Cast-arguments#targeting):
+
+| Value | Supported |
+|:------|:---------:|
+| `entity` | `false` |
+| `location` | `true` |
+| `entity_from_location` | `false` |
+
+
 
 # Description:
 
