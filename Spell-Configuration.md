@@ -1,4 +1,4 @@
-The section covers all base (general) spell options. For individual spell options visit the [[Spell List]]. Links to specific spell types: [[Instant spell]] & [[Buff spell]]
+The section covers all base (general) spell options. For individual spell options visit the [[Spell List]]. Links to specific spell types: [[Instant spell]] & [[Buff spell]].
 
 
 
@@ -108,14 +108,14 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `spell-power-affects-range` | Defines if the range is affected by Spell Power. | Boolean | `false` | `true` |
 | `obey-los` | Defines whether the target handler should obey the caster's line of sight. | Boolean | `true` | `false` |
 | `can-target` | Overrides `target-players` and `target-non-players`. Follows [valid target list](Valid-Target-List#mixed) format. | String List or String |  | `false` |
-| `los-transparent-blocks` | A list of blocks that count as "transparent" in line of sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | String List | Defined in `general.yml`. | `false` |
-| `los-ray-size` | **Since Beta 14.** Determines the size of the ray used for checking line of sight to entities when retrieving an entity target. | Double | Defined in `general.yml`. | `true` |
+| `los-transparent-blocks` | A list of blocks that count as "transparent" in line-of-sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | String List | Defined in `general.yml`. | `false` |
+| `los-ray-size` | **Since Beta 14.** Determines the size of the ray used for checking the line of sight to entities when retrieving an entity target. | Double | Defined in `general.yml`. | `true` |
 | `los-ignore-passable-blocks` | **Since Beta 14.** When `true`, passable blocks (blocks that do not have any colliding parts that stop movement) are ignored for entity/location targeting. For example, air and tall grass are passable. | Boolean | Defined in `general.yml`. | `true` |
 | `los-fluid-collision-mode` | **Since Beta 14.** Determines whether or not fluids are collided with when retrieving entity/location targets. | [Fluid Collision Mode](https://jd.papermc.io/paper/1.20/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | Defined in `general.yml`. | `true` |
-| `target-self` | Forces the targeting handler to target the caster instead. | Boolean | `false` | `true` |
+| `target-self` | This isn't checked as consistently, so use `can-target: self` instead. Forces the targeting handler to target the caster instead. | Boolean | `false` | `true` |
 | `target-players` | Overridden by `can-target`. Defines if the target handler should target players. | Boolean | `true` | `false` |
 | `target-non-players` | Overridden by `can-target`. Same as above for entities that aren't players. | Boolean | `true` | `false` |
-| `beneficial` | Defines if this spell is beneficial to the scoreboard team the caster is in. If the caster is targeting an enemy team, the spell will only target them if the spell is not beneficial. If the caster is targeting an ally team, they will only be able to do so if frienly fire is allowed in the team or if the spell is beneficial. | Boolean | `false` | `false` |
+| `beneficial` | Defines if this spell is beneficial to the scoreboard team the caster is in. If the caster is targeting an enemy team, the spell will only target them if the spell is not beneficial. If the caster is targeting an allied team, they will only be able to do so if friendly fire is allowed in the team or if the spell is beneficial. | Boolean | `false` | `false` |
 | `target-damage-cause` | Damage type string for fake damage cause that wouldn't be applied to the target. This option and the one below only exist to create a fake damage event for compatibility with other plugins. | String |  | `false` |
 | `target-damage-amount` | The amount of fake damage to apply. See the option above for more info. | Integer | `0` | `false` |
 | `always-activate` | Defines if the spell's reagents will be charged and the cooldown activated even if the spell fails to find a valid target. | Boolean | `false` | `true` |
@@ -179,7 +179,7 @@ All options are of type [Rich Text](Expression#rich-text).
 | `str-cast-self` | String sent to the caster on the successful cast. |
 | `str-cast-others` | String sent to the other players nearby. The range is defined by the `broadcast-range` option which, if not defined, will assume the value specified in `general.yml` instead. |
 | `str-cant-cast` | String sent to the caster if the spell cannot be cast (e.g. if no target is found, etc.). Default value is defined in `general.yml`. |
-| `str-wrong-world` | String sent to the caster if the world the caster is in is not defined in `restrict-to-worlds`. Default value is defined in `general.yml`. |
+| `str-wrong-world` | String sent to the caster if the world the caster is in is not defined in `restrict-to-worlds`. The default value is defined in `general.yml`. |
 | `str-cast-start` | String sent to the caster on the successful cast. |
 | `str-on-teach` | When a spell with this option set is taught with a TeachSpell, The `str-on-teach` is sent instead of the TeachSpell's `str-cast-target`. |
 
