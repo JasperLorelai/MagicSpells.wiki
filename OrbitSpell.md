@@ -133,60 +133,10 @@ ORBIT_ASTRAL_SPHERES_1: &astralSphere
 ORBIT_ASTRAL_SPHERES_2:
     <<: *astralSphere
     start-horiz-offset: 120
-    effects:
-        eff1:
-            position: special
-            effect: effectlib
-            effectlib:
-                class: SphereEffect
-                particle: REDSTONE
-                color: FF00FF
-                iterations: 1
-                radius: 0.25
-                particles: 15
-                period: 0
-                visibleRange: 100
-        eff2:
-            position: special
-            effect: effectlib
-            effectlib:
-                class: SphereEffect
-                particle: REDSTONE
-                color: 9400D3
-                iterations: 1
-                radius: 0.5
-                particles: 15
-                period: 0
-                visibleRange: 100
 
 ORBIT_ASTRAL_SPHERES_3:
     <<: *astralSphere
     start-horiz-offset: 240
-    effects:
-        eff1:
-            position: special
-            effect: effectlib
-            effectlib:
-                class: SphereEffect
-                particle: REDSTONE
-                color: FF00FF
-                iterations: 1
-                radius: 0.25
-                particles: 15
-                period: 0
-                visibleRange: 100
-        eff2:
-            position: special
-            effect: effectlib
-            effectlib:
-                class: SphereEffect
-                particle: REDSTONE
-                color: 9400D3
-                iterations: 1
-                radius: 0.5
-                particles: 15
-                period: 0
-                visibleRange: 100
 
 FORCEBOMB_ASTRAL_SPHERES:
     spell-class: ".targeted.ForcebombSpell"
