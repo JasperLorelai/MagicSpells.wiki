@@ -53,10 +53,10 @@ follow_me:
       - goal: path_to
         priority: 1
         data:
-        position:
-          x: "%var:meta_location_x%"
-          y: "%var:meta_location_y%"
-          z: "%var:meta_location_z%"
+            position:
+                x: "%var:meta_location_x%"
+                y: "%var:meta_location_y%"
+                z: "%var:meta_location_z%"
 ```
 
 
