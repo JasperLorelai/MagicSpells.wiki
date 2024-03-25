@@ -146,17 +146,17 @@ Some particles have motion. You apply it by having:
 # Example:
 
 ```yml
-lavabuff:
+lava_buff:
     spell-class: ".buff.DummySpell"
     duration: 10
-    effect-interval: 5
     effects:
-          lava:
-               position: caster
-               effect: particles
-               particle-name: lava
-               horiz-spread: 0.3
-               vert-spread: 0.3
-               speed: 0.2
-               count: 8
+      lava:
+        effect-interval: 5
+        position: buff
+        effect: particles
+        particle-name: lava
+        horiz-spread: 0.3
+        vert-spread: 0.3
+        speed: 0.2
+        count: 8
 ```
