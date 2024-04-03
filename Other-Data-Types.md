@@ -9,6 +9,7 @@ Types listed here:
 - [Entity Type](#entity-type)
 - [Potion Effect Type](#potion-effect-type)
 - [Projectile Types](#projectile-types)
+- [Block Tags](#block-tags)
 - [Particle](#particle)
 - [Color](#color)
 - [ARGB Color](#argb-color)
@@ -125,6 +126,13 @@ One of:
 - `tippedarrow` (**Removed since Beta 14.**)
 - `trident`
 - `witherskull`
+
+
+
+---
+# Block tags:
+
+May be a [Vanilla block tag](https://minecraft.wiki/w/Tag#Blocks) with or without the `minecraft:` namespace or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from from their [MaterialTags](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`).
 
 
 
