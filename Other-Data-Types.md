@@ -10,6 +10,7 @@ Types listed here:
 - [Potion Effect Type](#potion-effect-type)
 - [Projectile Types](#projectile-types)
 - [Block Tags](#block-tags)
+- [Entity Tags](#entity-tags)
 - [Particle](#particle)
 - [Color](#color)
 - [ARGB Color](#argb-color)
@@ -132,7 +133,14 @@ One of:
 ---
 # Block tags:
 
-May be a [Vanilla block tag](https://minecraft.wiki/w/Tag#Blocks) with or without the `minecraft:` namespace or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from from their [MaterialTags](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`).
+It may be a [Vanilla block tag](https://minecraft.wiki/w/Tag#Blocks) with or without the `minecraft:` namespace or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`) class.
+
+
+
+---
+# Entity tags:
+
+It may be a [Vanilla entity type tag](https://minecraft.wiki/w/Tag#Entity_types) with or without the `minecraft:` namespace or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jd.papermc.io/paper/1.20/io/papermc/paper/tag/EntityTags.html#field-summary) (e.g. `paper:horses_settag`) class.
 
 
 
