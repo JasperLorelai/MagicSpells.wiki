@@ -395,11 +395,12 @@ Either in:
 
 | Option | Description |
 |--------|-------------|
+| `text` | [Rich Text](Expression#rich-text) |
 | `line-width` | Integer |
 | `background` | [ARGB Color](Other-Data-Types#argb-color) |
 | `text-opacity` | Integer |
 | `shadow` | Boolean |
 | `see-through` | Boolean |
 | `default-background` | Boolean |
-| `alignment` | [Text Alignment](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TextDisplay.TextAlignment.html#enum-constant-summary). |
+| `alignment` | [Text Alignment](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TextDisplay.TextAlignment.html#enum-constant-summary) |
 </details>
