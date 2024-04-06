@@ -18,7 +18,7 @@ You must specify an `entity` configuration section holding [[Entity Data]], whic
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `duration` | **Since Beta 13.** Determine after how long should the entity be removed. 0 means until the spell controlling the effect ends. | Integer | `0` |
+| `duration` | **Since Beta 13.** Determine how long after the entity should be removed in server ticks. 0 means until the spell controlling the effect ends. | Integer | `0` |
 | `silent` | Defines the entity's silent state. | Boolean | `false` |
 | `gravity` | Defines the entity's gravity state. | Boolean | `false` |
 | `ai` | Defines the entity's AI state. | Boolean | `true` |
