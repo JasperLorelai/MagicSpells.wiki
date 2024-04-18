@@ -4,7 +4,7 @@
 ## `variable-mods-<type>`
 
 * These options are documented in [base spell configuration](Spell-Configuration#general-spell-options).
-* `type` can be `cast`, `casted`, and `target` (modifies target's variables unless this format is used: `caster:varName <varMod>`).
+* `type` can be `cast`, `casted`, and `target` (modifies target's variables unless **since Beta 13** this format is used: `caster:varName <varMod>`).
 * The format:
 ```yml
 variable-mods-<type>:
