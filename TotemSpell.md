@@ -42,7 +42,7 @@ Totem spell spawns an armor stand which can pulse spells.
 | `off-hand` |  | [[Magic Item String]] |  | `false` |
 | `main-hand` |  | [[Magic Item String]] | `false` |
 | `y-offset` |  | Integer | `0` | `true` |
-| `interval` | The time in ticks between each spell cast the totem makes. | Integer | `30` | `false` |
+| `interval` | The time in ticks between each spell cast the totem makes. | Integer | `30` | `true` |
 | `total-pulses` | Defines how many times the totem should attempt to cast its spells before expiring. | Integer | `5` | `true` |
 | `cap-per-player` | How many totems each player can have at once. | Integer | `10` | `false` |
 | `max-distance` | The maximum amount of blocks the player can be from their totem before it vanishes. | Double | `30` | `true` |
