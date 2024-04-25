@@ -32,7 +32,9 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever a damage spell is cast wit
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `damage-multiplier` | A number to multiply spell damage by. If you want to reduce spell damage, this number should be less than 1. | Float | `1.5` |
-| `constant-damage-multiplier` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
+| `constant-damage-multiplier` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` |
+| `flat-modifier` | **Since Beta 14.** Applies a flat modifier to damage. | Double | `0` |
+| `constant-flat-modifier` | **Since Beta 14.** Defines expression evaluation behaviour. | Boolean | `true` |
 
 
 
