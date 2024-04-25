@@ -60,7 +60,9 @@ Spawns an entity at the targeted location.
 | `allow-spawn-in-midair` |  | Boolean | `false` | `true` |
 | `cancel-attack` | **Since Beta 13.** Determines whether or not the attacks done by a spawned entity are canceled when `attack-spell` is specified. | Boolean | `true` | `true` |
 | `attack-spell` | [Sub-spell](Spell-chaining#sub-spells) which is casted when the mob attacks. | String |  | `false` |
-| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is cast on spawn with the entity or its location as the target if applicable. | String |  | `false` |  
+| `spell-on-spawn` | [Sub-spell](Spell-chaining#sub-spells) which is cast on spawn with the entity or its location as the target if applicable. | String |  | `false` |
+| `spell-on-death` | **Since Beta 14.** [Sub-spell](Spell-chaining#sub-spells) cast on the spawned entity when it dies. | String |  | `false` |
+| `spell-on-target` | **Since Beta 14.** [Sub-spell](Spell-chaining#sub-spells) on the target of the spawned entity when it changes targets. | String |  | `false` |
 | `attributes` | [Attribute list](Other-Data-Types#attributes) for the mob. | String List |  | `false` |
 | `potion-effects` | Potion effect list for the mob. Each follows format `potion duration strength ambient`.<br>- `potion`: potion type<br>- `duration`: integer duration in server ticks (600 if unspecified)<br>- `strength`: integer (0 if unspecified)<br>- `ambient`: write `ambient` for ambient particles (false if unspecified) | String List |  | `false` |
 
