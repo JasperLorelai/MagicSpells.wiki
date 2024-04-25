@@ -184,7 +184,7 @@ Very similar to [Color](#color), with an additional Alpha channel specifying col
 ---
 # Vector:
 
-Defines a 3D vector (x, y, z). May be in formats:
+Defines a 3D vector (x, y, z). **Config** and **List** formats support dynamic values through [expressions](Expression#function). Formats:
 
 ## String:
 
