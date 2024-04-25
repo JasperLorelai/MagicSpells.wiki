@@ -182,5 +182,6 @@ All options are of type [Rich Text](Expression#rich-text).
 | `str-wrong-world` | String sent to the caster if the world the caster is in is not defined in `restrict-to-worlds`. The default value is defined in `general.yml`. |
 | `str-cast-start` | String sent to the caster on the successful cast. |
 | `str-on-teach` | When a spell with this option set is taught with a TeachSpell, The `str-on-teach` is sent instead of the TeachSpell's `str-cast-target`. |
+| `str-cast-cancelled` | Sent whenever a spell cast is cancelled, and is mostly helpful for debugging. |
 
 #### [**Back To Top**](#general-spell-options)
