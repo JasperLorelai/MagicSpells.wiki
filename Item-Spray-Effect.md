@@ -21,8 +21,12 @@ Spawns in a spray of items. The items cannot be picked up. They are removed afte
 | `type` | A material to drop. | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |  |
 | `amount` | Defines the number of items to drop. | Integer | `15` |
 | `duration` | Defines the lifetime of the dropped items. | Integer | `10` |
+| `resolve-duration-per-item` | **Since Beta 14.** Defines if the `duration` option is resolved multiple times per item spawned. | Boolean | `false` |
+| `gravity` | **Since Beta 14.** Defines whether the items have gravity. | Boolean | `true` |
+| `remove-item-friction` | **Since Beta 14.** Removes the items' friction if `true`. | Boolean | `false` |
+| `velocity` | **Since Beta 14.** Defines the velocity of the spawned items. Value is multiplied by the `force` option before being applied. | [Vector](Other-Data-Types#vector) | `x`, `y`, and `z` are `rand(0, 1) - 0.5` |
 | `force` | Multiplier by which the spread of dropped items is defined. (Velocity of each item is an `x,y,z` vector of `rand(0, 1) - 0.5` multiplied by `force`) | Double | `1` |
-| `resolve-force-per-item` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
+| `resolve-force-per-item` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` |
 
 
 
