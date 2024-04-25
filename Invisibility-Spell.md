@@ -8,13 +8,13 @@ spell-class: ".buff.InvisibilitySpell"
 
 # Targeting:
 
-This spell can only be cast by/on players.
+**Before Beta 14** this spell can only be cast by/on players.
 
 
 
 # Description:
 
-A buff spell that makes the player completely invisible to all entities.
+A buff spell that makes the player (or any living entity since **Beta 14**) completely invisible to all entities.
 
 
 
