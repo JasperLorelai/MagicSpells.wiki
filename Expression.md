@@ -1,6 +1,6 @@
 # Description:
 
-An expression is syntax that evaluates to a final value when executed. Some examples of this are:
+An expression is a syntax that evaluates to a final value when executed. Some examples of this are:
 - Messages with placeholders that are replaced with different values before being used. (e.g. `"%a casted a spell"`, `"Health: %var:meta_current_health:0%"`, etc.)
 - [[Variable Modification]] being triggered, where the value is stored back in the same variable.
 - [[SlimeSizeSpell]] spell, where the expression evaluated uses the slime's original size to apply the evaluated value to its size.
@@ -18,15 +18,15 @@ Here's a list of MS placeholders:
 
 | Format | Description |
 |--------|-------------|
-| `%var:<varName>:[precision]%` | Return the recipient's variable value. `precision` defines decimal places. |
-| `%castervar:<varName>:[precision]%` | Same as above, but the recipient is always the caster. |
-| `%targetvar:<varName>:[precision]%` | Same as above, but the recipient is always the target. |
+| `%var:<varName>:[precision]%` | Return the [recipient](#recipient)'s variable value. `precision` defines decimal places. |
+| `%castervar:<varName>:[precision]%` | Same as above, but for the caster. |
+| `%targetvar:<varName>:[precision]%` | Same as above, but for the target. |
 | `%playervar:<player>:<varName>:[precision]%` | `player` can be the username of a player. |
 | `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). |
-| `%papi:<placeholder>%` | **Since Beta 13.** For [PlaceholderAPI](https://wiki.placeholderapi.com/) placeholders ([list](https://wiki.placeholderapi.com/users/placeholder-list/)). Return the placeholder's value parsed against the recipient. Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
-| `%casterpapi:<placeholder>%` | **Since Beta 13.** Same as above, but the recipient is always the caster. |
-| `%targetpapi:<placeholder>%` | **Since Beta 13.** Same as above, but the recipient is always the target. |
-| `%playerpapi:<player>:<placeholder>%` | `player` can be the username of a player. |
+| `%papi:<placeholder>%` | **Since Beta 13.** For [PlaceholderAPI](https://wiki.placeholderapi.com/) placeholders ([list](https://wiki.placeholderapi.com/users/placeholder-list/)). Returns the placeholder's value parsed against the [recipient](#recipient). Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
+| `%casterpapi:<placeholder>%` | **Since Beta 13.** Same as above, but for the caster. |
+| `%targetpapi:<placeholder>%` | **Since Beta 13.** Same as above, but for the target. |
+| `%playerpapi:<player>:<placeholder>%` | `player` can be a player's username. |
 
 
 
@@ -37,6 +37,7 @@ Here's a list of MS placeholders:
 * Additional placeholders used in string expressions are:
   - `%a` for the caster's [Entity Name](#entity-name).
   - `%t` for the target's [Entity Name](#entity-name).
+  - `%r` for the [recipient](#recipient)'s [Entity Name](#entity-name).
 
 
 ## Entity Name:
@@ -44,7 +45,14 @@ Here's a list of MS placeholders:
 * If the entity is a player, this will return their username.
 * **Since Beta 14** if it's a non-player, it will return the entity's custom name first.
 * If they don't have a custom name, it will return their configured name from `entity-names` in `general.yml`.
-* If they don't have a configured name, it will return their custom name or vanilla entity name (e.g. `Zombie`).
+* If they don't have a configured name, it will return their custom or vanilla entity names (e.g., Zombie).
+
+
+
+---
+# Recipient:
+
+Usually, the caster is also the recipient. In Buff spells, the recipient is the true target of the spell. Some spell effects, like the Toast effect, have an option called `use-viewer-as-default` which defines if the recipient should be the effect's viewer.
 
 
 
