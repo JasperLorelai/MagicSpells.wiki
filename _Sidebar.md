@@ -16,7 +16,9 @@
 * [Cast arguments (`mode`, `delay`, etc.)](Cast-arguments)
 * [[Modifiers]]
 * [[Spell Effects]]
-* [[Variables]]
+* [[Variables]]:
+    - [[Variable Modification]]
+    - [[Meta Variables]]
 * [[Magic Items]]
 * [[Custom Recipes]]
 * [[Entity Data]]
