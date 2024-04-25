@@ -37,7 +37,7 @@ A targeted spell creates a block at the targeted location, which then casts spel
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `block-type` | The [type of block](Other-Data-Types#block-data) the pulser will be. | String | `"diamond_block"` | `true` |
 | `y-offset` | The vertical offset to place the pulser block. | Integer | `0` | `true` |
-| `interval` | The time in ticks between each spellcast the pulser makes. | Integer | `30` | `false` |
+| `interval` | The time in ticks between each spellcast the pulser makes. | Integer | `30` | `true` |
 | `total-pulses` | Defines how many times the pulser should attempt to cast its spells before expiring. | Integer | `5` | `true` |
 | `cap-per-player` | How many pulsers each player can have at once. | Integer | `10` | `false` |
 | `max-distance` | The maximum amount of blocks the player can be from their pulser block before it vanishes. | Double | `30` | `true` |
