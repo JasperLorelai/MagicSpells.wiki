@@ -21,9 +21,9 @@ spell-class: ".targeted.MobGoalEditSpell"
 
 # Description:
 
-You cannot add vanilla goals as that is still WIP on PaperMC's side but they could be rewritten as custom goals.
+You can add Vanilla mob goals too by using the [Antigone plugin addon](https://jasperlorelai.eu/antigone).
 
-Custom goals are removed from entities during server restart and sometimes during chunk unload (where the entity is). At the moment to have persistent goals you have to apply them along with a `TagEntitySpell`, then on the `magicspellsloading` passive trigger target all entities with an AOE spell with `ignore-radius`, filtering for entities with the applied tag, then target them with the same `MobGoalEditSpell` spell to re-apply goals.
+Custom goals are removed from entities during server restart and sometimes during chunk unload (where the entity is). At the moment to have persistent goals you have to apply them along with a `TagEntitySpell`, then on the `magicspellsloading` passive trigger target all entities with an AOE spell with `ignore-radius`, filtering for entities with the applied tag, and target them with the same `MobGoalEditSpell` spell to re-apply goals.
 
 
 
