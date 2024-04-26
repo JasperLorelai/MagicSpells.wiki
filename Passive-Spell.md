@@ -23,13 +23,13 @@ Based on the trigger specified the sub-spells cast can target entities that have
 | `delay` | The amount of time in ticks the passive spell will wait before casting spells. | Integer | `-1` | `true` |
 | `can-trigger` | [Target list](Valid-Target-List#mixed) | String List | `players` | `false` |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | Boolean | `true` | `false` |
-| `cast-without-target` | When `true`, any targeted spells cast by the passive are cast without a target, even if one is available. | Boolean | `false` | `false` |
 | `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | Boolean | `false` | `false` |
 | `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | Boolean | `false` | `false` |
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` | `false` |
 | `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | Boolean | `false` | `false` |
 | `triggers` | A list of triggers that the passive spell will attach itself to. | String List |  | `false` |
-| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. | String List |  | `false` |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. Some triggers pass a targeted entity or location involved in the trigger event the spell, if targeted, would be cast on. **Note that before Beta 14** Buff spells with `targeted: false` (default) and `ExternalCommandSpell` with `require-player-target: false` (default) on targeted triggers were cast on the caster instead of the target, which is no longer the case. | String List |  | `false` |
+| `cast-without-target` | When `true`, any targeted spells cast by the passive are cast without a targeted entity or location, even if one is available. | Boolean | `false` | `false` |
 
 
 ## Additional Placeholders:
@@ -95,6 +95,8 @@ triggers:
 | `playeranimate` | Fires whenever a player's arm animates due to performing an action. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
 | `playermove` | Fires whenever a player moves. | Tolerance value that dictates how big a movement has to be to activate the passive trigger. | `true` | `false` | `false` |
 | `playermovetoblock` | Fires whenever a player moves from one block location to another. | | `true` | `false` | `false` |
+| `portalenter` | Fires whenever an entity enters a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
+| `portaleave` | Fires whenever an entity exits a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. | `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary), `action` is a list of [actions](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html#enum-constant-summary) that caused the change in status of the potion effect and `cause` is the [cause](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html#enum-constant-summary) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | `true` | `false` | `false` |
 | `prepareenchant` | Fires whenever a player puts an item in an enchantment table slot. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `quit` | Fires whenever a player logs off the server. | | `false` | `false` | `false` |
