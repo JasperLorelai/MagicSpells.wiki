@@ -100,7 +100,7 @@ Case-insensitive [Spigot's potion type](https://jd.papermc.io/paper/1.20/org/buk
 ---
 # Particle:
 
-Case-insensitive [Spigot's particle name](https://jd.papermc.io/paper/1.20/org/bukkit/Particle.html#enum-constant-summary), [Vanilla ID](https://minecraft.wiki/w/Particles#Types_of_particles), or any valid [Resource Location / Namespaced Key](https://minecraft.wiki/w/Resource_location).
+Case-insensitive [Spigot's particle name](https://jd.papermc.io/paper/1.20/org/bukkit/Particle.html#enum-constant-summary), [Vanilla ID](https://minecraft.wiki/w/Particles#Types_of_particles), or any valid [Resource Location / Namespaced ID](https://minecraft.wiki/w/Resource_location).
 
 
 
