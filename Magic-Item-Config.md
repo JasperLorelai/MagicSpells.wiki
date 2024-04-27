@@ -67,7 +67,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `name` |  | [Formatted Text](Expression#formatted-text) |  |
 | `amount` | The amount of the item. | Integer | `1` |
 | `lore` |  | [Formatted Text](Expression#formatted-text) List |  |
-| `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. | String List |  |
+| `enchants` | A list of strings representing enchantments. Format: `<enchantment name> <level>`. A list of enchantments can be found [here](https://minecraft.wiki/w/Java_Edition_data_values#Enchantments). | String List |  |
 | `custom-model-data` | The item's custom model data. | Integer | `0` |
 | `hide-tooltip` | Defines whether all the item's flags should be hidden. | Boolean | `false` |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `false` |
