@@ -14,6 +14,57 @@ All options aren't forced to be constants but may be expressions instead - [func
 | `relative-offset` | [Vector](Other-Data-Types#vector) |
 | `glowing` | Boolean |
 | `visible-by-default` | Boolean |
+| `gravity` | Boolean |
+| `silent` | Boolean |
+| `velocity` | [Vector](Other-Data-Types#vector) |
+| `scoreboard-tags` | List of [string expressions](Expression#string) |
+| `delayed-entity-data` | [Delayed Modification](#delayed-modification) List |
+
+
+
+# Delayed Modification:
+
+A list of delayed modifications to the initial entity data. Each entry in the list has the following options:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `entity-data` | Entity Data to be applied. | Config |  |
+| `interval` | If greater than `0`, specifies the interval in ticks between applications of `entity-data`. | Long (Int) | `0` |
+| `delay` | Specifies a delay in ticks before `entity-data` is first applied. | Long (Int) | `1` |
+
+Note: if `iterations <= 0` and `interval <= 0`, the entry will only be applied once.
+
+
+## Example:
+
+```yml
+test:
+    spell-class: ".TargetedMultiSpell"
+    spells:
+        - test/spawn-item
+
+test/spawn-item:
+    spell-class: ".targeted.DummySpell"
+    effects:
+        0:
+            position: target
+            effect: entity
+            entity:
+                entity: item
+                material: diamond_sword
+                gravity: true
+                velocity: 0,0.2,0
+                relative-offset: 0,1,0
+                delayed-entity-data:
+                  - delay: 2
+                    interval: 20
+                    entity-data:
+                        material: golden_sword
+                  - delay: 12
+                    interval: 20
+                    entity-data:
+                        material: diamond_sword
+```
 
 
 
@@ -22,9 +73,61 @@ All options aren't forced to be constants but may be expressions instead - [func
 Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
-<summary>Ageable</summary>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/LivingEntity.html#org.bukkit.entity">Living Entity</a>
+</summary>
 
-Applies to [Ageable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity).
+| Option | Description |
+|--------|-------------|
+| `ai` | Boolean |
+| `equipment` | [Equipment Config](#equipment-config) |
+
+## Equipment Config:
+
+[String-based magic item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String) options:
+- `main-hand`
+- `off-hand`
+- `helmet`
+- `chestplate`
+- `leggings`
+- `boots`
+
+</details>
+
+
+
+<details>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Mob.html#org.bukkit.entity">Mob</a>
+</summary>
+
+| Option | Description |
+|--------|-------------|
+| `equipment` | [Drop-Chance Config](#equipment-config) |
+
+## Drop-Chance Config:
+
+- Sets the `float` drop chance of specified slot's item.
+    * Chance of `0` will never drop.
+    * Chance of `1` will always drop if killed by a player.
+    * Chance greater than `1` will always drop if killed by anything.
+- Options:
+    * `main-hand-drop-chance`
+    * `off-hand-drop-chance`
+    * `helmet-drop-chance`
+    * `chestplate-drop-chance`
+    * `leggings-drop-chance`
+    * `boots-drop-chance`
+
+</details>
+
+
+
+<details>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity">Ageable</a>
+</summary>
+
 | Option | Description |
 |--------|-------------|
 | `baby` | Boolean |
@@ -34,9 +137,10 @@ Applies to [Ageable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity
 
 
 <details>
-<summary>Tameable</summary>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Tameable.html#org.bukkit.entity">Tameable</a>
+</summary>
 
-Applies to [Tameable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Tameable.html#org.bukkit.entity).
 | Option | Description | Default |
 |--------|-------------|---------|
 | `tamed` | Boolean | `false` |
@@ -45,9 +149,10 @@ Applies to [Tameable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entit
 
 
 <details>
-<summary>Chested "Horse"</summary>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/ChestedHorse.html#org.bukkit.entity">Chested "Horse"</a>
+</summary>
 
-Applies to [Chested "Horse" entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/ChestedHorse.html#org.bukkit.entity).
 | Option | Description | Default |
 |--------|-------------|---------|
 | `chested` | Boolean | `false` |
@@ -56,9 +161,11 @@ Applies to [Chested "Horse" entities](https://jd.papermc.io/paper/1.20/org/bukki
 
 
 <details>
-<summary>Steerable</summary>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity">Steerable</a>
+</summary>
 
-This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity). Horses have this too, but in their own section.
+Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `saddled` | Boolean | `false` |
@@ -71,7 +178,11 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 | Option | Description |
 |--------|-------------|
-  | `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
+| `will-age` | Boolean |
+| `pickup-delay` | Integer |
+| `can-mob-pickup` | Boolean |
+| `can-player-pickup` | Boolean |
 </details>
 
 
@@ -121,7 +232,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `size` | Integer | 0 |
+| `size` | Integer | `0` |
 </details>
 
 
@@ -236,7 +347,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `size` | Integer | 0 |
+| `size` | Integer | `0` |
 </details>
 
 
@@ -246,7 +357,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `size` | Integer | 0 |
+| `size` | Integer | `0` |
 </details>
 
 
@@ -314,7 +425,10 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 
 
-# Display Entities:
+<details>
+<summary>
+  <h1>Display Entities</h1>
+</summary>
 
 | Option | Description |
 |--------|-------------|
@@ -403,4 +517,6 @@ Either in:
 | `see-through` | Boolean |
 | `default-background` | Boolean |
 | `alignment` | [Text Alignment](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TextDisplay.TextAlignment.html#enum-constant-summary) |
+</details>
+
 </details>
