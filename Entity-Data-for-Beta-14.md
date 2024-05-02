@@ -433,7 +433,7 @@ Horses have this too, but in their own section.
 | Option | Description |
 |--------|-------------|
 | `transformation` | Config section with options from the [Transformation config](#transformation-config) below. |
-| `teleport-duration` | **Since Beta 14.** Integer |
+| `teleport-duration` | Integer |
 | `interpolation-duration` | Integer |
 | `interpolation-delay` | Integer |
 | `view-range` | Float |
