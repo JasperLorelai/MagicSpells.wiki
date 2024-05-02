@@ -3,4 +3,4 @@ Here's a list of versions we offer support for. The earliest version is document
 - [4.0 Beta 12](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/7e23bad82a) (1.19 - 1.19.2)
 - [4.0 Beta 13](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/d8c0381) (1.19.4 - 1.20.2)
 - [4.0 Beta 13 patch 1](https://github.com/TheComputerGeek2/MagicSpells/releases/tag/1507fdf) (1.19.4 - 1.20.2)
-- 4.0 Beta 14 (1.20.2 - 1.20.4) - Development in progress. Test builds are available. Documentation is on the wiki up to `build 4`.
+- 4.0 Beta 14 (1.20.4) - Development in progress. Test builds are available. Documentation is on the wiki up to `build 5`.
