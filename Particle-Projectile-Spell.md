@@ -58,7 +58,9 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `tick-interval` | Defines how often in ticks the projectile moves to check modifiers, hitboxes, play effects, etc. | Integer | `2` | `true` |
 | `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-tick` on each `spell-interval`. Note that one interval of this runs every `tick-interval * spell-interval` ticks. | Integer | `20` | `true` |
 | `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` | `true` |
-| `intermediate-hitboxes` | How often to check hitboxes between travelled locations | Integer | `0` | `true` |
+| `intermediate-hitboxes` | How often to check hitboxes between travelled locations. **Since Beta 14** this also checks ground collisions. | Integer | `0` | `true` |
+| `ignore-passable-blocks` | **Since Beta 14.** Sets if the projectile ignores passable blocks. | Boolean | `true` | `true` |
+| `fluid-collision-mode` | **Since Beta 14.** Sets how the projectile interacts with fluids. | [FluidCollisionMode](https://jd.papermc.io/paper/1.20/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | `"never"` | `true` |
 | `special-effect-interval` | How often to play the particle effects. Note that one interval of this runs every `tick-interval * special-effect-interval` ticks. | Integer | `1` | `true` |
 | `max-distance` | The maximum distance this particle is allowed to travel away from the start location. | Double | `15` | `true` |
 | `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` | `true` |
