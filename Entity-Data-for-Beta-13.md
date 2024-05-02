@@ -22,9 +22,10 @@ All options aren't forced to be constants but may be expressions instead - [func
 Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
-<summary>Ageable</summary>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity">Ageable</a>
+</summary>
 
-Applies to [Ageable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity).
 | Option | Description |
 |--------|-------------|
 | `baby` | Boolean |
@@ -34,9 +35,10 @@ Applies to [Ageable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity
 
 
 <details>
-<summary>Tameable</summary>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Tameable.html#org.bukkit.entity">Tameable</a>
+</summary>
 
-Applies to [Tameable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Tameable.html#org.bukkit.entity).
 | Option | Description | Default |
 |--------|-------------|---------|
 | `tamed` | Boolean | `false` |
@@ -45,9 +47,10 @@ Applies to [Tameable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entit
 
 
 <details>
-<summary>Chested "Horse"</summary>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/ChestedHorse.html#org.bukkit.entity">Chested "Horse"</a>
+</summary>
 
-Applies to [Chested "Horse" entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/ChestedHorse.html#org.bukkit.entity).
 | Option | Description | Default |
 |--------|-------------|---------|
 | `chested` | Boolean | `false` |
@@ -56,9 +59,11 @@ Applies to [Chested "Horse" entities](https://jd.papermc.io/paper/1.20/org/bukki
 
 
 <details>
-<summary>Steerable</summary>
+<summary>
+  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity">Steerable</a>
+</summary>
 
-This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity). Horses have this too, but in their own section.
+Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `saddled` | Boolean | `false` |
@@ -71,7 +76,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 | Option | Description |
 |--------|-------------|
-  | `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
 </details>
 
 
@@ -121,7 +126,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `size` | Integer | 0 |
+| `size` | Integer | `0` |
 </details>
 
 
@@ -236,7 +241,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `size` | Integer | 0 |
+| `size` | Integer | `0` |
 </details>
 
 
@@ -246,7 +251,7 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `size` | Integer | 0 |
+| `size` | Integer | `0` |
 </details>
 
 
@@ -314,7 +319,10 @@ This applies to [Steerable entities](https://jd.papermc.io/paper/1.20/org/bukkit
 
 
 
-# Display Entities:
+<details>
+<summary>
+  <h1>Display Entities</h1>
+</summary>
 
 | Option | Description |
 |--------|-------------|
@@ -403,4 +411,6 @@ Either in:
 | `see-through` | Boolean |
 | `default-background` | Boolean |
 | `alignment` | [Text Alignment](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TextDisplay.TextAlignment.html#enum-constant-summary) |
+</details>
+
 </details>
