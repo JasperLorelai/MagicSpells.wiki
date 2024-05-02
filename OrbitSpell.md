@@ -36,24 +36,33 @@ A targeted spell that creates an orbit rotating around the target.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `can-hit` | [Target list](Valid-Target-List#list-based) | String List |  | `false` |
-| `max-duration` | Max duration of the orbit (in seconds). | Double | `20` | `true` |
-| `tick-interval` | How often to play the particle effect and check hitboxes (in ticks). | Integer | `2` | `true` |
-| `vert-expand-delay` | How often to expand the orbit vertically. (in ticks) (requires `vert-expand-radius`) | Integer | `0` | `true` |
-| `horiz-expand-delay` | How often to expand the orbit horizontally. (in ticks) (requires `horiz-expand-radius`) | Integer | `0` | `true` |
+| `can-hit` | Target list. | **Before Beta 14:** [Valid Target](Valid-Target-List#list-based) List<br>**Since Beta 14:** [Valid Target List](Valid-Target-List#mixed) |  | `false` |
+| `max-duration` | Max duration, in seconds, of the orbit. | Double | `20` | `true` |
+| `tick-interval` | Defines how often, in ticks, to play the particle effect and check hitboxes. | Integer | `2` | `true` |
+| `vert-expand-delay` | Defines how often, in ticsk, to expand the orbit vertically. (requires `vert-expand-radius`) | Integer | `0` | `true` |
+| `horiz-expand-delay` | Defines how often to expand the orbit horizontally. (requires `horiz-expand-radius`) | Integer | `0` | `true` |
 | `y-offset` | Modifies the start height location. | Float | `0.6` | `true` |
-| `hit-radius` | How far from the center of the orbit to look for entities to hit. | Float | `1` | `true` |
-| `vertical-hit-radius` | How far vertically from the center of the orbit to look for entities to hit. | Float | `1` | `true` |
-| `orbit-radius` | How far from the center of the start location should the orbit be? | Float | `1` | `true` |
-| `start-horiz-offset` | Modifies the start location by rotating it around the defined angle. | Float | `0` | `true` |
+| `hit-radius` | Defines how far from the center of the orbit to look for entities to hit. | Float | `1` | `true` |
+| `vertical-hit-radius` | Defines how far vertically from the center of the orbit to look for entities to hit. | Float | `1` | `true` |
+| `orbit-radius` | Defines how far from the center of the start location should the orbit be? | Float | `1` | `true` |
+| `start-horiz-offset` | Offset in degrees for the start yaw of the orbit. | Float | `0` | `true` |
+| `start-yaw-offset` | **Since Beta 14.** Alias for `start-horiz-offset`. | Float | `0` | `true` |
+| `start-pitch-offset` | **Since Beta 14.** Offset in degrees for the start pitch of the orbit. | Float | `0` | `true` |
+| `start-angle-offset` | **Since Beta 14.** Offset in degrees for the starting angle of the orbit. Positive values follow in the direction of the orbit. | Float | `0` | `true` |
+| `lock-start-yaw` | **Since Beta 14.** If `true`, the starting yaw is locked to `0` before offsets. When `false`, the start yaw is derived from the starting location. | Boolean | `false` | `true` |
+| `lock-start-pitch` | **Since Beta 14.** If `true`, the starting pitch is locked to `0` before offsets. When `false`, the start pitch is derived from the starting location. | Boolean | `true` | `true` |
+| `follow-pitch` | **Since Beta 14.** If `true`, the orbit's pitch is changed to following pitch changes from the targeted entity. | Boolean | `false` | `true` |
+| `follow-yaw` | **Since Beta 13.** If `true`, the orbit is adjusted as the target changes yaw. | Boolean | `false` | `true` |
+| `immune-ticks` | **Since Beta 14.** If `immune-ticks >= 0`, entities hit by the orbit are immune from collisions for the amount of ticks specified by the option. | Integer | `-1` | `true` |
+| `constant-immune-ticks` | **Since Beta 14.** If `false`, `immune-ticks` is resolved per hit entity, instead of once at the start of the orbit. | Boolean | `true` | `true` |
 | `vert-expand-radius` | Defines how much to expand the orbit radius vertically. (requires `vert-expand-delay`) | Float | `0` | `true` |
 | `horiz-expand-radius` | Defines how much to expand the orbit radius horizontally. (requires `horiz-expand-delay`) | Float | `0` | `true` |
-| `seconds-per-revolution` | How many seconds does the orbit need to make a full circle? | Float | `3` | `true` |
-| `follow-yaw` | **Since Beta 13.** When true, the orbit is adjusted as the target changes yaw. If the target rotates counter-clockwise, the orbit will rotate to match. | Boolean | `false` | `true` |
-| `stop-on-hit-entity` | Should the orbit disappear when it hits an entity? | Boolean | `false` | `true` |
-| `stop-on-hit-ground` | Should the orbit disappear when it hits the ground? | Boolean | `false` | `true` |
-| `counter-clockwise` | Should the orbit rotate in a reverse way? | Boolean | `false` | `true` |
-| `require-entity-target` | Should the orbit rotate around an entity target? | Boolean | `true` | `true` |
+| `seconds-per-revolution` | Defines how many seconds it takes the orbit to make a full circle.<br><br>**Since Beta 14** this may be `0` to create stationary orbits. It is also now rounded to the nearest `tick-interval / 20` ticks. For example, with `tick-interval: 1`, `0.06` is rounded to `0.05`; with `tick-interval: 10`, `5.7` is rounded to `5.5`. | Float | `3` | `true` |
+| `stop-on-hit-entity` | Defines if the orbit should disappear when it hits an entity. | Boolean | `false` | `true` |
+| `stop-on-hit-ground` | Defines if the orbit should disappear when it hits the ground. | Boolean | `false` | `true` |
+| `counter-clockwise` | Defines if the orbit should rotate in a reverse way. | Boolean | `false` | `true` |
+| `require-entity-target` | Defines if the orbit should rotate around an entity target. | Boolean | `true` | `true` |
+| `interactions` | **Since Beta 14.** Interactions define what happens when this orbit collides with another. | [[Projectile Interaction]] List |  | `false` |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location. | String |  | `false` |
 | `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) to cast at the orbit location when it hits the ground. | String |  | `false` |
 | `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) to cast at the entity target. | String |  | `false` |
