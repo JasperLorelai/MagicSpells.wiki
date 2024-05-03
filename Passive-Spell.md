@@ -58,7 +58,7 @@ triggers:
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
 | `buff` | Ensures the buff spells specified in `spells` are always active. **Since Beta 13** non-buff spells listed are also cast on enable.<br><br>Enables spells on:<br>- MagicSpells reloads<br>- Entity caster spawns<br>- Chunk where the entity caster is is loaded<br>- GameMode is switched to `survival` or `adventure`<br>- Player caster joins<br>- Player caster respawns<br>- Player caster learns this passive spell<br><br>Disables buffs on: chunk where entity caster is is unloaded<br>- GameMode of the player caster is switched to `creative` or `spectator`<br>- Player caster leaves<br>- Player caster dies<br>- Caster is forced to forget this passive spell | | `false` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `death` | Fires whenever an entity dies. | | `false` | `false` | `false` |
+| `death` | Fires whenever an entity dies. | | `true` | `false` | `false` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
 | `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `enchant` | | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
