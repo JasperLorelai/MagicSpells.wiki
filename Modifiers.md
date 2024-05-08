@@ -15,7 +15,8 @@ There are two types of modifier configurations:
 You can take a closer look at modifier collections [[on this guide\|Modifier Collections]], but on this page, we will only cover modifiers that are paired with a condition and an action for the condition.
 
 Modifiers are a general spell option that contains a list of strings. Each of these strings contains a modifier, a pair with one condition and one action. The format for a modifier can be seen below. What's specified in round brackets is always required, what's specified in square brackets is only required if the condition or action expects a `var` value - more about these variables will be covered on the Modifier Conditions and Modifier Actions pages.
-### ([condition](#conditions)) [condition var] ([action](#actions)) [action var]
+
+### <code>([condition](#conditions)) [condition var] ([action](#actions)) [action var]<code>
 
 You can specify a string to be sent to the caster of the spell if all modifiers fail to cast using the option `str-modifier-failed`. You can also send a string if a specific modifier fails by separating the message from the modifier with `$$`. Here's an example:
 ```yml
