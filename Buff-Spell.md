@@ -25,7 +25,7 @@ This spell supports [Spell Filter](Spell-Filter#config) options used with the op
 | `cancel-on-death` | Defines whether the buff spell will cancel if the caster dies. | Boolean | `false` |
 | `cancel-on-logout` | Defines whether the buff spell will cancel if the caster leaves the game. | Boolean | `false` |
 | `cancel-on-teleport` | Defines whether the buff spell will cancel if the server emits a teleport event for the caster. | Boolean | `false` |
-| `cancel-on-spell-cast` | Defines whether the buff spell will cancel if the caster casts a spell. | Boolean | `false` |
+| `cancel-on-spell-cast` | Defines whether the buff spell will cancel if the caster casts a spell. **Since Beta 14** this cancels all spells if the Spell Filter is left undefined. | Boolean | `false` |
 | `cancel-on-take-damage` | Defines whether the buff spell will cancel if the caster receives damage. | Boolean | `false` |
 | `cancel-on-give-damage` | Defines whether the buff spell will cancel if the caster deals damage to another entity. | Boolean | `false` |
 | `cancel-on-change-world` | Defines whether the buff spell will cancel if the caster switches worlds. | Boolean | `false` |
