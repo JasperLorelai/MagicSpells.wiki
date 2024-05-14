@@ -128,7 +128,10 @@
 - **Permission:** `magicspells.command.cast.as`
 - **Granted by default to:** OPs
 
+### `Before Beta 14`:
 #### /ms cast on \<player/UUID\> \<spell\>
+### `Since Beta 14`:
+#### /ms cast on \<player/UUID\> \<spell\> [-p:[power]](#power-parameter) \[spellArgs\]
 - **Description:** Cast a spell on an entity.
 - **Permission:** `magicspells.command.cast.on`
 - **Granted by default to:** OPs
