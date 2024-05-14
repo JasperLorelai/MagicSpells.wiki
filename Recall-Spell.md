@@ -29,7 +29,7 @@ An instant spell that teleports the caster to the location they marked with the 
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `mark-spell` | Mark Spell that this spell is associated with. | String | `"mark"` | `false` |
 | `max-range` | The max range a player can be from their mark to teleport to it. A value of 0 is infinite range. | Double | `0` |     |
-| `use-bed-location` | If this is true, the caster will be teleported to their bed location instead of a location marked with the Mark Spell. | Boolean | `false` |     |
+| **Since Beta 14** `use-respawn-location` is a better-named alias for `use-bed-location`, which still works. | If this is true, the caster will be teleported to their bed location instead of a location marked with the Mark Spell. | Boolean | `false` |     |
 | `allow-cross-world` | Whether a player can recall to a mark in a different world than the one they are currently in. | Boolean | `true` |     |
 | `str-no-mark` | Message that appears if the caster has no mark to teleport to. | [Rich Text](Expression#rich-text) | `"You have no mark to recall to."` |     |
 | `str-too-far` | Message that appears if the `max-range` is greater than 0 and the player is too far away from their mark. | [Rich Text](Expression#rich-text) | `"Your mark is too far away."` |     |
