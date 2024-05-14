@@ -32,9 +32,9 @@
 | `meta_max_no_damage_ticks` | `true` |
 | `meta_last_damage` | `true` |
 | `meta_sleep_ticks` | `false` |
-| `meta_bed_location_x` | `true` |
-| `meta_bed_location_y` | `true` |
-| `meta_bed_location_z` | `true` |
+| `meta_bed_location_x` (respawn location **before Beta 14**, bed sleeping in since) | `true` **before Beta 14** |
+| `meta_bed_location_y` (respawn location **before Beta 14**, bed sleeping in since) | `true` **before Beta 14** |
+| `meta_bed_location_z` (respawn location **before Beta 14**, bed sleeping in since) | `true` **before Beta 14** |
 | `meta_altitude` | `false` |
 | `meta_absorption` | `true` |
 | `meta_timestamp_days` | `false` |
@@ -58,6 +58,9 @@
 | `meta_max_fire_ticks` | `false` |
 | `meta_forwards_movement` | `false` |
 | `meta_sideways_movement` | `false` |
+| `meta_respawn_location_x` | `true` |
+| `meta_respawn_location_y` | `true` |
+| `meta_respawn_location_z` | `true` |
 | `meta_exhaustion` [Hunger Mechanics] | `true` |
 | `meta_starvation_rate` [Hunger Mechanics] | `true` |
 | `meta_saturated_regen_rate` [Hunger Mechanics] | `true` |
