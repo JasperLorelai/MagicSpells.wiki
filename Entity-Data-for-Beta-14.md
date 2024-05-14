@@ -427,6 +427,18 @@ Horses have this too, but in their own section.
 
 
 <details>
+<summary><code>interaction</code></summary>
+
+| Option | Description | Type |
+|:-------|:------------|:----:|
+| `interaction-height` | Float |
+| `interaction-width` | Float |
+| `responsive` | Sets if this interaction entity should trigger a response when interacted with. | Boolean |
+</details>
+
+
+
+<details>
 <summary>
   <h1>Display Entities</h1>
 </summary>
