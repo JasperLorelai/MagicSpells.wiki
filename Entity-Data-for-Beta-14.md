@@ -39,32 +39,46 @@ Note: if `iterations <= 0` and `interval <= 0`, the entry will only be applied o
 ## Example:
 
 ```yml
-test:
+Item-Display-Example-TMulti:
     spell-class: ".TargetedMultiSpell"
     spells:
-        - test/spawn-item
-
-test/spawn-item:
+        - Item-Display-Example
+        
+Item-Display-Example: 
     spell-class: ".targeted.DummySpell"
     effects:
         0:
             position: target
             effect: entity
             entity:
-                entity: item
-                material: diamond_sword
+                entity: item_display
+                item: golden_sword
+                glowing: false
+                silent: true
                 gravity: true
-                velocity: 0,0.2,0
-                relative-offset: 0,1,0
+                visible-by-default: true
+                scoreboard-tags: ""
+                iterations: 1
+                duration: 20
+                velocity: 0,0,0
+                relative-offset: 0,2,0
+                billboard: none
+                transformation:
+                    left-rotation: "0,0,0,1"
+                    right-rotation: "0,0,0,1"
+                    translation: "0,0,0"
+                    scale: "1,1,1"                  
                 delayed-entity-data:
-                  - delay: 2
-                    interval: 20
+                  - delay: 5
+                    interval: 1
+                    iterations: 1
                     entity-data:
-                        material: golden_sword
-                  - delay: 12
-                    interval: 20
+                        item: iron_sword
+                  - delay: 10
+                    interval: 1
+                    iterations: 1
                     entity-data:
-                        material: diamond_sword
+                        item: diamond_sword
 ```
 
 
@@ -512,7 +526,7 @@ Either in:
 | Option | Description |
 |--------|-------------|
 | `item` | [[Magic Item String]] |
-| `item-display-transform` | [Item Display Transform](https://jd.papermc.io/paper/1.20/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html#enum-constant-summary) |
+| `item-display-transform` | [Item Display Transform](https://jd.papermc.io/paper/1.20.6/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html) |
 </details>
 
 
