@@ -16,7 +16,6 @@ All options aren't forced to be constants but may be expressions instead - [func
 | `visible-by-default` | Boolean |
 | `gravity` | Boolean |
 | `silent` | Boolean |
-| `duration` | Integer |
 | `velocity` | [Vector](Other-Data-Types#vector) |
 | `scoreboard-tags` | List of [string expressions](Expression#string) |
 | `delayed-entity-data` | [Delayed Modification](#delayed-modification) List |
