@@ -31,6 +31,7 @@ A list of delayed modifications to the initial entity data. Each entry in the li
 |:-------|:------------|:----:|:-------:|
 | `entity-data` | Entity Data to be applied. | Config |  |
 | `interval` | If greater than `0`, specifies the interval in ticks between applications of `entity-data`. | Long (Int) | `0` |
+| `iterations` | If greater than `0`, specifies how many times the effect will appear | Long (Int) | `0` |
 | `delay` | Specifies a delay in ticks before `entity-data` is first applied. | Long (Int) | `1` |
 
 Note: if `iterations <= 0` and `interval <= 0`, the entry will only be applied once.
