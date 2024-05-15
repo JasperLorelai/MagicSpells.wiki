@@ -12,8 +12,8 @@
 * [[Spell Configuration]]
 * [[No Magic Zones]]
 * [[Spell List]]
-* [[Spell chaining]]
-* [Cast arguments (`mode`, `delay`, etc.)](Cast-arguments)
+* [[Spell Chaining]]
+* [Cast Arguments (`mode`, `delay`, etc.)](Cast-arguments)
 * [[Modifiers]]
 * [[Spell Effects]]
 * [[Variables]]:
