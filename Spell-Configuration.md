@@ -162,7 +162,8 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `interrupt-on-move` | If `cast-time` is defined above 0, this interrupts the cast-time for the spell when the player moves. The spell then fails to cast. | Boolean | `true` | `true` |
 | `interrupt-on-teleport` | Same as above, but this listens for any kind of teleport event to cancel the warm-up. | Boolean | `true` | `true` |
 | `interrupt-on-damage` | Same as above, but this listens for when the caster receives damage to cancel the warm-up. | Boolean | `false` | `true` |
-| `interrupt-on-cast` | Same as above, but this listens for whenever a spell is cast to cancel warm-up. | Boolean | `true` | `true` |
+| `interrupt-on-cast` | Same as above, but this listens for whenever a spell is cast, that is not a Passive spell, to cancel `cast-time`. | Boolean | `true` | `true` |
+| `interrupt-filter` | **Since Beta 14.** Spell Filter for `interrupt-on-cast`. While empty, all spells interrupt `cast-time` except Passive spells. | [Spell Filter Config](Spell-Filter#config) |  | `false` |
 | `spell-on-interrupt` | Spell to cast if `cast-time` fails for the above-mentioned reasons. | String |  | `false` |
 | `str-interrupted` | String sent to the caster if `cast-time` has been interrupted. | [Rich Text](Expression#rich-text) |  | `true` |
 
