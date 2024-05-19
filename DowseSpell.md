@@ -19,7 +19,7 @@ Instant spell. Finds blocks or entities in a certain radius.
 
 | Option | Description | Type | Default | Supports Expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `block-type` | The [block type](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to find. Overrides entity-type. | String |  | `false` |
+| `block-type` | The [block type](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to find. Overrides entity-type. | String |  | `false` |
 | `entity-type` | Can be either `player`, `player:<playerName>`, or [entity type](Other-Data-Types#entity-type) to find. | String |  | `false` |
 | `str-not-found` | The message that is displayed when the block is not found. | [Rich Text](Expression#rich-text) | `"No dowsing target found."` | `true` |
 | `radius` | The search radius. Affected by Spell Power | Integer | `4` | `true` |
