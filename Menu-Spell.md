@@ -31,7 +31,7 @@ A spell that opens an inventory GUI with options.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
@@ -59,11 +59,11 @@ A spell that opens an inventory GUI with options.
 | `modifiers` | [[Modifiers]] which determine whether the item is displayed in the slot. |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is left clicked. |
 | `spell-right` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is right clicked. |
-| `spell-middle` | **Removed in Beta 13. Undetectable unless in Creative mode since around 1.18.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is middle mouse clicked. |
+| `spell-middle` | **Removed in 4.0 Beta 13. Undetectable unless in Creative mode since around 1.18.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is middle mouse clicked. |
 | `spell-sneak-left` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is left clicked while sneaking. |
 | `spell-sneak-right` | [Sub-spell](Spell-chaining#sub-spells) cast if the item is right clicked while sneaking. |
-| `spell-drop` | **Since Beta 13.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is dropped with the drop key. |
-| `spell-swap` | **Since Beta 13.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is swapped offhand with the swap key. |
+| `spell-drop` | **Since 4.0 Beta 13.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is dropped with the drop key. |
+| `spell-swap` | **Since 4.0 Beta 13.** [Sub-spell](Spell-chaining#sub-spells) cast if the item is swapped offhand with the swap key. |
 | `power` | The spell power of the clicked spell. |
 | `stay-open` | Defaults to `false`. Determines whether the menu should stay open when an item is clicked. The menu is reopened (refreshed) if the item is clicked cast a spell that was cast successfully. If it doesn't cast successfully, it doesn't close the menu. |
 
