@@ -19,7 +19,7 @@ This spell creates scrolls from a required held material, binding a spell onto i
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `predefined-scrolls` | This is an optional way to associate a scroll with a specific item configuration. List of formatted strings: `<durability> <spell> <uses>`. `uses` are optional, since `default-uses` will be used instead. | String List |  | `false` |
-| `item-id` | Defines a material that must be held for it to be turned into a scroll item. | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) | `"paper"` | `false` |
+| `item-id` | Defines a material that must be held for it to be turned into a scroll item. | [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) | `"paper"` | `false` |
 | `str-usage` | Sent if no spell cast arguments are passed. | [Rich Text](Expression#rich-text) | `"You must hold a single blank paper \nand type /cast scroll <spell> <uses>."` | `true` |
 | `str-on-use` |  | [Rich Text](Expression#rich-text) | `"Spell Scroll: %s used. %u uses remaining."` | `true` |
 | `str-no-spell` |  | [Rich Text](Expression#rich-text) | `"You do not know a spell by that name."` | `true` |
