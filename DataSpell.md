@@ -18,13 +18,13 @@ spell-class: ".targeted.DataSpell"
 
 # Description:
 
-Fetches a specific data element and places it in a variable. Only players can cast this spell. **Since Beta 13** non-players can cast it too if the variable is of a "global" type.
+Fetches a specific data element and places it in a variable. Only players can cast this spell. **Since 4.0 Beta 13** non-players can cast it too if the variable is of a "global" type.
 
 
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
