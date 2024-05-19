@@ -31,14 +31,14 @@ spell-class: ".targeted.ProjectileModifySpell"
 # Configuration:
 
 * This spell supports [Spell Filter](Spell-Filter#config) options.
-* **Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `stop` | **Since Beta 13.** When true, stops all trackers hit by the spell. | Boolean | `false` | `true` |
-| `circle-shape` | **Since Beta 13.** When true, checks the hitbox in a cylinder area. | Boolean | `false` | `true` |
-| `affect-enemy-projectiles` | **Since Beta 13.** Lets you affect enemy projectiles. | Boolean | `true` | `true` |
-| `affect-owned-projectiles` | **Since Beta 13.** Lets you affect projectiles owned by you. | Boolean | `true` | `true` |
+| `stop` | **Since 4.0 Beta 13.** When true, stops all trackers hit by the spell. | Boolean | `false` | `true` |
+| `circle-shape` | **Since 4.0 Beta 13.** When true, checks the hitbox in a cylinder area. | Boolean | `false` | `true` |
+| `affect-enemy-projectiles` | **Since 4.0 Beta 13.** Lets you affect enemy projectiles. | Boolean | `true` | `true` |
+| `affect-owned-projectiles` | **Since 4.0 Beta 13.** Lets you affect projectiles owned by you. | Boolean | `true` | `true` |
 | `cone` | If `point-blank` is set to true, which it is by default, this will make the AOE a cone instead of it being 360 degrees around the caster. Best way to explain it is that it works like the sweep attack on swords. Value is specified in degrees. | Double | `0` | `true` |
 | `vertical-radius` | Vertical hit radius for the spell. | Double | `5` | `true` |
 | `horizontal-radius` | Horizontal hit radius for the spell. | Double | `10` | `true` |
