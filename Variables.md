@@ -34,8 +34,8 @@ variables:
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `title` | Defines the title of the boss bar. | String |  |
-| `style` | Defines the [boss bar style](https://jd.papermc.io/paper/1.20/org/bukkit/boss/BarStyle.html#enum-constant-summary). | String | `"solid"` |
-| `color` | Defines the [boss bar color](https://jd.papermc.io/paper/1.20/org/bukkit/boss/BarColor.html#enum-constant-summary). | String | `"purple"` |
+| `style` | Defines the [boss bar style](https://jasperlorelai.eu/paperdocs/org/bukkit/boss/BarStyle.html#enum-constant-summary). | String | `"solid"` |
+| `color` | Defines the [boss bar color](https://jasperlorelai.eu/paperdocs/org/bukkit/boss/BarColor.html#enum-constant-summary). | String | `"purple"` |
 | `namespace-key` | Defines the Namespace Key of this boss bar. If this is unique, this boss bar will display separately. | String | `"ms_variable"` |
 
 
