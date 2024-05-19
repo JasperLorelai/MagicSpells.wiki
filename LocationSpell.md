@@ -15,7 +15,7 @@ The Location Spell casts another spell at a configured location. Rather than use
 
 # Configuration:
 
-**Since Beta 14** `location` supports dynamic values through [string](Expression#string) expressions.
+**Since 4.0 Beta 14** `location` supports dynamic values through [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
