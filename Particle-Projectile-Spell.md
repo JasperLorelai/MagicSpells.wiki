@@ -32,7 +32,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
@@ -58,9 +58,9 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `tick-interval` | Defines how often in ticks the projectile moves to check modifiers, hitboxes, play effects, etc. | Integer | `2` | `true` |
 | `spell-interval` | Used with the `hit-air-during` option, casts the `spell-on-tick` on each `spell-interval`. Note that one interval of this runs every `tick-interval * spell-interval` ticks. | Integer | `20` | `true` |
 | `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` | `true` |
-| `intermediate-hitboxes` | How often to check hitboxes between travelled locations. **Since Beta 14** this also checks ground collisions. | Integer | `0` | `true` |
-| `ignore-passable-blocks` | **Since Beta 14.** Sets if the projectile ignores passable blocks. | Boolean | `true` | `true` |
-| `fluid-collision-mode` | **Since Beta 14.** Sets how the projectile interacts with fluids. | [FluidCollisionMode](https://jasperlorelai.eu/paperdocs/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | `"never"` | `true` |
+| `intermediate-hitboxes` | How often to check hitboxes between travelled locations. **Since 4.0 Beta 14** this also checks ground collisions. | Integer | `0` | `true` |
+| `ignore-passable-blocks` | **Since 4.0 Beta 14.** Sets if the projectile ignores passable blocks. | Boolean | `true` | `true` |
+| `fluid-collision-mode` | **Since 4.0 Beta 14.** Sets how the projectile interacts with fluids. | [FluidCollisionMode](https://jasperlorelai.eu/paperdocs/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | `"never"` | `true` |
 | `special-effect-interval` | How often to play the particle effects. Note that one interval of this runs every `tick-interval * special-effect-interval` ticks. | Integer | `1` | `true` |
 | `max-distance` | The maximum distance this particle is allowed to travel away from the start location. | Double | `15` | `true` |
 | `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` | `true` |
@@ -72,8 +72,8 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `disallowed-ground-materials` | The ground [blocks](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List |  | `false` |
 | `tick-spell-limit` | How many times can the `spell-on-tick` be casted? Works only if the value is more than 0 | Integer | `0` | `true` |
 | `max-entities-hit` | How many targets can it hit before it disappears? | Integer | `0` | `true` |
-| `max-height-check` | **Since Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check as the projectile travels. | Integer | `10` | `true` |
-| `start-height-check` | **Since Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check only when you cast the projectile. | Integer | `10` | `true` | 
+| `max-height-check` | **Since 4.0 Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check as the projectile travels. | Integer | `10` | `true` |
+| `start-height-check` | **Since 4.0 Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check only when you cast the projectile. | Integer | `10` | `true` | 
 | `height-from-surface` | If `hug-surface` is true, this controls how high off the ground the projectile is. | Float | `0.6` | `true` |
 | `hug-surface` | Whether this projectile should hug the surface rather than follow an arc. If this is true, the `projectile-gravity` will be ignored. | Boolean | `false` | `true` |
 | `controllable` | If set to true, the projectile will follow your cursor's direction | Boolean | `false` | `true` |
