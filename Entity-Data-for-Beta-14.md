@@ -10,7 +10,7 @@ All options aren't forced to be constants but may be expressions instead - [func
 
 | Option | Description |
 |--------|-------------|
-| `entity` | String with a case insensitive [Entity Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary). |
+| `entity` | String with a case insensitive [Entity Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary). |
 | `relative-offset` | [Vector](Other-Data-Types#vector) |
 | `glowing` | Boolean |
 | `visible-by-default` | Boolean |
@@ -89,7 +89,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary>
-  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/LivingEntity.html#org.bukkit.entity">Living Entity</a>
+  <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/LivingEntity.html#org.bukkit.entity">Living Entity</a>
 </summary>
 
 | Option | Description |
@@ -113,7 +113,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary>
-  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Mob.html#org.bukkit.entity">Mob</a>
+  <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Mob.html#org.bukkit.entity">Mob</a>
 </summary>
 
 | Option | Description |
@@ -140,7 +140,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary>
-  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity">Ageable</a>
+  <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity">Ageable</a>
 </summary>
 
 | Option | Description |
@@ -153,7 +153,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary>
-  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Tameable.html#org.bukkit.entity">Tameable</a>
+  <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Tameable.html#org.bukkit.entity">Tameable</a>
 </summary>
 
 | Option | Description | Default |
@@ -165,7 +165,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary>
-  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/ChestedHorse.html#org.bukkit.entity">Chested "Horse"</a>
+  <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/ChestedHorse.html#org.bukkit.entity">Chested "Horse"</a>
 </summary>
 
 | Option | Description | Default |
@@ -177,7 +177,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary>
-  <a href="https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity">Steerable</a>
+  <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity">Steerable</a>
 </summary>
 
 Horses have this too, but in their own section.
@@ -193,7 +193,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |
 | `will-age` | Boolean |
 | `pickup-delay` | Integer |
 | `can-mob-pickup` | Boolean |
@@ -267,7 +267,7 @@ Horses have this too, but in their own section.
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `color` | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `color` | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
 </details>
 
 
@@ -278,7 +278,7 @@ Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `sheared` | Boolean | `false` |
-| `color` | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `color` | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
 </details>
 
 
@@ -289,7 +289,7 @@ Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `anrgy` | Boolean | `false` |
-| `color` | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `color` | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
 </details>
 
 
@@ -299,7 +299,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/MushroomCow.Variant.html#enum-constant-summary) |
+| `type` | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/MushroomCow.Variant.html#enum-constant-summary) |
 </details>
 
 
@@ -310,8 +310,8 @@ Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `saddled` | Boolean | `false` |
-| `color` | [Horse Color](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Horse.Color.html#enum-constant-summary) |  |
-| `style` | [Horse Style](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Horse.Style.html#enum-constant-summary) |  |
+| `color` | [Horse Color](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Horse.Color.html#enum-constant-summary) |  |
+| `style` | [Horse Style](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Horse.Style.html#enum-constant-summary) |  |
 </details>
 
 
@@ -321,7 +321,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Rabbit Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Rabbit.Type.html#enum-constant-summary) |
+| `type` | [Rabbit Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Rabbit.Type.html#enum-constant-summary) |
 </details>
 
 
@@ -331,8 +331,8 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `color` | [Llama Color](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Llama.Color.html#enum-constant-summary) |
-| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) as decor. |
+| `color` | [Llama Color](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Llama.Color.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) as decor. |
 </details>
 
 
@@ -342,7 +342,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Parrot.Variant.html#enum-constant-summary) |
+| `type` | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Parrot.Variant.html#enum-constant-summary) |
 </details>
 
 
@@ -352,7 +352,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Villager Profession](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Villager.Profession.html#enum-constant-summary) |
+| `type` | [Villager Profession](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Villager.Profession.html#enum-constant-summary) |
 </details>
 
 
@@ -382,9 +382,9 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `color` | [Color](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |
-| `pattern-color` | [Pattern Color](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |
-| `type` | [Pattern](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TropicalFish.Pattern.html#enum-constant-summary) |
+| `color` | [Color](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |
+| `pattern-color` | [Pattern Color](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |
+| `type` | [Pattern](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/TropicalFish.Pattern.html#enum-constant-summary) |
 </details>
 
 
@@ -394,7 +394,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Cat Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Cat.Type.html#enum-constant-summary) |
+| `type` | [Cat Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Cat.Type.html#enum-constant-summary) |
 </details>
 
 
@@ -404,8 +404,8 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `main-gene` | [Panda Gene](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
-| `hidden-gene` | [Panda Gene](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
+| `main-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
+| `hidden-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
 </details>
 
 
@@ -415,7 +415,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Fox Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Fox.Type.html#enum-constant-summary) |
+| `type` | [Fox Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Fox.Type.html#enum-constant-summary) |
 </details>
 
 
@@ -425,7 +425,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Axolotl.Variant.html#enum-constant-summary) |
+| `type` | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Axolotl.Variant.html#enum-constant-summary) |
 </details>
 
 
@@ -435,7 +435,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Frog.Variant.html#enum-constant-summary) |
+| `type` | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Frog.Variant.html#enum-constant-summary) |
 </details>
 
 
@@ -466,7 +466,7 @@ Horses have this too, but in their own section.
 | `view-range` | Float |
 | `shadow-radius` & `shadow-strength` | Float |
 | `height` & `width` | Float |
-| `billboard` | Can be [one of these](<https://jd.papermc.io/paper/1.20.6/org/bukkit/entity/Display.Billboard.html>). |
+| `billboard` | Can be [one of these](<https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Display.Billboard.html>). |
 | `glow-color-override` | [ARGB Color](Other-Data-Types#argb-color) |
 | `brightness` | Config section with Integer options `block` & `sky`. |
 
@@ -526,7 +526,7 @@ Either in:
 | Option | Description |
 |--------|-------------|
 | `item` | [[Magic Item String]] |
-| `item-display-transform` | [Item Display Transform](https://jd.papermc.io/paper/1.20.6/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html) |
+| `item-display-transform` | [Item Display Transform](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html) |
 </details>
 
 
@@ -543,7 +543,7 @@ Either in:
 | `shadow` | Boolean |
 | `see-through` | Boolean |
 | `default-background` | Boolean |
-| `alignment` | [Text Alignment](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TextDisplay.TextAlignment.html#enum-constant-summary) |
+| `alignment` | [Text Alignment](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/TextDisplay.TextAlignment.html#enum-constant-summary) |
 </details>
 
 </details>
