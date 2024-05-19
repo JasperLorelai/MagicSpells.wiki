@@ -32,7 +32,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the player activates sprin
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
@@ -42,9 +42,9 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the player activates sprin
 | `acceleration-delay` | Start delay before the first acceleration. | Integer | `0` |
 | `acceleration-increase` | Speed increase per acceleration. | Integer | `0` |
 | `acceleration-interval` | Interval before each acceleration. | Integer | `0` |
-| `icon` | **Since Beta 13.** Toggles effect icon visibility. | Boolean | `true` |
+| `icon` | **Since 4.0 Beta 13.** Toggles effect icon visibility. | Boolean | `true` |
 | `hidden` | Toggles particle visibility. | Boolean | `false` |
-| `ambient` | **Since Beta 13.** Toggles ambient particle visibility. | Boolean | `false` |
+| `ambient` | **Since 4.0 Beta 13.** Toggles ambient particle visibility. | Boolean | `false` |
 | `power-affects-strength` |  | Boolean | `true` |
 
 
