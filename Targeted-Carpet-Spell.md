@@ -18,12 +18,12 @@ spell-class: ".targeted.CarpetSpell"
 
 # Description:
 
-Summon a block at the targeted location which when stepped on will be restored and cast the spell on the target that stepped on it. It can be used to make spells like landmines. **Before Beta 14** the caster of this spell will not be able to trigger it and the spell only supports player targets.
+Summon a block at the targeted location which when stepped on will be restored and cast the spell on the target that stepped on it. It can be used to make spells like landmines. **Before 4.0 Beta 14** the caster of this spell will not be able to trigger it and the spell only supports player targets.
 
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
