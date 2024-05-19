@@ -24,7 +24,7 @@ A targeted spell that sets the target on fire.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
@@ -34,7 +34,7 @@ A targeted spell that sets the target on fire.
 | `check-plugins` | If this is true, the spell will attempt to check other plugins for pvp restrictions. | Boolean | `true` |
 | `power-affects-fire-ticks` |  | Boolean | `true` |
 | `power-affects-fire-tick-damage` |  | Boolean | `true` |
-| `constant-fire-tick-damage` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
+| `constant-fire-tick-damage` | **Since 4.0 Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
 
 
 
