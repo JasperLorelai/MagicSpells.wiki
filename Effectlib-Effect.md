@@ -74,7 +74,7 @@ sphere:
 | `pitch`, `pitchOffset` | Used to modify the direction of the origin location. | Float | `0` |
 | `updateLocations` | If `true`, and a "target" Location or Entity is set, the two Locations will orient to face one another. | Boolean | `true` |
 | `updateDirections` | If set to `false`, Entity-bound directions will not update during the Effect. | Boolean | `true` |
-| `material` | Defines the block type to be used in `BLOCK_CRACK`, `BLOCK_DUST` and `FALLING_DUST`. | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |  |
+| `material` | Defines the block type to be used in `BLOCK_CRACK`, `BLOCK_DUST` and `FALLING_DUST`. | [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |  |
 | `materialData` | The data value of the material being used. | Byte (number) | `0` |
 | `blockData` |  | [Block data](Other-Data-Types#block-data) |  |
 | `blockDuration` | Fake block duration in server ticks. | Long (number) |  |
