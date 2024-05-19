@@ -24,15 +24,15 @@ Targeted Spell. Creates an explosion at the targeted location.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `explosion-size` | Size of the explosion. | Float | `4` |
-| `power-affects-explosion-size` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-explosion-size` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `backfire-chance` | Backfire chance. | Integer | `0` |
 | `damage-multiplier` | Damage multiplier. | Float | `0` |
-| `power-affects-damage-multiplier` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-damage-multiplier` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `add-fire` | Whether fire should be added into the explosion. | Boolean | `false` |
 | `simulate-tnt` | Whether the explosion should simulate tnt. | Boolean | `true` |
 | `ignore-cancelled` | Whether a cancelled explosion should be ignored. | Boolean | `false` |
