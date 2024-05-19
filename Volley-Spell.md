@@ -31,7 +31,7 @@ A targeted spell that shoots a large number of arrows at a targeted block.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
@@ -49,7 +49,7 @@ A targeted spell that shoots a large number of arrows at a targeted block.
 | `no-target` | Whether to require a target for the spell. | Boolean | `false` |
 | `power-affects-speed` | Whether power should affect the speed the arrows fly. | Boolean | `false` |
 | `power-affects-arrow-count` | Whether power should affect how many arrows get fired. | Boolean | `true` |
-| `resolve-options-per-arrow` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` |
+| `resolve-options-per-arrow` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` |
 
 
 
