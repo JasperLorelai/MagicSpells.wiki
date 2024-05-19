@@ -24,7 +24,7 @@ This spell is used to edit a string variable.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
