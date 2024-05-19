@@ -15,7 +15,7 @@ Based on the trigger specified the sub-spells cast can target entities that have
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expression |
 |:-------|:------------|:----:|:-------:|:-------------------:|
@@ -28,7 +28,7 @@ Based on the trigger specified the sub-spells cast can target entities that have
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` | `false` |
 | `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | Boolean | `false` | `false` |
 | `triggers` | A list of triggers that the passive spell will attach itself to. | String List |  | `false` |
-| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. Some triggers pass a targeted entity or location involved in the trigger event the spell, if targeted, would be cast on. **Note that before Beta 14** Buff spells with `targeted: false` (default) and `ExternalCommandSpell` with `require-player-target: false` (default) on targeted triggers were cast on the caster instead of the target, which is no longer the case. | String List |  | `false` |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. Some triggers pass a targeted entity or location involved in the trigger event the spell, if targeted, would be cast on. **Note that before 4.0 Beta 14** Buff spells with `targeted: false` (default) and `ExternalCommandSpell` with `require-player-target: false` (default) on targeted triggers were cast on the caster instead of the target, which is no longer the case. | String List |  | `false` |
 | `cast-without-target` | When `true`, any targeted spells cast by the passive are cast without a targeted entity or location, even if one is available. | Boolean | `false` | `false` |
 
 
@@ -56,7 +56,7 @@ triggers:
 | `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items with the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
 | `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
 | `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
-| `buff` | Ensures the buff spells specified in `spells` are always active. **Since Beta 13** non-buff spells listed are also cast on enable.<br><br>Enables spells on:<br>- MagicSpells reloads<br>- Entity caster spawns<br>- Chunk where the entity caster is is loaded<br>- GameMode is switched to `survival` or `adventure`<br>- Player caster joins<br>- Player caster respawns<br>- Player caster learns this passive spell<br><br>Disables buffs on: chunk where entity caster is is unloaded<br>- GameMode of the player caster is switched to `creative` or `spectator`<br>- Player caster leaves<br>- Player caster dies<br>- Caster is forced to forget this passive spell | | `false` | `false` | `false` |
+| `buff` | Ensures the buff spells specified in `spells` are always active. **Since 4.0 Beta 13** non-buff spells listed are also cast on enable.<br><br>Enables spells on:<br>- MagicSpells reloads<br>- Entity caster spawns<br>- Chunk where the entity caster is is loaded<br>- GameMode is switched to `survival` or `adventure`<br>- Player caster joins<br>- Player caster respawns<br>- Player caster learns this passive spell<br><br>Disables buffs on: chunk where entity caster is is unloaded<br>- GameMode of the player caster is switched to `creative` or `spectator`<br>- Player caster leaves<br>- Player caster dies<br>- Caster is forced to forget this passive spell | | `false` | `false` | `false` |
 | `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `death` | Fires whenever an entity dies. | | `true` | `false` | `false` |
 | `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
@@ -65,7 +65,7 @@ triggers:
 | `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html#enum-constant-summary). | `true` | `true` | `false` |
 | `enterbed` | Fires whenever a player enters a bed. | | `true` | `false` | `false` |
 | `equip/unequip` | Fires whenever a player equips or removes their armor. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `false` | `false` | `false` |
-| `fataldamage` | Fires whenever an entity is dealt fatal damage. | **Since Beta 13**, you can optionally list [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary): `cause_1\|cause_2\|...` | `true` | `false` | `false` |
+| `fataldamage` | Fires whenever an entity is dealt fatal damage. | **Since 4.0 Beta 13**, you can optionally list [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary): `cause_1\|cause_2\|...` | `true` | `false` | `false` |
 | `fish` | Fires whenever a player is fishing. | Comma separated list of [fishing states](https://jasperlorelai.eu/paperdocs/org/bukkit/event/player/PlayerFishEvent.State.html#enum-constant-summary) or [entity types](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary). | `true` | `true` | `true` |
 | `foodlevelchange` | Fires whenever a player's food level changes. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `true` | `false` |
 | `gamemodechange` | Fires whenever a player's game mode changes. | Comma-separated list of [game modes](https://jasperlorelai.eu/paperdocs/org/bukkit/GameMode.html#enum-constant-summary). | `true` | `false` | `false` |
@@ -74,7 +74,7 @@ triggers:
 | `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `true` | `false` |
 | `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `hotbarselect` | Fires whenever a player selects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
-| `insideblock` | **Since Beta 14.** Fires whenever an entity enters a block as specified [here](https://jasperlorelai.eu/paperdocs/io/papermc/paper/event/entity/EntityInsideBlockEvent.html). | List of [Block Data](Other-Data-Types#block-data), separated by a comma. | `true` | `false` | `true` |
+| `insideblock` | **Since 4.0 Beta 14.** Fires whenever an entity enters a block as specified [here](https://jasperlorelai.eu/paperdocs/io/papermc/paper/event/entity/EntityInsideBlockEvent.html). | List of [Block Data](Other-Data-Types#block-data), separated by a comma. | `true` | `false` | `true` |
 | `inventoryaction` | Fires whenever a player opens or closes an inventory (excluding opening the player inventory). | Comma-separated list of `OPEN` or `CLOSE`. Only the opening action can be cancelled. | `true` | `false` | `false` |
 | `inventoryclick` | Fires whenever a player performs an inventory action. | `<inventory action> <magic item> <magic item>` - `<inventory action>` can either be `null` (all inventory actions) or action as listed [here](https://jasperlorelai.eu/paperdocs/org/bukkit/event/inventory/InventoryAction.html#enum-constant-summary). The first item (defined using the [[Magic Item String]] format) filters the item in the clicked inventory slot (if any), and the second filters the item on the player's cursor (if any). Use `null` in either case to match any item. | `true` | `false` | `false` |
 | `inventoryclose` | Fires whenever a player closes an inventory. | Comma-separated list of valid inventory names. | `false` | `false` | `false` |
@@ -95,8 +95,8 @@ triggers:
 | `playeranimate` | Fires whenever a player's arm animates due to performing an action. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
 | `playermove` | Fires whenever a player moves. | Tolerance value that dictates how big a movement has to be to activate the passive trigger. | `true` | `false` | `false` |
 | `playermovetoblock` | Fires whenever a player moves from one block location to another. | | `true` | `false` | `false` |
-| `portalenter` | **Since Beta 14.** Fires whenever an entity enters a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
-| `portaleave` | **Since Beta 14.** Fires whenever an entity exits a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
+| `portalenter` | **Since 4.0 Beta 14.** Fires whenever an entity enters a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
+| `portaleave` | **Since 4.0 Beta 14.** Fires whenever an entity exits a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. | `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary), `action` is a list of [actions](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html#enum-constant-summary) that caused the change in status of the potion effect and `cause` is the [cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html#enum-constant-summary) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | `true` | `false` | `false` |
 | `prepareenchant` | Fires whenever a player puts an item in an enchantment table slot. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `quit` | Fires whenever a player logs off the server. | | `false` | `false` | `false` |
@@ -118,16 +118,16 @@ triggers:
 | `spelltargeted` | Fires whenever an entity has been targeted by another entity with a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `true` | `false` |
 | `startfly` | Fires whenever a player starts flying. | | `true` | `false` | `false` |
 | `startglide` | Fires whenever an entity starts gliding. | | `true` | `false` | `false` |
-| `startpose` | **Since Beta 14.** Fires whenever an entity starts posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
+| `startpose` | **Since 4.0 Beta 14.** Fires whenever an entity starts posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
 | `startsneak` | Fires whenever a player starts sneaking. | | `true` | `false` | `false` |
 | `startsprint` | Fires whenever a player starts sprinting. | | `true` | `false` | `false` |
-| `startswim` | Fires whenever an entity starts swimming. | | Bugged. Removed **since Beta 14.** | `false` | `false` |
+| `startswim` | Fires whenever an entity starts swimming. | | Bugged. Removed **since 4.0 Beta 14.** | `false` | `false` |
 | `stopfly` | Fires whenever a player stops flying. | | `true` | `false` | `false` |
 | `stopglide` | Fires whenever an entity stops gliding. | | `true` | `false` | `false` |
-| `stoppose` | **Since Beta 14.** Fires whenever an entity stops posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
+| `stoppose` | **Since 4.0 Beta 14.** Fires whenever an entity stops posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
 | `stopsneak` | Fires whenever a player stops sneaking. | | `true` | `false` | `false` |
 | `stopsprint` | Fires whenever a player stops sprinting. | | `true` | `false` | `false` |
-| `stopswim` | Fires whenever an entity stops swimming. | | Bugged. Removed **since Beta 14.** | `false` | `false` |
+| `stopswim` | Fires whenever an entity stops swimming. | | Bugged. Removed **since 4.0 Beta 14.** | `false` | `false` |
 | `takedamage` | Fires whenever an entity takes damage from another entity. | `item1\|item2\|...` (where `item` follows the [[Magic Item String]] format). Among items you can put [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | `true` | `true` | `false` |
 | `teleport` | Fires whenever a player teleports. | Comma separated list of [teleport causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/player/PlayerTeleportEvent.TeleportCause.html#enum-constant-summary). | `true` | `false` | `false` |
 | `ticks` | Fires on a tick interval defined. | Server ticks | `false` | `false` | `false` |
