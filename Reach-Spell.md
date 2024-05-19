@@ -27,7 +27,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the player right clicks or
 # Configuration:
 
 * This spell uses [general range options](Spell-Configuration#targeting-options).
-* **Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
