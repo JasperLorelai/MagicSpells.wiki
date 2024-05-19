@@ -4,7 +4,7 @@
 ## `variable-mods-<type>`
 
 * These options are documented in [base spell configuration](Spell-Configuration#general-spell-options).
-* `type` can be `cast`, `casted`, and `target` (modifies target's variables unless **since Beta 13** this format is used: `caster:varName <varMod>`).
+* `type` can be `cast`, `casted`, and `target` (modifies target's variables unless **since 4.0 Beta 13** this format is used: `caster:varName <varMod>`).
 * The format:
 ```yml
 variable-mods-<type>:
@@ -46,7 +46,7 @@ The format for this is: `<operator><expression>` (e.g. `=42`, or `+1` - add 1 to
 * `expression` can be text of any length you'd like if it's not a variable name. Supports the `=` assignment operator.
 
 > [!WARNING]
-> The rest of documentation about this section is only possible **since Beta 13**.
+> The rest of documentation about this section is only possible **since 4.0 Beta 13**.
 
 * `expression` may be a [String Expression](Expression#string).
 * `operator`:
@@ -69,7 +69,7 @@ The format for this is: `<operator><expression>` (e.g. `=42`, or `+1` - add 1 to
 * `-` can be used before the expression to negate it.
 
 > [!WARNING]
-> The rest of documentation about this section is only possible **since Beta 13**.
+> The rest of documentation about this section is only possible **since 4.0 Beta 13**.
 
 * `expression` may be a [Function Expression](Expression#function).
 * If `expression` is a variable name it may be prepended with `target:` to refer to the target's variable value for assignment (e.g. `+target:meta_current_health`).
