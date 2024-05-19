@@ -24,12 +24,12 @@ A targeted spell that sets the player's flying state.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `target-state` |  | [Boolean State](Other-Data-Types#boolean-state) | `"toggle"` |
-| `set-flying` | **Since Beta 13.** Sets the target in flight state. When false, it will just allow the target to fly on demand. | Boolean | `false` |
+| `set-flying` | **Since 4.0 Beta 13.** Sets the target in flight state. When false, it will just allow the target to fly on demand. | Boolean | `false` |
 
 
 
