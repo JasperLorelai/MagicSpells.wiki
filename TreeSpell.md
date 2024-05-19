@@ -34,7 +34,7 @@ A targeted spell that makes a tree grow at the targeted location.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `tree-type` |  | [Type of the tree](https://jd.papermc.io/paper/1.20/org/bukkit/TreeType.html#enum-constant-summary) | `tree` |
+| `tree-type` |  | [Type of the tree](https://jasperlorelai.eu/paperdocs/org/bukkit/TreeType.html#enum-constant-summary) | `tree` |
 | `animation-speed` | Speed of the tree grow animation. | Integer | `20` |
 
 
