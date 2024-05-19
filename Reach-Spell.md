@@ -33,8 +33,8 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the player right clicks or
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `consume-blocks` | Defines whether to use blocks in the player's inventory as a cost for placement. | Boolean | `true` | `true` |
 | `drop-blocks` | Defines whether broken blocks should drop as items. | Boolean | `true` | `true` |
-| `disallowed-break-blocks` | [Materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) | String List |  | `false` |
-| `disallowed-place-blocks` | [Materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) | String List |  | `false` |
+| `disallowed-break-blocks` | [Materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) | String List |  | `false` |
+| `disallowed-place-blocks` | [Materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) | String List |  | `false` |
 
 
 
