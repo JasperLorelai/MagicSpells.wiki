@@ -25,14 +25,14 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever a spell targets the entity
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `shield-breakers` | List of spells which ignore the spell | String List |  | `false` |
 | `delayed-reflection-spells` | List of spells | String List |  | `false` |
 | `reflected-spell-power-multiplier` | Power multiplier for the reflected spell | Float | `1` | `true` |
-| `constant-reflected-spell-power-multiplier` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `constant-reflected-spell-power-multiplier` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
 | `spell-power-affects-reflected-power` | Whether spell power should affect reflected spell power | Boolean | `false` | `true` |
 | `delayed-reflection-spells-use-payload-shield-breaker` |  | Boolean | `true` | `true` |
 
