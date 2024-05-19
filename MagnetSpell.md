@@ -30,19 +30,19 @@ A spell that pulls nearby items to you.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `radius` | Radius of the magnet spell. | Double | `5` |
-| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-radius` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `velocity` | The velocity the items are being pulled at. | Double | `1` |
-| `power-affects-velocity` | **Since Beta 13.** | Boolean | `true` |
-| `resolve-velocity-per-item` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` |
+| `power-affects-velocity` | **Since 4.0 Beta 13.** | Boolean | `true` |
+| `resolve-velocity-per-item` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` |
 | `teleport-items` | Whether to teleport the items to you or not (ignores velocity). | Boolean | `false` |
 | `force-pickup` | Whether to force the pickup of the items or not. | Boolean | `false` |
 | `remove-item-gravity` | Whether to remove gravity from items or not. | Boolean | `false` |
-| `remove-item-friction` | **Since Beta 13.** Removes friction experienced with the air and ground. | Boolean | `false` |
+| `remove-item-friction` | **Since 4.0 Beta 13.** Removes friction experienced with the air and ground. | Boolean | `false` |
 
 
 
