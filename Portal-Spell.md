@@ -31,7 +31,7 @@ Opens a portal to your Mark spell's location for a short time, which can be used
 | `max-distance` | Maximum distance between the marks. | Integer | `0` | `true` |
 | `effect-interval` | Interval between playing effects at the portal's location (in ticks). | Integer | `10` | `true` |
 | `teleport-cooldown` | Cooldown before each teleportation (in seconds). | Double | `5` | `true` |
-| `start-teleport-cooldown` | **Since Beta 13.** Modify the teleport cooldown at the start of the portal cast, usually for the purpose of removing it. | Double | `teleport-cooldown` | `true` |
+| `start-teleport-cooldown` | **Since 4.0 Beta 13.** Modify the teleport cooldown at the start of the portal cast, usually for the purpose of removing it. | Double | `teleport-cooldown` | `true` |
 | `vert-radius` | Vertical radius of the portal. | Float | `1` | `true` |
 | `horiz-radius` | Horizontal radius of the portal. | Float | `1` | `true` |
 | `allow-return` | Whether players can return back through the portal. | Boolean | `true` | `true` |
