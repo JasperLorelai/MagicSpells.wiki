@@ -28,7 +28,7 @@ Shears the targeted sheep.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `wool-color` | Color of the wool. | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `wool-color` | Color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
 | `min-wool-drop` | Minimal amount of wool to drop. | Integer | `1` |
 | `max-wool-drop` | Maximum amount of wool to drop. | Integer | `3` |
 | `drop-offset` | Offset of the drop. | Double | `1` |
