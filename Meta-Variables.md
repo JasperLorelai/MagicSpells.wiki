@@ -32,9 +32,9 @@
 | `meta_max_no_damage_ticks` | `true` |
 | `meta_last_damage` | `true` |
 | `meta_sleep_ticks` | `false` |
-| `meta_bed_location_x` (respawn location **before Beta 14**, bed sleeping in since) | `true` **before Beta 14** |
-| `meta_bed_location_y` (respawn location **before Beta 14**, bed sleeping in since) | `true` **before Beta 14** |
-| `meta_bed_location_z` (respawn location **before Beta 14**, bed sleeping in since) | `true` **before Beta 14** |
+| `meta_bed_location_x` (respawn location **before 4.0 Beta 14**, bed sleeping in since) | `true` **before 4.0 Beta 14** |
+| `meta_bed_location_y` (respawn location **before 4.0 Beta 14**, bed sleeping in since) | `true` **before 4.0 Beta 14** |
+| `meta_bed_location_z` (respawn location **before 4.0 Beta 14**, bed sleeping in since) | `true` **before 4.0 Beta 14** |
 | `meta_altitude` | `false` |
 | `meta_absorption` | `true` |
 | `meta_timestamp_days` | `false` |
@@ -47,7 +47,7 @@
 | `meta_mana_regen` | `true` |
 
 
-## Since Beta 14:
+## Since 4.0 Beta 14:
 
 [Hunger Mechanics]: https://minecraft.wiki/w/Hunger#Mechanics
 
@@ -73,12 +73,12 @@
 There are two types per listed attribute: a modifiable type referring to the base attribute value before modifiers are applied and following the format `meta_attribute_<attributeName>_base`; and an unmodifiable type following the format `meta_attribute_<attributeName>`, which only returns the value of the attribute after all modifiers are applied. In either case `<attributeName>` should be the lowercase attribute name, with `.` separators replaced with `_` (e.g. `generic.armor_toughness` -> `generic_armor_toughness` -> `meta_attribute_generic_armor_toughness(_base)`). Find attribute names and their min and max values [here](https://minecraft.wiki/w/Attribute#Attributes).
 
 
-## Since Beta 14:
+## Since 4.0 Beta 14:
 
 All linked attributes existing in your server version have a meta attribute variable associated with them.
 
 
-## Before Beta 14:
+## Before 4.0 Beta 14:
 
 Only the following attributes meta-variable exist:
 - `meta_attribute_generic_max_health(_base)`
