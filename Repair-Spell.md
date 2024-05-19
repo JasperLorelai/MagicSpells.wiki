@@ -21,8 +21,8 @@ Instant Spell that repairs durability on items and armor.
 | `repair-amount` | How much to repair. | Integer | `300` | `true` |
 | `resolve-repair-amount-per-item` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
 | `to-repair` | A list of inventory slots to repair. Valid values: `held`, `mainhand`, `offhand`, `hotbar`, `inventory`, `helmet`, `chestplate`, `leggings`, or `boots`. | String List |  | `false` |
-| `ignore-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to ignore. | String List |  | `false` |
-| `allowed-items` | A list of [item types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to repair. | String List |  | `false` |
+| `ignore-items` | A list of [item types](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to ignore. | String List |  | `false` |
+| `allowed-items` | A list of [item types](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to repair. | String List |  | `false` |
 | `str-nothing-to-repair` | The message that appears when there is nothing to repair. | [Rich Text](Expression#rich-text) | `"Nothing to repair."` | `true` |
 
 
