@@ -5,7 +5,7 @@ spell-class: ".targeted.MobGoalEditSpell"
 ```
 
 > [!WARNING]
-> Introduced in Beta 14.
+> Introduced in 4.0 Beta 14.
 
 
 
@@ -29,7 +29,7 @@ Custom goals are removed from entities during server restart and sometimes durin
 
 # Configuration:
 
-**Since Beta 13** `remove-all` supports dynamic values through [string](Expression#string) expressions.
+**Since 4.0 Beta 13** `remove-all` supports dynamic values through [string](Expression#string) expressions.
 
 Options:
 | Option | Description | Type |
@@ -63,7 +63,7 @@ follow_me:
 
 # Built-in custom goal `data`:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 
 ## `look_at_entity_type`:
