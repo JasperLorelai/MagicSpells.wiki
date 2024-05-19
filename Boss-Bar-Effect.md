@@ -14,7 +14,7 @@ Shows a message on the boss bar.
 
 # Configuration:
 
-**Since Beta 13** these options (except for `namespace-key` before `4.0-Beta-13-patch-1`) support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options (except for `namespace-key` before `4.0-Beta-13-patch-1`) support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
@@ -23,8 +23,8 @@ Shows a message on the boss bar.
 | `remove` | If true, instead remove the boss bar associated with the namespace key. | Boolean | `false` |
 | `visible` | Defines if the boss bar is visible. | Boolean | `true` |
 | `broadcast` | Defines if this boss bar should be broadcast to all players. | Boolean | `false` |
-| `use-viewer-as-target` | **Since Beta 13.** Determines the recipient of variable replacement. | Boolean | `false` |
-| `use-viewer-as-default` | **Since Beta 13.** Determines the recipient of variable replacement. | Boolean | `true` |
+| `use-viewer-as-target` | **Since 4.0 Beta 13.** Determines the recipient of variable replacement. | Boolean | `false` |
+| `use-viewer-as-default` | **Since 4.0 Beta 13.** Determines the recipient of variable replacement. | Boolean | `true` |
 | `duration` | Duration of the boss bar in server ticks. 0 is indefinite. | Integer | `60` |
 | `progress` | Progress of the boss bar. | Double | `1` |
 | `max-value` | Max value for the bossbar. | Double | `100` |
