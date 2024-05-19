@@ -18,15 +18,15 @@
 | `unbreakable` | Make the item unbreakable. | Boolean | `stone_sword{unbreakable:true}` |
 | `hide-tooltip` | Hide [item tooltip](https://minecraft.wiki/w/Tooltip#Item_tooltips). | Boolean | `stone_sword{hide_tooltip:true}` |
 | `color` | Hex color of the item. | String | `leather_boots{color:#214365}` |
-| `potion-data` | **Before Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
-| `potion-type` | **Since Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) | String | `potion{potion-type:mundane}` |
+| `potion-data` | **Before 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
+| `potion-type` | **Since 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) | String | `potion{potion-type:mundane}` |
 | `potion-effects` | A list of potion effects following the format: `type strength duration ambient particles icon`. Aside from type, all options are optional. `duration` should be in server ticks. `ambient`, `particles`, and `icon` must either be that word, `true` or, `false`. | String list | `potion{potion-effects:["speed 1 600"]}` |
 | `skull-owner` | Player username of a skull (`player_head`). This (or `uuid`) and `texture` are required for the skull to be generated. | String | |
 | `uuid` | UUID of the skull owner - used instead of `skull-owner` username. | String | |
 | `texture` | You can find this and `signature` from a player's username using [this tool](https://mineskin.org/). | String | |
 | `signature` | Look above | String | |
-| `title` | Title of the item. | **Before Beta 14:** String<br>**Since Beta 14:** [Formatted Text](Expression#formatted-text) | `written_book{title:"Interesting Book"}` |
-| `author` | Author of the item. | **Before Beta 14:** String<br>**Since Beta 14:** [Formatted Text](Expression#formatted-text) | `written_book{author:"God"}` |
+| `title` | Title of the item. | **Before 4.0 Beta 14:** String<br>**Since 4.0 Beta 14:** [Formatted Text](Expression#formatted-text) | `written_book{title:"Interesting Book"}` |
+| `author` | Author of the item. | **Before 4.0 Beta 14:** String<br>**Since 4.0 Beta 14:** [Formatted Text](Expression#formatted-text) | `written_book{author:"God"}` |
 | `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. | [Formatted Text](Expression#formatted-text) List | `written_book{pages=["Page 1:\n\nparagraph 1<br><br>paragraph 2<br><br>paragraph 3", "Page 2"]}` |
 | `enchants` | Enchants of the item. A list of enchantments can be found [here](https://minecraft.wiki/w/Java_Edition_data_values#Enchantments). | `enchantName: enchantLevel` | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
@@ -36,10 +36,10 @@
 | `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
 | `blacklisted-attributes` | Documented [here](Magic-Items#blacklisted-attributes). | String list | |
 | `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String | `stone_sword{block-data: [state_1=value, state_2=value, ...]}` |
-| `strict-enchants` | **Since Beta 13.** True by default. When false, enchantments other than those specified on the magic item no longer cause the match to fail. | Boolean | |
-| `strict-enchant-level` | **Since Beta 13.** True by default. With false, items being matched require at least the level of enchantments specified on the magic item, rather than the exact level. | Boolean | |
-| `strict-durability` | **Since Beta 13.** True by default. When false, the magic item requires at least the specified durability, instead of the same amount. | Boolean | |
-| `strict-block-data` | **Since Beta 13.** True by default. When false, the magic item uses `BlockData#matches` instead of strict equality. | Boolean | |
+| `strict-enchants` | **Since 4.0 Beta 13.** True by default. When false, enchantments other than those specified on the magic item no longer cause the match to fail. | Boolean | |
+| `strict-enchant-level` | **Since 4.0 Beta 13.** True by default. With false, items being matched require at least the level of enchantments specified on the magic item, rather than the exact level. | Boolean | |
+| `strict-durability` | **Since 4.0 Beta 13.** True by default. When false, the magic item requires at least the specified durability, instead of the same amount. | Boolean | |
+| `strict-block-data` | **Since 4.0 Beta 13.** True by default. When false, the magic item uses `BlockData#matches` instead of strict equality. | Boolean | |
 
 
 
