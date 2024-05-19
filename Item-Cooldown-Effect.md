@@ -19,4 +19,4 @@ Displays item cooldown (like the ender pearl cooldown).
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `duration` | In server ticks. | Integer | `20` |
-| `item` |  | [Material type](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) | `"stone"` |
+| `item` |  | [Material type](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) | `"stone"` |
