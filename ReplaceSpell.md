@@ -31,7 +31,7 @@ A targeted spell - replaces the targeted block.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
@@ -40,7 +40,7 @@ A targeted spell - replaces the targeted block.
 | `radius-down` | Radius of the spell down. | Integer | `1` | `true` |
 | `radius-horiz` | Horizontal radius of the spell. | Integer | `1` | `true` |
 | `duration` | Duration of the block replacement. | Integer | `0` | `true` |
-| `resolve-duration-per-block` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
+| `resolve-duration-per-block` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
 | `point-blank` | Should it target blocks at the caster's location? | Boolean | `false` | `true` |
 | `check-plugins` | Let plugins recognise the modification of this block by the player. | Boolean | `true` | `true` |
 | `replace-random` | Should it replace blocks with random blocks from replace-with? | Boolean | `true` | `true` |
