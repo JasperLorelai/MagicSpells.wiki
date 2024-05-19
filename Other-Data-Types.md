@@ -124,7 +124,7 @@ One of:
 - `splashpotion`
 - `thrownexpbottle`
 - `thrownpotion`
-- `tippedarrow` (**Removed since Beta 14.**)
+- `tippedarrow` (**Removed since 4.0 Beta 14.**)
 - `trident`
 - `witherskull`
 
