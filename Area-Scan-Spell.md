@@ -5,7 +5,7 @@ spell-class: ".targeted.AreaScanSpell"
 ```
 
 > [!WARNING]
-> Introduced in Beta 13.
+> Introduced in 4.0 Beta 13.
 
 
 
@@ -27,7 +27,7 @@ Capable of searching for blocks within a certain radius and casting spells on th
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
@@ -39,7 +39,7 @@ Capable of searching for blocks within a certain radius and casting spells on th
 | `absolute-offset` or `relative-offset` | Applies an offset to the area being scanned. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
 | `shape` | Shape of the scan. Supported options are `box`, `x_cylinder`, `y_cylinder`, `z_cylinder`, and `ellipsoid`. | String | `"box"` | `true` |
 | `x-variable`, `y-variable` & `z-variable` | If a block is successfully found, its coordinates are saved to the variables specified in these options. This occurs before `location-modifiers` is checked for the block. | String |  | `true` |
-| `spell` | Defines a sub-spell to cast when a block is successfully found. **Since Beta 14** if the sub-spell supports targeting a location, the block found is supplied as the target. | String |  | `false` |
+| `spell` | Defines a sub-spell to cast when a block is successfully found. **Since 4.0 Beta 14** if the sub-spell supports targeting a location, the block found is supplied as the target. | String |  | `false` |
 | `point-blank` | When true, the caster's location is targeted instead. | Boolean | `false` | `true` |
 | `block-coords` | The blocks scanned when casting the spell are reached by applying an offset to the origin location of the spell. When `block-coords: true`, the origin's coordinates are modified to be block coordinates, eliminating the fractional component of the coordinates. | Boolean | `false` | `true` |
 | `fail-if-not-found` |  | Boolean | `true` | `true` |
