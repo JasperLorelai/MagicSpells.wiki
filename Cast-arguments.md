@@ -86,18 +86,18 @@ Create spell arguments passed to the sub-spell. Arguments can be fetched with th
 ## `power`:
 
 * **Default: 1.** Define with how much spell power should the spell be cast.
-* **Since Beta 13** the value may be a [function expression](Expression#function).
+* **Since 4.0 Beta 13** the value may be a [function expression](Expression#function).
 
 
 
 ## `delay`:
 
 * Delay in server ticks after which to cast the spell.
-* **Since Beta 13** the value may be a [function expression](Expression#function).
+* **Since 4.0 Beta 13** the value may be a [function expression](Expression#function).
 
 
 
 ## `chance`:
 
 * Chance for the spell to cast, 0-100.
-* **Since Beta 13** the value may be a [function expression](Expression#function).
+* **Since 4.0 Beta 13** the value may be a [function expression](Expression#function).
