@@ -46,8 +46,8 @@ Targeted spell. This spell causes major destruction at the target location by th
 | `velocity-type` | Options: `up`, `random`, `random_up`, `down`, `toward`, `away`, `none` | String | `none` | `true` |
 | `resolve-velocity-type-per-block` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
 | `prevent-landing-blocks` | If this is true, blocks will disappear rather than land on the ground. | Boolean | `false` | `false` |
-| `block-types-to-throw` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to throw. If this is not defined, it will throw all solid blocks except bedrock. | String |  | `false` |
-| `block-types-to-remove` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to remove completely. If this is not defined, it will remove all non-solid blocks. | String |  | `false` |
+| `block-types-to-throw` | A list of [block materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to throw. If this is not defined, it will throw all solid blocks except bedrock. | String |  | `false` |
+| `block-types-to-remove` | A list of [block materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to remove completely. If this is not defined, it will remove all non-solid blocks. | String |  | `false` |
 
 
 
