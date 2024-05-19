@@ -28,7 +28,7 @@ recipes:
 
 | Option | Description |
 |--------|-------------|
-| `category` | **Since Beta 14.** [Category](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/recipe/CraftingBookCategory.html#enum-constant-summary) |
+| `category` | **Since Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CraftingBookCategory.html#enum-constant-summary) |
 | `shape` | Recipe shape is a string list. It should have 3 string elements, every 3 characters long. It's representing a 3x3 shape. Take a look below for an example. |
 | `ingredients ` | Map of the ingredients. Key-value pair, where the key is a shape character, and the value is a [Recipe Choice](#recipe-choice). Unmapped characters usually represent air. |
 
@@ -47,7 +47,7 @@ ingredients:
 
 | Option | Description |
 |--------|-------------|
-| `category` | **Since Beta 14.** [Category](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/recipe/CraftingBookCategory.html#enum-constant-summary) |
+| `category` | **Since Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CraftingBookCategory.html#enum-constant-summary) |
 | `ingredients` | Map of the ingredients. Key-value pair, where the key is ignored, and the value is a [Recipe Choice](#recipe-choice). |
 
 Example:
@@ -82,7 +82,7 @@ ingredients:
 
 | Option | Description |
 |--------|-------------|
-| `category` | **Since Beta 14.** [Category](https://jd.papermc.io/paper/1.20/org/bukkit/inventory/recipe/CookingBookCategory.html#enum-constant-summary) |
+| `category` | **Since Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CookingBookCategory.html#enum-constant-summary) |
 | `ingredient` | [Recipe Choice](#recipe-choice) |
 | `experience` | Number (double) of experience points to reward. |
 | `cooking-time` | Server ticks duration. |
@@ -104,7 +104,7 @@ Recipe Choice defines what items are allowed as ingredients for a recipe in a sp
 
 ## Material Tags:
 
-You can find material tag names [here](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/MaterialTags.html#field-summary).
+You can find material tag names [here](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/MaterialTags.html#field-summary).
 
 ### Singular:
 
