@@ -30,14 +30,14 @@ A targeted spell that causes a knock-back effect at the targeted location.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `pushback-force` | The strength of the knockback effect. Can accept negative values which will pull people towards the caster instead. | Double | `30` |
 | `additional-vertical-force` | The additional knockback to apply vertically, rather than purely horizontally. | Double | `15` |
 | `max-vertical-force` | The maximum vertical velocity a target can get from this spell. | Double | `20` |
-| `power-affects-force` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-force` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `radius` | The radius of the area to deal knockback in. | Double | `3` |
 | `y-offset` | The vertical offset to begin the knockback from. | Double | `0` |
 | `call-target-events` | Whether the spell should call target events. | Boolean | `true` |
