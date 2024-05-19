@@ -15,7 +15,7 @@ You can also make something called "mini spell config", but it's highly restrict
 ## Default Options:
 
 > [!WARNING]
-> The "Defaults" file is available **since Beta 13**.
+> The "Defaults" file is available **since 4.0 Beta 13**.
 
 Inside the `defaults.yml` file you can override the hardcoded spell default option values. The spell should be defined as a configuration section, the spell class is the section key. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisivin.spells` may be omitted. Example:
 ```yml
@@ -33,7 +33,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 
 # General Spell Options:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) **expressions**.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) **expressions**.
 
 ## Table of contents:
 - [Common Options](#common-options)
@@ -109,9 +109,9 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `obey-los` | Defines whether the target handler should obey the caster's line of sight. | Boolean | `true` | `false` |
 | `can-target` | Overrides `target-players` and `target-non-players`. Follows [valid target list](Valid-Target-List#mixed) format. | String List or String |  | `false` |
 | `los-transparent-blocks` | A list of blocks that count as "transparent" in line-of-sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | String List | Defined in `general.yml`. | `false` |
-| `los-ray-size` | **Since Beta 14.** Determines the size of the ray used for checking the line of sight to entities when retrieving an entity target. | Double | Defined in `general.yml`. | `true` |
-| `los-ignore-passable-blocks` | **Since Beta 14.** When `true`, passable blocks (blocks that do not have any colliding parts that stop movement) are ignored for entity/location targeting. For example, air and tall grass are passable. | Boolean | Defined in `general.yml`. | `true` |
-| `los-fluid-collision-mode` | **Since Beta 14.** Determines whether or not fluids are collided with when retrieving entity/location targets. | [Fluid Collision Mode](https://jasperlorelai.eu/paperdocs/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | Defined in `general.yml`. | `true` |
+| `los-ray-size` | **Since 4.0 Beta 14.** Determines the size of the ray used for checking the line of sight to entities when retrieving an entity target. | Double | Defined in `general.yml`. | `true` |
+| `los-ignore-passable-blocks` | **Since 4.0 Beta 14.** When `true`, passable blocks (blocks that do not have any colliding parts that stop movement) are ignored for entity/location targeting. For example, air and tall grass are passable. | Boolean | Defined in `general.yml`. | `true` |
+| `los-fluid-collision-mode` | **Since 4.0 Beta 14.** Determines whether or not fluids are collided with when retrieving entity/location targets. | [Fluid Collision Mode](https://jasperlorelai.eu/paperdocs/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | Defined in `general.yml`. | `true` |
 | `target-self` | This isn't checked as consistently, so use `can-target: self` instead. Forces the targeting handler to target the caster instead. | Boolean | `false` | `true` |
 | `target-players` | Overridden by `can-target`. Defines if the target handler should target players. | Boolean | `true` | `false` |
 | `target-non-players` | Overridden by `can-target`. Same as above for entities that aren't players. | Boolean | `true` | `false` |
@@ -163,7 +163,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `interrupt-on-teleport` | Same as above, but this listens for any kind of teleport event to cancel the warm-up. | Boolean | `true` | `true` |
 | `interrupt-on-damage` | Same as above, but this listens for when the caster receives damage to cancel the warm-up. | Boolean | `false` | `true` |
 | `interrupt-on-cast` | Same as above, but this listens for whenever a spell is cast, that is not a Passive spell, to cancel `cast-time`. | Boolean | `true` | `true` |
-| `interrupt-filter` | **Since Beta 14.** Spell Filter for `interrupt-on-cast`. While empty, all spells interrupt `cast-time` except Passive spells. | [Spell Filter Config](Spell-Filter#config) |  | `false` |
+| `interrupt-filter` | **Since 4.0 Beta 14.** Spell Filter for `interrupt-on-cast`. While empty, all spells interrupt `cast-time` except Passive spells. | [Spell Filter Config](Spell-Filter#config) |  | `false` |
 | `spell-on-interrupt` | Spell to cast if `cast-time` fails for the above-mentioned reasons. | String |  | `false` |
 | `str-interrupted` | String sent to the caster if `cast-time` has been interrupted. | [Rich Text](Expression#rich-text) |  | `true` |
 
