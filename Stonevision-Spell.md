@@ -32,7 +32,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the player moves.
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `radius` | The radius that blocks get turned into glass. | Integer | `4` | `true` |
 | `unobfuscate` | If you are running a plugin that obfuscates ore, you will need to set this to true if you want the player to see the real ores when using this spell. You should leave this false to save system resources if you don't use such a plugin. | Boolean | `false` | `true` |
-| `transparent-types` | A list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to turn into a new block. | String List |  | `false` |
+| `transparent-types` | A list of [blocks](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to turn into a new block. | String List |  | `false` |
 | `material` | [Block](Other-Data-Types#block-data) to show the `transparent-types` as. | String | `"barrier"` | `true` |
 
 
