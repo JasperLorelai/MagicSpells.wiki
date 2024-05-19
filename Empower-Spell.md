@@ -27,13 +27,13 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever a spell's power is modifie
 # Configuration:
 
 * This spell supports [Spell Filter](Spell-Filter#config) options.
-* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `power-multiplier` | The amount to multiply spell power by. 1 means the spell power stays the same. | Float | `1.5` |
 | `max-power-multiplier` | The maximum you can multiply your spell power to. Useful to prevent stacking. | Float | `1.5` |
-| `constant-multiplier` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
+| `constant-multiplier` | **Since 4.0 Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
 | `power-affects-multiplier` |  | Boolean | `true` |
 
 
