@@ -49,7 +49,7 @@ Removes debuffs/buffs and Spells like buffs, stuns, etc.
 List:
   - `fire`
   - `freeze` (**Since 4.0 Beta 14**)
-  - [Potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary)
+  - [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary)
 
 
 
