@@ -20,5 +20,5 @@
 # String:
 
 - Follows the format: `"allowedSpell,!disallowedSpell,tag:allowedTag,!tag:disallowedTag"`.
-- **Since Beta 13**, you may use `#` instead of `tag:` to denote a tag. E.g. `"allowedSpell,!disallowedSpell,#allowedTag,!#disallowedTag"`.
-- **Since Beta 14**, you may use `*` for the entire filter to allow all spells, but the same effect can be achieved with an empty string filter.
+- **Since 4.0 Beta 13**, you may use `#` instead of `tag:` to denote a tag. E.g. `"allowedSpell,!disallowedSpell,#allowedTag,!#disallowedTag"`.
+- **Since 4.0 Beta 14**, you may use `*` for the entire filter to allow all spells, but the same effect can be achieved with an empty string filter.
