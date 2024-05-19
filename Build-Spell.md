@@ -32,7 +32,7 @@ Targeted location spell that allows a player to build blocks from a distance, us
 | `consume-block` | Defines whether to use up the blocks in the defined slot. | Boolean | `true` | `true` |
 | `check-plugins` | Defines whether to check plugins for block build permissions. | Boolean | `true` | `true` |
 | `show-effect` | Defines whether to use the block-breaking effect as a spell animation. | Boolean | `true` | `true` |
-| `allowed-types` | The [block types](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) that can be built with this spell. | String List | `[grass_block, stone, dirt]` | `false` |
+| `allowed-types` | The [block types](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) that can be built with this spell. | String List | `[grass_block, stone, dirt]` | `false` |
 | `str-cant-build` | Message that appears when a player can't build, either because a plugin blocks it or because there is no target. | [Rich Text](Expression#rich-text) | `"You can't build there."` | `true` |
 | `str-invalid-block` | Message that appears when a player tries to build a block that isn't in the allowed list. | [Rich Text](Expression#rich-text) | `"You can't build that block."` | `true` |
 
