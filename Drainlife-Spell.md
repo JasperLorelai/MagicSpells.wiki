@@ -48,7 +48,7 @@ This spell is used to drain resources from the target.
 | `show-spell-effect` | Whether to show the animated smoke moving from target to caster. | Boolean | `true` | `true` |
 | `avoid-damage-modification` | Whether the damage of this spell shouldn't be modified by any spells. | Boolean | `true` | `true` |
 | `spell-on-animation` | [Sub-spell](Spell-chaining#sub-spells) to cast when the animation reaches the caster. | String |  | `false` |
-| `damage-type` | Defines the [damage cause](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` | `true` |
+| `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` | `true` |
 
 
 
