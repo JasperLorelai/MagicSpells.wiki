@@ -24,7 +24,7 @@ This is a targeted spell that forces the target to select the slot configured by
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Options | Description | Type | Default |
 |:--------|:------------|:----:|:-------:|
