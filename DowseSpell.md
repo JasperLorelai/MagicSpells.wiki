@@ -14,7 +14,7 @@ Instant spell. Finds blocks or entities in a certain radius.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 
 | Option | Description | Type | Default | Supports Expressions |
@@ -23,7 +23,7 @@ Instant spell. Finds blocks or entities in a certain radius.
 | `entity-type` | Can be either `player`, `player:<playerName>`, or [entity type](Other-Data-Types#entity-type) to find. | String |  | `false` |
 | `str-not-found` | The message that is displayed when the block is not found. | [Rich Text](Expression#rich-text) | `"No dowsing target found."` | `true` |
 | `radius` | The search radius. Affected by Spell Power | Integer | `4` | `true` |
-| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `power-affects-radius` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
 | `set-compass` | Whether to set the compass target to the found block/entity. | Boolean | `true` | `true` |
 | `rotate-player` | Whether to rotate the player to face the found block/entity. | Boolean | `true` | `true` |
 
