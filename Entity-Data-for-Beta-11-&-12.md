@@ -8,9 +8,9 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `entity` | String with a case insensitive [Entity Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary). |
+| `entity` | String with a case insensitive [Entity Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary). |
 | `relative-offset` | [Vector](Other-Data-Types#vector) |
-| `baby` | `true` or `false`, applicable to [Ageable](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity) entities. |
+| `baby` | `true` or `false`, applicable to [Ageable](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity) entities. |
 
 
 ## Entity Specific Configuration:
@@ -20,7 +20,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |
 </details>
 
 
@@ -30,7 +30,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |
 </details>
 
 
@@ -100,7 +100,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |
 </details>
 
 
@@ -121,7 +121,7 @@ Entity data is a configuration section with data needed to summon an entity.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `sheared` | Boolean | `false` |
-| `color` | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `color` | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
 </details>
 
 
@@ -133,7 +133,7 @@ Entity data is a configuration section with data needed to summon an entity.
 |--------|-------------|---------|
 | `anrgy` | Boolean | `false` |
 | `tamed` | Boolean | `false` |
-| `color` | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `color` | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
 </details>
 
 
@@ -143,7 +143,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/MushroomCow.Variant.html#enum-constant-summary) |
+| `type` | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/MushroomCow.Variant.html#enum-constant-summary) |
 </details>
 
 
@@ -155,8 +155,8 @@ Entity data is a configuration section with data needed to summon an entity.
 |--------|-------------|---------|
 | `saddled` | Boolean | `saddled` |
 | `chested` | Boolean | `false` |
-| `color` | [Horse Color](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Horse.Color.html#enum-constant-summary) |  |
-| `style` | [Horse Style](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Horse.Style.html#enum-constant-summary) |  |
+| `color` | [Horse Color](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Horse.Color.html#enum-constant-summary) |  |
+| `style` | [Horse Style](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Horse.Style.html#enum-constant-summary) |  |
 </details>
 
 
@@ -166,7 +166,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Rabbit Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Rabbit.Type.html#enum-constant-summary) |
+| `type` | [Rabbit Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Rabbit.Type.html#enum-constant-summary) |
 </details>
 
 
@@ -176,8 +176,8 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `color` | [Llama Color](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Llama.Color.html#enum-constant-summary) |
-| `material` | Case insensitive [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |  |
+| `color` | [Llama Color](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Llama.Color.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |  |
 | `saddled` | Boolean | `false` |
 </details>
 
@@ -188,7 +188,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Parrot.Variant.html#enum-constant-summary) |
+| `type` | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Parrot.Variant.html#enum-constant-summary) |
 </details>
 
 
@@ -198,7 +198,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Villager Profession](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Villager.Profession.html#enum-constant-summary) |
+| `type` | [Villager Profession](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Villager.Profession.html#enum-constant-summary) |
 </details>
 
 
@@ -228,9 +228,9 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `color` | [Color](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |
-| `pattern-color` | [Pattern Color](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |
-| `type` | [Pattern](https://jd.papermc.io/paper/1.20/org/bukkit/entity/TropicalFish.Pattern.html#enum-constant-summary) |
+| `color` | [Color](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |
+| `pattern-color` | [Pattern Color](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |
+| `type` | [Pattern](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/TropicalFish.Pattern.html#enum-constant-summary) |
 </details>
 
 
@@ -240,7 +240,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Cat Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Cat.Type.html#enum-constant-summary) |
+| `type` | [Cat Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Cat.Type.html#enum-constant-summary) |
 </details>
 
 
@@ -250,8 +250,8 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `main-gene` | [Panda Gene](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
-| `hidden-gene` | [Panda Gene](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
+| `main-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
+| `hidden-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
 </details>
 
 
@@ -271,7 +271,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Fox Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Fox.Type.html#enum-constant-summary) |
+| `type` | [Fox Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Fox.Type.html#enum-constant-summary) |
 </details>
 
 
@@ -281,7 +281,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Axolotl.Variant.html#enum-constant-summary) |
+| `type` | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Axolotl.Variant.html#enum-constant-summary) |
 </details>
 
 
@@ -291,5 +291,5 @@ Entity data is a configuration section with data needed to summon an entity.
 
 | Option | Description |
 |--------|-------------|
-| `type` | [Variant](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Frog.Variant.html#enum-constant-summary) |
+| `type` | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Frog.Variant.html#enum-constant-summary) |
 </details>
