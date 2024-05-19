@@ -15,7 +15,7 @@ Allows you to use EffectLib effects in your spells (Effectlib is a library that 
 # Configuration:
 
 * The top-most EffectLib effect (they can have sub-effects) should hold its configuration under the `effectlib` configuration section. `effectlib` should be on the same level as `position` and the rest of [[Spell Effects]] options.
-* **Since Beta 13** most of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** most of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 ## Example:
 
