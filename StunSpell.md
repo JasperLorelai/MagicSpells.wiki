@@ -32,12 +32,12 @@ A targeted spell that stuns the target both from moving and looking around.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports Expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `duration` | Duration of the stun defined in server ticks. | Integer | `200` | `true` |
-| `power-affects-duration` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `power-affects-duration` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
 | `interval` | Sets the interval of applying the stun, defined in server ticks. | Integer | `5` | `false` |
 | `stun-monitor` | Defines if the stun spell should stun the target's monitor movement. | Boolean | `true` | `true` |
 | `stun-body` | Defines if the stun spell should stun the target's body movement. | Boolean | `true` | `true` |
