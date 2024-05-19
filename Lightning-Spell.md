@@ -24,12 +24,12 @@ A targeted spell that casts a lightning strike on the targeted block or player.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `additional-damage` | The amount of damage to deal on the secondary hit that comes with vanilla lightning strikes. | Double | `0` |
-| `power-affects-additional-damage` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-additional-damage` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `zap-pigs` | Whether the bolt should be able to turn pigs into zombie pigmen. | Boolean | `true` |
 | `no-damage` | Whether the initial strike should deal damage or not. | Boolean | `false` |
 | `check-plugins` | Whether the spell should check damage related plugins. | Boolean | `true` |
