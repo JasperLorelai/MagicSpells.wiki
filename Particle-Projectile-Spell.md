@@ -60,7 +60,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `intermediate-effects` | How often to play the particle effects between travelled locations | Integer | `0` | `true` |
 | `intermediate-hitboxes` | How often to check hitboxes between travelled locations. **Since Beta 14** this also checks ground collisions. | Integer | `0` | `true` |
 | `ignore-passable-blocks` | **Since Beta 14.** Sets if the projectile ignores passable blocks. | Boolean | `true` | `true` |
-| `fluid-collision-mode` | **Since Beta 14.** Sets how the projectile interacts with fluids. | [FluidCollisionMode](https://jd.papermc.io/paper/1.20/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | `"never"` | `true` |
+| `fluid-collision-mode` | **Since Beta 14.** Sets how the projectile interacts with fluids. | [FluidCollisionMode](https://jasperlorelai.eu/paperdocs/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | `"never"` | `true` |
 | `special-effect-interval` | How often to play the particle effects. Note that one interval of this runs every `tick-interval * special-effect-interval` ticks. | Integer | `1` | `true` |
 | `max-distance` | The maximum distance this particle is allowed to travel away from the start location. | Double | `15` | `true` |
 | `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` | `true` |
@@ -68,8 +68,8 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `1.5` | `true` |
 | `ground-hit-radius` | How far from the center of the particle to look for ground blocks. | Float | `0` | `true` |
 | `ground-vertical-hit-radius` | How far vertically from the center of the particle to look for ground blocks. | Float | `0` | `true` |
-| `ground-materials` | A list of [block materials](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary), defined ground blocks for the projectile. | String List | Pathable blocks | `false` |
-| `disallowed-ground-materials` | The ground [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List |  | `false` |
+| `ground-materials` | A list of [block materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary), defined ground blocks for the projectile. | String List | Pathable blocks | `false` |
+| `disallowed-ground-materials` | The ground [blocks](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) the projectile should ignore. You can use this to override some blocks in the default path-able list. | String List |  | `false` |
 | `tick-spell-limit` | How many times can the `spell-on-tick` be casted? Works only if the value is more than 0 | Integer | `0` | `true` |
 | `max-entities-hit` | How many targets can it hit before it disappears? | Integer | `0` | `true` |
 | `max-height-check` | **Since Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check as the projectile travels. | Integer | `10` | `true` |
