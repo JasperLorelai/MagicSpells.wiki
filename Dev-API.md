@@ -60,7 +60,7 @@ dependencies {
 * MagicSpells load custom spell classes if a spell uses the classified path in its `spell-class` property. If the spell is in the `com.nisovin.magicspells.spells` package, it may be left out (e.g. `spell-class: ".MultiSpell"`).
 * All you have to do is to extend either the [Spell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/Spell.java), [CommandSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/CommandSpell.java), [InstantSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/InstantSpell.java), [TargetedSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedSpell.java), or [BuffSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/BuffSpell.java) classes.
 * `TargetedSpell` classes may implement the following interfaces: [TargetedEntitySpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntitySpell.java), [TargetedEntityFromLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedEntityFromLocationSpell.java), or [TargetedLocationSpell](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/TargetedLocationSpell.java).
-* **Since Beta 14.** Spells may be annotated with `@DependsOn` which contains a plugin or an array of them which the spell class will depend on being enabled before being loaded.
+* **Since 4.0 Beta 14.** Spells may be annotated with `@DependsOn` which contains a plugin or an array of them which the spell class will depend on being enabled before being loaded.
 
 <details>
 <summary>This example displays a basic instant spell.</summary>
@@ -100,7 +100,7 @@ hello_world:
 
 
 <details>
-<summary>Here's how that code should look like <bold>since Beta 13</bold>.</summary>
+<summary>Here's how that code should look like <bold>since 4.0 Beta 13</bold>.</summary>
 
 ```java
 package com.example.instant;
@@ -194,7 +194,7 @@ hello_world_targeted:
 
 
 <details>
-<summary>Here's how that code should look like <bold>since Beta 13</bold>.</summary>
+<summary>Here's how that code should look like <bold>since 4.0 Beta 13</bold>.</summary>
 
 ```java
 package com.example.targeted;
@@ -290,7 +290,7 @@ roll_dice:
 
 
 <details>
-<summary>Here's how that code should look like <bold>since Beta 13</bold>.</summary>
+<summary>Here's how that code should look like <bold>since 4.0 Beta 13</bold>.</summary>
 
 ```java
 package com.example.instant;
@@ -335,7 +335,7 @@ public class RollDiceSpell extends InstantSpell {
 # Expressions:
 
 > [!WARNING]
-> Since Beta 13.
+> Since 4.0 Beta 13.
 
 If you want an option to support variable replacement and other things expressions do, instead of grabbing the value using methods like:
 ```java
@@ -380,7 +380,7 @@ public void onConditionLoad(ConditionsLoadingEvent event) {
   MagicSpells.getConditionManager().addCondition("always", AlwaysCondition.class);
 }
 ```
-* **NOTE: Since Beta 14**:
+* **NOTE: Since 4.0 Beta 14**:
    - You can annotate your class with `@DependsOn`, passing a plugin or an array of plugins required to be enabled before this addon is loaded.
    - You can alternatively annotate your custom class with `@Name` and add calling the add method without the name parameter.
 ```java
@@ -406,7 +406,7 @@ public void onMSLoading(MagicSpellsLoadingEvent event) {
 	MagicSpells.getNoMagicZoneManager().addZoneType("cuboid", NoMagicZoneCuboid.class);
 }
 ```
-**Since Beta 14** the class may be annotated with `@DependsOn` listing required plugins that need to be loaded before the zone is and with the `@Name` annotation holding its name instead of it being passed by the add method:
+**Since 4.0 Beta 14** the class may be annotated with `@DependsOn` listing required plugins that need to be loaded before the zone is and with the `@Name` annotation holding its name instead of it being passed by the add method:
 ```java
 @Name("cuboid")
 public class NoMagicZoneCuboid extends NoMagicZone { . . . }
@@ -424,7 +424,7 @@ public void onMSLoading(MagicSpellsLoadingEvent event) {
 # Custom Cleansers:
 
 > [!WARNING]
-> Since Beta 14.
+> Since 4.0 Beta 14.
 
 Registering custom cleansers for the [Cleanse Spell](CleanseSpell) to list under its `remove` option is possible. You can find some examples of how to implement a cleanser [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/cleanse).
 ```java
@@ -440,7 +440,7 @@ Cleansers.addCleanserClass(/* <Class which extends Cleanser>*/);
 # Custom Mob Goals:
 
 > [!WARNING]
-> Since Beta 14.
+> Since 4.0 Beta 14.
 
 You can find some examples of how to implement a mob goal [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/util/ai/goals). The difference between PaperMC goals is that you extend `CustomGoal` instead, implement its `CustomGoal#initialize(ConfigurationSection)` method, and annotate the goal with `@Name` holding its goal key. Goals are 
 ```java
