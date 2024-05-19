@@ -15,14 +15,14 @@ Targeted Spell. Phase through blocks.
 # Configuration:
 
 * Range depends on [general range options](Spell-Configuration#targeting-options).
-* **Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `phasable-blocks` | A list of [block types](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) that can be phased through. If this option is empty or left out, all blocks can be phased through. | String List |  | `false` |
 | `non-phasable-blocks` | A list of [block types](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) that cannot be phased through. | String List |  | `false` |
 | `max-distance` | The maximum distance the caster can travel through solid matter to reach open air. This includes the distance leading up to the wall (the range). | Integer | `15` | `true` |
-| `power-affects-max-distance` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `power-affects-max-distance` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
 | `str-cant-phase` | The message that appears if the spell fails. | [Rich Text](Expression#rich-text) | `"Unable to find a place to phase to."` | `true` |
 
 
