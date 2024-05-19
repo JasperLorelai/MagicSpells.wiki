@@ -14,7 +14,7 @@ This spell lists the player's known spells, which may be filtered with options. 
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Type | Default | Supports expressions |
 |:-------|:----:|:-------:|:--------------------:|
