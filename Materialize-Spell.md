@@ -31,7 +31,7 @@ Materialize a block or pattern of blocks.
 
 # Configuration:
 
-**Since Beta 13** `height` and `fall-height` support dynamic values through [numeric](Expression#function) expressions.
+**Since 4.0 Beta 13** `height` and `fall-height` support dynamic values through [numeric](Expression#function) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
