@@ -28,7 +28,7 @@ recipes:
 
 | Option | Description |
 |--------|-------------|
-| `category` | **Since Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CraftingBookCategory.html#enum-constant-summary) |
+| `category` | **Since 4.0 Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CraftingBookCategory.html#enum-constant-summary) |
 | `shape` | Recipe shape is a string list. It should have 3 string elements, every 3 characters long. It's representing a 3x3 shape. Take a look below for an example. |
 | `ingredients ` | Map of the ingredients. Key-value pair, where the key is a shape character, and the value is a [Recipe Choice](#recipe-choice). Unmapped characters usually represent air. |
 
@@ -47,7 +47,7 @@ ingredients:
 
 | Option | Description |
 |--------|-------------|
-| `category` | **Since Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CraftingBookCategory.html#enum-constant-summary) |
+| `category` | **Since 4.0 Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CraftingBookCategory.html#enum-constant-summary) |
 | `ingredients` | Map of the ingredients. Key-value pair, where the key is ignored, and the value is a [Recipe Choice](#recipe-choice). |
 
 Example:
@@ -73,16 +73,16 @@ ingredients:
 | Option | Description |
 |--------|-------------|
 | `base` | [Recipe Choice](#recipe-choice) |
-| `template` | **Since Beta 13, and MC 1.20.** [Recipe Choice](#recipe-choice) |
+| `template` | **Since 4.0 Beta 13, and MC 1.20.** [Recipe Choice](#recipe-choice) |
 | `addition` | [Recipe Choice](#recipe-choice) |
-| `copyNbt` | **Since Beta 13.** `true` by default. Defines whether to copy the NBT from the `base` item to the `result`. |
+| `copyNbt` | **Since 4.0 Beta 13.** `true` by default. Defines whether to copy the NBT from the `base` item to the `result`. |
 
 
 * Cooking recipes - recipe `type` for these may be: `blasting`, `campfire`, `furnace`, or `smoking`.
 
 | Option | Description |
 |--------|-------------|
-| `category` | **Since Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CookingBookCategory.html#enum-constant-summary) |
+| `category` | **Since 4.0 Beta 14.** [Category](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/recipe/CookingBookCategory.html#enum-constant-summary) |
 | `ingredient` | [Recipe Choice](#recipe-choice) |
 | `experience` | Number (double) of experience points to reward. |
 | `cooking-time` | Server ticks duration. |
@@ -93,11 +93,11 @@ ingredients:
 # Recipe Choice:
 
 > [!WARNING]
-> Before Beta 13, a "Recipe Choice" could only be a material name.
+> Before 4.0 Beta 13, a "Recipe Choice" could only be a material name.
 > ```yml
 > ingredient: stick
 > ```
-> Everything below this alert is only valid since Beta 13.
+> Everything below this alert is only valid since 4.0 Beta 13.
 
 Recipe Choice defines what items are allowed as ingredients for a recipe in a specific slot. It may either be [Material Tags](#material-tags) or specific [Items](#items).
 
