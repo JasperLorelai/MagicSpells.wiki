@@ -24,12 +24,12 @@ An instant spell that kills all monsters and animals around you.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `radius` | Radius of the spell. | Double | `15` | `true` |
-| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `power-affects-radius` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
 | `entities` | You can optionally restrict the spell to a list of [entity types](Other-Data-Types#entity-type). | String List |  | `false` |
 
 
