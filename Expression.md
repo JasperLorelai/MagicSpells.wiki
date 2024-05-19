@@ -22,10 +22,10 @@ Here's a list of MS placeholders:
 | `%castervar:<varName>:[precision]%` | Same as above, but for the caster. |
 | `%targetvar:<varName>:[precision]%` | Same as above, but for the target. |
 | `%playervar:<player>:<varName>:[precision]%` | `player` can be the username of a player. |
-| `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). |
-| `%papi:<placeholder>%` | **Since Beta 13.** For [PlaceholderAPI](https://wiki.placeholderapi.com/) placeholders ([list](https://wiki.placeholderapi.com/users/placeholder-list/)). Returns the placeholder's value parsed against the [recipient](#recipient). Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
-| `%casterpapi:<placeholder>%` | **Since Beta 13.** Same as above, but for the caster. |
-| `%targetpapi:<placeholder>%` | **Since Beta 13.** Same as above, but for the target. |
+| `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since 4.0 Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). |
+| `%papi:<placeholder>%` | **Since 4.0 Beta 13.** For [PlaceholderAPI](https://wiki.placeholderapi.com/) placeholders ([list](https://wiki.placeholderapi.com/users/placeholder-list/)). Returns the placeholder's value parsed against the [recipient](#recipient). Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
+| `%casterpapi:<placeholder>%` | **Since 4.0 Beta 13.** Same as above, but for the caster. |
+| `%targetpapi:<placeholder>%` | **Since 4.0 Beta 13.** Same as above, but for the target. |
 | `%playerpapi:<player>:<placeholder>%` | `player` can be a player's username. |
 
 
@@ -43,7 +43,7 @@ Here's a list of MS placeholders:
 ## Entity Name:
 
 * If the entity is a player, this will return their username.
-* **Since Beta 14** if it's a non-player, it will return the entity's custom name first.
+* **Since 4.0 Beta 14** if it's a non-player, it will return the entity's custom name first.
 * If they don't have a custom name, it will return their configured name from `entity-names` in `general.yml`.
 * If they don't have a configured name, it will return their custom or vanilla entity names (e.g., Zombie).
 
@@ -77,7 +77,7 @@ Rich Text extends [string expressions](#string) by adding [Formatted Text](#form
 # Function:
 
 > [!WARNING]
-> This is only possible **since Beta 13**. It has to be an unchanging "constant" value in older versions.
+> This is only possible **since 4.0 Beta 13**. It has to be an unchanging "constant" value in older versions.
 
 Function expression evaluates into one numeric output. They support [placeholder](#placeholders) value replacement. Note: we use [exp4j](https://www.objecthunter.net/exp4j/) for this.
 An additional `power` [placeholder](#placeholders) is possible to use in these expressions, which refers to spell power (e.g. `damage: "4 * power"`).
