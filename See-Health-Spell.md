@@ -26,15 +26,15 @@ Buff spell doesn't have [Uses](Buff-Spell#uses).
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `bar-size` | Size of the health bar | Integer | `20` | `true` |
-| `constant-bar-size` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `constant-bar-size` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
 | `update-interval` | The interval between the bar update | Integer | `5` | `false` |
 | `symbol` | Symbol used to create the bar | String | `"="` | `true` |
-| `constant-symbol` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `constant-symbol` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
 
 
 
