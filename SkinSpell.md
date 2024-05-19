@@ -25,7 +25,7 @@ A targeted spell that sets the player's skin.
 # Configuration:
 
 * Use [this website](https://mineskin.org) to generate the skin data.
-* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
