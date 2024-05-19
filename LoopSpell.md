@@ -30,13 +30,13 @@ The LoopSpell allows for the caster to repeatedly cast spells at either a target
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `delay` | Defines how long, in ticks, before the loop starts. **Since Beta 13:** With negative values, the iterations are done immediately, instead of at the beginning of the next tick. | Long | `0` | `true` |
+| `delay` | Defines how long, in ticks, before the loop starts. **Since 4.0 Beta 13:** With negative values, the iterations are done immediately, instead of at the beginning of the next tick. | Long | `0` | `true` |
 | `duration` | Defines how long, in ticks, the loop will last. If less than or equal to 0, the loop will last indefinitely unless `iterations` are specified. | Long | `0` | `true` |
-| `interval` | Defines how long, in ticks, the interval between casting the `spells`. **Since Beta 13:** When `<=0`, all of the iterations of the loop are done at once. | Long | `20` | `true` |
+| `interval` | Defines how long, in ticks, the interval between casting the `spells`. **Since 4.0 Beta 13:** When `<=0`, all of the iterations of the loop are done at once. | Long | `20` | `true` |
 | `iterations` | Defines how many total iterations the loop will do. If less than or equal to 0, the loop will last indefinitely unless duration is specified. | Integer | `0` | `true` |
 | `y-offset` | Vertical offset when casting at a location | Double | `0` | `true` |
 | `targeted` | If `true`, depending on `require-entity-target` and `point-blank`, the loop will target an entity or location. If `false`, spells will be cast without an entity or location target. | Boolean | `true` | `true` |
