@@ -24,12 +24,12 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `custom-name` | Name that displays above the cloud. | [Rich Text](Expression#rich-text) |  | `true` |
-| **Before Beta 13**: `particle-name`<br>**Since Beta 13**: `particle` | [Particle](Other-Data-Types#particle) used to make the cloud. | String | `"explosion_normal"` | `true` |
+| **Before 4.0 Beta 13**: `particle-name`<br>**Since 4.0 Beta 13**: `particle` | [Particle](Other-Data-Types#particle) used to make the cloud. | String | `"explosion_normal"` | `true` |
 | `material` | [Block Data](Other-Data-Types#block-data) for particles that use it. | String |  | `true` |
 | `size` | Redstone size. | Float | `1` | `true` |
 | `dust-color` | Redstone color. | [Color](Other-Data-Types#color) | `"#FF0000"` | `true` |
