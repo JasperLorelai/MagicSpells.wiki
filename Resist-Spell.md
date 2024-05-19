@@ -37,7 +37,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the entity resists a spell
 | `power-affects-flat-modifier` | **Since Beta 14.** | Boolean | `true` | `true` |
 | `constant-flat-modifier` | **Since Beta 14.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
 | `spell-damage-types` | A list of the types of damage to reduce, specifically from spells. | String List |  | `false` |
-| `normal-damage-types` | A general list of damage types to reduce globally. List of damage types [here](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | String List |  | `false` |
+| `normal-damage-types` | A general list of damage types to reduce globally. List of damage types [here](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | String List |  | `false` |
 
 
 
