@@ -25,7 +25,7 @@ It creates a bond between the caster and the targeted entity. Every spell cast (
 # Configuration:
 
 * This spell supports [Spell Filter](Spell-Filter#config) options.
-* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
