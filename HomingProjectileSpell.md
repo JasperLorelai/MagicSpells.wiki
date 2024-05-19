@@ -33,12 +33,12 @@ A targeted spell that shoots a homing missile made of a projectile.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supported expressions |
 |:-------|:------------|:----:|:-------:|:---------------------:|
 | `projectile-type` | The [type of projectile](Other-Data-Types#projectile-types). | String | `"arrow"` | `true` |
-| `arrow-color` | **Since Beta 14.** Color of potion particles as if the error was tipped. | [Color](Other-Data-Types#color) |  | `true` |
+| `arrow-color` | **Since 4.0 Beta 14.** Color of potion particles as if the error was tipped. | [Color](Other-Data-Types#color) |  | `true` |
 | `relative-offset` | Relative offset applied at the start location. | [Vector](Other-Data-Types#vector) | `"0.5,0.5,0"` | `true` |
 | `target-relative-offset` | Relative offset applied at the target location. | [Vector](Other-Data-Types#vector) | `"0.5,0.5,0"` | `true` |
 | `tick-interval` | Defines (in server ticks) how often the missile ticks to check modifiers, check hitboxes, play effects, etc. | Integer | `1` | `true` |
@@ -46,12 +46,12 @@ A targeted spell that shoots a homing missile made of a projectile.
 | `special-effect-interval` | Defines how often to play the particle effects. Note that this interval is every `tick-interval * special-effect-interval` ticks. | Integer | `0` | `true` |
 | `intermediate-special-effect-locations` | How often to play the particle effects between travelled locations (in ticks) | Integer | `0` | `true` |
 | `velocity` | The velocity of the missile. | Float | `1` | `true` |
-| `power-affects-velocity` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `power-affects-velocity` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
 | `hit-radius` | How far from the center of the missile to look for entities to hit. | Float | `2` | `true` |
 | `vertical-hit-radius` | How far vertically from the center of the missile to look for entities to hit. | Float | `2` | `true` |
-| `visible` | **Since Beta 14.** Toggles projectile's visibility by default. | Boolean | `true` | `true` |
-| `charged` | **Since Beta 14.** Set whether or not the wither skull is charged. | Boolean | `false` | `true` |
-| `incendiary` | **Since Beta 14.** Set whether or not this explosive's explosion causes fire. Applies to [these following projectile types](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Explosive.html#org.bukkit.entity). | Boolean | `false` | `true` |
+| `visible` | **Since 4.0 Beta 14.** Toggles projectile's visibility by default. | Boolean | `true` | `true` |
+| `charged` | **Since 4.0 Beta 14.** Set whether or not the wither skull is charged. | Boolean | `false` | `true` |
+| `incendiary` | **Since 4.0 Beta 14.** Set whether or not this explosive's explosion causes fire. Applies to [these following projectile types](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Explosive.html#org.bukkit.entity). | Boolean | `false` | `true` |
 | `stop-on-modifier-fail` | Whether the missile should disappear if `homing-modifiers` will fail | Boolean | `true` | `true` |
 | `max-duration` | The maximum duration this missile is allowed to exist. (in seconds) | Double | `20` | `true` |
 | `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
