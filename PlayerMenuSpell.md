@@ -31,7 +31,7 @@ This spell opens a menu with player heads of the current online players. Spells 
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Options | Description | Type | Default | Supports expressions |
 |:--------|:------------|:----:|:-------:|:--------------------:|
@@ -48,14 +48,14 @@ This spell opens a menu with player heads of the current online players. Spells 
 | `spell-on-left` | [Sub-spell](Spell-chaining#sub-spells) casted when skull is left-clicked. If they are targeted spells, they will target the selected player. Otherwise, they'll be cast normally. | String |  | `false` |
 | `spell-offline` | [Sub-spell](Spell-chaining#sub-spells) cast if the selected player is offline. | String |  | `false` |
 | `spell-on-right` | Same as above, but for right-click. | String |  | `false` |
-| `spell-on-middle` | **Removed in Beta 14. Undetectable unless in Creative mode since around 1.18.** Same as above, but for the middle click. | String |  | `false` |
+| `spell-on-middle` | **Removed in 4.0 Beta 14. Undetectable unless in Creative mode since around 1.18.** Same as above, but for the middle click. | String |  | `false` |
 | `spell-on-sneak-left` | Same as above, but for sneak left click. | String |  | `false` |
 | `spell-on-sneak-right` | Same as above, but for sneak right click. | String |  | `false` |
-| `spell-drop` | **Since Beta 14.** Same as above, but for when the item is dropped with the drop key. | String |  | `false` |
-| `spell-swap` | **Since Beta 14.** Same as above, but for when the item is swapped offhand with the swap key. | String |  | `false` |
+| `spell-drop` | **Since 4.0 Beta 14.** Same as above, but for when the item is dropped with the drop key. | String |  | `false` |
+| `spell-swap` | **Since 4.0 Beta 14.** Same as above, but for when the item is swapped offhand with the swap key. | String |  | `false` |
 | `player-modifiers` | If these [[modifiers]] don't pass, the player won't be shown in the menu. | String List |  | `false` |
-| `previous-page-item` | **Since Beta 13.** [Magic Item](Magic-Item-String) for the "previous page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Previous Page</gold>"}'` | `false` |
-| `next-page-item` | **Since Beta 13.** [Magic Item](Magic-Item-String) for the "next page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Next Page</gold>"}'` | `false` | 
+| `previous-page-item` | **Since 4.0 Beta 13.** [Magic Item](Magic-Item-String) for the "previous page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Previous Page</gold>"}'` | `false` |
+| `next-page-item` | **Since 4.0 Beta 13.** [Magic Item](Magic-Item-String) for the "next page" button when multiple pages of the menu are displayed. | String | `'green_wool{name: "<gold>Next Page</gold>"}'` | `false` | 
 
 
 
