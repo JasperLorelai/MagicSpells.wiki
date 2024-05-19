@@ -24,16 +24,16 @@ Targeted Spell. Make crops grow around the target location.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `crop-type` | The [crop type](Other-Data-Types#block-data) to grow if the farmland is empty. | String | `"wheat"` |
-| `resolve-crop-type-per-crop` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
+| `resolve-crop-type-per-crop` | **Since 4.0 Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
 | `radius` | Radius of the growth. | Integer | `3` |
-| `power-affects-radius` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-radius` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `growth` | Growth value. | Integer | `1` |
-| `resolve-growth-per-crop` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
+| `resolve-growth-per-crop` | **Since 4.0 Beta 13** Defines expression evaluation behaviour. | Boolean | `false` |
 | `targeted` | If set to false, the growth location will be set to the player's current location. | Boolean | `false` |
 | `grow-wart` | Whether the spell should grow warts. | Boolean | `false` |
 | `grow-wheat` | Whether the spell should grow wheat. | Boolean | `true` |
