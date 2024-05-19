@@ -29,7 +29,7 @@ This effect makes the target look like they are bleeding, and can optionally app
 |:-------|:------------|:----:|:-------:|
 | `hurt` | Whether or not the "hurt" effect should also be played. | Boolean | `true` |
 | `height` | Height/Offset of the effect on the y-axis. | Double | `1.75` |
-| `material` | The type of material to use for the effect. | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) | `"redstone_block"`|
+| `material` | The type of material to use for the effect. | [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) | `"redstone_block"`|
 
 
 
