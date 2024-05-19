@@ -32,7 +32,7 @@ Buff spell [Uses](Buff-Spell#uses) increment on `interval`.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports Expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
@@ -41,9 +41,9 @@ Buff spell [Uses](Buff-Spell#uses) increment on `interval`.
 | `block-collision-dmg` | Should damage on block collision be disabled? | Boolean | `true` | `true` |
 | `cancel-on-collision` | Should the spell be cancelled on block collision? | Boolean | `false` | `true` |
 | `velocity` | How fast the player moves | Double | `20` | `true` |
-| `constant-velocity` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `constant-velocity` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
 | `height` | Whether or not the player sinks or rises | Double | `0` | `true` |
-| `constant-height` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
+| `constant-height` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
 | `interval` | How many ticks until the spell and velocity is executed | Integer | `4` | `false` |
 
 
