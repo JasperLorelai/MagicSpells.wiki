@@ -31,8 +31,8 @@ Removes debuffs/buffs and Spells like buffs, stuns, etc.
 
 ## Spell Cleansers:
 
-* **Before Beta 14** you can only list either a singular spell (e.g. `stun:stunName`) or all spells of the type (e.g. `stun:*`).
-* **Since Beta 14** you can use a [String Spell Filter](Spell-Filter#string) (e.g. `buff:*`, `buff:#orbitEffects,wing_effects`).
+* **Before 4.0 Beta 14** you can only list either a singular spell (e.g. `stun:stunName`) or all spells of the type (e.g. `stun:*`).
+* **Since 4.0 Beta 14** you can use a [String Spell Filter](Spell-Filter#string) (e.g. `buff:*`, `buff:#orbitEffects,wing_effects`).
 * List:
   - `buff`
   - `dot`
