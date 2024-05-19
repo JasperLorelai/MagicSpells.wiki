@@ -24,16 +24,16 @@ Targeted Spell that heals the target.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `heal-amount` | Defines the amount of health to heal. | Double | `10` | `true` |
-| `power-affects-heal-amount` | **Since Beta 13.** | Boolean | `true` | `true` |
+| `power-affects-heal-amount` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
 | `heal-percent` | Defines the percentage of health to heal. | Double | `0` | `true` |
 | `check-plugins` | Defines if the spell should emit events for other plugins to check. | Boolean | `true` | `true` |
 | `cancel-if-full` | Defines if the spell should heal even if full health. | Boolean | `true` | `true` |
-| `ignore-if-full` | **Since Beta 13.** Defines whether the spell should ignore targets at full health. | String | `false` | `true` |
+| `ignore-if-full` | **Since 4.0 Beta 13.** Defines whether the spell should ignore targets at full health. | String | `false` | `true` |
 | `str-max-health` | Defines a message to be sent if the target is at max health. | [Rich Text](Expression#rich-text) | `"%t is already at max health."` | `true` |
 
 
