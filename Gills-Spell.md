@@ -31,7 +31,7 @@ Buff spell [Uses](Buff-Spell#uses) increment on `tick-interval`.
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `head-effect` | Defines whether or not the player should get a block placed on their head. | Boolean | `true` |
-| `head-block` | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) name of the head block. | String | `"glass"` |
+| `head-block` | [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) name of the head block. | String | `"glass"` |
 | `refill-air-bar` |  | Boolean | `true` |
 
 
