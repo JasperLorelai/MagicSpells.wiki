@@ -29,7 +29,7 @@ Damage spell that deals direct damage to the target.
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  |
-| `damage-type` | Defines the [damage cause](https://jd.papermc.io/paper/1.20/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
+| `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
 | `damage` | How much damage should be dealt to. | Float | `4` |
 | `power-affects-damage` | **Since Beta 13.** | Boolean | `true` |
 | `ignore-armor` | Whether or not the spell should ignore armor that the target is wearing, ignores resistance as well. | Boolean | `false` |
