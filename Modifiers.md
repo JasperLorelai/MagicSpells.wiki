@@ -46,24 +46,24 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `alive` | Player's time since last death, specified in ticks. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `always` | Passes always, just like `chance 100`, but without any extra processing and math. These mechanics are useful when you don't care about the condition but want to perform a modifier action directly. |  | `true` | `true` |
 | `angle` | Passes if the location angle is equal/less/more than the defined value to the other location (does not support caster-checked `modifiers`). | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
-| `attributebase` | **Since Beta 14.** Compares the base value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
-| `attribute` | **Since Beta 14.** Compares the current value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
-| `attributedefault` | **Since Beta 14.** Compares the default value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
+| `attributebase` | **Since 4.0 Beta 14.** Compares the base value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
+| `attribute` | **Since 4.0 Beta 14.** Compares the current value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
+| `attributedefault` | **Since 4.0 Beta 14.** Compares the default value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
 | `biome` | Passes if the entity is in the biome. | `biome_1,biome_2,...` ([biome list](https://jasperlorelai.eu/paperdocs/org/bukkit/block/Biome.html#enum-constant-summary)) | `true` | `true` |
 | `beneficial` | Passes if the spell was marked as a beneficial spell. |  | `true` | `true` |
 | `blocking` | Passes if the player is blocking with a shield. |   | `true` | `false` |
-| `blocktag` | **Since Beta 14.** Passes if the checked block has at least one block tag. | [Block tags](Other-Data-Types#block-tags) separated by `,`. | `false` | `true` |
+| `blocktag` | **Since 4.0 Beta 14.** Passes if the checked block has at least one block tag. | [Block tags](Other-Data-Types#block-tags) separated by `,`. | `false` | `true` |
 | `buffactive` | Passes if an entity has an active buff spell. | Internal name of a buff spell. | `true` | `false` |
-| `buildable` | **Since Beta 14.** Passes if this block is solid. Determined by Minecraft, typically a block a player can use to place a new block to build things. An example of a non buildable block would be: liquids, flowers, or fire. |  | `false` | `true` |
-| `burnable` | **Since Beta 14.** Passes if this block is a block that fire can destroy. |  | `false` | `true` |
+| `buildable` | **Since 4.0 Beta 14.** Passes if this block is solid. Determined by Minecraft, typically a block a player can use to place a new block to build things. An example of a non buildable block would be: liquids, flowers, or fire. |  | `false` | `true` |
+| `burnable` | **Since 4.0 Beta 14.** Passes if this block is a block that fire can destroy. |  | `false` | `true` |
 | `canpickupitems` | If the target can pick up items. |  | `true` | `false` |
-| `cast` | **Since Beta 14.** Passes if the specified sub-spell successfully casts. | [Sub-spell](Spell-chaining#sub-spells) | `true` | `true` |
+| `cast` | **Since 4.0 Beta 14.** Passes if the specified sub-spell successfully casts. | [Sub-spell](Spell-chaining#sub-spells) | `true` | `true` |
 | `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. | In Description | `false` (not needed) | `false` (not needed) |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. | `world,x,y,z,item`. `item` should be written using the [[Magic Item String]] format. | `false` (not needed) | `false` (not needed) |
-| `clientname` | **Since Beta 14.** If the client didn't send this information, the brand name will be `null`. For the Notchian client this name defaults to `vanilla`. Some modified clients report other names such as `forge` & `fabric`. | Value to compare to. | `true` | `true` (caster) |
-| `climbing` | **Since Beta 14.** Passes if the checked entity is climbing. |  | `true` | `false` |
+| `clientname` | **Since 4.0 Beta 14.** If the client didn't send this information, the brand name will be `null`. For the Notchian client this name defaults to `vanilla`. Some modified clients report other names such as `forge` & `fabric`. | Value to compare to. | `true` | `true` (caster) |
+| `climbing` | **Since 4.0 Beta 14.** Passes if the checked entity is climbing. |  | `true` | `false` |
 | `collection` |  | [modifier collection](Modifier-Collections) name |  |  |
-| `collidable` | **Since Beta 14.** Passes if this block is collidable. |  | `false` | `true` |
+| `collidable` | **Since 4.0 Beta 14.** Passes if this block is collidable. |  | `false` | `true` |
 | `customname` | Passes if the entity's custom name is equal to the **ConditionVar**. This does not work with players. Spaces must be replaced by "\_\_" or you can check it matches the value of an ms string variable value with `%var:stringVar%`. | In Description | `true` | `false` |
 | `customnamevisible` | Passes if the entity's custom name is visible. |  | `true` | `false` |
 | `data` | Checks if the specified data element in **ConditionVar** is lesser than, greater than or equal to the value supplied. `__` can be used to substitute for spaces in the value. Supports variable replacement, including targeted variable replacement using `%castervar` and `%targetvar`. | In Description | `true` | `true` (checks caster's `modifiers`) |
@@ -73,10 +73,10 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `durability` | Valid slots: `helm`, `helmet`, `chestplate`, `leggings`, `boots`, `offhand`, `hand`, `mainhand`. | <code>[slot][[operator]](#operator)[number],[slot][[operator]](#operator)[number]...</code> | `true` | `false` |
 | `elevation` | The entity's Y level. | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
 | `entitytype` | If the entity's type matches **ConditionVar** (or if it's a list then at least one element in the list). | `player`, `monster`, `animal`, or an [entity type](Other-Data-Types#entity-type). | `true` | `false` |
-| `entitytypetag` | **Since Beta 14.** Passes if the checked entity has at least one entity type tag. | [Entity type tags](Other-Data-Types#entity-tags) separated by `,`. | `true` | `false` |
+| `entitytypetag` | **Since 4.0 Beta 14.** Passes if the checked entity has at least one entity type tag. | [Entity type tags](Other-Data-Types#entity-tags) separated by `,`. | `true` | `false` |
 | `facing` | If the entity is facing one of the valid directions specified. | `south`, `west`, `north`, or `east`. | `true` | `true` |
 | `falling` | If the entity is falling. |  | `true` | `false` |
-| `fixedpose` | **Since Beta 14.** Passes if the target has a fixed pose. | | `true` | `false` |
+| `fixedpose` | **Since 4.0 Beta 14.** Passes if the target has a fixed pose. | | `true` | `false` |
 | `flying` | If the player is flying. | | `true` | `false` |
 | `food` |  | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `gamemode` | | [Game Mode](https://jasperlorelai.eu/paperdocs/org/bukkit/GameMode.html#enum-constant-summary) | `true` | `false` |
@@ -101,16 +101,16 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `lastdamagetype` | Passes if the entity's last [Damage Type](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) matches the one specified in **ConditionVar**. |  | `true` | `false` |
 | `lastlife` | Checks the lifetime of the previous life, which is specified in ticks. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `leaping` | Passes if the entity is in the air because its velocity was changed by the Leap spell specified. | Leap spell's internal name | `true` | `false` |
-| `leashed` | **Since Beta 14.** Passes if the checked entity is leashed. |  | `true` | `false` |
+| `leashed` | **Since 4.0 Beta 14.** Passes if the checked entity is leashed. |  | `true` | `false` |
 | `level` | Checks the user's level. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
-| `lightlevel` | Checks the entity's light level. | <code>lightType[[operator]](#operator)[number]</code><br>`lightType` may only be used **since Beta 13**, and its valid values are: `block`, `sky`, or `any` (default if omitted). | `true` | `true` |
-| `los` | **Since Beta 13.** Checks if the caster has a line of sight towards the target. |  | `true` | `true` |
+| `lightlevel` | Checks the entity's light level. | <code>lightType[[operator]](#operator)[number]</code><br>`lightType` may only be used **since 4.0 Beta 13**, and its valid values are: `block`, `sky`, or `any` (default if omitted). | `true` | `true` |
+| `los` | **Since 4.0 Beta 13.** Checks if the caster has a line of sight towards the target. |  | `true` | `true` |
 | `lookingatblock` | If the entity is looking at the [block](Other-Data-Types#block-data) specified in **ConditionVar**. This can be one block or multiple separated by a comma, with no space after. |  | `true` | `false` |
-| `loopactive` | Checks if the target currently has a loop active in the spell specified. | **Before Beta 14:** `loopSpellName`<br>**Since Beta 14:** <code>loopSpellName[[operator]](#operator)[number]</code> | `true` | `false` |
+| `loopactive` | Checks if the target currently has a loop active in the spell specified. | **Before 4.0 Beta 14:** `loopSpellName`<br>**Since 4.0 Beta 14:** <code>loopSpellName[[operator]](#operator)[number]</code> | `true` | `false` |
 | `mana` | Checks the player's mana. | <code>[[operator]](#operator)[number]\(%)</code> | `true` | `false` |
 | `maxmana` | Checks the player's max mana. | <code>[[operator]](#operator)[number]\(%)</code> | `true` | `false` |
 | `money` | Checks the player's money. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
-| `moonphase` | Passes if the entity's location present moon phase matches the one specified. | **Since Beta 14**: [MoonPhase](https://jasperlorelai.eu/paperdocs/io/papermc/paper/world/MoonPhase.html#enum-constant-summary)<br>**Before Beta 14**: `full`, `new`, `waning`, `waxing`, `waning_gibbous`, `last_quarter`, `waning_crescent`, `waxing_crescent`, `first_quarter`, or `waxing_gibbous` | `true` | `true` |
+| `moonphase` | Passes if the entity's location present moon phase matches the one specified. | **Since 4.0 Beta 14**: [MoonPhase](https://jasperlorelai.eu/paperdocs/io/papermc/paper/world/MoonPhase.html#enum-constant-summary)<br>**Before 4.0 Beta 14**: `full`, `new`, `waning`, `waxing`, `waning_gibbous`, `last_quarter`, `waning_crescent`, `waxing_crescent`, `first_quarter`, or `waxing_gibbous` | `true` | `true` |
 | `name` | Passes if the player's username or display name is equal to the **ConditionVar**. This does work with other entities and it does not support the space character - use the `customname` condition instead. | In Description | `true` | `false` |
 | `namepattern` | Passes if the entity's name, or the player's username or display name matches the regex pattern specified in the **ConditionVar**. | In Description | `true` | `false` |
 | `night` | Passes if time is greater than `13000 ` and less than `23000`. |  | `true` | `true` |
@@ -126,34 +126,34 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `openslots` | Check the player's empty inventory slots. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `outside` | Passes if the entity or location has no blocks above it. |  | `true` | `true` |
 | `overblock` | Passes if the entity or location has blocks specified. | `block;height`<br>`block` refers to [block data](Other-Data-Types#block-data), and it can be multiple block types separated by a comma, with no space after. | `true` | `true` |
-| `overground` | **Since Beta 13.** Passes if the entity is over a solid block within the specified depth. | Depth (Integer) | `true` | `true` |
+| `overground` | **Since 4.0 Beta 13.** Passes if the entity is over a solid block within the specified depth. | Depth (Integer) | `true` | `true` |
 | `ownedbuffactive` | Passes if the entity has a buff spell active cast by the caster of this modifier. | Buff spell internal name | `true` | `false` |
-| `ownedloopactive` | Checks if the target currently has a loop active that was cast by the caster. | **Before Beta 14:** `loopSpellName`<br>**Since Beta 14:** <code>loopSpellName[[operator]](#operator)[number]</code> | `true` | `false` |
+| `ownedloopactive` | Checks if the target currently has a loop active that was cast by the caster. | **Before 4.0 Beta 14:** `loopSpellName`<br>**Since 4.0 Beta 14:** <code>loopSpellName[[operator]](#operator)[number]</code> | `true` | `false` |
 | `oxygen` | Checks the entity's oxygen level. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
-| `passable` | **Since Beta 14.** Passes for blocks if it has no colliding parts that would prevent players from moving through it. |  | `false` | `true` |
+| `passable` | **Since 4.0 Beta 14.** Passes for blocks if it has no colliding parts that would prevent players from moving through it. |  | `false` | `true` |
 | `permission` | Passes if the player has the permission specified. This passes anyway if they have the wildcard permission. | Permission | `true` | `false` |
 | `pitch` | Checks the entity's pitch. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `playercount` | Checks the server's player count. | <code>[[operator]](#operator)[number]</code> | `false` (not needed) | `false` (not needed) |
 | `playeronline` | Passes if an online player's username matches the **ConditionVar**. | In Description | `false` (not needed) | `false` (not needed) |
 | `pluginenabled` | Passes if a presently enabled plugin's name matches **ConditionVar**. | In Description | `false` (not needed) | `false` (not needed) |
-| `potioneffect` | Passes if the entity has an active potion effect that matches. | [`effectType`](Other-Data-Types#potion-effect-type) or `effectType:potency`<br>**Since Beta 13** potion type and potency can be separated by an [operator for comparison](#operator). | `true` | `false` |
+| `potioneffect` | Passes if the entity has an active potion effect that matches. | [`effectType`](Other-Data-Types#potion-effect-type) or `effectType:potency`<br>**Since 4.0 Beta 13** potion type and potency can be separated by an [operator for comparison](#operator). | `true` | `false` |
 | `power` | Checks the spell's power. | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
-| `pulseractive` | **Since Beta 14.** Checks how many pulsers the target has. Operator and value are optional. | <code>pulserName[[operator]](#operator)[amount]</code> | `true` | `false` |
+| `pulseractive` | **Since 4.0 Beta 14.** Checks how many pulsers the target has. Operator and value are optional. | <code>pulserName[[operator]](#operator)[amount]</code> | `true` | `false` |
 | `raining` | Passes if it's raining at the entity's location or targeted location. |  | `true` | `true` |
 | `receivingredstone` | Checks the targeted location's redstone signal of power. | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
-| `replaceable` | **Since Beta 14.** Passes if this block is replaceable. Determined by Minecraft, representing a block that is not AIR that you can still place a new block at, such as flowers. |  | `false` | `true` |
+| `replaceable` | **Since 4.0 Beta 14.** Passes if this block is replaceable. Determined by Minecraft, representing a block that is not AIR that you can still place a new block at, such as flowers. |  | `false` | `true` |
 | `richerthan` | Passes if the player is richer than the targeted player. |  | `true` | `false` |
 | `riding` | Passes if the entity is riding the entity type specified. | [Entity Type](Other-Data-Types#entity-type) | `true` | `false` |
 | `riptiding` | Passes if the entity is in the Riptide animation. |  | `true` | `false` |
 | `roof` | Passes if the entity has a block, that isn't air, above them. You can specify a height to check for in **ConditionVar**, the default is 10. | In Description | `true` | `true` |
 | `rotation` | Check's player's yaw (but supports negative degrees). | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
 | `saturation` | Checks the player's saturation level. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
-| `signtext` | Passes if the sign at the defined location contains the defined text. | **Before Beta 14:** `world,x,y,z,line__1\nline__2`<br>**Since Beta 14:** `side;world,x,y,z,line__1,line__2` (`side;` is optional and can be `front;` or `back;`, `world,x,y,z` is also optional)<br>Example: `world,0,1,0,<gold>Hello__there` | `false` (not needed) | `false` (not needed) |
-| `silent` | **Since Beta 14.** Checks if the target is silent (as in, cannot make noises due to the silent tag being applied). | | `true` | `true` |
-| `sleeping` | **Since Beta 14.** Passes if the checked entity is sleeping. |  | `true` | `false` |
+| `signtext` | Passes if the sign at the defined location contains the defined text. | **Before 4.0 Beta 14:** `world,x,y,z,line__1\nline__2`<br>**Since 4.0 Beta 14:** `side;world,x,y,z,line__1,line__2` (`side;` is optional and can be `front;` or `back;`, `world,x,y,z` is also optional)<br>Example: `world,0,1,0,<gold>Hello__there` | `false` (not needed) | `false` (not needed) |
+| `silent` | **Since 4.0 Beta 14.** Checks if the target is silent (as in, cannot make noises due to the silent tag being applied). | | `true` | `true` |
+| `sleeping` | **Since 4.0 Beta 14.** Passes if the checked entity is sleeping. |  | `true` | `false` |
 | `slotselected` |  | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `sneaking` | Passes if the player is sneaking. |  | `true` | `false` |
-| `solid` | **Since Beta 14.** Check if this block is solid. Determined by Minecraft, typically a block a player can stand on and can't be passed through. |  | `false` | `true` |
+| `solid` | **Since 4.0 Beta 14.** Check if this block is solid. Determined by Minecraft, typically a block a player can stand on and can't be passed through. |  | `false` | `true` |
 | `spellcaststate` | Passes if this spell's cast state matches the one specified. | `normal`, `on_cooldown`, `missing_reagents`, `cant_cast`, `no_magic_zone`, or `wrong_world` | `false` | `false` |
 | `spellselected` | Passes if the currently selected spell of the player's cast/bound item passes the filter. | [Spell Filter](Spell-Filter#string) | `true` | `true` (checks caster's `modifiers`) |
 | `spelltag` | Passes if this spell's tag matches **ConditionVar**. | Tag name | `false` | `false` |
@@ -165,14 +165,14 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `testforblock` | Passes if the location specified has the specified block. | `world,x,y,z=block`<br>`block` supports [block data](Other-Data-Types#block-data) | `false` (not needed) | `false` (not needed) |
 | `thundering` | Passes if the weather is currently "thunder" at the entity's location or the targeted location. |  | `true` | `true` |
 | `time` | Passes if time at the entity's location or the targeted location is within the range specified. | `startTime-endTime` | `true` | `true` |
-| `totemactive` | **Since Beta 14.** Checks how many totems the target has. Operator and value are optional. | <code>totemName[[operator]](#operator)[amount]</code> | `true` | `false` |
+| `totemactive` | **Since 4.0 Beta 14.** Checks how many totems the target has. Operator and value are optional. | <code>totemName[[operator]](#operator)[amount]</code> | `true` | `false` |
 | `underblock` | Passes if the entity or location is under a block. | `block;height`<br>`block` refers to [block data](Other-Data-Types#block-data), and it can be multiple blocks separated by a comma, with no space after. | `true` | `true` |
-| `underwater` | **Since Beta 14.** Passes if the checked entity is underwater. |  | `true` | `false` |
+| `underwater` | **Since 4.0 Beta 14.** Passes if the checked entity is underwater. |  | `true` | `false` |
 | `uptime` | Passes if the time in seconds since the server started is greater than the amount specified in **ConditionVar**. | In Description | `false` (not needed) | `false` (not needed) |
 | `variable` | Checks the player's variable. | <code>[varName][[operator]](#operator)[number/variableName]</code> | `true` | `true` (checks caster's `modifiers`) |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's variable. | Variable name | `true` | `true` (checks caster's `modifiers`) |
-| `variablestringequals` | Passes if the player's string variable value matches the one specified. | `varName:value`<br>The value must be a string, with no space character. Value can be "null" to check for empty values.<br>**Since Beta 13** it may also be a variable: `varName1:varName2`.<br>**Since Beta 14** you may separate variables with `=` instead. | `true` | `true` (checks caster's `modifiers`) |
-| `velocityactive` | **Since Beta 13.** Passes if the entity is in the air because its velocity was changed by the Velocity spell specified. | Velocity spell internal name | `true` | `false` |
+| `variablestringequals` | Passes if the player's string variable value matches the one specified. | `varName:value`<br>The value must be a string, with no space character. Value can be "null" to check for empty values.<br>**Since 4.0 Beta 13** it may also be a variable: `varName1:varName2`.<br>**Since 4.0 Beta 14** you may separate variables with `=` instead. | `true` | `true` (checks caster's `modifiers`) |
+| `velocityactive` | **Since 4.0 Beta 13.** Passes if the entity is in the air because its velocity was changed by the Velocity spell specified. | Velocity spell internal name | `true` | `false` |
 | `wearing` | Passes if the player has any of the items specified in any wearable slots. | `itemFormat,itemFormat,...`<br>`itemFormat` follows format: `material:durability\|customName`<br>`material` refers to [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary)<br>`durability` can be omitted or you can put `*`<br>If `customName` has spaces, replace them with `__`. | `true` | `false` |
 | `wearinginslot` | Passes if the player has the item specified in the specific wearable slot. | `slot=itemType`<br>Valid slot types: `helm` (`hat`, `head`), `chest` (`tunic`), `leg` (`pant`), `boot` (`shoe`, `feet`).<br>`itemType` refers to [material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` |
 | `wearingprecise` | Passes if the player is wearing the item specified in any of their wearable slots. | [Magic Item](Magic-Item-String) | `true` | `false` |
@@ -197,7 +197,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 
 ## Actions:
 
-**Since Beta 13** some of these actions support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these actions support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Action | Description | Value | Value supports expressions |
 |:-------|:------------|:-----:|:--------------------------:|
@@ -213,7 +213,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `cast` | If the condition passes, the spell specified in **Value** will be cast. | Internal Spell Name | `false` |
 | `castinstead` | If the condition passes, the spell specified in **Value** will be cast instead of this spell. | Internal Spell Name | `false` |
 | `variable` | If the condition passes, the variable modification specified in **Value** will be done. | [[VarMod\|Variable-Modification#variable-modifier-action]] | `true` |
-| `string` | If the condition passes, the string variable specified in **Value** will be set to the new value. | Format: `stringVar newValue`. | **Since Beta 14** |
+| `string` | If the condition passes, the string variable specified in **Value** will be set to the new value. | Format: `stringVar newValue`. | **Since 4.0 Beta 14** |
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
