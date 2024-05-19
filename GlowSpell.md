@@ -24,12 +24,12 @@ spell-class: ".targeted.ext.GlowSpell"
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `duration` | Duration specified in ticks before the glow expires. Set to 0 to define an infinite duration. | Integer | `0` |
-| `power-affects-duration` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-duration` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `color` | Determines the [color of the glow](https://jasperlorelai.eu/paperdocs/org/bukkit/ChatColor.html#enum-constant-summary) (ignore **Depricated** flags). | String | `"white"` |
 
 
