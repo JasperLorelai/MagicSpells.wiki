@@ -33,5 +33,5 @@ Note: While poses affect some things like hitboxes, they do not change the entit
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `pose` |  | [Pose](https://jd.papermc.io/paper/1.20/org/bukkit/entity/Pose.html#enum-constant-summary) |  |
+| `pose` |  | [Pose](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Pose.html#enum-constant-summary) |  |
 | `fixed` | Defines whether the new pose should stay until manually changed. | Boolean | `false` |
