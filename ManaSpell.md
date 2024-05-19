@@ -17,7 +17,7 @@ Instant spell. A spell that restores mana.
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `mana` | How much mana to restore. Negative value takes mana instead. | Integer | `25` |
-| `power-affects-mana` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-mana` | **Since 4.0 Beta 13.** | Boolean | `true` |
 
 
 
