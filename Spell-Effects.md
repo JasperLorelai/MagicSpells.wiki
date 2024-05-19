@@ -31,7 +31,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/SpellEffect.java)
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 
 ## General Configuration:
@@ -89,8 +89,8 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 |:--------|:------------|:----:|:-------:|:--------------------:|
 | `max-distance` | If the distance between the two points is greater than the distance defined by this option the effect will not play. | Double | `100` | `true` |
 | `distance-between` | Defines the distance before the next effect should be played - until the second point is reached. | Double | `1` | `true` |
-| `start-location-height-offset` | **Since Beta 13.** | Double | `0` | `true` |
-| `end-location-height-offset` | **Since Beta 13.** | Double | `0` | `true` |
+| `start-location-height-offset` | **Since 4.0 Beta 13.** | Double | `0` | `true` |
+| `end-location-height-offset` | **Since 4.0 Beta 13.** | Double | `0` | `true` |
 
 
 ### Buff position-specific options:
@@ -98,7 +98,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | Options | Description | Type | Default | Supports expressions |
 |:--------|:------------|:----:|:-------:|:--------------------:|
 | `effect-interval` | The interval in ticks for the effect - the delay to wait before playing it again until the buff ends. | Integer | `20` | `true` |
-| `drag-entity` | **Since Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the buff ends. | Boolean | `false` | `true` |
+| `drag-entity` | **Since 4.0 Beta 13.** When using `effect: entity`, it will spawn the entity for each defined tick. If you set this to `true`, it will spawn the entity once and then teleport it until the buff ends. | Boolean | `false` | `true` |
 
 
 ### Orbit position-specific options:
