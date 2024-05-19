@@ -31,7 +31,7 @@ Spell executes the specified commands. It can be configured to run the commands 
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
@@ -41,10 +41,10 @@ Spell executes the specified commands. It can be configured to run the commands 
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permission to execute. Using `temporary-op` is easier. | String List |  | `false` |
 | `command-delay` | The delay in server ticks to execute the commands in `command-to-execute-later`. | Integer | `0` | `true` |
 | `temporary-op` | It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped.  | Boolean | `false` | `true` |
-| `block-chat-output` | This blocks message chat output from commands, when enabled. There are two variants of this handler; one with the ProtocolLib plugin installed and one without. The one without is unreliable as it only works for certain commands and will send `str-blocked-output` instead even if it's empty (blank chat line) **below Beta 14**. The one with ProtocolLib was broken **since 1.19 for versions below Beta 13**. | Boolean | `false` | `false` |
-| `store-chat-output` | **Since Beta 14.** String variable name to store command out to. **Requires ProtocolLib.** | String |  | `false` |
+| `block-chat-output` | This blocks message chat output from commands, when enabled. There are two variants of this handler; one with the ProtocolLib plugin installed and one without. The one without is unreliable as it only works for certain commands and will send `str-blocked-output` instead even if it's empty (blank chat line) **below 4.0 Beta 14**. The one with ProtocolLib was broken **since 1.19 for versions below 4.0 Beta 13**. | Boolean | `false` | `false` |
+| `store-chat-output` | **Since 4.0 Beta 14.** String variable name to store command out to. **Requires ProtocolLib.** | String |  | `false` |
 | `require-player-target` |  | Boolean | `false` | `false` |
-| `do-variable-replacement` | Lets you use [string expressions](Expression#string) in commands. **Before Beta 14** `%a` & `%t` worked regardless of this option. | Boolean | `false` | `true` |
+| `do-variable-replacement` | Lets you use [string expressions](Expression#string) in commands. **Before 4.0 Beta 14** `%a` & `%t` worked regardless of this option. | Boolean | `false` | `true` |
 | `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | Boolean | `false` | `true` |
 | `execute-on-console-instead` |  | Boolean | `false` | `true` |
 | `use-target-variables-instead` | If `do-variable-replacement` and `require-player-target` are set to true, it will parse the targeted player's variable values for the `%var` parameter. | Boolean | `false` | `true` |
