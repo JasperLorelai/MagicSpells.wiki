@@ -35,7 +35,7 @@ Materialize a block or pattern of blocks.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `block-type` | The [type of block](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to materialize. | String | `"stone"` |
+| `block-type` | The [type of block](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to materialize. | String | `"stone"` |
 | `reset-delay` | How long to wait before removing the materialized block. Set to 0 for permanent placement. | Integer | `0` |
 | `falling` | Whether to make the materialized block fall (apply sand physics). | Boolean | `false` |
 | `apply-physics` | Whether to make the summoned block use normal physics. (Sand and gravel would fall, sugar cane would require sand/grass and water, etc.) | Boolean | `true` |
@@ -43,7 +43,7 @@ Materialize a block or pattern of blocks.
 | `play-break-effect` | Play the block break effect of the materialized block. | Boolean | `true` |
 | `str-failed` | Message sent to the caster when the spell fails. | [Rich Text](Expression#rich-text)|  |
 | `use-pattern` | Enables the use of patterns. | Boolean | `false` |
-| `patterns` | Define a list of [blocks](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) to be used per row. If there are more rows than pattern lists, it will repeat. It will go through until the pattern lists are all used up. | String List |  |
+| `patterns` | Define a list of [blocks](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to be used per row. If there are more rows than pattern lists, it will repeat. It will go through until the pattern lists are all used up. | String List |  |
 | `restart-pattern-each-row` | Explanation listed below the config option boxes, as it's too long to fit in here. | Boolean | `false` |
 | `randomize-pattern` | Randomize a row's pattern. | Boolean | `false` |
 | `stretch-pattern` | Generates 1 floor, then stretches that result until the height is reached. | Boolean | `false` |
