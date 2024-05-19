@@ -55,7 +55,7 @@ Projectile Spell that shoots a normal entity projectile.
 | `visible` | **Since Beta 13.** Toggles projectile's visibility by default. | Boolean | `true` | `true` |
 | `gravity` | Should gravity be applied to the projectile? | Boolean | `true` | `true` |
 | `charged` | Set whether or not the wither skull is charged. | Boolean | `false` | `true` |
-| `incendiary` | Set whether or not this explosive's explosion causes fire. Applies to [these following projectile types](https://jd.papermc.io/paper/1.20/org/bukkit/entity/class-use/Explosive.html#org.bukkit.entity). | Boolean | `false` | `true` |
+| `incendiary` | Set whether or not this explosive's explosion causes fire. Applies to [these following projectile types](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Explosive.html#org.bukkit.entity). | Boolean | `false` | `true` |
 | `check-plugins` | Alerts other plugins about this projectile moving. | Boolean | `true` | `true` |
 | `stop-on-modifier-fail` | Whether the projectile should disappear if `projectile-modifiers` will fail | Boolean | `true` | `true` |
 | `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `10` | `true` |
