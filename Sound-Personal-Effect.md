@@ -12,15 +12,15 @@ Plays a Minecraft sound to specific targets. You can use [the Soundboard resourc
 
 # Configuration:
 
-This spell extends options from the [[Sound Effect]]. **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+This spell extends options from the [[Sound Effect]]. **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `target` | Can be: `position`, `target`, or `caster`. `position` means it plays to the target of the effect's `position`. | String | `"position"` |
 | `broadcast` | Defines if the effect should be played to everyone online. | Boolean | `false` |
-| `use-listener-as-target` | **Since Beta 13.** Determines the recipient of variable replacement. | Boolean | `false` |
-| `use-listener-as-default` | **Since Beta 13.** Determines the recipient of variable replacement. | Boolean | `true` |
-| `resolve-sound-per-player` | **Since Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
-| `resolve-pitch-per-player` | **Since Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
-| `resolve-volume-per-player` | **Since Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
-| `resolve-category-per-player` | **Since Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
+| `use-listener-as-target` | **Since 4.0 Beta 13.** Determines the recipient of variable replacement. | Boolean | `false` |
+| `use-listener-as-default` | **Since 4.0 Beta 13.** Determines the recipient of variable replacement. | Boolean | `true` |
+| `resolve-sound-per-player` | **Since 4.0 Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
+| `resolve-pitch-per-player` | **Since 4.0 Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
+| `resolve-volume-per-player` | **Since 4.0 Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
+| `resolve-category-per-player` | **Since 4.0 Beta 13.** Determines variable replacement for the option. | Boolean | `false` |
