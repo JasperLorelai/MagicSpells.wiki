@@ -5,7 +5,7 @@ effect: blockbreak
 ```
 
 > [!WARNING]
-> Introduced in Beta 13.
+> Introduced in 4.0 Beta 13.
 
 
 
@@ -17,7 +17,7 @@ Block break cracking.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
