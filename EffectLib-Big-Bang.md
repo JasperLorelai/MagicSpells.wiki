@@ -29,7 +29,7 @@ This effect creates a big explosion with loud sounds.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `fireworkType` | The type of firework shape used for the effect. | [Firework Type](https://jd.papermc.io/paper/1.20/org/bukkit/FireworkEffect.Type.html#enum-constant-summary) | `"burst"` |
+| `fireworkType` | The type of firework shape used for the effect. | [Firework Type](https://jasperlorelai.eu/paperdocs/org/bukkit/FireworkEffect.Type.html#enum-constant-summary) | `"burst"` |
 | `color` | The primary color of the effect. | [Color](Effectlib-Effect#color) | `#ff0000` |
 | `color2` | The secondary color of the effect. | [Color](Effectlib-Effect#color) | `#ffa500` |
 | `color3` | The tertiary color of the effect. | [Color](Effectlib-Effect#color) | `#000000` |
@@ -38,7 +38,7 @@ This effect creates a big explosion with loud sounds.
 | `radius` | The radius of the explosions created by this effect in blocks. | Float | `2` |
 | `explosions` | The number of explosions created per iteration of this effect. | Integer | `10` |
 | `soundInterval` | The interval between the sound that is played. | Integer | `5` |
-| `sound` | The sound played by this effect. | [Sound](https://jd.papermc.io/paper/1.20/org/bukkit/Sound.html#enum-constant-summary) | `"entity_generic_explode"` |
+| `sound` | The sound played by this effect. | [Sound](https://jasperlorelai.eu/paperdocs/org/bukkit/Sound.html#enum-constant-summary) | `"entity_generic_explode"` |
 | `soundVolume` | The volume of the sound this effect plays. | Float | `100` |
 | `soundPitch` | The pitch of a sound effect. Values greater than 1 will increase pitch, values less than 1 will lower pitch. | Float | `1` |
 
