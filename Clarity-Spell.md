@@ -26,13 +26,13 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever a spell is cast with the b
 # Configuration:
 
 * This spell supports [Spell Filter](Spell-Filter#config) options.
-* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `multiplier` | A number to multiply spell costs by. If you want to reduce spell costs, this number should be less than 1. | Float | `0.5` |
 | `power-affects-multiplier` |  | Boolean | `true` |
-| `constant-multiplier` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
+| `constant-multiplier` | **Since 4.0 Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
 
 
 
