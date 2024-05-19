@@ -5,7 +5,7 @@ effect: toast
 ```
 
 > [!WARNING]
-> Introduced in Beta 13.
+> Introduced in 4.0 Beta 13.
 
 
 
