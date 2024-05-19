@@ -18,7 +18,7 @@ Spawns in a spray of items. The items cannot be picked up. They are removed afte
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `type` | A material to drop. | [Material](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary) |  |
+| `type` | A material to drop. | [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |  |
 | `amount` | Defines the number of items to drop. | Integer | `15` |
 | `duration` | Defines the lifetime of the dropped items. | Integer | `10` |
 | `resolve-duration-per-item` | **Since Beta 14.** Defines if the `duration` option is resolved multiple times per item spawned. | Boolean | `false` |
