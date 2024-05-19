@@ -4,7 +4,7 @@
 Interactions are an `interaction` list defining what happens when the spell collides.
 
 
-## Before Beta 14:
+## Before 4.0 Beta 14:
 
 Interactions can only be configured in string form, following the format <code>\<interactSpell\> [\<collisionSpell\>](Spell-chaining#sub-spells)</code>. Example:
 ```yml
@@ -13,7 +13,7 @@ interactions:
 ```
 
 
-## Since Beta 14:
+## Since 4.0 Beta 14:
 
 Interactions can either be in string or config form, the latter giving more control over the behaviour of the interaction.
 
