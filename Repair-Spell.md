@@ -14,12 +14,12 @@ Instant Spell that repairs durability on items and armor.
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `repair-amount` | How much to repair. | Integer | `300` | `true` |
-| `resolve-repair-amount-per-item` | **Since Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
+| `resolve-repair-amount-per-item` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
 | `to-repair` | A list of inventory slots to repair. Valid values: `held`, `mainhand`, `offhand`, `hotbar`, `inventory`, `helmet`, `chestplate`, `leggings`, or `boots`. | String List |  | `false` |
 | `ignore-items` | A list of [item types](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to ignore. | String List |  | `false` |
 | `allowed-items` | A list of [item types](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to repair. | String List |  | `false` |
