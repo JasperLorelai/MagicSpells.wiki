@@ -24,7 +24,7 @@ Warps to targeted block.
 
 # Configuration:
 
-* **Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+* **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 * [General spell range options](Spell-Configuration#targeting-options) control how far the caster can blink.
 
 | Option | Description | Type | Default |
