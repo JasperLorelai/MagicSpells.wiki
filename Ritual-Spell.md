@@ -20,7 +20,7 @@ The ritual spell allows you to create spells that must be cast by more than one 
 
 # Configuration:
 
-**Since Beta 13** all options except `spell` support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** all options except `spell` support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
