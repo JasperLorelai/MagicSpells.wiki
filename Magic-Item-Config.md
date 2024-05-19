@@ -63,7 +63,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `type` | Material name, as listed [here](https://jd.papermc.io/paper/1.20/org/bukkit/Material.html#enum-constant-summary). As mentioned above, `type` can also be the the name of a different item-reading format. | String |  |
+| `type` | Material name, as listed [here](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). As mentioned above, `type` can also be the the name of a different item-reading format. | String |  |
 | `name` |  | [Formatted Text](Expression#formatted-text) |  |
 | `amount` | The amount of the item. | Integer | `1` |
 | `lore` |  | [Formatted Text](Expression#formatted-text) List |  |
@@ -95,10 +95,10 @@ magic-items:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
-| `potion-effects` | A string list of status effects from. Format: `<potion effect type> [level] [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
+| `potion-effects` | A string list of status effects from. Format: `<potion effect type> [level] [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
 | **Before Beta 14:** `potion-color`<br>**Since Beta 14:** `color` | Color (hex code) of the potion. | String |
-| `potion-data` | **Before Beta 14.** [Potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary) of the item. It may be followed up by `extended` or `upgraded` keywords. | String |
-| `potion-type` | **Since Beta 14.** | [Potion type](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionType.html#enum-constant-summary) |
+| `potion-data` | **Before Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) of the item. It may be followed up by `extended` or `upgraded` keywords. | String |
+| `potion-type` | **Since Beta 14.** | [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) |
 
 ```yml
 magic-items:
@@ -116,7 +116,7 @@ magic-items:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
-| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://jd.papermc.io/paper/1.20/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
+| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
 
 ```yml
 magic-items:
@@ -132,7 +132,7 @@ magic-items:
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `firework-type` | Type of the firework, as defined [here](https://jd.papermc.io/paper/1.20/org/bukkit/FireworkEffect.Type.html#enum-constant-summary). | String |  |
+| `firework-type` | Type of the firework, as defined [here](https://jasperlorelai.eu/paperdocs/org/bukkit/FireworkEffect.Type.html#enum-constant-summary). | String |  |
 | `trail` | Should the firework have a trail? | Boolean | `false` |
 | `flicker` | Should the firework flicker? | Boolean | `false` |
 | `colors` | Colors (hex codes) of the firework, separated by a comma. | String |  |
@@ -236,7 +236,7 @@ magic-items:
 
 | Option | Description |
 |:-------|:------------|
-| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://jd.papermc.io/paper/1.20/org/bukkit/block/banner/PatternType.html#enum-constant-summary) for valid banner patterns, and [here](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". |
+| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://jasperlorelai.eu/paperdocs/org/bukkit/block/banner/PatternType.html#enum-constant-summary) for valid banner patterns, and [here](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". |
 
 
 ```yml
