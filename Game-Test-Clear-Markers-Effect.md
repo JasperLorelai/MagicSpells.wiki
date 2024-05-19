@@ -5,7 +5,7 @@ effect: gametestclearmarkers
 ```
 
 > [!WARNING]
-> Introduced in Beta 14.
+> Introduced in 4.0 Beta 14.
 
 
 
