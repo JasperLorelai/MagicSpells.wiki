@@ -29,8 +29,8 @@ Shows a message on the boss bar.
 | `progress` | Progress of the boss bar. | Double | `1` |
 | `max-value` | Max value for the bossbar. | Double | `100` |
 | `max-variable` | Max value fetched from a variable. | [Variable name](Variables) |  |
-| `color` |  | [Bar Color](https://jd.papermc.io/paper/1.20/org/bukkit/boss/BarColor.html#enum-constant-summary) | `"red"` |
-| `style` |  | [Bar Style](https://jd.papermc.io/paper/1.20/org/bukkit/boss/BarStyle.html#enum-constant-summary) | `"solid"` |
+| `color` |  | [Bar Color](https://jasperlorelai.eu/paperdocs/org/bukkit/boss/BarColor.html#enum-constant-summary) | `"red"` |
+| `style` |  | [Bar Style](https://jasperlorelai.eu/paperdocs/org/bukkit/boss/BarStyle.html#enum-constant-summary) | `"solid"` |
 | `variable` | Name of the variable to display on the boss bar. | [Variable name](Variables) |  |
 
 
