@@ -30,12 +30,12 @@ Instant spell. A spell that sets your velocity upon the direction you are lookin
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `speed` | The speed of the velocity. | Float | `40` |
-| `power-affects-speed` | **Since Beta 13.** | Boolean | `true` |
+| `power-affects-speed` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `cancel-damage` | Defines if the velocity change should cause fall damage. | Boolean | `true` |
 | `add-velocity-instead` | Whether the velocity should be added instead of set. | Boolean | `false` |
 
