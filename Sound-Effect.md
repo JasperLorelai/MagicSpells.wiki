@@ -1,27 +1,14 @@
-[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/SneakSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spelleffects/effecttypes/SoundEffect.java)
 
 ```yml
-spell-class: ".targeted.SneakSpell"
+effect: sound
 ```
-
-> [!WARNING]
-> Introduced in 4.0 Beta 14.
-
-
-
-# [`targeting` cast argument values](Cast-arguments#targeting):
-
-| Value | Supported |
-|:------|:---------:|
-| `entity` | `true` |
-| `location` | `false` |
-| `entity_from_location` | `false` |
 
 
 
 # Description:
 
-Sets the sneak mode of the entity.
+Plays a Minecraft sound. You can use [the Soundboard resource](https://jasperlorelai.eu/soundboard) to assist you in setting up this effect.
 
 
 
@@ -29,7 +16,25 @@ Sets the sneak mode of the entity.
 
 **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
-| Option | Type | Default |
-|:-------|:----:|:-------:|
-| `target-state` | [Boolean State](Other-Data-Types#boolean-state)| `toggle` |
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `sound` | Sound name. Can be a resource pack's sound name. | String | `entity.llama.spit` |
+| `volume` | The volume of the sound. | Float | `1` |
+| `pitch` | The pitch of the sound. (0-2) | Float | `1` |
+| `category` | Define a [sound category](https://jasperlorelai.eu/paperdocs/org/bukkit/SoundCategory.html#enum-constant-summary). | String | `"master"` |
 
+
+
+# Example:
+
+```yml
+sound:
+    spell-class: ".instant.DummySpell"
+    effects:
+      Sound:
+        position: target
+        effect: sound 
+        sound: entity.zombie_villager.converted
+        volume: 4
+        pitch: 0.8
+```
