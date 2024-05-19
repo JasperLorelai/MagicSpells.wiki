@@ -24,12 +24,12 @@ Instant spell. Causes nearby monsters to attack each other.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `radius` | The radius of the spell. | Double | `10` |
-| `power-affects-radius` | **Since Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
+| `power-affects-radius` | **Since 4.0 Beta 13** Defines expression evaluation behaviour. | Boolean | `true` |
 
 
 
