@@ -28,7 +28,7 @@ A targeted spell that regrows sheep's wool.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `wool-color` | Color of the wool. | [DyeColor](https://jd.papermc.io/paper/1.20/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `wool-color` | Color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
 | `force-wool-color` | Should it force the wool's color? | Boolean | `false` |
 | `random-wool-color` | Should it make the wool color random? | Boolean | `false` |
 
