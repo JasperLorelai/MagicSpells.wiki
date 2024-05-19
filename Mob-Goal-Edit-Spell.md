@@ -35,9 +35,9 @@ Options:
 | Option | Description | Type |
 |:-------|:------------|:----:|
 | `remove-all` |  | Boolean, `false` by default |
-| `remove-types` | | List of [GoalType](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/entity/ai/GoalType.html#enum-constant-summary) |
-| `remove-vanilla` | While you could use `remove` with the appropriate namespaced key (`minecraft:...`), the key sometimes differs from the VanillaGoal field name. This option also throws errors on invalid VanillaGoals listed - goals are often removed or renamed between minecraft versions. | List of [VanillaGoal](https://jd.papermc.io/paper/1.20/com/destroystokyo/paper/entity/ai/VanillaGoal.html#field-summary) |
-| `remove` | `magicspells` is the default namespace if left unspecified. | List of [NamespacedKey strings](https://jd.papermc.io/paper/1.20/org/bukkit/NamespacedKey.html) |
+| `remove-types` | | List of [GoalType](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/entity/ai/GoalType.html#enum-constant-summary) |
+| `remove-vanilla` | While you could use `remove` with the appropriate namespaced key (`minecraft:...`), the key sometimes differs from the VanillaGoal field name. This option also throws errors on invalid VanillaGoals listed - goals are often removed or renamed between minecraft versions. | List of [VanillaGoal](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/entity/ai/VanillaGoal.html#field-summary) |
+| `remove` | `magicspells` is the default namespace if left unspecified. | List of [NamespacedKey strings](https://jasperlorelai.eu/paperdocs/org/bukkit/NamespacedKey.html) |
 | `add` | List of configuration sections to configure a custom goal to be added. Each should have a `goal` to specify the custom goal to add, an optional `priority` option (Integer, `0` by default), and a `data` configuration section to pass possibly required additional data to a goal. | List of configuration sections |
 
 
@@ -75,7 +75,7 @@ Due to default values, `data` in this goal isn't required.
 | `range` | Float | `10` |
 | `chance` | Float | `100` |
 | `only-horizontal` | Boolean | `false` |
-| `type` | [Entity Type](https://jd.papermc.io/paper/1.20/org/bukkit/entity/EntityType.html#enum-constant-summary) | `player` |
+| `type` | [Entity Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary) | `player` |
 
 
 ## `path_to`:
