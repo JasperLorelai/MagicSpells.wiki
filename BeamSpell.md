@@ -32,7 +32,7 @@ A ranged mechanic that shoots in a line that travels instantly to its end destin
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
@@ -41,8 +41,8 @@ A ranged mechanic that shoots in a line that travels instantly to its end destin
 | `hit-radius` | Radius around the beam that will be collided with. | Double | `2` | `true` |
 | `max-distance` | Max distance it will travel before removal. | Double | `30` | `true` |
 | `vertical-hit-radius` | Radius of the vertical collision. | Double | `2` | `true` |
-| `vertical-rotation` | **Since Beta 13.** Rotates the beam on the vertical axis constantly. | Double | `0` | `true` |
-| `horizontal-rotation` | **Since Beta 13.** Rotates the beam on the horizontal axis constantly. | Double | `0` | `true` |
+| `vertical-rotation` | **Since 4.0 Beta 13.** Rotates the beam on the vertical axis constantly. | Double | `0` | `true` |
+| `horizontal-rotation` | **Since 4.0 Beta 13.** Rotates the beam on the horizontal axis constantly. | Double | `0` | `true` |
 | `y-offset` | Starting position of the beam according to the caster's location. (Overrides `relative-offset`) | Double | `0` | `true` |
 | `gravity` | How fast the beam falls, roughly in blocks per travelled distance. | Float | `0` | `true` |
 | `interval` | How often will it play the spell's listed effects in ticks? | Float | `1` | `true` |
