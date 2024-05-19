@@ -14,13 +14,13 @@ Plays a particle effect.
 
 # Configuration:
 
-**Since Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `particle-name` | The name of the particle that is displayed. [List of particle names.](Other-Data-Types#particle) | String |  |
 | `count` | The number of particles that are displayed in the effect. | Integer | `5` |
-| `radius` | **Since Beta 13.** Particles are only shown to players in that radius. | Integer | `50` |
+| `radius` | **Since 4.0 Beta 13.** Particles are only shown to players in that radius. | Integer | `50` |
 | `speed` | The speed of the particle | Double | `0.2` |
 | `horiz-spread` | Defines how much the particle is spread horizontally. | Double | `0.2` |
 | `vert-spread` | Defines how much the particle is spread vertically. | Double | `0.2` |
@@ -41,7 +41,7 @@ Coloring these particles requires:
 - `speed` - Used to act like values instead of RGBE, where speed acts like an exponent that makes colors brighter or dimmer. The default for this is 128.
 - `x/y/z-offset` will be used to control the color as (red, green, and blue) colors respectively. Values must be up to `1.0`. This means that the value should be `color/255`.
 
-Example below. Note that **since Beta 13**, you don't have to calculate the color as the equation will be understood and calculated by MS. You can find a [color picker here](https://g.co/kgs/fvnExM) - set the `red`, `green`, and `blue` values to the RGB color values.
+Example below. Note that **since 4.0 Beta 13**, you don't have to calculate the color as the equation will be understood and calculated by MS. You can find a [color picker here](https://g.co/kgs/fvnExM) - set the `red`, `green`, and `blue` values to the RGB color values.
 ```yml
 particle-name: entity_effect
 count: 0
@@ -64,7 +64,7 @@ Coloring these particles requires:
 
 ![Notes](https://files.jasperlorelai.eu/magicspells/images/note_particle.png "Note colors")
 
-Example below. Note that **since Beta 13**, you don't have to calculate the color as the equation will be understood and calculated by MS.
+Example below. Note that **since 4.0 Beta 13**, you don't have to calculate the color as the equation will be understood and calculated by MS.
 ```yml
 particle-name: note
 count: 0
