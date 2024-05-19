@@ -21,7 +21,7 @@ A spell that makes the player mount an entity and travels to the specified locat
 
 # Configuration:
 
-**Since Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+**Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
@@ -30,7 +30,7 @@ A spell that makes the player mount an entity and travels to the specified locat
 | `z` | The z position to travel to. | Float | `0` | `true` |
 | `interval` | Interval between traveling. | Integer | `5` | `false` |
 | `cruising-altitude` | The height the caster will fly to before flying toward the target position. | Integer | `150` | `true` |
-| `land-spell` | **Since Beta 14.** [Sub-spell](Spell-chaining#sub-spells) to cast upon landing. | String |  | `false` |
+| `land-spell` | **Since 4.0 Beta 14.** [Sub-spell](Spell-chaining#sub-spells) to cast upon landing. | String |  | `false` |
 
 
 
