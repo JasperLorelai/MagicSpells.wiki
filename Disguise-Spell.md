@@ -27,10 +27,10 @@ The buff spell doesn't have [Uses](Buff-Spell#uses).
 # Configuration:
 
 
-## Before Beta 13:
+## Before 4.0 Beta 13:
 
 > [!IMPORTANT]
-> This format may be used in Beta 13 as well, but it has been marked for removal.
+> This format may be used in 4.0 Beta 13 as well, but it has been marked for removal.
 
 | Option | Description | Default |
 |:-------|:------------|:-------:|
@@ -57,10 +57,10 @@ Disguise:
 ```
 
 
-## Since Beta 13:
+## Since 4.0 Beta 13:
 
 > [!IMPORTANT]
-> The following format was added in Beta 13. The previous may still be used, but it is marked for removal.
+> The following format was added in 4.0 Beta 13. The previous may still be used, but it is marked for removal.
 
 | Option | Description |
 |:-------|:------------|
