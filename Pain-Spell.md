@@ -30,11 +30,11 @@ Damage spell that deals direct damage to the target.
 |:-------|:------------|:----:|:-------:|
 | `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  |
 | `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
-| `damage` | How much damage should be dealt to. | Float | `4` |
+| `damage` | Defines how much damage should be dealt to. | Float | `4` |
 | `power-affects-damage` | **Since 4.0 Beta 13.** | Boolean | `true` |
-| `ignore-armor` | Whether or not the spell should ignore armor that the target is wearing, ignores resistance as well. | Boolean | `false` |
-| `check-plugins` | Checks if plugins are enabled for certain things. | Boolean | `true` |
-| `avoid-damage-modification` | Defines if the spell should avoid damage modification. | Boolean | `true` |
+| `ignore-armor` | Whether or not the spell should ignore armor that the target is wearing, ignores resistance. | Boolean | `false` |
+| `check-plugins` | Alert all plugins that this damage happened, allowing them to modify the event. | Boolean | `true` |
+| `avoid-damage-modification` | Defines if other plugins may modify the damage amount. | Boolean | `true` |
 | `try-avoiding-anticheat-plugins` | Bypasses Anti-Cheat if necessary. | Boolean | `false` |
 
 
