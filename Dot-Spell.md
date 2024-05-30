@@ -36,11 +36,14 @@ A targeted spell that deals damage over time to a specified target.
 |:-------|:------------|:----:|:-------:|
 | `delay` | Defines the delay before the first damage is dealt. | Integer | `1` |
 | `interval` | Defines the interval of each damage dealt, in server ticks. | Integer | `20` |
-| `duration` | Defines the duration of the spell, in server ticks. | Integer | `200` |
+| `duration` | Defines the spell's duration, in server ticks. | Integer | `200` |
 | `damage` | Defines the amount of damage per hit. | Float | `2` |
+| `ignore-armor` | If `true`, damage is done by directly modifying the target's health, ignoring armor and resistances. | Boolean | `false` |
+| `check-plugins` | Alert all plugins that this damage happened, allowing them to modify the event. | Boolean | `true` |
 | `power-affects-damage` | **Since 4.0 Beta 13.** | Boolean | `true` |
-| `ignore-armor` | If `true`, damage is dealt by directly modifying the target's health, ignoring armor and resistances. | Boolean | `false` |
-| `spell-damage-type` | This is a custom damage type which can be used together with the resist spell. It's very optional. | String |  |
+| `avoid-damage-modification` | Defines if other plugins may modify the damage amount. | Boolean | `true` |
+| `try-avoiding-anticheat-plugins` | Bypasses Anti-Cheat if necessary. | Boolean | `false` |
+| `spell-damage-type` | This custom damage type can be used with the Resist spell. | String |  |
 | `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
 
 
