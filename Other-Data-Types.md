@@ -15,6 +15,7 @@ Types listed here:
 - [Color](#color)
 - [ARGB Color](#argb-color)
 - [Vector](#vector)
+- [Angle](#angle)
 
 
 
@@ -212,3 +213,10 @@ vector_expanded:
   - 3
 vector_compact: [1, 4, 3]
 ```
+
+
+
+---
+# Angle:
+
+[Function](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function) starting with `~` for relative offset, or without for fixed offset.
