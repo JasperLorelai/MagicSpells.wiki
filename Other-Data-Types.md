@@ -14,8 +14,8 @@ Types listed here:
 - [Particle](#particle)
 - [Color](#color)
 - [ARGB Color](#argb-color)
-- [Vector](#vector)
 - [Angle](#angle)
+- [Vector](#vector)
 
 
 
@@ -183,6 +183,13 @@ Very similar to [Color](#color), with an additional Alpha channel specifying col
 
 
 ---
+# Angle:
+
+[Function](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function) starting with `~` for relative offset, or without for fixed offset.
+
+
+
+---
 # Vector:
 
 Defines a 3D vector (x, y, z). **Config** and **List** formats support dynamic values through [expressions](Expression#function). Formats:
@@ -213,10 +220,3 @@ vector_expanded:
   - 3
 vector_compact: [1, 4, 3]
 ```
-
-
-
----
-# Angle:
-
-[Function](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function) starting with `~` for relative offset, or without for fixed offset.
