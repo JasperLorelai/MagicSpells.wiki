@@ -39,7 +39,7 @@ For a spell effect to load successfully, it needs to have at least a defined [`p
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `delay` | Defines delay in ticks before the effect is played. | Integer | `0` | `true` |
-| `chance` | Defines the chance of the effect playing, ranging from `0, 1`. | Double |  | `true` |
+| `chance` | Defines the chance of the effect playing, ranging from `(0, 1)`. | Double |  | `true` |
 | `z-offset` | Defines offset of the effect location on the Z axis. | Double | `0` | `true` |
 | `height-offset` | Same as above, but for the Y axis. | Double | `0` | `true` |
 | `forward-offset` | Same as above, but for the X-axis. | Double | `0` | `true` |
