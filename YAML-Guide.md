@@ -91,7 +91,7 @@ string: |2
 ```
 * * You'll notice these multi-line formats put the extra newline character at the end. You can put the `-` character after the special character (and indentation if that was included) to remove it. Otherwise, it's kept as if you put `+`.
 ```yml
-folded: >-
+folded: |-
     hello
     world
 # Parses into: "hello\nworld"
