@@ -17,6 +17,8 @@ All options aren't forced to be constants but may be expressions instead - [func
 | `gravity` | Boolean |
 | `silent` | Boolean |
 | `velocity` | [Vector](Other-Data-Types#vector) |
+| `yaw` | [Angle](Other-Data-Types#angle), `~0` by default. |
+| `pitch` | [Angle](Other-Data-Types#angle), `~0` by default. |
 | `scoreboard-tags` | List of [string expressions](Expression#string) |
 | `delayed-entity-data` | [Delayed Modification](#delayed-modification) List |
 
@@ -99,7 +101,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 ## Equipment Config:
 
-[String-based magic item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String) options:
+[[Magic Item String]] options:
 - `main-hand`
 - `off-hand`
 - `helmet`
@@ -118,11 +120,11 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 | Option | Description |
 |--------|-------------|
-| `equipment` | [Drop-Chance Config](#equipment-config) |
+| `equipment` | Config section containing either of the [drop-chance options](#equipment-config) for the respective equipment slots or `body` [[Magic Item String]] option. |
 
-## Drop-Chance Config:
+## Drop-Chance Options:
 
-- Sets the `float` drop chance of specified slot's item.
+- Sets the `float` drop chance of the specified slot's item.
     * Chance of `0` will never drop.
     * Chance of `1` will always drop if killed by a player.
     * Chance greater than `1` will always drop if killed by anything.
@@ -133,6 +135,7 @@ Note that [Display Entities](#display-entities) are documented separately.
     * `chestplate-drop-chance`
     * `leggings-drop-chance`
     * `boots-drop-chance`
+    * `body-drop-chance`
 
 </details>
 
@@ -284,6 +287,16 @@ Horses have this too, but in their own section.
 
 
 <details>
+<summary><code>skeleton</code></summary>
+
+| Option | Description |
+|--------|-------------|
+| `should-burn-in-day` | Boolean |
+</details>
+
+
+
+<details>
 <summary><code>wolf</code></summary>
 
 | Option | Description | Default |
@@ -363,6 +376,7 @@ Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `size` | Integer | `0` |
+| `should-burn-in-day` | Boolean |  |
 </details>
 
 
@@ -448,6 +462,16 @@ Horses have this too, but in their own section.
 | `interaction-height` | Float |
 | `interaction-width` | Float |
 | `responsive` | Sets if this interaction entity should trigger a response when interacted with. | Boolean |
+</details>
+
+
+
+<details>
+<summary><code>zombie</code></summary>
+
+| Option | Description |
+|:-------|:------------|
+| `should-burn-in-day` | Boolean |
 </details>
 
 
