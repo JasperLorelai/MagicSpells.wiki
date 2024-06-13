@@ -42,7 +42,8 @@ The LoopSpell allows for the caster to repeatedly cast spells at either a target
 | `targeted` | If `true`, depending on `require-entity-target` and `point-blank`, the loop will target an entity or location. If `false`, spells will be cast without an entity or location target. | Boolean | `true` | `true` |
 | `point-blank` | If `true` and `require-entity-target`, the loop will target the initial location of the caster. | Boolean | `false` | `true` |
 | `stop-on-fail` | If `true`, if a spell fails to cast, the loop will stop. | Boolean | `false` | `true` |
-| `pass-targeting`| If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` | `true` |
+| `only-count-on-success` | If `true`, an iteration of the loop only counts towards `iterations` if all of the subspells in `spells` succeed. | Boolean | `false` | `true` |
+| `pass-targeting` | If `true`, the spell's can-target list will be passed down to targeted entity spells in spells when casting. | Boolean | `true` | `true` |
 | `cancel-on-death` | If `true`, dying will cancel the loop. Will always cancel if targeting a non-player entity. | Boolean | `false` | `true` |
 | `require-entity-target` | If `true`, targets an entity for the loop. | Boolean | `false` | `true` |
 | `cast-random-spell-instead` | If `true`, the loop will instead randomly cast one spell in spells each iteration. | Boolean | `false` | `true` |
