@@ -99,7 +99,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 ## Equipment Config:
 
-[String-based magic item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String) options:
+[[Magic Item String]] options:
 - `main-hand`
 - `off-hand`
 - `helmet`
