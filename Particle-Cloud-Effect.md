@@ -14,7 +14,7 @@ Creates a cloud of particles.
 
 # Configuration:
 
-**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+Extends configuration from the [[Particles Effect]]. **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
 | Option | Description | Type | Default |
 |--------|-------------|-----|---------|
