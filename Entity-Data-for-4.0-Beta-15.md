@@ -289,9 +289,9 @@ Horses have this too, but in their own section.
 <details>
 <summary><code>skeleton</code></summary>
 
-| Option | Description |
-|--------|-------------|
-| `should-burn-in-day` | Boolean |
+| Option | Description | Default |
+|:-------|:------------|:-------:|
+| `should-burn-in-day` | Boolean | `false` |
 </details>
 
 
@@ -376,7 +376,7 @@ Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `size` | Integer | `0` |
-| `should-burn-in-day` | Boolean |  |
+| `should-burn-in-day` | Boolean | `false` |
 </details>
 
 
@@ -469,9 +469,9 @@ Horses have this too, but in their own section.
 <details>
 <summary><code>zombie</code></summary>
 
-| Option | Description |
-|:-------|:------------|
-| `should-burn-in-day` | Boolean |
+| Option | Description | Default |
+|:-------|:------------|:-------:|
+| `should-burn-in-day` | Boolean | `false` |
 </details>
 
 
