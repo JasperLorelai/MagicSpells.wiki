@@ -185,7 +185,7 @@ Very similar to [Color](#color), with an additional Alpha channel specifying col
 ---
 # Angle:
 
-[Function](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function) starting with `~` for relative offset, or without for fixed offset.
+An angle value which is used for pitch and yaw. It optionally supports starting with a `~` to specify a relative angle and its value may be an [expression](Expression#function).
 
 
 
