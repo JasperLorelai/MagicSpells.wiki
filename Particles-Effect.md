@@ -28,6 +28,8 @@ Plays a particle effect.
 | `y-spread` | Y axis spread. Takes priority over `vert-spread`. | Double | `vert-spread` |
 | `z-spread` | Z axis spread. Takes priority over `horiz-spread`. | Double | `horiz-spread` |
 | `force` | Whether to send the particle to players within an extended range and encourage their client to render it regardless of settings. Normally it's within 32 blocks, with this enabled it's within 512 blocks. | Boolean | `False` |
+| `yaw` | **Since 4.0 Beta 15.** | [Angle](Other-Data-Types#angle) | `~0` |
+| `pitch` | **Since 4.0 Beta 15.** | [Angle](Other-Data-Types#angle) | `~0` |
 
 
 ## Dumb formats:
@@ -140,6 +142,13 @@ Some particles have motion. You apply it by having:
 | Option | Type | Default |
 |:-------|:----:|:-------:|
 | `shriek-delay` | Integer | `0` |
+
+
+### `entity_effect`:
+
+| Option | Type |
+|:-------|:----:|
+| `argb-color` | [ARGB color](Other-Data-Types#argb-color) |
 
 
 
