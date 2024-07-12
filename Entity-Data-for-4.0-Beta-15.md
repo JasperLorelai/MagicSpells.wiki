@@ -510,22 +510,23 @@ Horses have this too, but in their own section.
 Either in:
 
 * **Angle-axis form**:
+This form uses a `angle` which has to be defined as a [radian value](https://en.wikipedia.org/wiki/Radian) and an `axis` defined as a [3D unit vector](https://en.wikipedia.org/wiki/Unit_vector).
 
 | Option | Description |
 |--------|-------------|
-| `angle` | Float |
+| `angle` | Float (Radian) |
 | `axis` | Either a string `"x,y,z"` or a config section with those keys. |
 
 * **Quaternion form**, which accepts either a string `"x,y,z,w"`, a config section with those keys, or a list with 4 items.
 ```yml
 # Config
-...-rotation:
+right-rotation: #or left-rotation
   x: #x
   y: #y
   z: #z
   w: #w
 # List
-...-rotation:
+left-rotation: #or right-rotation
   - #x
   - #y
   - #z
