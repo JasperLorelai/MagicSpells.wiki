@@ -499,39 +499,24 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `left-rotation` | Config section with options from the [Rotation Matrix config](#rotation-matrix-config) below. |
-| `right-rotation` | Config section with options from the [Rotation Matrix config](#rotation-matrix-config) below. |
-| `translation` | Either a string `"x,y,z"` or a config section with those keys. |
-| `scale` | Either a string `"x,y,z"` or a config section with those keys. |
+| `left-rotation` | [Rotation config](#rotation-config) |
+| `right-rotation` | [Rotation config](#rotation-config) |
+| `translation` | A string `"x,y,z"` or a config section with those keys. |
+| `scale` | A string `"x,y,z"` or a config section with those keys. |
 
 
-### Rotation Matrix config:
+### Rotation config:
 
 Either in:
 
-* **Angle-axis form**:
-This form uses a `angle` which has to be defined as a [radian value](https://en.wikipedia.org/wiki/Radian) and an `axis` defined as a [3D unit vector](https://en.wikipedia.org/wiki/Unit_vector).
+* **Angle-axis form**: A config section with the following options.
+  | Option | Description |
+  |--------|-------------|
+  | `angle` | Float [Radian](https://en.wikipedia.org/wiki/Radian) |
+  | `axis` | [3D unit vector](https://en.wikipedia.org/wiki/Unit_vector); either a string `"x,y,z"` or a config section with those keys. |
 
-| Option | Description |
-|--------|-------------|
-| `angle` | Float (Radian) |
-| `axis` | Either a string `"x,y,z"` or a config section with those keys. |
+* **Quaternion form**: Accepts a string `"x,y,z,w"`, a config section with those keys, or a list with 4 items.
 
-* **Quaternion form**, which accepts either a string `"x,y,z,w"`, a config section with those keys, or a list with 4 items.
-```yml
-# Config
-right-rotation: #or left-rotation
-  x: #x
-  y: #y
-  z: #z
-  w: #w
-# List
-left-rotation: #or right-rotation
-  - #x
-  - #y
-  - #z
-  - #w
-```
 
 ## Display Specific Options:
 
