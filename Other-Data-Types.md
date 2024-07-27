@@ -2,6 +2,7 @@
 
 Types listed here:
 - [Cast Items](#cast-items)
+- [Namespaced Key](#namespaced-key)
 - [Block Data](#block-data)
 - [Attributes](#attributes)
 - [Reagents](#reagents)
@@ -26,6 +27,12 @@ Types listed here:
 * You can instead reference one of your predefined [[Magic Items]].
 * You can control what properties of Cast Items are ignored globally with [general options](General-Configuration#cast-item-configuration).
 
+
+
+---
+# Namespaced Key:
+
+This refers to [vanilla's resource location](https://minecraft.wiki/w/Resource_location).
 
 
 ---
