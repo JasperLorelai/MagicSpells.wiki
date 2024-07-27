@@ -5,7 +5,7 @@ spell-class: ".targeted.StructureSpell"
 ```
 
 > [!WARNING]
-> Introduced in 4.0 Beta 14.
+> Introduced in **4.0 Beta 14**.
 
 
 
@@ -31,7 +31,7 @@ Capable of placing Minecraft structures in the world. You can use built-in struc
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `structure-key` |  | [NamespacedKey](https://jasperlorelai.eu/paperdocs/org/bukkit/NamespacedKey.html) |  |
+| `structure-key` |  | [Namespaced Key](Other-Data-Types#namespaced-key) |  |
 | `mirror` |  | [Mirror](https://jasperlorelai.eu/paperdocs/org/bukkit/block/structure/Mirror.html#enum-constant-summary) | `0` |
 | `rotation` |  | [StructureRotation](https://jasperlorelai.eu/paperdocs/org/bukkit/block/structure/StructureRotation.html#enum-constant-summary) | `none` |
 | `palette` | The palette index of the structure to use, starting at `0`, or `-1` to pick a random palette. | Integer | `0` |
