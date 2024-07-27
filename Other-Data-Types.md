@@ -35,6 +35,7 @@ Types listed here:
 This refers to [vanilla's resource location](https://minecraft.wiki/w/Resource_location).
 
 
+
 ---
 # Block Data:
 
@@ -108,7 +109,7 @@ Case-insensitive [Spigot's potion type](https://jasperlorelai.eu/paperdocs/org/b
 ---
 # Particle:
 
-Case-insensitive [Spigot's particle name](https://jasperlorelai.eu/paperdocs/org/bukkit/Particle.html#enum-constant-summary), [Vanilla ID](https://minecraft.wiki/w/Particles#Types_of_particles), or any valid [Resource Location / Namespaced ID](https://minecraft.wiki/w/Resource_location).
+Case-insensitive [Spigot's particle name](https://jasperlorelai.eu/paperdocs/org/bukkit/Particle.html#enum-constant-summary), [Vanilla ID](https://minecraft.wiki/w/Particles#Types_of_particles), or any valid [Namespaced Key](#namespaced-key).
 
 
 
@@ -141,14 +142,14 @@ One of:
 ---
 # Block tags:
 
-It may be a [Vanilla block tag](https://minecraft.wiki/w/Tag#Blocks) with or without the `minecraft:` namespace or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`) class.
+It may be a [Vanilla block tag](https://minecraft.wiki/w/Tag#Block_tags_2) with or without the `minecraft` [namespace](#namespaced-key) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`) class.
 
 
 
 ---
 # Entity tags:
 
-It may be a [Vanilla entity type tag](https://minecraft.wiki/w/Tag#Entity_types) with or without the `minecraft:` namespace or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/io/papermc/paper/tag/EntityTags.html#field-summary) (e.g. `paper:horses_settag`) class.
+It may be a [Vanilla entity type tag](https://minecraft.wiki/w/Tag#Entity_type_tags_2) with or without the `minecraft` [namespace](#namespaced-key) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/io/papermc/paper/tag/EntityTags.html#field-summary) (e.g. `paper:horses_settag`) class.
 
 
 
