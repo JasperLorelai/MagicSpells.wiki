@@ -19,7 +19,7 @@ recipes:
 | `group` | A string. This can be used to group recipes in the Recipe Book. For example, all dye recipes are grouped. |
 | `result` | [[Magic Item String]] or [[Magic Item Config]] |
 | `quantity` | Quantity of the result. |
-| `namespace-key` | This key is a string which makes the recipe unique from all other recipes. It has to be lowercase. |
+| `namespace-key` | This [namespaced key](Other-Data-Types#namespaced-key) makes the recipe unique from all other recipes. You can only specify the key as the namespace is always `magicspells`. |
 
 
 ## Recipe types:
