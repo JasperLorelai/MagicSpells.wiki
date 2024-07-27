@@ -18,7 +18,7 @@ Shows a message on the boss bar.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `namespace-key` | Defines boss bar [namespaced key](Other-Data-Types#namespaced-key) to allow for multiple bars to be present at a time. | String |  |
+| `namespace-key` | Defines boss bar [namespaced key](Other-Data-Types#namespaced-key) to allow for multiple bars to be present at a time. You can only specify the key as the namespace is always `magicspells`. | String |  |
 | `title` | Title of the boss bar. | [Rich Text](Expression#rich-text) |  |
 | `remove` | If true, instead remove the boss bar associated with the namespace key. | Boolean | `false` |
 | `visible` | Defines if the boss bar is visible. | Boolean | `true` |
