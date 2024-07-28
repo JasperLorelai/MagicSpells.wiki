@@ -27,9 +27,9 @@ This effect creates a swirling tornado of particles.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `tornadoParticle` | Tornado particle. | [Particle](Other-Data-Types#particle) | `"flame"` |
+| `tornadoParticle` | Tornado particle. | [Particle](Registry#particle) | `"flame"` |
 | `sphereColor` | Tornado color. | [Color](Effectlib-Effect#color) |  |
-| `cloudParticle` | Particle of the cloud. | [Particle](Other-Data-Types#particle) | `"cloud"` |
+| `cloudParticle` | Particle of the cloud. | [Particle](Registry#particle) | `"cloud"` |
 | `cloudColor` | Color of the cloud. | [Color](Effectlib-Effect#color) |  |
 | `cloudSpeed` |  | Float | `0` |
 | `cloudSize` | Size of the cloud. | Float | `2.5` |
