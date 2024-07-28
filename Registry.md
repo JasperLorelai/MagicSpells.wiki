@@ -2,7 +2,7 @@
 
 A registry of Minecraft objects (particles, potion effects, mob variants, etc.) that may be retrieved by a [Namespaced Key](https://minecraft.wiki/w/Resource_location) or by other sets of listed values.
 
-- Registries that are not data-driven only support linked or listed vanilla values.
+- Registries that are not data-driven only support linked or listed vanilla values. **Note that the `minecraft` namespace is optional (e.g. `minecraft:cat` -> `cat`).**
 
 | Data-driven |
 |:-----------:|
@@ -13,18 +13,6 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 | Data-driven |
 |:-----------:|
 | ✅ since **X.Y.Z** version. |
-
-
-
----
-# Table Of Contents:
-
-Listed here:
-- [Entity Type](#entity-type)
-- [Potion Effect Type](#potion-effect-type)
-- [Particle](#particle)
-- [Block Tags](#block-tags)
-- [Entity Tags](#entity-tags)
 
 
 
@@ -68,7 +56,7 @@ Case-insensitive [Spigot's particle type](https://jasperlorelai.eu/paperdocs/org
 |:-----------:|
 | ✅ |
 
-A [Namespaced Key](https://minecraft.wiki/w/Resource_location) where in vanilla the provided values are [Vanilla block tag](https://minecraft.wiki/w/Tag#Block_tags_2) with or without the `minecraft` namespace, or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`) class.
+In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Tag#Block_tags_2) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`) class.
 
 
 
@@ -79,4 +67,69 @@ A [Namespaced Key](https://minecraft.wiki/w/Resource_location) where in vanilla 
 |:-----------:|
 | ✅ |
 
-A [Namespaced Key](https://minecraft.wiki/w/Resource_location) where in vanilla the provided values are [Vanilla entity type tags](https://minecraft.wiki/w/Tag#Entity_type_tags_2) with or without the `minecraft` namespace, or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/io/papermc/paper/tag/EntityTags.html#field-summary) (e.g. `paper:horses_settag`) class.
+In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/Tag#Entity_type_tags_2) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/io/papermc/paper/tag/EntityTags.html#field-summary) (e.g. `paper:horses_settag`) class.
+
+
+
+---
+## Cat Variants:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/DV).
+
+
+
+---
+## Frog Variants:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Frog Variants](https://minecraft.wiki/w/Frog/DV).
+
+
+
+---
+## Wolf Variants:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf#Variants).
+
+
+
+---
+## Villager Types:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Villager/DV).
+
+
+
+---
+## Villager Professions:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/DV2).
+
+<!--suppress HtmlDeprecatedAttribute -->
+<div align="center">
+    <hr>
+    <h2><i>Magic without writing Java</i></h2>
+    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
+    <br>
+    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
+    <hr>
+</div>
