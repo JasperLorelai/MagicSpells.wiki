@@ -7,13 +7,6 @@
 
 
 ---
-# Namespaced Key:
-
-This refers to [vanilla's resource location](https://minecraft.wiki/w/Resource_location).
-
-
-
----
 # Block Data:
 
 Block data is a pair of [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) and its possible [block states](https://minecraft.wiki/w/Block_states). The material part is case insensitive, meaning it could be lowercase. Format:
