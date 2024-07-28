@@ -36,8 +36,8 @@ Options:
 |:-------|:------------|:----:|
 | `remove-all` |  | Boolean, `false` by default |
 | `remove-types` | | List of [GoalType](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/entity/ai/GoalType.html#enum-constant-summary) |
-| `remove-vanilla` | While you could use `remove` with the appropriate [namespaced key](Other-Data-Types#namespaced-key) (`minecraft:...`), the key sometimes differs from the VanillaGoal field name. This option also throws errors on invalid VanillaGoals listed - goals are often removed or renamed between minecraft versions. | List of [VanillaGoal](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/entity/ai/VanillaGoal.html#field-summary) |
-| `remove` | `magicspells` is the default namespace if left unspecified. | List of [Namespaced Keys](Other-Data-Types#namespaced-key) |
+| `remove-vanilla` | While you could use `remove` with the appropriate [namespaced key](https://minecraft.wiki/w/Resource_location) (`minecraft:...`), the key sometimes differs from the VanillaGoal field name. This option also throws errors on invalid VanillaGoals listed - goals are often removed or renamed between minecraft versions. | List of [VanillaGoal](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/entity/ai/VanillaGoal.html#field-summary) |
+| `remove` | `magicspells` is the default namespace if left unspecified. | List of [Namespaced Keys](https://minecraft.wiki/w/Resource_location) |
 | `add` | List of configuration sections to configure a custom goal to be added. Each should have a `goal` to specify the custom goal to add, an optional `priority` option (Integer, `0` by default), and a `data` configuration section to pass possibly required additional data to a goal. | List of configuration sections |
 
 
