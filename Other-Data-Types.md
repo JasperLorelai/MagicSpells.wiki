@@ -7,12 +7,7 @@ Types listed here:
 - [Attributes](#attributes)
 - [Reagents](#reagents)
 - [Boolean State](#boolean-state)
-- [Entity Type](#entity-type)
-- [Potion Effect Type](#potion-effect-type)
 - [Projectile Types](#projectile-types)
-- [Block Tags](#block-tags)
-- [Entity Tags](#entity-tags)
-- [Particle](#particle)
 - [Color](#color)
 - [ARGB Color](#argb-color)
 - [Angle](#angle)
@@ -74,7 +69,7 @@ attributes:
 ---
 # Reagents:
 
-* Costs represent a string list of reagents of the spell.
+* Costs represent a string list of spell reagents.
 * Follows format: `<type> <data>`
 * `type` can be: `health`, `mana`, `hunger`, `experience`, `levels`, `variable`, `durability`, or `money` (if Vault plugin is present).
 * `data` for all types should be the quantity required (double value, 1 by default), except for `variable`, which should be the variable name before quantity. (e.g. `variable varName 10`)
@@ -89,27 +84,6 @@ A boolean state may either be exclusively on, exclusively off, or toggling betwe
 - **on**: `on`, `yes`, `true`, `enable`, or `enabled`
 - **off**: `off`, `no`, `false`, `disable`, or `disabled`
 - **toggle**: `toggle`, or `switch`
-
-
-
----
-# Entity Type:
-
-[Spigot's entity type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary) or [Vanilla entity resource location](https://minecraft.wiki/w/Java_Edition_data_values#Entities) entity type. It's case-insensitive and underscores are optional - words can be connected.
-
-
-
----
-# Potion Effect Type:
-
-Case-insensitive [Spigot's potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary) or [Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values#Effects).
-
-
-
----
-# Particle:
-
-Case-insensitive [Spigot's particle name](https://jasperlorelai.eu/paperdocs/org/bukkit/Particle.html#enum-constant-summary), [Vanilla ID](https://minecraft.wiki/w/Particles#Types_of_particles), or any valid [Namespaced Key](#namespaced-key).
 
 
 
@@ -140,27 +114,13 @@ One of:
 
 
 ---
-# Block tags:
-
-It may be a [Vanilla block tag](https://minecraft.wiki/w/Tag#Block_tags_2) with or without the `minecraft` [namespace](#namespaced-key) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`) class.
-
-
-
----
-# Entity tags:
-
-It may be a [Vanilla entity type tag](https://minecraft.wiki/w/Tag#Entity_type_tags_2) with or without the `minecraft` [namespace](#namespaced-key) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/io/papermc/paper/tag/EntityTags.html#field-summary) (e.g. `paper:horses_settag`) class.
-
-
-
----
 # Color:
 
 You can find a [color picker tool here](https://g.co/kgs/fvnExM). May be in formats:
 
 ## String:
 
-Hex number, from `000000` to `ffffff` (Red, Green, Blue). May be optionally prefixed with `#`.
+Hex number, from `000000` to `ffffff` (Red, Green, Blue). It may be optionally prefixed with `#`.
 ```yml
 color_1: c0ffee
 # Must be in quotes if it starts with # because it'll otherwise be a YAML comment.
@@ -185,7 +145,7 @@ color:
 # ARGB Color:
 
 Very similar to [Color](#color), with an additional Alpha channel specifying color opacity. Add it to the existing Color format like so:
-- String: Two hexadecimal digits before the "RGB" section of a color. (E.g. `#c0ffee` -> `#ffc0ffee`, where `ff` is `255` decimal, or `100%` opacity)
+- String: Two hexadecimal digits before a color's "RGB" section (e.g. `#c0ffee` -> `#ffc0ffee`, where `ff` is `255` decimal, or `100%` opacity).
 - Config: Additional `alpha` value in range `[0, 255]` which equates to `0-100%`.
 
 
@@ -193,7 +153,7 @@ Very similar to [Color](#color), with an additional Alpha channel specifying col
 ---
 # Angle:
 
-An angle value which is used for pitch and yaw. It optionally supports starting with a `~` to specify a relative angle and its value may be an [expression](Expression#function).
+Represents a decimal angle value used for pitch and yaw. It optionally supports starting with a `~` to specify a relative angle and its value may be an [expression](Expression#function).
 
 
 
