@@ -27,9 +27,9 @@ This effect creates a model of an atom with a nucleus and one or more orbitals.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `particleNucleus` | The name of the particle that is displayed in the nucleus. | [Particle](Other-Data-Types#particle) |`"drip_water"` |
+| `particleNucleus` | The name of the particle that is displayed in the nucleus. | [Particle](Registry#particle) |`"drip_water"` |
 | `colorNucleus` | The color of the particle that is displayed in the nucleus if the particle can be colored. | [Color](Effectlib-Effect#color) |  |
-| `particleOrbital` | The name of the particle that is displayed in the orbital. | [Particle](Other-Data-Types#particle) |`"drip_lava"` |
+| `particleOrbital` | The name of the particle that is displayed in the orbital. | [Particle](Registry#particle) |`"drip_lava"` |
 | `colorOrbital` | The color of the particle that is displayed in the orbital if the particle can be colored. | [Color](Effectlib-Effect#color) |  |
 | `radius` | The radius of the atom. | Double | `3` |
 | `radiusNucleus` | The radius of the nucleus as a fraction of the atom-radius. | Float | `0.2` |
