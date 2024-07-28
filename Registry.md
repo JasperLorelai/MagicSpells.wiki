@@ -124,9 +124,11 @@ In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Vil
 
 In Vanilla the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/DV2).
 
+
+
+---
 <!--suppress HtmlDeprecatedAttribute -->
 <div align="center">
-    <hr>
     <h2><i>Magic without writing Java</i></h2>
     <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
     <br>
