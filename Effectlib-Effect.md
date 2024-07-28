@@ -42,7 +42,7 @@ sphere:
 | `type`| May be: `delayed`, `instant`, and `repeating`.<br>`delayed` effects are delayed once based on the interval of time specified in the `delay` option.<br>`instant` effects are played once instantly.<br>`repeating` effects are played instantly several times based on the interval of time specified in the `period` option and the number of times specified in the `iterations` option.| String | Varies by effect |
 | `period` | How many ticks are in between each iteration. | Integer | `1` |
 | `iterations` | How many times the effect is played. | Integer | `0` |
-| `particle` | The name of the particle that is displayed. | [Particle](Other-Data-Types#particle) | `"spell_mob"` |
+| `particle` | The name of the particle that is displayed. | [Particle](Registry#particle) | `"spell_mob"` |
 | `speed` | The speed of the particle. | Float | `0` |
 | `color` |  | [Color](#color) | `000000` |
 | `asynchronous` | Generally this shouldn't be changed unless you want to make an async effect synchronous. `TurnEffect` & `JumpEffect` do not support this. | Boolean | `true` |
