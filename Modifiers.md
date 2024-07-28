@@ -1,4 +1,4 @@
-# Modifiers:
+# Description:
 
 Modifiers allow an action to take place when a condition is met upon a spell being cast. For example, spells can require a condition to pass to be cast successfully.
 
@@ -6,7 +6,7 @@ Modifiers allow an action to take place when a condition is met upon a spell bei
 
 
 
-## Configuration:
+# Configuration:
 
 There are two types of modifier configurations:
 * Single - Action done based on one condition.
@@ -34,7 +34,7 @@ Some conditions do not have a dualistic sibling (e.g. night and day), an inverte
 
 
 
-## Conditions:
+# Conditions:
 
 Some conditions don't require a condition variable. If they do it will be specified throughout this documentation as  "**ConditionVar**".
 
@@ -52,7 +52,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `biome` | Passes if the entity is in the biome. | `biome_1,biome_2,...` ([biome list](https://jasperlorelai.eu/paperdocs/org/bukkit/block/Biome.html#enum-constant-summary)) | `true` | `true` |
 | `beneficial` | Passes if the spell was marked as a beneficial spell. |  | `true` | `true` |
 | `blocking` | Passes if the player is blocking with a shield. |   | `true` | `false` |
-| `blocktag` | **Since 4.0 Beta 14.** Passes if the checked block has at least one block tag. | [Block tags](Other-Data-Types#block-tags) separated by `,`. | `false` | `true` |
+| `blocktag` | **Since 4.0 Beta 14.** Passes if the checked block has at least one block tag. | [Block tags](Registry#block-tags) separated by `,`. | `false` | `true` |
 | `buffactive` | Passes if an entity has an active buff spell. | Internal name of a buff spell. | `true` | `false` |
 | `buildable` | **Since 4.0 Beta 14.** Passes if this block is solid. Determined by Minecraft, typically a block a player can use to place a new block to build things. An example of a non buildable block would be: liquids, flowers, or fire. |  | `false` | `true` |
 | `burnable` | **Since 4.0 Beta 14.** Passes if this block is a block that fire can destroy. |  | `false` | `true` |
@@ -72,8 +72,8 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `distance` | Calculates the block distance between the entity and the targeted entity/location. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `durability` | Valid slots: `helm`, `helmet`, `chestplate`, `leggings`, `boots`, `offhand`, `hand`, `mainhand`. | <code>[slot][[operator]](#operator)[number],[slot][[operator]](#operator)[number]...</code> | `true` | `false` |
 | `elevation` | The entity's Y level. | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
-| `entitytype` | If the entity's type matches **ConditionVar** (or if it's a list then at least one element in the list). | `player`, `monster`, `animal`, or an [entity type](Other-Data-Types#entity-type). | `true` | `false` |
-| `entitytypetag` | **Since 4.0 Beta 14.** Passes if the checked entity has at least one entity type tag. | [Entity type tags](Other-Data-Types#entity-tags) separated by `,`. | `true` | `false` |
+| `entitytype` | If the entity's type matches **ConditionVar** (or if it's a list then at least one element in the list). | `player`, `monster`, `animal`, or an [entity type](Registry#entity-type). | `true` | `false` |
+| `entitytypetag` | **Since 4.0 Beta 14.** Passes if the checked entity has at least one entity type tag. | [Entity type tags](Registry#entity-tags) separated by `,`. | `true` | `false` |
 | `facing` | If the entity is facing one of the valid directions specified. | `south`, `west`, `north`, or `east`. | `true` | `true` |
 | `falling` | If the entity is falling. |  | `true` | `false` |
 | `fixedpose` | **Since 4.0 Beta 14.** Passes if the target has a fixed pose. | | `true` | `false` |
@@ -136,14 +136,14 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `playercount` | Checks the server's player count. | <code>[[operator]](#operator)[number]</code> | `false` (not needed) | `false` (not needed) |
 | `playeronline` | Passes if an online player's username matches the **ConditionVar**. | In Description | `false` (not needed) | `false` (not needed) |
 | `pluginenabled` | Passes if a presently enabled plugin's name matches **ConditionVar**. | In Description | `false` (not needed) | `false` (not needed) |
-| `potioneffect` | Passes if the entity has an active potion effect that matches. | [`effectType`](Other-Data-Types#potion-effect-type) or `effectType:potency`<br>**Since 4.0 Beta 13** potion type and potency can be separated by an [operator for comparison](#operator). | `true` | `false` |
+| `potioneffect` | Passes if the entity has an active potion effect that matches. | [`effectType`](Registry#potion-effect-type) or `effectType:potency`<br>**Since 4.0 Beta 13** potion type and potency can be separated by an [operator for comparison](#operator). | `true` | `false` |
 | `power` | Checks the spell's power. | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
 | `pulseractive` | **Since 4.0 Beta 14.** Checks how many pulsers the target has. Operator and value are optional. | <code>pulserName[[operator]](#operator)[amount]</code> | `true` | `false` |
 | `raining` | Passes if it's raining at the entity's location or targeted location. |  | `true` | `true` |
 | `receivingredstone` | Checks the targeted location's redstone signal of power. | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
 | `replaceable` | **Since 4.0 Beta 14.** Passes if this block is replaceable. Determined by Minecraft, representing a block that is not AIR that you can still place a new block at, such as flowers. |  | `false` | `true` |
 | `richerthan` | Passes if the player is richer than the targeted player. |  | `true` | `false` |
-| `riding` | Passes if the entity is riding the entity type specified. | [Entity Type](Other-Data-Types#entity-type) | `true` | `false` |
+| `riding` | Passes if the entity is riding the entity type specified. | [Entity Type](Registry#entity-type) | `true` | `false` |
 | `riptiding` | Passes if the entity is in the Riptide animation. |  | `true` | `false` |
 | `roof` | Passes if the entity has a block, that isn't air, above them. You can specify a height to check for in **ConditionVar**, the default is 10. | In Description | `true` | `true` |
 | `rotation` | Check's player's yaw (but supports negative degrees). | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
@@ -160,7 +160,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `sprinting` | Passes if the player is sprinting. |  | `true` | `false` |
 | `storm` | Passes if there's a storm at the entity's location or the targeted location. |  | `true` | `true` |
 | `swimming` | Passes if the player is swimming. |  | `true` | `false` |
-| `targeting` | Passes if the spell is targeting an entity type that matches at least one element of **ConditionVar**. | `caster` or an [entity type](Other-Data-Types#entity-type). One type or multiple separated by a comma, with no space after. If nothing is specified it will assume that all types are allowed. | `true` | `false` |
+| `targeting` | Passes if the spell is targeting an entity type that matches at least one element of **ConditionVar**. | `caster` or an [entity type](Registry#entity-type). One type or multiple separated by a comma, with no space after. If nothing is specified it will assume that all types are allowed. | `true` | `false` |
 | `targetmaxhealth` | Checks the targeted entity's max health. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `testforblock` | Passes if the location specified has the specified block. | `world,x,y,z=block`<br>`block` supports [block data](Other-Data-Types#block-data) | `false` (not needed) | `false` (not needed) |
 | `thundering` | Passes if the weather is currently "thunder" at the entity's location or the targeted location. |  | `true` | `true` |
@@ -186,7 +186,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 
 
 
-### Operator:
+## Operator:
 
 When `[operator]` is mentioned in the **ConditionVar**, the following operators have to be specified:
 - Equals: `=` or `:`
@@ -195,7 +195,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 
 
 
-## Actions:
+# Actions:
 
 **Since 4.0 Beta 13** some of these actions support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
 
