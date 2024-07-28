@@ -29,8 +29,8 @@ This effect creates a shiny disco ball in the sky.
 |:-------|:------------|:----:|:-------:|
 | `sphereRadius` | Radius of the sphere. | Float | `0.6` |
 | `max` | Max sizes of the lines. | Integer | `15` |
-| `sphereParticle` | Particle of the sphere. | [Particle](Other-Data-Types#particle) | `"flame"` |
-| `lineParticle` | Particle of the lines. | [Particle](Other-Data-Types#particle) | `"redstone"` |
+| `sphereParticle` | Particle of the sphere. | [Particle](Registry#particle) | `"flame"` |
+| `lineParticle` | Particle of the lines. | [Particle](Registry#particle) | `"redstone"` |
 | `sphereColor` | Color of the sphere. | [Color](Effectlib-Effect#color) |  |
 | `lineColor` | Color of the lines. | [Color](Effectlib-Effect#color) |  |
 | `maxLines` | Max number of lines. | Integer | `7` |
