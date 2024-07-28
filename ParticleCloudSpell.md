@@ -29,7 +29,7 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `custom-name` | Name that displays above the cloud. | [Rich Text](Expression#rich-text) |  | `true` |
-| **Before 4.0 Beta 13**: `particle-name`<br>**Since 4.0 Beta 13**: `particle` | [Particle](Other-Data-Types#particle) used to make the cloud. | String | `"explosion_normal"` | `true` |
+| **Before 4.0 Beta 13**: `particle-name`<br>**Since 4.0 Beta 13**: `particle` | [Particle](Registry#particle) used to make the cloud. | String | `"explosion_normal"` | `true` |
 | `material` | [Block Data](Other-Data-Types#block-data) for particles that use it. | String |  | `true` |
 | `size` | Redstone size. | Float | `1` | `true` |
 | `dust-color` | Redstone color. | [Color](Other-Data-Types#color) | `"#FF0000"` | `true` |
@@ -44,7 +44,7 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 | `use-gravity` | Should the cloud use gravity? | Boolean | `false` | `true` |
 | `can-target-entities` | Should the cloud target entities? | Boolean | `true` | `true` |
 | `can-target-location` | Should the cloud target location? | Boolean | `true` | `true` |
-| `potion-effects` | String list of potion effects, each following the format: `potion duration amplifier ambient particles icon`.<br>- `potion`: [potion type](Other-Data-Types#potion-effect-type)<br>- `duration`: integer defining server tick duration<br>- `amplifier`: integer<br>- `ambient`: boolean<br>- `particles`: boolean<br>- `icon`: boolean | String List |  | `false` |
+| `potion-effects` | String list of potion effects, each following the format: `potion duration amplifier ambient particles icon`.<br>- `potion`: [potion type](Registry#potion-effect-type)<br>- `duration`: integer defining server tick duration<br>- `amplifier`: integer<br>- `ambient`: boolean<br>- `particles`: boolean<br>- `icon`: boolean | String List |  | `false` |
 
 
 
