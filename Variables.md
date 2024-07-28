@@ -36,7 +36,7 @@ variables:
 | `title` | Defines the title of the boss bar. | String |  |
 | `style` | Defines the [boss bar style](https://jasperlorelai.eu/paperdocs/org/bukkit/boss/BarStyle.html#enum-constant-summary). | String | `"solid"` |
 | `color` | Defines the [boss bar color](https://jasperlorelai.eu/paperdocs/org/bukkit/boss/BarColor.html#enum-constant-summary). | String | `"purple"` |
-| `namespace-key` | Defines the [namespaced key](Other-Data-Types#namespaced-key) of this boss bar, with the default `magicspells` namespace. If this is unique, this boss bar will display separately. | String | `"ms_variable"` |
+| `namespace-key` | Defines the [namespaced key](https://minecraft.wiki/w/Resource_location) of this boss bar, with the default `magicspells` namespace. If this is unique, this boss bar will display separately. | String | `"ms_variable"` |
 
 
 ## Meta variables:
