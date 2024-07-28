@@ -1,21 +1,3 @@
-# Table Of Contents:
-
-Types listed here:
-- [Cast Items](#cast-items)
-- [Namespaced Key](#namespaced-key)
-- [Block Data](#block-data)
-- [Attributes](#attributes)
-- [Reagents](#reagents)
-- [Boolean State](#boolean-state)
-- [Projectile Types](#projectile-types)
-- [Color](#color)
-- [ARGB Color](#argb-color)
-- [Angle](#angle)
-- [Vector](#vector)
-
-
-
----
 # Cast Items:
 
 * Cast items are defined the same as a [[Magic Item String]].
