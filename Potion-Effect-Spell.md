@@ -63,46 +63,4 @@ Potion:
 
 ### Variant 2:
 
-**Since 4.0 Beta 12** you can alternatively provide a list of potion effects. They can either be listed in:
-
-#### String form:
-
-This form does not support **Beta 13's** dynamic values (expressions).
-```
-<effect> <duration> <strength> <ambient> <hidden> <icon>
-```
-Where:
-- `effect` is the [potion effect](Registry#potion-effect-type)
-- `duration` should be an integer number defining duration in server ticks
-- `ambient` should be a boolean
-- `hidden` should be a boolean
-- `icon` should be a boolean
- 
-Example:
-```yml
-test:
-  spell-class: ".targeted.PotionEffectSpell"
-  potion-effects:
-    #- <effect> <duration> <strength> <ambient> <hidden> <icon>
-    - speed 100 4 false false true
-```
-
-
-#### Config form:
-
-Similarly, you can list a config section, compact or not, supporting multiple potion effects. **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
-
-```yml
-test:
-  spell-class: ".targeted.PotionEffectSpell"
-  potion-effects:
-    # Flow style section
-    - {type: speed, duration: 100, strength: 4, ambient: false, hidden: false, icon: true}
-    # Block style section
-    - type: speed
-      duration: 100
-      strength: 4
-      ambient: false
-      hidden: false
-      icon: true
-```
+**Since 4.0 Beta 12** you can alternatively provide a [[Potion Effect List]].
