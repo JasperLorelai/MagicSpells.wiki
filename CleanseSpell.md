@@ -26,7 +26,7 @@ Removes debuffs/buffs and Spells like buffs, stuns, etc.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `remove` | List of spells or [status effects](Other-Data-Types#potion-effect-type) to remove. | String List | `[fire, hunger, poison, wither]` |
+| `remove` | List of spells or [status effects](Registry#potion-effect-type) to remove. | String List | `[fire, hunger, poison, wither]` |
 
 
 ## Spell Cleansers:
