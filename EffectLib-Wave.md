@@ -27,8 +27,8 @@ This effect creates a wavy horizontal plane.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `mainParticle` |  | [Particle](Other-Data-Types#particle) | `"drip_water"` |
-| `cloudParticle` |  | [Particle](Other-Data-Types#particle) | `"cloud"` |
+| `mainParticle` |  | [Particle](Registry#particle) | `"drip_water"` |
+| `cloudParticle` |  | [Particle](Registry#particle) | `"cloud"` |
 | `cloudColor` |  | [Color](Effectlib-Effect#color) |  |
 | `velocity` | Velocity of the wave. Format: `x,y,z`. | String |  |
 | `particlesFront` | Amount of particles forming the tube. | Integer | `10` |
