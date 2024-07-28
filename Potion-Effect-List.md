@@ -1,4 +1,4 @@
-# Config:
+# Value Types:
 
 | Value | Type |
 |:-----:|:----:|
