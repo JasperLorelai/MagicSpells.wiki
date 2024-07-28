@@ -27,12 +27,12 @@ This effect creates a puffy cloud.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `cloudParticle` | The particle that is displayed for the cloud. | [Particle](Other-Data-Types#particle) | `"cloud"` |
+| `cloudParticle` | The particle that is displayed for the cloud. | [Particle](Registry#particle) | `"cloud"` |
 | `cloudColor` | The color of the particle used for `cloudParticle`. | [Color](#color) |  |
 | `cloudSpeed` | The speed of the cloud particles. | Float | `0` |
 | `cloudParticles` | The number of particles that are displayed for the cloud. | Integer | `50` |
 | `cloudSize` | The size of the cloud in blocks. | Float | `0.7` |
-| `mainParticle` | The particle that is displayed for the precipitation. | [Particle](Other-Data-Types#particle) | `"water_drip"` |
+| `mainParticle` | The particle that is displayed for the precipitation. | [Particle](Registry#particle) | `"water_drip"` |
 | `mainParticles` | The number of particles that are displayed for the precipitation. | Integer | `15` |
 | `particleRadius` | The radius of the precipitation particles. | Float | `cloudSize - 0.1` |
 | `yOffset` | Offset of the effect from the location on the y-axis. | Double | `0.8` |
