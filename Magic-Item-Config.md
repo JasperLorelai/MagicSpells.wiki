@@ -73,7 +73,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `false` |
 | `repair-cost` | The item's repair cost. | Integer | `0` |
 | `unbreakable` | Whether the item is unbreakable. | Boolean | `false` |
-| `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | List |  |
+| `attributes` |  | [[Attributes]] |  |
 | `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String |  |
 
 ## Items with Durability:
