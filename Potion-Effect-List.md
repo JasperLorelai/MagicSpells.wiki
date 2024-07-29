@@ -16,7 +16,7 @@
 This form does not support **Beta 13's** dynamic values (expressions).
 ```yml
 potion-effects:
-  #- <effect> <duration> <strength> <ambient> <hidden> <icon>
+  #- <effect> <duration> <strength> <hidden> <ambient> <icon>
   - speed 100 4 false false true
 ```
 
