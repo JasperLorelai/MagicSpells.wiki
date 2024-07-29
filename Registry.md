@@ -127,6 +127,17 @@ In Vanilla the provided values are [Villager Professions](https://minecraft.wiki
 
 
 ---
+Banner Patterns:
+
+| Data-driven |
+|:-----------:|
+| ✅ since `4.0 Beta 16` |
+
+In Vanilla the provided values are [Banner Pattern](https://minecraft.wiki/w/Banner/Patterns) "codes" or "resource locations".
+
+
+
+---
 <!--suppress HtmlDeprecatedAttribute -->
 <div align="center">
     <h2><i>Magic without writing Java</i></h2>
