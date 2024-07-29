@@ -30,7 +30,7 @@
 | `pages` | A list of strings representing the pages of the book. Line breaks can be represented with `\n`, `<br>`, or `<newline>`. | [Formatted Text](Expression#formatted-text) List | `written_book{pages=["Page 1:\n\nparagraph 1<br><br>paragraph 2<br><br>paragraph 3", "Page 2"]}` |
 | `enchants` | [Enchantments](Registry#enchantments) of the item and their level. | `enchant: level` | `stone_sword{enchants:{ fire_aspect:1, smite:2, sharpness:3 }}` |
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
-| `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | String list | |
+| `attributes` |  | [[Attributes]] | |
 | `lore` | Lore of the item. | [Formatted Text](Expression#formatted-text) List | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
 | `patterns` | A list of strings representing banner patterns - <code>[(pattern)](Registry#banner-patterns) [(color)](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary)</code>. | String list | |
 | `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
