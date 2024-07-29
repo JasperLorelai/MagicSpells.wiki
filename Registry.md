@@ -127,7 +127,7 @@ In Vanilla the provided values are [Villager Professions](https://minecraft.wiki
 
 
 ---
-Banner Patterns:
+## Banner Patterns:
 
 | Data-driven |
 |:-----------:|
