@@ -236,7 +236,7 @@ magic-items:
 
 | Option | Description |
 |:-------|:------------|
-| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](https://jasperlorelai.eu/paperdocs/org/bukkit/block/banner/PatternType.html#enum-constant-summary) for valid banner patterns, and [here](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) for valid dye colors. Shorthand banner pattern identifiers are also supported, as listed [here](https://minecraft.gamepedia.com/Banner/Patterns), under the section "Code". |
+| `patterns` | A list of strings representing banner patterns - <code>[(pattern)](Registry#banner-patterns) [(color)](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary)</code>. |
 
 
 ```yml
