@@ -14,7 +14,7 @@ This spell can be cast by/on all living entities.
 
 # Description:
 
-This spell disguises the entity disguise as another entity. This spell requires [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) which also requires [ProtocolLib](https://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/).
+This spell disguises the entity disguise as another entity. This spell requires [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) which also requires ~~[ProtocolLib](https://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/)~~ ([`PacketEvents`](https://github.com/retrooper/packetevents) since `4.0 Beta 16`).
 
 
 
