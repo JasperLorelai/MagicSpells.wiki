@@ -24,24 +24,6 @@ block_with_state: "quartz_stairs[waterlogged=true]"
 
 
 ---
-# Attributes:
-
-* A list of strings representing attribute modifications.
-* Format: `<attribute> <value> [operation]`.
-* Attributes can be any case and are as listed [here](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/Attribute.html#enum-constant-summary).
-* Operations can also be any case, are as listed [here](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/AttributeModifier.Operation.html#enum-constant-summary), and are by default `add_number`.
-* When defined on [[Magic Items]], you can also add a [`[slot]`](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/EquipmentSlot.html#enum-constant-summary) after `[operation]`, which by default applies the attribute modifier to all slot types.
-
-## Example:
-
-```yml
-attributes:
-    - generic_movement_speed 1 add_number
-```
-
-
-
----
 # Reagents:
 
 * Costs represent a string list of spell reagents.
