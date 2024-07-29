@@ -32,7 +32,7 @@
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
 | `attributes` | A list of strings representing [attribute modification](Other-Data-Types#attributes). | String list | |
 | `lore` | Lore of the item. | [Formatted Text](Expression#formatted-text) List | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
-| `patterns` | A list of strings representing banner patterns. Format: `<banner pattern> <dye color>`. Click [here](Registry#banner-patterns) for valid banner patterns, and [here](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) for valid dye colors. | String list | |
+| `patterns` | A list of strings representing banner patterns - <code>[(pattern)](Registry#banner-patterns) [(color)](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary)</code>. | String list | |
 | `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
 | `blacklisted-attributes` | Documented [here](Magic-Items#blacklisted-attributes). | String list | |
 | `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String | `stone_sword{block-data: [state_1=value, state_2=value, ...]}` |
