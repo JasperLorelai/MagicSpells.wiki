@@ -28,7 +28,7 @@ You can edit the entity's attributes using this spell.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `attributes` | [Attribute list](Other-Data-Types#attributes) | String List |  | `false` |
+| `attributes` |  | [[Attributes]] |  | `false` |
 | `toggle` | Toggles the applied modification. | Boolean | `false` | `true` |
 
 
