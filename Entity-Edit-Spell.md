@@ -29,7 +29,10 @@ You can edit the entity's attributes using this spell.
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `attributes` |  | [[Attributes]] |  | `false` |
+| `force` | **Since 4.0 Beta 16.** When enabled, attribute types not normally present on an entity are forcefully registered, allowing normally incompatible modifiers to be applied. Any attributes added this way will use the attribute's default base value. | Boolean | `false` | `true` |
+| `remove` | **Since 4.0 Beta 16.** Removes attributes instead of applying them when enabled. | Boolean | `false` | `true` |
 | `toggle` | Toggles the applied modification. | Boolean | `false` | `true` |
+| `permanent` | **Since 4.0 Beta 16.** When disabled, attributes added by the spell no longer save with the entity. These attributes persist when the plugin unloads. | Boolean | `true` | `true` |
 
 
 
