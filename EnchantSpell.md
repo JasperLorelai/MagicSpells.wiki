@@ -16,7 +16,7 @@ This spell allows the caster to enchant an item with the provided enchantments.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `enchantments` | List of enchantment names and their levels separated by a space. The enchantment names must be [Minecraft's resource location names](https://minecraft.wiki/w/Java_Edition_data_values#Enchantments). | String List |  |
+| `enchantments` | List of enchantment lines in the format: <code>[(enchantment)](Registry#enchantments) (level)</code>. | String List |  |
 | `safe-enchants` | Whether to respect max levels and item types for an enchantment. **Since 4.0 Beta 13** this option supports dynamic values through [string](Expression#string) expressions. | Boolean | `true` |
 
 
