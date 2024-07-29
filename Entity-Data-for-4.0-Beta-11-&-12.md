@@ -16,7 +16,7 @@ Entity data is a configuration section with data needed to summon an entity.
 ## Entity Specific Configuration:
 
 <details>
-<summary><code>dropped_item</code></summary>
+<summary><h3><code>dropped_item</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -26,7 +26,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>falling_block</code></summary>
+<summary><h3><code>falling_block</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -36,7 +36,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>armor_stand</code></summary>
+<summary><h3><code>armor_stand</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -56,7 +56,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>donkey</code></summary>
+<summary><h3><code>donkey</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -66,7 +66,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>mule</code></summary>
+<summary><h3><code>mule</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -76,7 +76,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>creeper</code></summary>
+<summary><h3><code>creeper</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -86,7 +86,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>slime</code></summary>
+<summary><h3><code>slime</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -96,7 +96,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>enderman</code></summary>
+<summary><h3><code>enderman</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -106,7 +106,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>pig</code></summary>
+<summary><h3><code>pig</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -116,7 +116,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>sheep</code></summary>
+<summary><h3><code>sheep</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -127,7 +127,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>wolf</code></summary>
+<summary><h3><code>wolf</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -139,7 +139,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>mushroom_cow</code></summary>
+<summary><h3><code>mushroom_cow</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -149,7 +149,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>horse</code></summary>
+<summary><h3><code>horse</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -162,7 +162,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>rabbit</code></summary>
+<summary><h3><code>rabbit</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -172,7 +172,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>llama</code></summary>
+<summary><h3><code>llama</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -184,7 +184,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>parrot</code></summary>
+<summary><h3><code>parrot</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -194,7 +194,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>villager</code></summary>
+<summary><h3><code>villager</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -204,7 +204,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>phantom</code></summary>
+<summary><h3><code>phantom</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -214,7 +214,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>pufferfish</code></summary>
+<summary><h3><code>pufferfish</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -224,7 +224,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>tropical_fish</code></summary>
+<summary><h3><code>tropical_fish</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -236,7 +236,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>cat</code></summary>
+<summary><h3><code>cat</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -246,7 +246,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>panda</code></summary>
+<summary><h3><code>panda</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -257,7 +257,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>trader_llama</code></summary>
+<summary><h3><code>trader_llama</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -267,7 +267,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>fox</code></summary>
+<summary><h3><code>fox</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -277,7 +277,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>axolotl</code></summary>
+<summary><h3><code>axolotl</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -287,7 +287,7 @@ Entity data is a configuration section with data needed to summon an entity.
 
 
 <details>
-<summary><code>frog</code></summary>
+<summary><h3><code>frog</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
