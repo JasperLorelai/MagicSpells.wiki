@@ -30,5 +30,6 @@ can-target: [element1,element2,element3]
 - `castermount` or `selfmount`
 - `casterpassenger` or `selfpassenger`
 - `entitytarget` or `mobtarget`
+- `markerstand`, `markerstands`, `markerarmorstand`, or `markerarmorstands` - **Since 4.0 Beta 16.**
 - [Entity Type](Registry#entity-type)
 - [Game Mode](https://jasperlorelai.eu/paperdocs/org/bukkit/GameMode.html#enum-constant-summary) - **Since 4.0 Beta 14.** When listed, players in that game mode will be valid targets for these spells. This does not change the behaviour of the `player`/`players` options, which still only allow players in adventure and survival.
