@@ -138,6 +138,17 @@ In Vanilla the provided values are [Banner Pattern](https://minecraft.wiki/w/Ban
 
 
 ---
+## Enchantments:
+
+| Data-driven |
+|:-----------:|
+| ✅ since `4.0 Beta 16` |
+
+In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_Edition_data_values#Enchantments).
+
+
+
+---
 <!--suppress HtmlDeprecatedAttribute -->
 <div align="center">
     <h2><i>Magic without writing Java</i></h2>
