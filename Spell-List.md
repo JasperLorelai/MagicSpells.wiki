@@ -181,6 +181,7 @@
 * [[Sneak Spell]]
 * [Spawn Entity Spell](SpawnEntitySpell)
 * [Spawn Tnt Spell](SpawnTntSpell)
+* [[Sprint Spell]]
 * [[Structure Spell]]
 * [Stun Spell](StunSpell)
 * [Summon Spell](SummonSpell)
