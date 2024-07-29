@@ -77,6 +77,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `facing` | If the entity is facing one of the valid directions specified. | `south`, `west`, `north`, or `east`. | `true` | `true` |
 | `falling` | If the entity is falling. |  | `true` | `false` |
 | `fixedpose` | **Since 4.0 Beta 14.** Passes if the target has a fixed pose. | | `true` | `false` |
+| `fixedtime` | **Since 4.0 Beta 16.** Passes if the world has fixed time. | | `true` | `true` |
 | `flying` | If the player is flying. | | `true` | `false` |
 | `food` |  | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `gamemode` | | [Game Mode](https://jasperlorelai.eu/paperdocs/org/bukkit/GameMode.html#enum-constant-summary) | `true` | `false` |
@@ -174,7 +175,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `variablestringequals` | Passes if the player's string variable value matches the one specified. | `varName:value`<br>The value must be a string, with no space character. Value can be "null" to check for empty values.<br>**Since 4.0 Beta 13** it may also be a variable: `varName1:varName2`.<br>**Since 4.0 Beta 14** you may separate variables with `=` instead. | `true` | `true` (checks caster's `modifiers`) |
 | `velocityactive` | **Since 4.0 Beta 13.** Passes if the entity is in the air because its velocity was changed by the Velocity spell specified. | Velocity spell internal name | `true` | `false` |
 | `wearing` | Passes if the player has any of the items specified in any wearable slots. | `itemFormat,itemFormat,...`<br>`itemFormat` follows format: `material:durability\|customName`<br>`material` refers to [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary)<br>`durability` can be omitted or you can put `*`<br>If `customName` has spaces, replace them with `__`. | `true` | `false` |
-| `wearinginslot` | Passes if the player has the item specified in the specific wearable slot. | `slot=itemType`<br>Valid slot types: `helm` (`hat`, `head`), `chest` (`tunic`), `leg` (`pant`), `boot` (`shoe`, `feet`).<br>`itemType` refers to [material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` |
+| `wearinginslot` | Passes if the player has the item specified in the specific wearable slot. | **Before 4.0 Beta 16:**<br>Format: `slot=itemType`<br>Valid slot types: `helm` (`hat`, `head`), `chest` (`tunic`), `leg` (`pant`), `boot` (`shoe`, `feet`).<br>`itemType` refers to [material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary).<br><br>**Since 4.0 Beta 16:**<br>Format: `slotGroups=items`<br>`slotGroups` can be a list of [slot groups](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/EquipmentSlotGroup.html#field-summary) (old ones still work) separated by `,` and optionally negated by the `!` prefix<br>`items` may be a list of [Magic Items](Magic-Item-String) separated by `\|`. | `true` | `false` |
 | `wearingprecise` | Passes if the player is wearing the item specified in any of their wearable slots. | [Magic Item](Magic-Item-String) | `true` | `false` |
 | `world` | Passes if the entity or targeted location is in the world specified. | World name | `true` | `true` |
 | `worldguardbooleanflag` | Passes if the top-level region the player is standing in has the **boolean** flag specified set to **TRUE**. | Flag name | `true` | `true` |
@@ -214,6 +215,7 @@ When `[operator]` is mentioned in the **ConditionVar**, the following operators 
 | `castinstead` | If the condition passes, the spell specified in **Value** will be cast instead of this spell. | Internal Spell Name | `false` |
 | `variable` | If the condition passes, the variable modification specified in **Value** will be done. | [[VarMod\|Variable-Modification#variable-modifier-action]] | `true` |
 | `string` | If the condition passes, the string variable specified in **Value** will be set to the new value. | Format: `stringVar newValue`. | **Since 4.0 Beta 14** |
+| `message` | **Since 4.0 Beta 16.** If the condition passes, this sends a message to the caster. | [Rich Text](Expression#rich-text) | `true` |
 
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/ModifierType.java)
 
