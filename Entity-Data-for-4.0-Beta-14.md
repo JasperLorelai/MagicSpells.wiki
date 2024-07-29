@@ -88,9 +88,9 @@ Item-Display-Example:
 Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
-<summary>
+<summary><h3>
   <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/LivingEntity.html#org.bukkit.entity">Living Entity</a>
-</summary>
+</h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -112,9 +112,9 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 <details>
-<summary>
+<summary><h3>
   <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Mob.html#org.bukkit.entity">Mob</a>
-</summary>
+</h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -139,9 +139,9 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 <details>
-<summary>
+<summary><h3>
   <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity">Ageable</a>
-</summary>
+</h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -152,9 +152,9 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 <details>
-<summary>
+<summary><h3>
   <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Tameable.html#org.bukkit.entity">Tameable</a>
-</summary>
+</h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -164,9 +164,9 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 <details>
-<summary>
+<summary><h3>
   <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/ChestedHorse.html#org.bukkit.entity">Chested "Horse"</a>
-</summary>
+</h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -176,9 +176,9 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 <details>
-<summary>
+<summary><h3>
   <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity">Steerable</a>
-</summary>
+</h3></summary>
 
 Horses have this too, but in their own section.
 | Option | Description | Default |
@@ -189,7 +189,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>dropped_item</code></summary>
+<summary><h3><code>dropped_item</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -203,7 +203,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>falling_block</code></summary>
+<summary><h3><code>falling_block</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -213,7 +213,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>armor_stand</code></summary>
+<summary><h3><code>armor_stand</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -233,7 +233,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>creeper</code></summary>
+<summary><h3><code>creeper</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -243,7 +243,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>slime</code></summary>
+<summary><h3><code>slime</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -253,7 +253,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>enderman</code></summary>
+<summary><h3><code>enderman</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -263,7 +263,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>shulker</code></summary>
+<summary><h3><code>shulker</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -273,7 +273,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>sheep</code></summary>
+<summary><h3><code>sheep</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -284,7 +284,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>wolf</code></summary>
+<summary><h3><code>wolf</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -295,7 +295,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>mushroom_cow</code></summary>
+<summary><h3><code>mushroom_cow</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -305,7 +305,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>horse</code></summary>
+<summary><h3><code>horse</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -317,7 +317,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>rabbit</code></summary>
+<summary><h3><code>rabbit</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -327,7 +327,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>llama</code></summary>
+<summary><h3><code>llama</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -338,7 +338,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>parrot</code></summary>
+<summary><h3><code>parrot</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -348,7 +348,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>villager</code></summary>
+<summary><h3><code>villager</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -358,7 +358,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>phantom</code></summary>
+<summary><h3><code>phantom</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -368,7 +368,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>pufferfish</code></summary>
+<summary><h3><code>pufferfish</code></h3></summary>
 
 | Option | Description | Default |
 |--------|-------------|---------|
@@ -378,7 +378,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>tropical_fish</code></summary>
+<summary><h3><code>tropical_fish</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -390,7 +390,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>cat</code></summary>
+<summary><h3><code>cat</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -400,7 +400,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>panda</code></summary>
+<summary><h3><code>panda</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -411,7 +411,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>fox</code></summary>
+<summary><h3><code>fox</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -421,7 +421,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>axolotl</code></summary>
+<summary><h3><code>axolotl</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -431,7 +431,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>frog</code></summary>
+<summary><h3><code>frog</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -441,7 +441,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><code>interaction</code></summary>
+<summary><h3><code>interaction</code></h3></summary>
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
@@ -453,9 +453,9 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary>
+<summary><h3>
   <h1>Display Entities</h1>
-</summary>
+</h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -497,7 +497,7 @@ Either in:
 ## Display Specific Options:
 
 <details>
-<summary><code>block_display</code></summary>
+<summary><h3><code>block_display</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -507,7 +507,7 @@ Either in:
 
 
 <details>
-<summary><code>item_display</code></summary>
+<summary><h3><code>item_display</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
@@ -518,7 +518,7 @@ Either in:
 
 
 <details>
-<summary><code>text_display</code></summary>
+<summary><h3><code>text_display</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
