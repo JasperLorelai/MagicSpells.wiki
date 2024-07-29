@@ -149,6 +149,17 @@ In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_
 
 
 ---
+## Attributes:
+
+| Data-driven |
+|:-----------:|
+| ✅ since `4.0 Beta 16` |
+
+In Vanilla the provided values are [Attributes](https://minecraft.wiki/w/Attribute#Attributes).
+
+
+
+---
 <!--suppress HtmlDeprecatedAttribute -->
 <div align="center">
     <h2><i>Magic without writing Java</i></h2>
