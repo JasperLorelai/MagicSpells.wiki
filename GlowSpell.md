@@ -4,6 +4,8 @@
 spell-class: ".targeted.ext.GlowSpell"
 ```
 
+> [!WARNING]
+> We have reports of the spell not working since `1.20.4`, but it likely broke in earlier `1.20.x` versions. This is because **XGlow** has been abandoned. To replace it, we are working on an alternative version of the spell which won't use **XGlow**, but internal code. Note that this will likely mean that we will transition the `spell-class` to `.targeted.GlowSpell`.
 
 
 # [`targeting` cast argument values](Cast-arguments#targeting):
