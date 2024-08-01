@@ -35,24 +35,27 @@ Totem spell spawns an armor stand which can pulse spells.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
+| `main-hand` |  | [[Magic Item String]] | `false` |
+| `off-hand` |  | [[Magic Item String]] |  | `false` |
 | `helmet` |  | [[Magic Item String]] |  | `false` |
 | `chestplate` |  | [[Magic Item String]] |  | `false` |
 | `leggings` |  | [[Magic Item String]] |  | `false` |
 | `boots` |  | [[Magic Item String]] |  | `false` |
-| `off-hand` |  | [[Magic Item String]] |  | `false` |
-| `main-hand` |  | [[Magic Item String]] | `false` |
 | `y-offset` |  | Integer | `0` | `true` |
 | `interval` | The time in ticks between each spell cast the totem makes. | Integer | `30` | `true` |
+| `max-duration` | The maximum ticks the totem can be alive for before it vanishes. | Integer | `0` | `true` |
 | `total-pulses` | Defines how many times the totem should attempt to cast its spells before expiring. | Integer | `5` | `true` |
 | `cap-per-player` | How many totems each player can have at once. | Integer | `10` | `false` |
 | `max-distance` | The maximum amount of blocks the player can be from their totem before it vanishes. | Double | `30` | `true` |
-| `allow-caster-target` | Whether the caster should be able to target the totem with his spells. | Boolean | `false` | `true` |
 | `marker` | When set to true the armor stand's hitbox is set to 0 and the interaction with it is disabled. | Boolean | `false` | `true` |
-| `gravity` | Should gravity be applied to the armor stand? | Boolean | `false` | `true` |
-| `visible` | Should the armor stand be visible? | Boolean | `true` | `true` |
-| `targetable` | Should the armor stand be targetable? | Boolean | `true` | `true` |
+| `gravity` | Defines if the gravity should be applied to the armor stand. | Boolean | `false` | `true` |
+| `visible` | Defines if the armor stand should be visible. | Boolean | `true` | `true` |
+| `targetable` | Defines if the the armor stand should be targetable. | Boolean | `true` | `true` |
 | `totem-name-visible` | This toggles the visibility of the custom name - in case the totem is named for targeting purposes (modifiers). | Boolean | `true` | `true` |
 | `only-count-on-success` | If true, only successfully cast spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | Boolean | `false` | `true` |
+| `center-stand` | Defines whether the armor stand should be centered within its block location. | Boolean | `false` | `true` |
+| `allow-caster-target` | Defines whether the caster should be able to target the totem with his spells. | Boolean | `false` | `true` |
+| `silenced` | Defines if the armor stand should be silent. | Boolean | `false` | `true` |
 | `str-at-cap` | String message for if the player has the maximum amount of totems out already. | [Rich Text](Expression#rich-text) | `"You have too many effects at once."` | `true` |
 | `totem-name` | The entity's custom name. | [Rich Text](Expression#rich-text) |  | `true` |
 | `spells` | [Sub-spell](Spell-chaining#sub-spells) **list** to pulse through. | String List |  | `false` |
