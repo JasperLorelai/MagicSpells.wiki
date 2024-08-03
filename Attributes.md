@@ -2,7 +2,7 @@
 
 | Value | Type | Default |
 |:-----:|:----:|:-------:|
-| `attribute` | [Attribute]](Registry#attributes) |  |
+| `attribute` | [Attribute](Registry#attributes) |  |
 | `value` | Integer |  |
 | `operation` | [Operation](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/AttributeModifier.Operation.html#enum-constant-summary) | `add_number` |
 | `slot` | **Before 4.0 Beta 16:**<br>[Equipment Slot](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/EquipmentSlot.html#enum-constant-summary)<br>Leave undefined for all slots<br><br>**Extended since 4.0 Beta 16:**<br>[Equipment Slot Group](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/EquipmentSlotGroup.html#field-summary)<br>`*` can be an alias for `any` | `any` |
