@@ -23,7 +23,7 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 |:-----------:|
 | ❌ |
 
-[Spigot's entity type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary) or [Vanilla entity resource location](https://minecraft.wiki/w/Java_Edition_data_values/Entities) entity type. It's case-insensitive and underscores are optional - words can be connected.
+[Vanilla entity type resource location](https://minecraft.wiki/w/Java_Edition_data_values/Entities) or [case-insensitive Spigot's entity type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary) (underscores are also optional).
 
 
 
@@ -34,7 +34,7 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 |:-----------:|
 | ❌ |
 
-Case-insensitive [Spigot's potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary) or [Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values/Effects).
+[Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values/Effects) or [case-insensitive Spigot's potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary).
 
 
 
@@ -45,7 +45,7 @@ Case-insensitive [Spigot's potion type](https://jasperlorelai.eu/paperdocs/org/b
 |:-----------:|
 | ❌ |
 
-Case-insensitive [Spigot's particle type](https://jasperlorelai.eu/paperdocs/org/bukkit/Particle.html#enum-constant-summary) or [Vanilla particle type resource location](https://minecraft.wiki/w/Particles_(Java_Edition)#Types_of_particles).
+[Vanilla particle type resource location](https://minecraft.wiki/w/Particles_(Java_Edition)#Types_of_particles) or [case-insensitive Spigot's particle type](https://jasperlorelai.eu/paperdocs/org/bukkit/Particle.html#enum-constant-summary).
 
 
 
@@ -155,7 +155,7 @@ In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_
 |:-----------:|
 | ✅ since `4.0 Beta 16` |
 
-Case-insensitive [Spigot's attribute name](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/Attribute.html#enum-constant-summary) or [Vanilla attribute resource location](https://minecraft.wiki/w/Attribute#Attributes).
+[Vanilla attribute resource location](https://minecraft.wiki/w/Attribute#Attributes) or [case-insensitive Spigot's attribute name](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/Attribute.html#enum-constant-summary).
 
 
 
