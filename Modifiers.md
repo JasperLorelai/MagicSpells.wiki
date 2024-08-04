@@ -46,9 +46,9 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `alive` | Player's time since last death, specified in ticks. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
 | `always` | Passes always, just like `chance 100`, but without any extra processing and math. These mechanics are useful when you don't care about the condition but want to perform a modifier action directly. |  | `true` | `true` |
 | `angle` | Passes if the location angle is equal/less/more than the defined value to the other location (does not support caster-checked `modifiers`). | <code>[[operator]](#operator)[number]</code> | `true` | `true` |
-| `attributebase` | **Since 4.0 Beta 14.** Compares the base value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
-| `attribute` | **Since 4.0 Beta 14.** Compares the current value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
-| `attributedefault` | **Since 4.0 Beta 14.** Compares the default value of the specified [attribute](https://minecraft.wiki/w/Attribute#Attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
+| `attributebase` | **Since 4.0 Beta 14.** Compares the base value of the specified [attribute](Registry#attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
+| `attribute` | **Since 4.0 Beta 14.** Compares the current value of the specified [attribute](Registry#attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
+| `attributedefault` | **Since 4.0 Beta 14.** Compares the default value of the specified [attribute](Registry#attributes). | <code>[attribute name][[operator]](#operator)[number]</code> | `true` | `false` |
 | `biome` | Passes if the entity is in the biome. | `biome_1,biome_2,...` ([biome list](https://jasperlorelai.eu/paperdocs/org/bukkit/block/Biome.html#enum-constant-summary)) | `true` | `true` |
 | `beneficial` | Passes if the spell was marked as a beneficial spell. |  | `true` | `true` |
 | `blocking` | Passes if the player is blocking with a shield. |   | `true` | `false` |
