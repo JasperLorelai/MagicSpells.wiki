@@ -51,8 +51,8 @@ A targeted spell that shoots a large number of arrows at a targeted block.
 | `power-affects-speed` | Whether power should affect the speed the arrows fly. | Boolean | `false` |
 | `power-affects-arrow-count` | Defines whether power should affect how many arrows get fired. | Boolean | `true` |
 | `resolve-options-per-arrow` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` |
-| `weapon` | **Since 4.0 Beta 16.** Specifies an item to consider as the weapon for the spawned arrows. Enchantments will generally function as normal, except for the piercing enchantment. Use the `pierce-level` option instead. | [Magic Item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String) |  |
-| `arrow-item` | **Since 4.0 Beta 16.** Specifies the item to pick up from the arrow. | [Magic Item](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String) |  |
+| `weapon` | **Since 4.0 Beta 16.** Specifies an item to consider as the weapon for the spawned arrows. Enchantments will generally function as normal, except for the piercing enchantment. Use the `pierce-level` option instead. | [Magic Item](Magic-Item-String) |  |
+| `arrow-item` | **Since 4.0 Beta 16.** Sets the pickup item for the arrow. Note that Volley arrows cannot normally be picked up, but this option is there for other plugins. | [Magic Item](Magic-Item-String) |  |
 | `color` | **Since 4.0 Beta 16.** Defines the color of this arrow's particles. | [Color](Other-Data-Types#color) |  |
 | `potion-type` | **Since 4.0 Beta 16.** Defines the base potion applied by the arrow. | [Potion Type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) |  |
 | `potion-effects` | **Since 4.0 Beta 16.** Defines the potion effects applied by this arrow. | [Potion Effect List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-List) |  |
