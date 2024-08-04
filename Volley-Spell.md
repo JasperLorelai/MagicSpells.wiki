@@ -55,7 +55,7 @@ A targeted spell that shoots a large number of arrows at a targeted block.
 | `arrow-item` | **Since 4.0 Beta 16.** Sets the pickup item for the arrow. Note that Volley arrows cannot normally be picked up, but this option is there for other plugins. | [Magic Item](Magic-Item-String) |  |
 | `color` | **Since 4.0 Beta 16.** Defines the color of this arrow's particles. | [Color](Other-Data-Types#color) |  |
 | `potion-type` | **Since 4.0 Beta 16.** Defines the base potion applied by the arrow. | [Potion Type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) |  |
-| `potion-effects` | **Since 4.0 Beta 16.** Defines the potion effects applied by this arrow. | [Potion Effect List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-List) |  |
+| `potion-effects` | **Since 4.0 Beta 16.** Defines the potion effects applied by this arrow. | [[Potion Effect List]] |  |
 
 
 
