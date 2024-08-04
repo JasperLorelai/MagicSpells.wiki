@@ -155,7 +155,7 @@ In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_
 |:-----------:|
 | ✅ since `4.0 Beta 16` |
 
-In Vanilla the provided values are [Attributes](https://minecraft.wiki/w/Attribute#Attributes).
+Case-insensitive [Spigot's attribute name](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/Attribute.html#enum-constant-summary) or [Vanilla attribute resource location](https://minecraft.wiki/w/Attribute#Attributes).
 
 
 
