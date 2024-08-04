@@ -1,12 +1,12 @@
 # Value Types:
 
-| Value | Type | Default |
-|:-----:|:----:|:-------:|
-| `attribute` | [Attribute](Registry#attributes) |  |
-| `value` | Integer |  |
-| `operation` | [Operation](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/AttributeModifier.Operation.html#enum-constant-summary) | `add_number` |
-| `slot` | **Before 4.0 Beta 16:**<br>[Equipment Slot](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/EquipmentSlot.html#enum-constant-summary)<br>Leave undefined for all slots<br><br>**Extended since 4.0 Beta 16:**<br>[Equipment Slot Group](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/EquipmentSlotGroup.html#field-summary)<br>`*` can be an alias for `any` | `any` |
-| `id` | [Resource location](https://minecraft.wiki/w/Resource_location) with the default `magicspells` namespace | Unique UUID |
+| Value | Type | Extra | Default |
+|:-----:|:----:|:------|:-------:|
+| `attribute` | [Attribute](Registry#attributes) |  |  |
+| `value` | Integer |  |  |
+| `operation` | [Operation](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/AttributeModifier.Operation.html#enum-constant-summary) | Aliases:<br>- `add_number`: `add` & `add_value`<br>- `add_scalar`: `multiply_base` & `add_multiplied_base`<br>- `multiply_scalar_1`: `multiply_scalar`, `multiplyscalar`, `multiply`, `multiply_total`, `add_multiplied_total` | `add_number` |
+| `slot` | **Before 4.0 Beta 16:**<br>[Equipment Slot](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/EquipmentSlot.html#enum-constant-summary)<br>Leave undefined for all slots<br><br>**Extended since 4.0 Beta 16:**<br>[Equipment Slot Group](https://jasperlorelai.eu/paperdocs/org/bukkit/inventory/EquipmentSlotGroup.html#field-summary)<br>`*` can be an alias for `any` |  | `any` |
+| `id` | [Resource location](https://minecraft.wiki/w/Resource_location) with the default `magicspells` namespace |  | Unique UUID |
 
 
 
