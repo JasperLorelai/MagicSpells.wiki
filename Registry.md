@@ -133,7 +133,7 @@ In Vanilla the provided values are [Villager Professions](https://minecraft.wiki
 |:-----------:|
 | ✅ since `4.0 Beta 16` |
 
-In Vanilla the provided values are [Banner Pattern](https://minecraft.wiki/w/Banner/Patterns) "codes" or "resource locations".
+In Vanilla the provided values are [Banner Pattern resource "names"](https://minecraft.wiki/w/Banner/Patterns). Due to legacy support, we still support some BE banner codes but discourage their use.
 
 
 
