@@ -1,4 +1,4 @@
-[(Source Code)](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/TotemSpell.java)
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/TotemSpell.java)
 
 ```yml
 spell-class: ".targeted.TotemSpell"
@@ -53,7 +53,7 @@ Totem spell spawns an armor stand which can pulse spells.
 | `targetable` | Defines if the the armor stand should be targetable. | Boolean | `true` | `true` |
 | `totem-name-visible` | This toggles the visibility of the custom name - in case the totem is named for targeting purposes (modifiers). | Boolean | `true` | `true` |
 | `only-count-on-success` | If true, only successfully cast spells (requiring targets, as an example) will count towards `total-pulses`. Useful in making trap-style spells. | Boolean | `false` | `true` |
-| `center-stand` | Defines whether the armor stand should be centered within its block location. | Boolean | `false` | `true` |
+| `center-stand` | Defines whether the armor stand should be centered within its block location. | Boolean | `true` | `true` |
 | `allow-caster-target` | Defines whether the caster should be able to target the totem with his spells. | Boolean | `false` | `true` |
 | `silenced` | Defines if the armor stand should be silent. | Boolean | `false` | `true` |
 | `str-at-cap` | String message for if the player has the maximum amount of totems out already. | [Rich Text](Expression#rich-text) | `"You have too many effects at once."` | `true` |
