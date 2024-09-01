@@ -98,7 +98,7 @@
 ---
 # Targeted Spells:
 
-> The following spells extend from the [[Instant Spell]].
+> The following spells extend from the [[Instant Spell]] (which contains targeting options).
 
 ## External:
 * [Glow Spell](GlowSpell)
