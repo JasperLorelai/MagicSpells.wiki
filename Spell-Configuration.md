@@ -17,7 +17,7 @@ You can also make something called "mini spell config", but it's highly restrict
 > [!WARNING]
 > The "Defaults" file is available **since 4.0 Beta 13**.
 
-Inside the `defaults.yml` file you can override the hardcoded spell default option values. The spell should be defined as a configuration section, the spell class is the section key. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisivin.spells` may be omitted. Example:
+Inside the `defaults.yml` file you can override the hardcoded spell default option values. The spell should be defined as a configuration section, the spell class is the section key. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisovin.spells` may be omitted. Example:
 ```yml
 ".instant.LeapSpell":
     rotation: 0
