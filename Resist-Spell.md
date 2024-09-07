@@ -30,7 +30,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the entity resists a spell
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `multiplier` | Defines how much to reduce the damage taken. Accepts decimal values; use a number below 1 to make it reduce damage. 0.5, for example, will reduce incoming damage by 50%. | Flaot | `0.5` | `true` |
+| `multiplier` | Defines how much to reduce the damage taken. Accepts decimal values; use a number below 1 to make it reduce damage. 0.5, for example, will reduce incoming damage by 50%. | Float | `0.5` | `true` |
 | `power-affects-multiplier` |  | Boolean | `true` | `true` |
 | `constant-multiplier` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
 | `flat-modifier` | **Since 4.0 Beta 14.** Applies a flat modifier to damage. | Double | `0` | `true` |
