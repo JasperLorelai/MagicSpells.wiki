@@ -16,7 +16,7 @@ This spell extends options from the [[Sound Effect]]. **Since 4.0 Beta 13** thes
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `target` | Can be: `position`, `target`, or `caster`. `position` means it plays to the target of the effect's `position`. | String | `"position"` |
+| `target` | Defines who the sound should be played for. Can be: `position`, `target`, or `caster`. `position` means to play it for the entity specified by the `position` option. | String | `"position"` |
 | `broadcast` | Defines if the effect should be played to everyone online. | Boolean | `false` |
 | `use-listener-as-target` | **Since 4.0 Beta 13.** Determines the recipient of variable replacement. | Boolean | `false` |
 | `use-listener-as-default` | **Since 4.0 Beta 13.** Determines the recipient of variable replacement. | Boolean | `true` |
