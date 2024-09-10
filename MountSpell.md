@@ -18,7 +18,7 @@ spell-class: ".targeted.MountSpell"
 
 # Description:
 
-A targeted spell that makes you ride your target. 
+A targeted spell that makes you ride your target or reverse.
 
 
 
@@ -29,7 +29,7 @@ A targeted spell that makes you ride your target.
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `duration` | Duration of the spell (in ticks). | Integer | `0` |
-| `reverse` | Should the target ride you instead? | Boolean | `false` |
+| `reverse` | Defines if the target should ride you instead. | Boolean | `false` |
 
 
 
