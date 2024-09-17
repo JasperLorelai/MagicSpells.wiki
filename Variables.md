@@ -7,11 +7,7 @@ variables:
    varName:
        # (Variable configuration)
 ```
-* The variable name (`varName`) should follow a naming convention:
-  - The name should be meaningful in indicating its use.
-  - It should not start with numbers or symbols, but a letter.
-  - It should not contain certain special characters to avoid systems processing the variable name assuming that the special character is some sort of operation. For instance, if the name contains `-`, something might assume that you're trying to do subtraction.
-  - It should follow `lowerCamelCase`, `UpperCamelCase` or `snake_case` format. (Example: `meta_location_x`)
+* The variable name should be meaningful to its use and **only contain word characters (a-z + `_`)**.
 * Learn how to **modify** variables [here](Variable-Modification).
 
 
@@ -23,7 +19,7 @@ variables:
 |:-------|:------------|:----:|:-------:|
 | `type` | Defines the information the variable can contain. [Valid types can be found below.](#variable-types) | String | `"global"` |
 | `permanent` | Defines if this variable's value should be saved during reloads/restarts. | Boolean | `true` |
-| `scoreboard-title` | If not defined, this feature will remain being disabled. The scoreboard feature only works for `player` type variables. Now supports color codes. | String |  |
+| `scoreboard-title` | If not defined, this feature will remain disabled. The scoreboard feature only works for `player` type variables. Now supports color codes. | String |  |
 | `scoreboard-position` | Defines the position of the scoreboard display. Valid positions: `sidebar`, `nameplate`, or `playerlist`. | String |  |
 | `exp-bar` | Defines whether to display this variable on the experience bar. This does not modify the real experience. The feature only works for `global` and `player` variable types. | Boolean | `false` |
 | `boss-bar` | If anything is defined here, the variable value will be displayed as the progress of a boss bar. This can be a boss bar title (string), or a [**BossBar**](#bossbar-configuration) configuration section (map). | String or Section |  |
@@ -41,7 +37,7 @@ variables:
 
 ## Meta variables:
 
-Meta variables are special variables that help you access or modify special data regarding an entity, player, server, or other. An example is getting the server's player count, setting a player's compass target location, etc. A list of these variables can be found [here](Meta-Variables).
+Meta variables help you access or modify special data regarding an entity, player, server, or other. An example is getting the server's player count, setting a player's compass target location, etc. A list of these variables can be found [here](Meta-Variables).
 
 
 ## Variable Types:
@@ -90,12 +86,12 @@ The `playerstring` is player-bound. All other properties are shared with the `gl
 <details>
 <summary><code>distancetolocation</code></summary>
 
-* This variable cannot be modified. It returns distance calculated by the defined configuration.
+* This variable cannot be modified. It returns the distance calculated by the defined configuration.
 * The Java variable type of this variable is String.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `default` | Defines the default value to return if something failed. | Double | `0` |
+| `default` | Defines the default value to return if something fails. | Double | `0` |
 | `cross-world` | Defines whether the distance can be calculated across worlds. | Boolean | `false` |
 | `target-location` | Define location to calculate distance from. Format: `"world,x,y,z"`. | String | `"world,0,0,0"` |
 | `cross-world-distance-multiplier` | Defines cross-world multiplier. | Double | `1` |
