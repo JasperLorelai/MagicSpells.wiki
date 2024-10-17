@@ -85,7 +85,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `debug` | Enables spell-specific debug mode. | Boolean | `false` | `false` |
 | `aliases` | A list of strings that can act as internal spell names. They cannot be used when specifying the spell as a sub-spell. | String List |  | `false` |
 | `experience` | Amount of experience given to the caster upon successful cast. | Integer | `0` | `true` |
-| `ignore-global-cooldown` | Ignores the cooldown set on `server-cooldown`. | Boolean | `false` | `false` |
+| `ignore-global-cooldown` | Ignores the cast item cooldown set by  `global-cooldown` in [`general.yml`](General-Configuration). | Boolean | `false` | `false` |
 | `charges` | Defines how many times this spell can be cast before the cooldown is applied. | Integer | `0` | `false` |
 | `recharge-sound` | Plays the sound by defined on `charges` decrement at a constant volume and pitch value of 1. | String |  | `false` |
 | `prerequisites` | A list of spells that the caster is required to already know to **learn** this spell. | String List |  | `false` |
