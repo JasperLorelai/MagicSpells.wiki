@@ -35,9 +35,9 @@ The equations may use `t`, `i`, `a`, and `b` variables:
 |:-------|:------------|:----:|:-------:|
 | `effect` | The base configuration of the inner effect. | Configuration Section containing an [[Effectlib Effect]] |  |
 | `effectClass` | The [class](List-of-Effectlib-Classes) name of the effect to modify. Can be left blank if class is set in effect configuration. | String |  |
-| `xEquation` | [Equation](Expression#function) defining the X coordinates over `t`. | String | `"t"` |
-| `yEquation` | [Equation](Expression#function) defining the Y coordinates over `t`. | String | `"0"` |
-| `zEquation` | [Equation](Expression#function) defining the Z coordinates over `t`. | String | `"0"` |
+| `xEquation` | [Equation](Expression#function) defining the X coordinates over `t`. | String |  |
+| `yEquation` | [Equation](Expression#function) defining the Y coordinates over `t`. | String |  |
+| `zEquation` | [Equation](Expression#function) defining the Z coordinates over `t`. | String |  |
 | `variableA` | The starting value of variable `a`. | Double |  |
 | `variableB` | The starting value of variable `b`. | Double |  |
 | `orient` | Defines whether to orient the effect in the direction of the source Location. If this is set to true, the X axis will represent "forward". This is only used if setting an x, y, z equation. | Boolean | `true` |
