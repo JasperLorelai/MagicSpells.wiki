@@ -8,15 +8,7 @@ spell-class: ".command.ItemSerializeSpell"
 
 # Description:
 
-Spell serialises the handheld item into an ItemStack object and saves it in YAML format as a magic item in `./plugins/MagicSpells/items/` (MagicSpells does not load these items, you have to move them to a spell file or `general.yml` just like any other [[Magic Items]]). Find out more info about ItemStack Serialization [here](https://www.spigotmc.org/wiki/itemstack-serialization/). Magic Items support ItemStack objects in this format:
-```yml
-magic-items:
-    item:
-        data:
-            # ItemStack
-        # This is the serializer key
-        type: external::spigot
-```
+Spell serialises the handheld item into different supported [ItemStack object formats](Magic-Item-Config#formats) and saves it in YAML format as a magic item in `./plugins/MagicSpells/items/` (MagicSpells does not load these items, you have to move them to a spell file or `general.yml` just like any other [[Magic Items]]).
 
 
 
@@ -26,8 +18,8 @@ magic-items:
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `serializer-key` | Best leave this on the default value if you don't know what it is. | String | `"external::spigot"` |
-| `indentation` | This is the indentation the ItemStack YAML object will be generated with. | Integer | `4` |
+| `serializer-key` | Can be [`external::spigot`](https://www.spigotmc.org/wiki/itemstack-serialization/). **Since 4.0 Beta 14** it can also be [`external::vanilla`](https://minecraft.wiki/w/Argument_types#item_stack). | String | `"external::spigot"` |
+| `indentation` | This is the indentation the ItemStack YAML object will generate. | Integer | `4` |
 
 
 
