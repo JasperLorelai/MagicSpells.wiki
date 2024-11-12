@@ -19,6 +19,12 @@
         - . . .
     # . . .
 ```
+
+
+
+---
+# Formats:
+
 Further options depend on the format used:
   - [Vanilla Format](#vanilla-format)
   - [Spigot's ItemStack Serialization Format](#spigots-itemstack-serialization-format)
@@ -27,7 +33,7 @@ Further options depend on the format used:
 
 
 ---
-# Vanilla Format:
+## Vanilla Format:
 
 > [!WARNING]
 > Since 4.0 Beta 14.
@@ -42,7 +48,7 @@ To use this format, set `type` to `external::vanilla`.
 
 
 ---
-# Spigot's ItemStack Serialization Format:
+## Spigot's ItemStack Serialization Format:
 
 This is the format Bukkit/Spigot uses to store item data in a configuration format. More info about this can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can generate Magic Items in this format from handheld items using the [[Item Serialize Spell]]. This is useful in case you don't feel like configuring a matching configuration for an existing item (e.g. from another plugin) or if a specific item configuration is missing in other formats.
 
@@ -57,7 +63,7 @@ magic-items:
 
 
 ---
-# MagicSpells Format:
+## MagicSpells Format:
 
 When options specify a format, arguments indicated with angle brackets (`<>`) are required. Optional arguments are indicated with square brackets (`[]`); when specifying an optional argument, all arguments prior to it must be specified.
 
@@ -76,7 +82,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 | `attributes` |  | [[Attributes]] |  |
 | `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String |  |
 
-## Items with Durability:
+### Items with Durability:
 
 | Option | Description |
 |:-------|:------------|
@@ -91,7 +97,7 @@ magic-items:
 ```
 
 
-## Potions:
+### Potions:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
@@ -112,7 +118,7 @@ magic-items:
 ```
 
 
-## Suspicious Stew:
+### Suspicious Stew:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
@@ -128,7 +134,7 @@ magic-items:
 ```
 
 
-## Firework Stars:
+### Firework Stars:
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
@@ -150,7 +156,7 @@ magic-items:
 ```
 
 
-## Fireworks:
+### Fireworks:
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
@@ -169,7 +175,7 @@ magic-items:
 ```
 
 
-## Leather Armor:
+### Leather Armor:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
@@ -184,7 +190,7 @@ magic-items:
 ```
 
 
-## Skulls:
+### Skulls:
 
 You can use this website to find these values from a username: https://mineskin.org/
 
@@ -206,7 +212,7 @@ magic-items:
 ```
 
 
-## Written Books:
+### Written Books:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
@@ -232,7 +238,7 @@ magic-items:
 ```
 
 
-## Banners:
+### Banners:
 
 | Option | Description |
 |:-------|:------------|
