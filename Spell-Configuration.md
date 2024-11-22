@@ -73,7 +73,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `variable-mods-cast` | Variables are modified for the caster whether the spell failed to cast or not. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List |  | `false` |
 | `variable-mods-casted` | Variables are modified only if the spell is cast successfully. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List |  | `false` |
 | `variable-mods-target` | Can be used in targeted spells to change variable values of targets. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List |  | `false` |
-| `tags` | This is a list of strings which some spells support to refer to a group of spells that are tagged with a specific tag. This is most commonly used in a [[Spell Filter]] which some spells like the [[Silence spell]] or [[No Magic Zones]] use. All spells have two predefined tags - in this example, we'll use `.instant.BeamSpell`: `spell-class:com.nisovin.magicspells.spells.instant.BeamSpell`, `spell-package:com.nisovin.magicspells.spells(extra)`. | String List |  | `false` |
+| `tags` | This is a list of strings which some spells support to refer to a group of spells that are tagged with a specific tag. This is most commonly used in a [[Spell Filter]] which some spells like the [[Silence spell]] or [[No Magic Zones]] use. | String List |  | `false` |
 
 
 
