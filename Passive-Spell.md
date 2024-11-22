@@ -95,8 +95,8 @@ triggers:
 | `playeranimate` | Fires whenever a player's arm animates due to performing an action. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
 | `playermove` | Fires whenever a player moves. | Tolerance value that dictates how big a movement has to be to activate the passive trigger. | `true` | `false` | `false` |
 | `playermovetoblock` | Fires whenever a player moves from one block location to another. | | `true` | `false` | `false` |
-| `portalenter` | **Since 4.0 Beta 14.** Fires whenever an entity enters a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
-| `portaleave` | **Since 4.0 Beta 14.** Fires whenever an entity exits a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
+| `portalenter` | **Since 4.0 Beta 14.** Fires whenever an entity enters a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `false` | `false` |
+| `portaleave` | **Since 4.0 Beta 14.** Fires whenever an entity exits a portal created by the [[Portal Spell]]. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `false` | `false` |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. | `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary), `action` is a list of [actions](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html#enum-constant-summary) that caused the change in status of the potion effect and `cause` is the [cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html#enum-constant-summary) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | `true` | `false` | `false` |
 | `prepareenchant` | Fires whenever a player puts an item in an enchantment table slot. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `quit` | Fires whenever a player logs off the server. | | `false` | `false` | `false` |
@@ -111,11 +111,11 @@ triggers:
 | `shoot` | Fires whenever an entity shoots a bow. | | `true` | `false` | `false` |
 | `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the edited book contains a page specified in the **TriggerVar**. | `true` | `false` | `false` |
 | `smith` | Fires whenever a player puts an item in a smithing table slot. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items following the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
-| `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `false` | `false` |
-| `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#string). |`false` | `false` | `false` |
-| `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. | String-based [Spell Filter](Spell-Filter#string). | `false` | `false` | `false` |
-| `spelltarget` | Fires whenever an entity has targeted another entity with a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `true` | `false` |
-| `spelltargeted` | Fires whenever an entity has been targeted by another entity with a spell. | String-based [Spell Filter](Spell-Filter#string). | `true` | `true` | `false` |
+| `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `false` | `false` |
+| `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). |`false` | `false` | `false` |
+| `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. | String-based [Spell Filter](Spell-Filter#legacy-string). | `false` | `false` | `false` |
+| `spelltarget` | Fires whenever an entity has targeted another entity with a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `true` | `false` |
+| `spelltargeted` | Fires whenever an entity has been targeted by another entity with a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `true` | `false` |
 | `startfly` | Fires whenever a player starts flying. | | `true` | `false` | `false` |
 | `startglide` | Fires whenever an entity starts gliding. | | `true` | `false` | `false` |
 | `startpose` | **Since 4.0 Beta 14.** Fires whenever an entity starts posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
