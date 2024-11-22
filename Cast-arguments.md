@@ -1,6 +1,6 @@
 # Basics:
 
-When a spell is cast by another spell, then it's called a [[subspell\|Spell-chaining#sub-spells]].
+When a spell is cast by another spell, then it's called a [subspell](Spell-chaining#sub-spells).
 ```yml
 spells:
     - subSpell
@@ -28,7 +28,7 @@ subSpell(mode=partial; power=1; delay=-1; chance=-1)
 
 - `full` or `f` - Casts like a main spell, like the first spell in a cast chain.
 - `hard` or `h` - Same as `full`, but even if the main spell casting the sub-spell had targets, the sub-spell cast in `hard` mode is cast without targets, looking for targets on the line of sight instead.
-- `partial` or `p` - **Default [[subspell\|Spell-chaining#sub-spells]] cast mode.** Cast without setting cooldown, removing reagents, adding experience, displaying cast time, or sending `str-<type>` messages.
+- `partial` or `p` - **Default [subspell](Spell-chaining#sub-spells) cast mode.** Cast without setting cooldown, removing reagents, adding experience, displaying cast time, or sending `str-<type>` messages.
 - `direct` or `d` - No plugin, spell, or such is notified that the sub-spell was cast to trigger their logic otherwise. No [general spell processing](Spell-Configuration#general-spell-options) is done. The sub-spell's `spell-class` effect is executed directly. 
 
 
@@ -36,7 +36,7 @@ subSpell(mode=partial; power=1; delay=-1; chance=-1)
 ## `targeting`:
 
 > [!WARNING]
-> Added in **Beta 13**.
+> Added in **4.0 Beta 13**.
 
 * The option changes how a sub-spell is cast regarding targeting an entity and/or location.
 * The possible values are: `normal`, `entity_from_location`, `entity`, `location`, and `none` (without target).
@@ -47,7 +47,7 @@ subSpell(mode=partial; power=1; delay=-1; chance=-1)
 ## `invert`:
 
 > [!WARNING]
-> Added in **Beta 13**.
+> Added in **4.0 Beta 13**.
 
 It can be `true` or `false` (default). When enabled, the following takes place:
 - If a caster is present, it becomes an entity target.
@@ -59,7 +59,7 @@ It can be `true` or `false` (default). When enabled, the following takes place:
 ## `pass-power`:
 
 > [!WARNING]
-> Added in **Beta 13**.
+> Added in **4.0 Beta 13**.
 
 It can be `true` (default) or `false`.
 
@@ -68,7 +68,7 @@ It can be `true` (default) or `false`.
 ## `pass-targeting`:
 
 > [!WARNING]
-> Added in **Beta 13**.
+> Added in **4.0 Beta 13**.
 
 It can be `true` or `false`, or a [string expression](Expression#string) with those values. The default depends on the spell which casts the sub-spell.
 
@@ -77,7 +77,7 @@ It can be `true` or `false`, or a [string expression](Expression#string) with th
 ## `args`:
 
 > [!WARNING]
-> Added in **Beta 13**.
+> Added in **4.0 Beta 13**.
 
 Create spell arguments passed to the sub-spell. Arguments can be fetched with the [`%arg` placeholder](Expression#placeholders). The value should be a JSON array of strings (e.g. `args=[1, 2.5, "text"]`). Each element may be a [string expression](Expression#string).
 
@@ -85,7 +85,7 @@ Create spell arguments passed to the sub-spell. Arguments can be fetched with th
 
 ## `power`:
 
-* **Default: 1.** Define with how much spell power should the spell be cast.
+* **Default: 1.** Define with how much spell power the spell should be cast.
 * **Since 4.0 Beta 13** the value may be a [function expression](Expression#function).
 
 
