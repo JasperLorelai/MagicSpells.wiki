@@ -14,7 +14,7 @@ spell-class: ".buff.InvisibilitySpell"
 
 # Description:
 
-A buff spell that makes the player (or any living entity since **Beta 14**) completely invisible to all entities.
+A buff spell that makes the player (or any living entity since **4.0 Beta 14**) completely invisible to all entities.
 
 
 
