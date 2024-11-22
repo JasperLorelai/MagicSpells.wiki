@@ -12,7 +12,7 @@ There are two types of modifier configurations:
 * Single - Action done based on one condition.
 * Modifier collections - Action to do based on multiple conditions. A pass condition can be specified where you can decide if the collection passes when ALL conditions pass or if ANY of the listed conditions passing is enough for the whole collection to pass. XOR defines that the collection can pass only if one of the listed conditions passes.
 
-You can take a closer look at modifier collections [[on this guide\|Modifier Collections]], but on this page, we will only cover modifiers that are paired with a condition and an action for the condition.
+You can take a closer look at modifier collections [on this guide](Modifier-Collections), but on this page, we will only cover modifiers that are paired with a condition and an action for the condition.
 
 Modifiers are a general spell option that contains a list of strings. Each of these strings contains a modifier, a pair with one condition and one action. The format for a modifier can be seen below. What's specified in round brackets is always required, what's specified in square brackets is only required if the condition or action expects a `var` value - more about these variables will be covered on the Modifier Conditions and Modifier Actions pages.
 
@@ -156,7 +156,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `sneaking` | Passes if the player is sneaking. |  | `true` | `false` |
 | `solid` | **Since 4.0 Beta 14.** Check if this block is solid. Determined by Minecraft, typically a block a player can stand on and can't be passed through. |  | `false` | `true` |
 | `spellcaststate` | Passes if this spell's cast state matches the one specified. | `normal`, `on_cooldown`, `missing_reagents`, `cant_cast`, `no_magic_zone`, or `wrong_world` | `false` | `false` |
-| `spellselected` | Passes if the currently selected spell of the player's cast/bound item passes the filter. | [Spell Filter](Spell-Filter#string) | `true` | `true` (checks caster's `modifiers`) |
+| `spellselected` | Passes if the currently selected spell of the player's cast/bound item passes the filter. | [Spell Filter](Spell-Filter#legacy-string) | `true` | `true` (checks caster's `modifiers`) |
 | `spelltag` | Passes if this spell's tag matches **ConditionVar**. | Tag name | `false` | `false` |
 | `sprinting` | Passes if the player is sprinting. |  | `true` | `false` |
 | `storm` | Passes if there's a storm at the entity's location or the targeted location. |  | `true` | `true` |
