@@ -20,14 +20,14 @@ Interactions can either be in string or config form, the latter giving more cont
 
 ### String:
 
-Follows format <code>[\<interactSpellFilter\>](Spell-Filter#string) [\<collisionSpell\>](Spell-chaining#sub-spells)</code>.
+Follows format <code>[\<interactSpellFilter\>](Spell-Filter#legacy-string) [\<collisionSpell\>](Spell-chaining#sub-spells)</code>.
 
 
 ### Config:
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `with` | A spell filter determining which spells this spell may interact with. | [[Spell Filter]] |  |
+| `with` | A spell filter determining which spells this spell may interact with. | Spell Filter [Legacy String](Spell-Filter#legacy-string) or [Config](Spell-Filter#config) |  |
 | `collision-spell` | Sub-spell to cast on collision. | [Sub-spell](Spell-chaining#sub-spells) |  |
 | `stop-causing` | Stop the spell that caused the interaction (this spell). | Boolean | `true` |
 | `stop-with` | Stop the spell that was interacted with. | Boolean | `true` |
