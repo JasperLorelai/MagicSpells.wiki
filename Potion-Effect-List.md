@@ -13,7 +13,7 @@
 
 # String Form:
 
-This form does not support **Beta 13's** dynamic values (expressions).
+This form does not support **4.0 Beta 13's** dynamic values (expressions).
 ```yml
 potion-effects:
   #- <effect> <duration> <strength> <hidden> <ambient> <icon>
