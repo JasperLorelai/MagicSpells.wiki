@@ -8,7 +8,7 @@ spell-class: ".command.ForgetSpell"
 
 # Description:
 
-This spell removes spells from a player. You can pass a player and the spell to remove using [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args). If `allow-self-forget` is true, the only argument passed should be the spell to forget or `*` for all spells. If it's false, and the player has the `magicspells.advanced.forget` permission, then the first argument should be a player name, and the second should be a spell or `*` for all spells.
+This spell removes spells from a player. You can pass a player and the spell to remove using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args). If `allow-self-forget` is true, the only argument passed should be the spell to forget or `*` for all spells. If it's false, and the player has the `magicspells.advanced.forget` permission, then the first argument should be a player name, and the second should be a spell or `*` for all spells.
 
 
 
