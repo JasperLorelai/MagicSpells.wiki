@@ -3,7 +3,7 @@
 An expression is a syntax that evaluates to a final value when executed. Some examples of this are:
 - Messages with placeholders that are replaced with different values before being used. (e.g. `"%a casted a spell"`, `"Health: %var:meta_current_health:0%"`, etc.)
 - [[Variable Modification]] being triggered, where the value is stored back in the same variable.
-- [[SlimeSizeSpell]] spell, where the expression evaluated uses the slime's original size to apply the evaluated value to its size.
+- <code>[SlimeSizeSpell](SlimeSizeSpell)</code>, where the expression evaluated uses the slime's original size to apply the evaluated value to its size.
 
 
 
