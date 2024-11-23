@@ -6,4 +6,4 @@ spell-class: ".command.SublistSpell"
 
 # Description:
 
-This spell is almost entirely the same as the [[List Spell]], except instead of its `filter` Spell Filter option it has `spells-to-show` to allow specific spells.
+This spell is almost entirely the same as the <code>[ListSpell](ListSpell)</code>, except instead of its `filter` Spell Filter option it has `spells-to-show` to allow specific spells.
