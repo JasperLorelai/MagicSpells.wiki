@@ -50,7 +50,7 @@ To use this format, set `type` to `external::vanilla`.
 ---
 ## Spigot's ItemStack Serialization Format:
 
-This is the format Bukkit/Spigot uses to store item data in a configuration format. More info about this can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can generate Magic Items in this format from handheld items using the [[Item Serialize Spell]]. This is useful in case you don't feel like configuring a matching configuration for an existing item (e.g. from another plugin) or if a specific item configuration is missing in other formats.
+This is the format Bukkit/Spigot uses to store item data in a configuration format. More info about this can be found [here](https://www.spigotmc.org/wiki/itemstack-serialization/). You can generate Magic Items in this format from handheld items using the <code>[ItemSerializeSpell](ItemSerializeSpell)</code>. This is useful in case you don't feel like configuring a matching configuration for an existing item (e.g. from another plugin) or if a specific item configuration is missing in other formats.
 
 ```yml
 magic-items:
