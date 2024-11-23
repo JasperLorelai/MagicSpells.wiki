@@ -8,7 +8,7 @@ spell-class: ".command.ScrollSpell"
 
 # Description:
 
-This spell creates scrolls from a required held material, binding a spell onto it. You can pass a spell to be bound to the scroll using [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args). You can also optionally pass the number of uses of this scroll. If none are passed, `default-uses` are used for that amount. Uses may be a negative number to specify infinite uses.
+This spell creates scrolls from a required held material, binding a spell onto it. You can pass a spell to be bound to the scroll using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args). You can also optionally pass the number of uses of this scroll. If none are passed, `default-uses` are used for that amount. Uses may be a negative number to specify infinite uses.
 
 
 
