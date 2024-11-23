@@ -65,6 +65,7 @@
 | `meta_starvation_rate` | [Hunger Mechanics] | `4.0 Beta 14` | `true` |
 | `meta_saturated_regen_rate` | [Hunger Mechanics] | `4.0 Beta 14` | `true` |
 | `meta_unsaturated_regen_rate` | [Hunger Mechanics] | `4.0 Beta 14` | `true` |
+| `meta_attack_cooldown` | Gets the current cooldown for a player's attack, with `1.0` representing a fully charged attack. | `4.0 Beta 17` | `false` |
 
 
 
