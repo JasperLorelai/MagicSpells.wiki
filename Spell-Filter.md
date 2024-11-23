@@ -25,6 +25,25 @@
 - Follows the format: `"allowedSpell,!disallowedSpell,tag:allowedTag,!tag:disallowedTag"`.
 - **Since 4.0 Beta 13**, you may use `#` instead of `tag:` to denote a tag. E.g. `"allowedSpell,!disallowedSpell,#allowedTag,!#disallowedTag"`.
 - **Since 4.0 Beta 14**, you may use `*` for the entire filter to allow all spells, but an empty string filter can achieve the same effect.
+- **Since 4.0 Beta 17**, you can use the new [String Spell Filter](#string) format instead.
+
+
+
+# String:
+
+> [!NOTE]
+> **Since 4.0 Beta 17.**
+
+- Aside from using `*` to match all spells, you can select a specific spell by its name (e.g. `spell_name`) or a group of spells by one of their `tags`, starting with `#` (e.g. `#tag`).
+- You can refine the selection with logical operators (e.g. `spell_name & #tag`):
+  - And (`&`) - Select spells that match both conditions.
+  - Or (`|`) - Select spells that either condition.
+  - XOR (`^`) - Select spells that match only one of the conditions.
+- Prefix an expression with `!` to exclude spells that match it.
+- You can use parentheses to group expressions. All the above operators can be applied to groups too to craft more complex filters:
+```
+(#water | #earth | #fire | #air) & !(#novice | #advanced)
+```
 
 
 
