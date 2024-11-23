@@ -8,7 +8,7 @@ spell-class: ".command.UnbindSpell"
 
 # Description:
 
-This spell unbinds the passed spell (or `*` for all spells) from the held item if they were previously bound to it. You can pass a spell using spell (or `*` for all spells) using cast arguments are passed either with [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args).
+This spell unbinds the passed spell (or `*` for all spells) from the held item if they were previously bound to it. You can pass a spell using spell (or `*` for all spells) using cast arguments are passed either with [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args).
 
 
 
