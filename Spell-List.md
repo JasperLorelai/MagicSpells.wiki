@@ -1,4 +1,5 @@
 # Table Of Contents:
+
 * [General spells](#general-spells)
 * [Command spells](#command-spells)
 * [Instant spells](#instant-spells)
@@ -10,18 +11,18 @@
 ---
 # General Spells:
 
-* [Bow Spell](BowSpell)
-* [Dummy Spell](DummySpell)
-* [[External Command Spell]]
-* [Location Spell](LocationSpell)
-* [[Menu Spell]]
-* [Multi Spell](MultiSpell)
-* [Offhand Cooldown Spell](OffhandCooldownSpell)
-* [[Passive Spell]]
-* [Permission Spell](PermissionSpell)
-* [Player Menu Spell](PlayerMenuSpell)
-* [Random Spell](RandomSpell)
-* [Targeted Multi Spell](TargetedMultiSpell)
+* <code>[BowSpell](BowSpell)</code>
+* <code>[DummySpell](DummySpell)</code>
+* <code>[ExternalCommandSpell](ExternalCommandSpell)</code>
+* <code>[LocationSpell](LocationSpell)</code>
+* <code>[MenuSpell](MenuSpell)</code>
+* <code>[MultiSpell](MultiSpell)</code>
+* <code>[OffhandCooldownSpell](OffhandCooldownSpell)</code>
+* <code>[PassiveSpell](PassiveSpell)</code>
+* <code>[PermissionSpell](PermissionSpell)</code>
+* <code>[PlayerMenuSpell](PlayerMenuSpell)</code>
+* <code>[RandomSpell](RandomSpell)</code>
+* <code>[TargetedMultiSpell](TargetedMultiSpell)</code>
 
 #### [Back To Top](#table-of-contents)
 
@@ -30,20 +31,20 @@
 ---
 # Command Spells:
 
-* [[Admin Teach Spell]]
-* [[Bind Spell]]
-* [[Forget Spell]]
-* [[Help Spell]]
-* [[Imbue Spell]]
-* [[Item Serialize Spell]]
-* [[Keybind Spell]]
-* [[List Spell]]
-* [[Scroll Spell]]
-* [[Spellbook Spell]]
-* [[Sublist Spell]]
-* [[Teach Spell]]
-* [[Tome Spell]]
-* [[Unbind Spell]]
+* <code>[AdminTeachSpell](AdminTeachSpell)</code>
+* <code>[BindSpell](BindSpell)</code>
+* <code>[ForgetSpell](ForgetSpell)</code>
+* <code>[HelpSpell](HelpSpell)</code>
+* <code>[ImbueSpell](ImbueSpell)</code>
+* <code>[ItemSerializeSpell](ItemSerializeSpell)</code>
+* <code>[KeybindSpell](KeybindSpell)</code>
+* <code>[ListSpell](ListSpell)</code>
+* <code>[ScrollSpell](ScrollSpell)</code>
+* <code>[SpellbookSpell](SpellbookSpell)</code>
+* <code>[SublistSpell](SublistSpell)</code>
+* <code>[TeachSpell](TeachSpell)</code>
+* <code>[TomeSpell](TomeSpell)</code>
+* <code>[UnbindSpell](UnbindSpell)</code>
 
 #### [Back To Top](#table-of-contents)
 
@@ -54,42 +55,42 @@
 
 > The following spells extend from the [[Instant Spell]].
 
-* [Beam Spell](BeamSpell)
-* [Block Beam Spell](BlockBeamSpell)
-* [Cast At Mark Spell](CastAtMarkSpell)
-* [Confusion Spell](ConfusionSpell)
-* [Conjure Book Spell](ConjureBookSpell)
-* [Conjure Firework Spell](ConjureFireworkSpell)
-* [Conjure Spell](ConjureSpell)
-* [Craft Spell](CraftSpell)
-* [Dowse Spell](DowseSpell)
-* [Enchant Spell](EnchantSpell)
-* [Ender Chest Spell](EnderchestSpell)
-* [Flight Path Spell](FlightPathSpell)
-* [Food Spell](FoodSpell)
-* [Forcepush Spell](ForcepushSpell)
-* [Gate Spell](GateSpell)
-* [Item Projectile Spell](ItemProjectileSpell)
-* [Leap Spell](LeapSpell)
-* [Magnet Spell](MagnetSpell)
-* [Mana Spell](ManaSpell)
-* [Mark Spell](MarkSpell)
-* [[Particle Projectile Spell]]
-* [Phase Spell](PhaseSpell)
-* [[Portal Spell]]
-* [[Projectile Spell]]
-* [[Purge Spell]]
-* [[Recall Spell]]
-* [[Repair Spell]]
-* [[Ritual Spell]]
-* [[Roar Spell]]
-* [[Steed Spell]]
-* [[Throw Block Spell]]
-* [Time Spell](TimeSpell)
-* [Unconjure Spell](UnconjureSpell)
-* [Variable Cast Spell](VariableCastSpell)
-* [[Velocity Spell]]
-* [[Wall Spell]]
+* <code>[BeamSpell](BeamSpell)</code>
+* <code>[BlockBeamSpell](BlockBeamSpell)</code>
+* <code>[CastAtMarkSpell](CastAtMarkSpell)</code>
+* <code>[ConfusionSpell](ConfusionSpell)</code>
+* <code>[ConjureBookSpell](ConjureBookSpell)</code>
+* <code>[ConjureFireworkSpell](ConjureFireworkSpell)</code>
+* <code>[ConjureSpell](ConjureSpell)</code>
+* <code>[CraftSpell](CraftSpell)</code>
+* <code>[DowseSpell](DowseSpell)</code>
+* <code>[EnchantSpell](EnchantSpell)</code>
+* <code>[EnderChestSpell](EnderchestSpell)</code>
+* <code>[FlightPathSpell](FlightPathSpell)</code>
+* <code>[FoodSpell](FoodSpell)</code>
+* <code>[ForcepushSpell](ForcepushSpell)</code>
+* <code>[GateSpell](GateSpell)</code>
+* <code>[ItemProjectileSpell](ItemProjectileSpell)</code>
+* <code>[LeapSpell](LeapSpell)</code>
+* <code>[MagnetSpell](MagnetSpell)</code>
+* <code>[ManaSpell](ManaSpell)</code>
+* <code>[MarkSpell](MarkSpell)</code>
+* <code>[ParticleProjectileSpell](ParticleProjectileSpell)</code>
+* <code>[PhaseSpell](PhaseSpell)</code>
+* <code>[PortalSpell](PortalSpell)</code>
+* <code>[ProjectileSpell](ProjectileSpell)</code>
+* <code>[PurgeSpell](PurgeSpell)</code>
+* <code>[RecallSpell](RecallSpell)</code>
+* <code>[RepairSpell](RepairSpell)</code>
+* <code>[RitualSpell](RitualSpell)</code>
+* <code>[RoarSpell](RoarSpell)</code>
+* <code>[SteedSpell](SteedSpell)</code>
+* <code>[ThrowBlockSpell](ThrowBlockSpell)</code>
+* <code>[TimeSpell](TimeSpell)</code>
+* <code>[UnconjureSpell](UnconjureSpell)</code>
+* <code>[VariableCastSpell](VariableCastSpell)</code>
+* <code>[VelocitySpell](VelocitySpell)</code>
+* <code>[WallSpell](WallSpell)</code>
 
 #### [Back To Top](#table-of-contents)
 
