@@ -8,7 +8,7 @@ spell-class: ".command.BindSpell"
 
 # Description:
 
-The spell binds the passed spell to the held item so that it would act as a cast item of the passed spell. You can pass a spell using spell cast arguments are passed either with [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args).
+The spell binds the passed spell to the held item so that it would act as a cast item of the passed spell. You can pass a spell using spell cast arguments are passed either with [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args).
 
 
 
