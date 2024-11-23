@@ -21,7 +21,7 @@ This spell can be cast by/on all living entities.
 
 # Description:
 
-A buff spell that makes the entity dodge an incoming [[Particle Projectile Spell]] by teleportation.
+A buff spell that makes the entity dodge an incoming <code>[ParticleProjectileSpell](ParticleProjectileSpell)</code> by teleportation.
 
 
 
