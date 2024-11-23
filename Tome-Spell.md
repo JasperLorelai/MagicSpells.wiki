@@ -14,7 +14,7 @@ spell-class: ".command.TeachSpell"
 
 # Description:
 
-This spell creates a tome book that can be read right-clicked to learn a spell. The caster must hold a written book for it to become a tome. You can pass a spell to bind using [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args). You can also optionally pass a number of uses that define how many times the tome can be used to teach this spell. If none are defined, `default-uses` is the amount used. Uses may be negative to define an infinite amount.
+This spell creates a tome book that can be read right-clicked to learn a spell. The caster must hold a written book for it to become a tome. You can pass a spell to bind using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args). You can also optionally pass a number of uses that define how many times the tome can be used to teach this spell. If none are defined, `default-uses` is the amount used. Uses may be negative to define an infinite amount.
 
 
 
