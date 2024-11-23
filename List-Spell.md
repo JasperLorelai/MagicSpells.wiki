@@ -8,7 +8,7 @@ spell-class: ".command.ListSpell"
 
 # Description:
 
-This spell lists the player's known spells, which may be filtered with options. If the caster has the `magicspells.advanced.list` permission, they may pass a player whose spells would be listed using [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args).
+This spell lists the player's known spells, which may be filtered with options. If the caster has the `magicspells.advanced.list` permission, they may pass a player whose spells would be listed using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args).
 
 
 
