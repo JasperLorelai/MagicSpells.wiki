@@ -7,7 +7,7 @@ magic-items:
     <internal name>: . . .
         . . .
 ```
-* Aside from spells like [[ConjureSpell]], you can give yourself predefined magic items using the `/ms magicitem` command.
+* Aside from spells like <code>[ConjureSpell](ConjureSpell)</code>, you can give yourself predefined magic items using the `/ms magicitem` command.
 * You can define them with:
 ### [[Magic Item String]]:
 ```yml
