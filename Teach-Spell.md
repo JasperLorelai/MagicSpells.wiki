@@ -8,7 +8,7 @@ spell-class: ".command.TeachSpell"
 
 # Description:
 
-This spell teaches the passed player the passed spell. You can pass the player and the spell to teach using [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args).
+This spell teaches the passed player the passed spell. You can pass the player and the spell to teach using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args).
 
 
 
