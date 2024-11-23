@@ -24,7 +24,7 @@ spell-class: ".targeted.ProjectileModifySpell"
 
 # Description:
 
-`ProjectileModifySpell` modifies all nearby [Particle Projectiles](Particle-Projectile-Spell).
+`ProjectileModifySpell` modifies all nearby [Particle Projectiles](ParticleProjectileSpell).
 
 
 
