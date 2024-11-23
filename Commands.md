@@ -1,147 +1,440 @@
-[Source code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/commands/MagicCommand.java)
+[Source code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/commands/)
 
-* __**<> required parameter**__
-* __**[] optional parameter**__
+# Command List:
 
-## Command List:
+<table>
+  <tr>
+    <th align=center>
+      <div>Parameters</div>
+      <div><sub><code>&lt;&gt;</code> - required</sub></div>
+      <div><sub><code>[]</code> - optional</sub></div>
+    </th>
+    <th>Description</th>
+    <th>Permissions (Default)</th>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms help</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[command]</code>
+    </td>
+    <td>Displays command help or the list of existing commands.</td>
+    <td align=center>
+      <div><code>magicspells.command.help</code> (Everyone)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms reload</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[player]</code>
+    </td>
+    <td>Reloads MagicSpells. If a player is specified, then it reloads their spellbook.</td>
+    <td align=center>
+      <div><code>magicspells.command.reload</code> (OP)</div>
+      <div><code>magicspells.command.reload.spellbook</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms reloadeffectlib</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td></td>
+    <td>Reloads EffectLib, the shaded version inside MagicSpells.</td>
+    <td align=center>
+      <div><code>magicspells.command.reload.effectlib</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms taskinfo</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td></td>
+    <td>Displays information about how many MagicSpells and EffectLib Bukkit tasks are active. This is helpful for monitoring performance.</td>
+    <td align=center>
+      <div><code>magicspells.command.taskinfo</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms resetcd</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[player] [spell]</code>
+    </td>
+    <td>
+      <div>Reset cooldown:</div>
+      <ul>
+        <li><code>player</code> can be <code>*</code> to refer to all online players.</li>
+        <li><code>spell</code> can be <code>*</code> to refer to all spells.</li>
+      </ul>
+    </td>
+    <td align=center>
+      <div><code>magicspells.command.resetcd</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms mana show</code></h3>
+      <div>Alias: <code>/mana</code></div>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td></td>
+    <td>Display your mana.</td>
+    <td align=center>
+      <div><code>magicspells.command.mana.show</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms mana reset</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[player]</code>
+    </td>
+    <td>Reset mana of yourself or another player.</td>
+    <td align=center>
+      <div><code>magicspells.command.mana.reset</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms mana setmax</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[player] &lt;amount&gt;</code>
+    </td>
+    <td>Set the max mana of yourself or another player.</td>
+    <td align=center>
+      <div><code>magicspells.command.mana.setmax</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms mana add</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[player] &lt;amount&gt;</code>
+    </td>
+    <td>Add mana to yourself or another player.</td>
+    <td align=center>
+      <div><code>magicspells.command.mana.add</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms mana set</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[player] &lt;amount&gt;</code>
+    </td>
+    <td>Set your or another player's mana to a new value.</td>
+    <td align=center>
+      <div><code>magicspells.command.mana.set</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms mana updaterank</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[player]</code>
+    </td>
+    <td>Update your or another player's mana rank.</td>
+    <td align=center>
+      <div><code>magicspells.command.mana.updaterank</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms variable show</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>&lt;variable&gt; [player]</code>
+    </td>
+    <td>Display value of a variable.</td>
+    <td align=center>
+      <div><code>magicspells.command.variable.show</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms variable modify</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>&lt;variable&gt; &lt;player&gt; &lt;varMod&gt;</code>
+    </td>
+    <td>Modify a variable's value.</td>
+    <td align=center>
+      <div><code>magicspells.command.variable.modify</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms magicitem</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>&lt;magicItem&gt; [amount] [player]</code>
+    </td>
+    <td>Give a user a Magic Item.</td>
+    <td align=center>
+      <div><code>magicspells.command.magicitem</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms util download</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>&lt;url&gt; &lt;fileName&gt;</code>
+    </td>
+    <td>Download a file from the specified URL and save it with the specified name.</td>
+    <td align=center>
+      <div><code>magicspells.command.util.download</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms util update</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>&lt;url&gt; &lt;fileName&gt;</code>
+    </td>
+    <td>This behaves the same as the download command, except it can overwrite existing files.</td>
+    <td align=center>
+      <div><code>magicspells.command.util.update</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms util saveskin</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[player]</code>
+    </td>
+    <td>Save a player's current skin data to a readable file.</td>
+    <td align=center>
+      <div><code>magicspells.command.util.saveskin</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms util listgoals</code></h3>
+      <div><b>Since <code>4.0 Beta 14</code></b></div>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[uuid]</code>
+    </td>
+    <td>List a Mob's goals.</td>
+    <td align=center>
+      <div><code>magicspells.command.util.listgoals</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms profilereport</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td></td>
+    <td>Save profile report to a file.</td>
+    <td align=center>
+      <div><code>magicspells.command.profilereport</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms debug</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>[level]</code>
+    </td>
+    <td>Toggle MagicSpells debug mode. Optionally provide a debug level.</td>
+    <td align=center>
+      <div><code>magicspells.command.debug</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms magicxp</code></h3>
+      <div>Alias: <code>/magicxp</code></div>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td></td>
+    <td>Display your MagicXp.</td>
+    <td align=center>
+      <div><code>magicspells.command.magicxp</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms cast self</code></h3>
+      <div>Aliases: <code>/cast</code> & <code>/c</code></div>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>&lt;spell&gt; [-p:<a href="#power-parameter">[power]</a>] [spellArgs]</code>
+    </td>
+    <td>Cast a spell.</td>
+    <td align=center>
+      <div><code>magicspells.command.cast.self</code> (Everyone)</div>
+      <div><code>magicspells.command.cast.self.helper</code> (OP) - to be able to cast helper spells</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms cast as</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>&lt;player/UUID&gt; &lt;spell&gt; [-p:<a href="#power-parameter">[power]</a>] [spellArgs]</code>
+    </td>
+    <td>Force a player to cast a spell.</td>
+    <td align=center>
+      <div><code>magicspells.command.cast.as</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms cast on</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <div><b>Before <code>4.0 Beta 14</code>:</b></div>
+      <div><code>&lt;player/UUID&gt; &lt;spell&gt;</code></div>
+      <br/>
+      <div><b>Since <code>4.0 Beta 14</code>:</b></div>
+      <div><code>&lt;player/UUID&gt; &lt;spell&gt; [-p:<a href="#power-parameter">[power]</a>] [spellArgs]</code></div>
+    </td>
+    <td>Cast a spell on an entity.</td>
+    <td align=center>
+      <div><code>magicspells.command.cast.on</code> (OP)</div>
+    </td>
+  </tr>
+  <!-- command -->
+  <tr>
+    <th colspan=3>
+      <h3><code>/ms cast at</code></h3>
+    </th>
+  </tr>
+  <!-- data -->
+  <tr>
+    <td align=center>
+      <code>&lt;spell&gt; &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; [pitch] [yaw]</code>
+    </td>
+    <td>Cast a spell at a location.</td>
+    <td align=center>
+      <div><code>magicspells.command.cast.at</code> (OP)</div>
+    </td>
+  </tr>
+</table>
 
-#### /ms help \[command\]
-- **Description:** Displays command help or the list of existing commands.
-- **Permission:** `magicspells.command.help`
-- **Granted by default to:** Everyone
 
-#### /ms reload \[player\]
-- **Description:** Reloads MagicSpells. If player is specified, then it reloads their spellbook.
-- **Permission:** `magicspells.command.reload` & `magicspells.command.reload.spellbook`
-- **Granted by default to:** OPs
 
-#### /ms reloadeffectlib
-- **Description:** Reloads EffectLib, the shaded version inside MagicSpells.
-- **Permission:** `magicspells.command.reload.effectlib`
-- **Granted by default to:** OPs
+# Power parameter:
 
-#### /ms taskinfo
-- **Description:** Displays information about how many MagicSpells and EffectLib Bukkit tasks are active. This is helpful for monitoring performance.
-- **Permission:** `magicspells.command.taskinfo`
-- **Granted by default to:** OPs
+- With this parameter you can define spell power: `-p:1.0`
+- Access to the power parameter can be toggled using the `magicspells.command.cast.power` permission.
 
-#### /ms resetcd \[player\] \[spell\]
-- **Description:** Reset cooldown
-    * `player`  can be `*` to refer to all online players.
-    * `spell`  can be `*` to refer to all spells.
-- **Permission:** `magicspells.command.resetcd`
-- **Granted by default to:** OPs
 
-#### /ms mana show
-- **Description:** Display your mana.
-- **Permission:** `magicspells.command.mana.show`
-- **Granted by default to:** OPs
-- **Aliases:** `/mana`
-
-#### /ms mana reset \[player\]
-- **Description:** Reset mana of yourself or another player.
-- **Permission:** `magicspells.command.mana.reset`
-- **Granted by default to:** OPs
-
-#### /ms mana setmax \[player\] \<amount\>
-- **Description:** Set the max mana of yourself or another player.
-- **Permission:** `magicspells.command.mana.setmax`
-- **Granted by default to:** OPs
-
-#### /ms mana add \[player\] \<amount\>
-- **Description:** Add mana to yourself or another player.
-- **Permission:** `magicspells.command.mana.add`
-- **Granted by default to:** OPs
-
-#### /ms mana set \[player\] \<amount\>
-- **Description:** Set your or another player's mana to a new value.
-- **Permission:** `magicspells.command.mana.set`
-- **Granted by default to:** OPs
-
-#### /ms mana updaterank \[player\]
-- **Description:** Update your or another player's mana rank.
-- **Permission:** `magicspells.command.mana.updaterank`
-- **Granted by default to:** OPs
-
-#### /ms variable show \<variable\> \[player\]
-- **Description:** Display value of a variable.
-- **Permission:** `magicspells.command.variable.show`
-- **Granted by default to:** OPs
-
-#### /ms variable modify \<variable\> \<player\> \<varMod\>
-- **Description:** Modify a variable's value.
-- **Permission:** `magicspells.command.variable.modify`
-- **Granted by default to:** OPs
-
-#### /ms magicitem \<magicItem\> \[amount\] \[player\]
-- **Description:** Give a user a Magic Item.
-- **Permission:** `magicspells.command.magicitem`
-- **Granted by default to:** OPs
-
-#### /ms util download \<url\> \<fileName\>
-- **Description:** Download a file from the specified URL and save it with the specified name. (The spell file prefix is not automatically added.)
-- **Permission:** `magicspells.command.util.download`
-- **Granted by default to:** OPs
-
-#### /ms util update \<url\> \<fileName\>
-- **Description:** This behaves the same as the download command, except it can overwrite existing files.
-- **Permission:** `magicspells.command.util.update`
-- **Granted by default to:** OPs
-
-#### /ms util saveskin \[player\]
-- **Description:** Save a player's current skin data to a readable file.
-- **Permission:** `magicspells.command.util.saveskin`
-- **Granted by default to:** OPs
-
-#### /ms util listgoals \[uuid\]
-- **Since:** `Beta 14`
-- **Description:** List a Mob's goals.
-- **Permission:** `magicspells.command.util.listgoals`
-- **Granted by default to:** OPs
-
-#### /ms profilereport
-- **Description:** Save profile report to a file.
-- **Permission:** `magicspells.command.profilereport`
-- **Granted by default to:** OPs
-
-#### /ms debug
-- **Description:** Toggle MagicSpells debug mode.
-- **Permission:** `magicspells.command.debug`
-- **Granted by default to:** OPs
-
-#### /ms magicxp
-- **Description:** Display your MagicXp.
-- **Permission:** `magicspells.command.magicxp`
-- **Granted by default to:** OPs
-- **Aliases:** `/magicxp`
-
-#### /ms cast self \<spell\> [-p:[power]](#power-parameter) \[spellArgs\]
-- **Description:** Cast a spell. (You can optionally define power: -p:1.0)
-- **Permissions:**
-    * `magicspells.command.cast.self`
-    * `magicspells.command.cast.self.helper` - to be able to cast helper spells
-- **Granted by default to:** Everyone
-- **Aliases:** `/cast` & `/c`
-
-#### /ms cast as \<player/UUID\> \<spell\> [-p:[power]](#power-parameter) \[spellArgs\]
-- **Description:** Force a player to cast a spell. (You can optionally define power: -p:1.0)
-- **Permission:** `magicspells.command.cast.as`
-- **Granted by default to:** OPs
-
-### `Before 4.0 Beta 14`:
-#### /ms cast on \<player/UUID\> \<spell\>
-### `Since 4.0 Beta 14`:
-#### /ms cast on \<player/UUID\> \<spell\> [-p:[power]](#power-parameter) \[spellArgs\]
-- **Description:** Cast a spell on an entity.
-- **Permission:** `magicspells.command.cast.on`
-- **Granted by default to:** OPs
-
-#### /ms cast at \<spell\> \[world\] \<x\> \<y\> \<z\> \[pitch\] \[yaw\]
-- **Description:** Cast a spell at a location.
-- **Permission:** `magicspells.command.cast.at`
-- **Granted by default to:** OPs
 
 ---
-
-### Power parameter:
-Access to the power parameter can be toggled using the `magicspells.command.cast.power` permission.
+<!--suppress HtmlDeprecatedAttribute -->
+<div align="center">
+    <h2><i>Magic without writing Java</i></h2>
+    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
+    <br>
+    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
+    <hr>
+</div>
