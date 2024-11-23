@@ -11,7 +11,7 @@ spell-class: ".command.KeybindSpell"
 
 # Description:
 
-This spell binds a spell to a hot bar slot. Spells are then cast on hand animation. To bind and cast spells, you are required to be holding some non-air item. You can clear and bind spells using [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args) by passing either `clear`, `clearall` or a spell name.
+This spell binds a spell to a hot bar slot. Spells are then cast on hand animation. To bind and cast spells, you are required to be holding some non-air item. You can clear and bind spells using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args) by passing either `clear`, `clearall` or a spell name.
 
 
 
