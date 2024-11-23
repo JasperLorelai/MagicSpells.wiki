@@ -8,7 +8,7 @@ spell-class: ".command.HelpSpell"
 
 # Description:
 
-Displays cast information of the passed spell through [the cast command](Commands#ms-cast-self-spell--ppower-spellargs) or [subspell `args`](Cast-arguments#args)..
+Displays cast information of the passed spell through [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args)..
 
 
 
