@@ -5,6 +5,8 @@
 * All spells have predefined tags (e.g. for `.instant.BeamSpell`):
     - `spell-class:com.nisovin.magicspells.spells.instant.BeamSpell`
     - `spell-package:com.nisovin.magicspells.spells.` + `instant`/`targeted`/etc.
+    - **Since 4.0 Beta 17:** `magicspells:beneficial` - for spells configured with `beneficial: true`
+    - **Since 4.0 Beta 17:** `magicspells:helper-spell` - for spells configured with `helper-spell: true`
 * The filter does not support [Expressions](Expression) from **4.0 Beta 13**.
 
 
