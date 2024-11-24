@@ -102,101 +102,101 @@
 > The following spells extend from the [[Instant Spell]] (which contains targeting options).
 
 ## External:
-* [Glow Spell](GlowSpell)
-* [[Placeholder API Data Spell]]
+* <code>[GlowSpell](GlowSpell)</code>
+* <code>[PlaceholderAPIDataSpell](PlaceholderAPIDataSpell)</code>
 
 
 ## Internal:
 
-* [Age Spell](AgeSpell)
-* [Area Effect Spell](AreaEffectSpell)
-* [[Area Scan Spell]]
-* [Blink Spell](BlinkSpell)
-* [Bomb Spell](BombSpell)
-* [[Build Spell]]
-* [[Capture Spell]]
-* [Carpet Spell](Targeted-Carpet-Spell)
-* [[Chain Spell]]
-* [Cleanse Spell](CleanseSpell)
-* [[Close Inventory Spell]]
-* [Collision Spell](CollisionSpell)
-* [[Combust Spell]]
-* [Conversation Spell](ConversationSpell)
-* [Creature Target Spell](CreatureTargetSpell)
-* [[Cripple Spell]]
-* [Custom Name Visibility Spell](CustomNameVisibilitySpell)
-* [Data Spell](DataSpell)
-* [[Destroy Spell]]
-* [[Disarm Spell]]
-* [[DoT Spell]]
-* [[Drainlife Spell]]
-* [[Entity Edit Spell]]
-* [Entity Silence Spell](EntitySilenceSpell)
-* [Entomb Spell](EntombSpell)
-* [Explode Spell](ExplodeSpell)
-* [Farm Spell](FarmSpell)
-* [[Fireball Spell]]
-* [[Fly Spell]]
-* [Forcebomb Spell](Forcebomb-Spell)
-* [Force Toss Spell](ForcetossSpell)
-* [Geyser Spell](GeyserSpell)
-* [Glide Spell](GlideSpell)
-* [Grip Spell](GripSpell)
-* [Heal Spell](HealSpell)
-* [Hold Right Spell](HoldRightSpell)
-* [Homing Missile Spell](HomingMissileSpell)
-* [Homing Projectile Spell](HomingProjectileSpell)
-* [[Levitate Spell]]
-* [[Lightning Spell]]
-* [Loop Spell](LoopSpell)
-* [Magic Bond Spell](MagicBondSpell)
-* [[Materialize Spell]]
-* [[Mob Goal Edit Spell]]
-* [[Modify Cooldown Spell]]
-* [Mount Spell](MountSpell)
-* [Nova Spell](NovaSpell)
-* [[Offset Location Spell]]
-* [Orbit Spell](OrbitSpell)
-* [[Pain Spell]]
-* [Parse Spell](ParseSpell)
-* [Particle Cloud Spell](ParticleCloudSpell)
-* [Paste Spell](PasteSpell)
-* [[Pose Spell]]
-* [[Potion Effect Spell]]
-* [Projectile Modify Spell](ProjectileModifySpell)
-* [[Pulser Spell]]
-* [Regrow Spell](RegrowSpell)
-* [Remove Marks Spell](RemoveMarksSpell)
-* [Replace Spell](ReplaceSpell)
-* [Resource Pack Spell](ResourcePackSpell)
-* [Rewind Spell](RewindSpell)
-* [Riptide Spell](RiptideSpell)
-* [Rotate Spell](RotateSpell)
-* [[Scoreboard Data Spell]]
-* [Shadowstep Spell](ShadowstepSpell)
-* [Shear Spell](ShearSpell)
-* [[Silence Spell]]
-* [Skin Spell](SkinSpell)
-* [Slime Size Spell](SlimeSizeSpell)
-* [Slot Select Spell](SlotSelectSpell)
-* [[Sneak Spell]]
-* [Spawn Entity Spell](SpawnEntitySpell)
-* [Spawn Tnt Spell](SpawnTntSpell)
-* [[Sprint Spell]]
-* [[Structure Spell]]
-* [Stun Spell](StunSpell)
-* [Summon Spell](SummonSpell)
-* [[Switch Health Spell]]
-* [Switch Spell](SwitchSpell)
-* [[Tag Entity Spell]]
-* [Telekinesis Spell](TelekinesisSpell)
-* [[Teleport Spell]]
-* [Totem Spell](TotemSpell)
-* [Transmute Spell](TransmuteSpell)
-* [Tree Spell](TreeSpell)
-* [Vines Spell](VinesSpell)
-* [[Volley Spell]]
-* [[Zap Spell]]
+* <code>[AgeSpell](AgeSpell)</code>
+* <code>[AreaEffectSpell](AreaEffectSpell)</code>
+* <code>[AreaScanSpell](AreaScanSpell)</code>
+* <code>[BlinkSpell](BlinkSpell)</code>
+* <code>[BombSpell](BombSpell)</code>
+* <code>[BuildSpell](BuildSpell)</code>
+* <code>[CaptureSpell](CaptureSpell)</code>
+* <code>[CarpetSpell](TargetedCarpetSpell)</code>
+* <code>[ChainSpell](ChainSpell)</code>
+* <code>[CleanseSpell](CleanseSpell)</code>
+* <code>[CloseInventorySpell](CloseInventorySpell)</code>
+* <code>[CollisionSpell](CollisionSpell)</code>
+* <code>[CombustSpell](CombustSpell)</code>
+* <code>[ConversationSpell](ConversationSpell)</code>
+* <code>[CreatureTargetSpell](CreatureTargetSpell)</code>
+* <code>[CrippleSpell](CrippleSpell)</code>
+* <code>[CustomNameVisibilitySpell](CustomNameVisibilitySpell)</code>
+* <code>[DataSpell](DataSpell)</code>
+* <code>[DestroySpell](DestroySpell)</code>
+* <code>[DisarmSpell](DisarmSpell)</code>
+* <code>[DotSpell](DotSpell)</code>
+* <code>[DrainlifeSpell](DrainlifeSpell)</code>
+* <code>[EntityEditSpell](EntityEditSpell)</code>
+* <code>[EntitySilenceSpell](EntitySilenceSpell)</code>
+* <code>[EntombSpell](EntombSpell)</code>
+* <code>[ExplodeSpell](ExplodeSpell)</code>
+* <code>[FarmSpell](FarmSpell)</code>
+* <code>[FireballSpell](FireballSpell)</code>
+* <code>[FlySpell](FlySpell)</code>
+* <code>[ForcebombSpell](ForcebombSpell)</code>
+* <code>[ForcetossSpell](ForcetossSpell)</code>
+* <code>[GeyserSpell](GeyserSpell)</code>
+* <code>[GlideSpell](GlideSpell)</code>
+* <code>[GripSpell](GripSpell)</code>
+* <code>[HealSpell](HealSpell)</code>
+* <code>[HoldRightSpell](HoldRightSpell)</code>
+* <code>[HomingMissileSpell](HomingMissileSpell)</code>
+* <code>[HomingProjectileSpell](HomingProjectileSpell)</code>
+* <code>[LevitateSpell](LevitateSpell)</code>
+* <code>[LightningSpell](LightningSpell)</code>
+* <code>[LoopSpell](LoopSpell)</code>
+* <code>[MagicBondSpell](MagicBondSpell)</code>
+* <code>[MaterializeSpell](MaterializeSpell)</code>
+* <code>[MobGoalEditSpell](MobGoalEditSpell)</code>
+* <code>[ModifyCooldownSpell](ModifyCooldownSpell)</code>
+* <code>[MountSpell](MountSpell)</code>
+* <code>[NovaSpell](NovaSpell)</code>
+* <code>[OffsetLocationSpell](OffsetLocationSpell)</code>
+* <code>[OrbitSpell](OrbitSpell)</code>
+* <code>[PainSpell](PainSpell)</code>
+* <code>[ParseSpell](ParseSpell)</code>
+* <code>[ParticleCloudSpell](ParticleCloudSpell)</code>
+* <code>[PasteSpell](PasteSpell)</code>
+* <code>[PoseSpell](PoseSpell)</code>
+* <code>[PotionEffectSpell](PotionEffectSpell)</code>
+* <code>[ProjectileModifySpell](ProjectileModifySpell)</code>
+* <code>[PulserSpell](PulserSpell)</code>
+* <code>[RegrowSpell](RegrowSpell)</code>
+* <code>[RemoveMarksSpell](RemoveMarksSpell)</code>
+* <code>[ReplaceSpell](ReplaceSpell)</code>
+* <code>[ResourcePackSpell](ResourcePackSpell)</code>
+* <code>[RewindSpell](RewindSpell)</code>
+* <code>[RiptideSpell](RiptideSpell)</code>
+* <code>[RotateSpell](RotateSpell)</code>
+* <code>[ScoreboardDataSpell](ScoreboardDataSpell)</code>
+* <code>[ShadowstepSpell](ShadowstepSpell)</code>
+* <code>[ShearSpell](ShearSpell)</code>
+* <code>[SilenceSpell](SilenceSpell)</code>
+* <code>[SkinSpell](SkinSpell)</code>
+* <code>[SlimeSizeSpell](SlimeSizeSpell)</code>
+* <code>[SlotSelectSpell](SlotSelectSpell)</code>
+* <code>[SneakSpell](SneakSpell)</code>
+* <code>[SpawnEntitySpell](SpawnEntitySpell)</code>
+* <code>[SpawnTntSpell](SpawnTntSpell)</code>
+* <code>[SprintSpell](SprintSpell)</code>
+* <code>[StructureSpell](StructureSpell)</code>
+* <code>[StunSpell](StunSpell)</code>
+* <code>[SummonSpell](SummonSpell)</code>
+* <code>[SwitchHealthSpell](SwitchHealthSpell)</code>
+* <code>[SwitchSpell](SwitchSpell)</code>
+* <code>[TagEntitySpell](TagEntitySpell)</code>
+* <code>[TelekinesisSpell](TelekinesisSpell)</code>
+* <code>[TeleportSpell](TeleportSpell)</code>
+* <code>[TotemSpell](TotemSpell)</code>
+* <code>[TransmuteSpell](TransmuteSpell)</code>
+* <code>[TreeSpell](TreeSpell)</code>
+* <code>[VinesSpell](VinesSpell)</code>
+* <code>[VolleySpell](VolleySpell)</code>
+* <code>[ZapSpell](ZapSpell)</code>
 
 #### [Back To Top](#table-of-contents)
 
