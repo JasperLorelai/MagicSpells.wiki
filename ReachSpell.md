@@ -6,6 +6,11 @@ spell-class: ".buff.ReachSpell"
 
 
 
+> [!IMPORTANT]
+> **Since `1.20.5` and `4.0 Beta 15`** you can instead use the `block_interaction_range` and `entity_interaction_range` attributes (See [attribute meta variables](Meta-Variables#attribute-meta-variables)).
+
+
+
 # Targeting:
 
 This spell can only be cast by/on players.
