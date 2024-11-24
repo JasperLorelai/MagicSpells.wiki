@@ -115,7 +115,7 @@
 * <code>[BombSpell](BombSpell)</code>
 * <code>[BuildSpell](BuildSpell)</code>
 * <code>[CaptureSpell](CaptureSpell)</code>
-* <code>[CarpetSpell](TargetedCarpetSpell)</code>
+* Targeted <code>[CarpetSpell](TargetedCarpetSpell)</code>
 * <code>[ChainSpell](ChainSpell)</code>
 * <code>[CleanseSpell](CleanseSpell)</code>
 * <code>[CloseInventorySpell](CloseInventorySpell)</code>
@@ -210,39 +210,39 @@
 
 ## External:
 
-* [[Disguise Spell]]
+* <code>[DisguiseSpell](DisguiseSpell)</code>
 
 
 ## Internal:
 
-* [[Armor Spell]]
-* [Carpet Spell](Buff-Carpet-Spell)
-* [[Clarity Spell]]
-* [[Damage Empower Spell]]
-* [Dodge Spell](DodgeSpell)
-* [[Empower Spell]]
-* [Flamewalk Spell](FlamewalkSpell)
-* [[Frost Walk Spell]]
-* [[Gills Spell]]
-* [[Haste Spell]]
-* [[Impact Record Spell]]
-* [[Invisibility Spell]]
-* [[Invulnerability Spell]]
-* [[Lifewalk Spell]]
-* [[Lightwalk Spell]]
-* [[Lilywalk Spell]]
-* [[Mana Regen Spell]]
-* [[Minion Spell]]
-* [[Reach Spell]]
-* [[Reflect Spell]]
-* [[Resist Spell]]
-* [[See Health Spell]]
-* [[Spell Haste Spell]]
-* [[Stealth Spell]]
-* [Stone Vision Spell](Stonevision-Spell)
-* [[Walkway Spell]]
-* [Water Walk Spell](Waterwalk-Spell)
-* [Wind Glide Spell](WindGlide-Spell)
-* [Wind Walk Spell](WindWalkSpell)
+* <code>[ArmorSpell](ArmorSpell)</code>
+* Buff <code>[CarpetSpell](BuffCarpetSpell)</code>
+* <code>[ClaritySpell](ClaritySpell)</code>
+* <code>[DamageEmpowerSpell](DamageEmpowerSpell)</code>
+* <code>[DodgeSpell](DodgeSpell)</code>
+* <code>[EmpowerSpell](EmpowerSpell)</code>
+* <code>[FlamewalkSpell](FlamewalkSpell)</code>
+* <code>[FrostWalkSpell](FrostWalkSpell)</code>
+* <code>[GillsSpell](GillsSpell)</code>
+* <code>[HasteSpell](HasteSpell)</code>
+* <code>[ImpactRecordSpell](ImpactRecordSpell)</code>
+* <code>[InvisibilitySpell](InvisibilitySpell)</code>
+* <code>[InvulnerabilitySpell](InvulnerabilitySpell)</code>
+* <code>[LifewalkSpell](LifewalkSpell)</code>
+* <code>[LightwalkSpell](LightwalkSpell)</code>
+* <code>[LilywalkSpell](LilywalkSpell)</code>
+* <code>[ManaRegenSpell](ManaRegenSpell)</code>
+* <code>[MinionSpell](MinionSpell)</code>
+* <code>[ReachSpell](ReachSpell)</code>
+* <code>[ReflectSpell](ReflectSpell)</code>
+* <code>[ResistSpell](ResistSpell)</code>
+* <code>[SeeHealthSpell](SeeHealthSpell)</code>
+* <code>[SpellHasteSpell](SpellHasteSpell)</code>
+* <code>[StealthSpell](StealthSpell)</code>
+* <code>[StonevisionSpell](StonevisionSpell)</code>
+* <code>[WalkwaySpell](WalkwaySpell)</code>
+* <code>[WaterwalkSpell](WaterwalkSpell)</code>
+* <code>[WindGlideSpell](WindGlideSpell)</code>
+* <code>[WindWalkSpell](WindWalkSpell)</code>
 
 #### [Back To Top](#table-of-contents)
