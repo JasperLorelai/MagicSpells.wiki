@@ -61,7 +61,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `cost` | A string list of [reagents](Other-Data-Types#reagents) required for the spell to be cast. | String List |  | `false` |
 | `str-cost` | String that gets displayed under Cost on the Help spell. | [Rich Text](Expression#rich-text) |  | `true` |
 | `str-missing-reagents` | String sent to the caster if the caster does not have the reagents required for the spell to cast successfully. | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
-| `cooldown` | Defines in seconds and is applied post-cast. You can even apply a random cooldown from a range using the format: `min-max` (e.g. `0-5`), max exclusive. It can be modified using the `cooldown` modifier action and the [[Modify Cooldown spell]]. `general.yml` includes an option that defines whether the cooldown is reset on plugin reload. It can also be reset using the command `/ms resetcd`. | Float | `0` | **Since 4.0 Beta 17** for non-ranged cooldown. |
+| `cooldown` | Defines in seconds and is applied post-cast. You can even apply a random cooldown from a range using the format: `min-max` (e.g. `0-5`), max exclusive. It can be modified using the `cooldown` modifier action and the <code>[ModifyCooldownSpell](ModifyCooldownSpell)</code>. `general.yml` includes an option that defines whether the cooldown is reset on plugin reload. It can also be reset using the command `/ms resetcd`. | Float | `0` | **Since 4.0 Beta 17** for non-ranged cooldown. |
 | `use-precise-cooldowns` | When using the `min-max` ranged `cooldown`, enabling this option yields more precise random float numbers rather than rounded numbers. | `false` | `false` |
 | `server-cooldown` | Same as above but the cooldown is applied to everyone on the cast. It doesn't support ranged cooldown. | Float | `0` | `false` |
 | `shared-cooldowns` | Applies a cooldown for each entry in the list. Entries are formatted as `<spell name> <cooldown>`. | String List |  | `false` |
@@ -73,7 +73,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `variable-mods-cast` | Variables are modified for the caster whether the spell failed to cast or not. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List |  | `false` |
 | `variable-mods-casted` | Variables are modified only if the spell is cast successfully. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List |  | `false` |
 | `variable-mods-target` | Can be used in targeted spells to change variable values of targets. [Learn how to modify variables here](Variable-Modification#variable-mods-type). | String List |  | `false` |
-| `tags` | This is a list of strings which some spells support to refer to a group of spells that are tagged with a specific tag. This is most commonly used in a [[Spell Filter]] which some spells like the [[Silence spell]] or [[No Magic Zones]] use. | String List |  | `false` |
+| `tags` | This is a list of strings which some spells support to refer to a group of spells that are tagged with a specific tag. This is most commonly used in a [[Spell Filter]] which some spells like the <code>[SilenceSpell](SilenceSpell)</code> or [[No Magic Zones]] use. | String List |  | `false` |
 
 
 
