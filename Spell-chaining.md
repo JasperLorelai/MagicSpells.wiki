@@ -50,3 +50,15 @@ sub_spell_msg:
     helper-spell: true
     str-cast-self: "<lime>this will be sent</lime>"
 ```
+
+
+
+---
+<!--suppress HtmlDeprecatedAttribute -->
+<div align="center">
+    <h2><i>Magic without writing Java</i></h2>
+    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
+    <br>
+    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
+    <hr>
+</div>
