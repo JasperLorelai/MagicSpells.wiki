@@ -26,7 +26,7 @@ This spell creates a tome book that can be read right-clicked to learn a spell. 
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `consume-book` | Defines whether the tome book should be removed from the player's inventory once depleted. | Boolean | `false` | `false` |
 | `allow-overwrite` | Defines whether a held tome can be overwritten to be a different one. | Boolean | `false` | `true` |
-| `require-teach-perm` | Defines whether the player must have the teach permissions for that spell to bind it to the tome. | Boolean | `true` | `true` |
+| `require-teach-perm` | Defines whether the player must have the [`teach` permissions](Permissions#teach) for that spell to bind it to the tome. | Boolean | `true` | `true` |
 | `cancel-read-on-learn` | Defines whether the book reading should be cancelled when the spell is learned. | Boolean | `true` | `false` |
 | `max-uses` | This helps clip pass uses down to a maximum value. | Integer | `5` | `true` |
 | `default-uses` | Defines the number of uses this tome has to teach players its spell. This amount may be negative to define an infinite amount of uses. | Integer | `-1` | `true` |
