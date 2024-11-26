@@ -60,7 +60,7 @@
 # Power parameter:
 
 - With this parameter you can define spell power: `-p:1.0`
-- Access to the power parameter can be toggled using the `magicspells.command.cast.power` permission.
+- Access to the power parameter can be toggled using the `magicspells.command.cast.power` permission (given to OPs only by default).
 
 
 
