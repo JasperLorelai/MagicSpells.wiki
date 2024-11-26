@@ -20,7 +20,7 @@ A spell system is multiple spells chained together. There's always one or multip
 ## Helper spells:
 
 - They are spells that are configured with `helper-spell: true`.
-- They cannot be listed in <code>[ListSpell](ListSpell)</code> or bound with <code>[BindSpell](BindSpell)</code>.
+- They cannot be listed in [`ListSpell`](ListSpell) or bound with [`BindSpell`](BindSpell).
 - They will not generate any [spell permissions](Permissions#spell-permissions) at all.
 - All players can cast them without having them in their spell book (taught or granted). They cannot be cast by the `/cast` command by default by non-ops because the `magicspells.command.cast.self.helper` permission is not given by default. If you do give it out, an alternative to preventing command casting is `can-cast-by-command: false`.
 - **Since 4.0 Beta 17** Passive Spells marked as Helper Spells will trigger for all players.
