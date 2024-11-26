@@ -18,7 +18,7 @@ spell-class: ".targeted.CrippleSpell"
 
 # Description:
 
-A targeted spell that prevents the target from moving. It's a <code>[PotionEffectSpell](PotionEffectSpell)</code> with fewer lines and specifically for slowness effect.
+A targeted spell that prevents the target from moving. It's a [`PotionEffectSpell`](PotionEffectSpell) with fewer lines and specifically for slowness effect.
 
 
 
