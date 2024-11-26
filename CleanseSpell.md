@@ -26,14 +26,13 @@ Removes debuffs/buffs and Spells like buffs, stuns, etc.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `remove` | List of spells or [status effects](Registry#potion-effect-type) to remove. | String List | `[fire, hunger, poison, wither]` |
+| `remove` | List of [spell cleansers](#spell-cleansers) or [status effects](#other-cleansers) to remove. | String List | `[fire, hunger, poison, wither]` |
 
 
 ## Spell Cleansers:
 
-* **Before 4.0 Beta 14** you can only list either a singular spell (e.g. `stun:stunName`) or all spells of the type (e.g. `stun:*`).
-* **Since 4.0 Beta 14** you can use a [String Spell Filter](Spell-Filter#legacy-string) (e.g. `buff:*`, `buff:#orbitEffects,wing_effects`).
-* List:
+Formatted by `(type):(filter)`:
+- The `type` can be:
   - `buff`
   - `dot`
   - `levitate`
@@ -42,14 +41,16 @@ Removes debuffs/buffs and Spells like buffs, stuns, etc.
   - `silence`
   - `stun`
   - `totem` (**Since 4.0 Beta 13 patch 1**)
+- The `filter`:
+  - **Before 4.0 Beta 14** you can only list either a singular spell (e.g. `stun:stunName`) or `*` for all spells of the type (e.g. `stun:*`).
+  - **Since 4.0 Beta 14** you can use a [String Spell Filter](Spell-Filter#legacy-string) (e.g. `buff:*`, `buff:#orbitEffects,wing_effects`).
 
 
 ## Other cleansers:
 
-List:
-  - `fire`
-  - `freeze` (**Since 4.0 Beta 14**)
-  - [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary)
+- `fire`
+- `freeze` (**Since 4.0 Beta 14**)
+- [Potion effects](Registry#potion-effect-type)
 
 
 
@@ -65,3 +66,15 @@ cleanse:
         - fire
         - slowness
 ```
+
+
+
+---
+<!--suppress HtmlDeprecatedAttribute -->
+<div align="center">
+    <h2><i>Magic without writing Java</i></h2>
+    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
+    <br>
+    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
+    <hr>
+</div>
