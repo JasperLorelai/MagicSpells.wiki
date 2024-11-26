@@ -8,7 +8,7 @@ spell-class: ".command.ImbueSpell"
 
 # Description:
 
-This spell imbues the handheld item with the passed spell, making it a temporary cast item of that spell, one that can be dropped and given to other players without them needing permission to cast the spell. You can pass the spell to imbue using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args). If `allow-specify-uses` is set to true or the player has the `magicspells.advanced.imbue` permission, you can also optionally pass the positive integer number of uses this may have. If none are passed, `default-uses` are used for that amount.
+This spell imbues the handheld item with the passed spell, making it a temporary cast item of that spell, one that can be dropped and given to other players without them needing permission to cast the spell. You can pass the spell to imbue using [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args). If `allow-specify-uses` is set to true or the player has the `magicspells.advanced.imbue` permission (none by default), you can also optionally pass the positive integer number of uses this may have. If none are passed, `default-uses` are used for that amount.
 
 
 
