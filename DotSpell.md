@@ -43,7 +43,7 @@ A targeted spell that deals damage over time to a specified target.
 | `power-affects-damage` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `avoid-damage-modification` | Defines if other plugins may modify the damage amount. | Boolean | `true` |
 | `try-avoiding-anticheat-plugins` | Bypasses Anti-Cheat if necessary. | Boolean | `false` |
-| `spell-damage-type` | This custom damage type can be used with the <code>[ResistSpell](ResistSpell)</code>. | String |  |
+| `spell-damage-type` | This custom damage type can be used with the [`ResistSpell`](ResistSpell). | String |  |
 | `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
 
 
