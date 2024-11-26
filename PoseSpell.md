@@ -23,7 +23,7 @@ spell-class: ".targeted.PoseSpell"
 
 Sets the entity's current Pose. If applied to the Player, they might see a different pose client-side.
 
-Note: While poses affect some things like hitboxes, they do not change the entity's state (e.g. having pose `sneaking` does not guarantee the entity sneaking). You can use the <code>[SneakSpell](SneakSpell)</code> in that case instead.
+Note: While poses affect some things like hitboxes, they do not change the entity's state (e.g. having pose `sneaking` does not guarantee the entity sneaking). You can use the [`SneakSpell`](SneakSpell) in that case instead.
 
 
 
