@@ -28,7 +28,7 @@ Damage spell that deals direct damage to the target.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `spell-damage-type` | This is a custom damage type which can be used together with the <code>[ResistSpell](ResistSpell)</code>. It's very optional. | String |  |
+| `spell-damage-type` | This is a custom damage type which can be used together with the [`ResistSpell`](ResistSpell). It's very optional. | String |  |
 | `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` |
 | `damage` | Defines how much damage should be dealt to. | Float | `4` |
 | `power-affects-damage` | **Since 4.0 Beta 13.** | Boolean | `true` |
