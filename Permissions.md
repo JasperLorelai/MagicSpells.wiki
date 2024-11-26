@@ -1,78 +1,84 @@
-# Command permissions:
-They are documented on [this page](Commands)!
+# Command Permissions:
 
-# Other permissions:
-
-The ability for players to learn and cast spells can be fully configured using the available permission nodes, listed below. You can use any permissions management plugin that supports Bukkit's built-in system.
-
-By default, normal users do not know any spells when they first log in, other than help and list, but they can learn to cast any spell cast-able spell. Server operators **[op]** will already know all spells, and will be able to teach spells to other players using `/c teach <player> '<spell>'` . If you would like to change this on your server, you can use these permission nodes. 
-
-## Important: 
-* Please note that when it says **spellname** you should fill in the internal name of the spell, which is the spell section header name in the config file. Don't use the redefined name you provide with the **name** configuration option, don't use anything from the **spell-class** option, and don't just leave **spellname** there, obviously. Alternatively, you can change the permission name for a spell with the **permission-name** option.
-* Many of the permissions in this plugin default to true (for ease of setting up the plugin for people who have never used it before). If you wish to completely control the permissions, you can make all permissions default to false by setting the default-all-perms-false option to true in the `general.yml` file.
+Command permissions are documented on the [[Commands]] page.
 
 
 
-## General:
-```yaml
-magicspells.noreagents - Allows the player to cast without needing or consuming reagents (default op-only)
-magicspells.nocooldown - The player is not affected by spell cooldowns (default op-only)
-magicspells.notarget - The player cannot be targeted by any spells (default false)
-magicspells.silent - The player will not broadcast the cast messages (str-cast-self, str-cast-others, etc) when casting spells (default false)
-```
+# Mana Ranks:
+
+Mana ranks can be assigned using the permission `magicspells.rank.(rank)`.
 
 
 
-## Learning:
-```yaml
-magicspells.learn.spellname
-magicspells.learn.*
-```
-A player with the `magicspells.learn.spellname` node will be able to learn the specified spell (from teach spell, a spellbook, a tome, etc.). If they don't have this permission, they will not be able to learn the spell. This permission does not give them the spell, it just allows them to learn it. This defaults to true for all players. The `magicspells.learn.*` node will permit you to learn all spells. Example: `magicspells.learn.blink`
+# OP Permissions:
+
+| Permission | Default | Description |
+|:----------:|:-------:|:------------|
+| `magicspells.noreagents` | OPs, depending on `ops-ignore-reagents` in `general.yml`, which defaults to `true`. | Allows the player to cast without needing reagents (`cost`). |
+| `magicspells.nocooldown` | OPs, depending on `ops-cooldowns` in `general.yml`, which defaults to `true`. | Allows casting without being affected by cooldowns. |
+| `magicspells.nocasttime` | OPs, depending on `ops-cast-times` in `general.yml`, which defaults to `true`. | Allows casting without being affected by cast times. |
+| `magicspells.notarget` | `false` | Prevents being targeted by any targeted spells. |
+| `magicspells.silent` | `false` | Prevents cast messages from being broadcast to players (e.g. `str-cast-self`, `str-cast-others`, etc.) |
 
 
 
-## Granting:
-```yaml
-magicspells.grant.spellname
-magicspells.grant.*
-```
-You can automatically grant spells to a user (so they don't have to learn them) by giving them the `magicspells.grant.spellname` permission. A player with this permission will be taught the spell permanently the moment they log in. If a player gains this permission node while logged in it will not automatically give them the spell. Removing this permission node will not unlearn the spell. This will override the learn permission (this will give them the spell even if they don't have the learn permission for that spell). This defaults to false for all players. The `magicspells.grant.*` node will grant all spells. Example: `magicspells.grant.blink`
+# Advanced Permissions:
+
+| Permission | Default | Description |
+|:----------:|:-------:|:------------|
+| `magicspells.advanced.list` | `false` | Documented in [`ListSpell`](ListSpell#description). |
+| `magicspells.advanced.forget` | `false` | Documented in [`ForgetSpell`](ForgetSpell#description). |
+| `magicspells.advanced.scroll` | `false` | Unused |
+| `magicspells.advanced.*` | OPs, depending on `default-all-perms-false` in `general.yml` being `false`, which it is by default. | All three permissions **from above** will added by this parent permission. |
+| `magicspells.advanced.spellbook` | `false` | Documented in [`SpellbookSpell`](SpellbookSpell#description). |
+| `magicspells.advanced.imbue` | `false` | Documented in [`ImbueSpell`](ImbueSpell#description). |
+| `magicspells.advanced.` + (`EnderchestSpell` name) | `false` | Documented in [`EnderchestSpell`](EnderchestSpell#description). |
+| `magicspells.advanced.` + (`RecallSpell` name) | `false` | Documented in [`RecallSpell`](RecallSpell#description). |
 
 
 
+# Spell Permissions:
 
-## Temporary Granting:
-```yaml
-magicspells.tempgrant.spellname
-magicspells.tempgrant.*
-```
-This permission node is pretty much the same as the `grant` node, except the player's spell book does not have to be reloaded, the spell removed, or anything. As long as the player has the permission, they will have the spell. When the permission is removed, they won't have the spell.
+When it comes to default spells, normal users do not know any spells when they first log in, other than `help` and `list`, because they are configured with `always-granted: true`. OPs have all spells because `general.yml` generates with `ops-have-all-spells` set to `true`.
+
+OPs may teach spells to other players using the `/c teach` command spell. They can also grant the spells using grant permissions (`tempgrant` or `grant`). Spells can also be configured to be auto-granted using `always-granted: true` or through [Helper Spells](Spell-chaining#helper-spells).
+
+| Permission | Default | Description |
+|:----------:|:-------:|:------------|
+| <a id=grant></a> |  |  |
+| `magicspells.grant.`+[`(permission-name)`](#spell-permission-name) | `false` | This permission automatically grants the spells to a player without them needing to learn it, even if they don't have the `lean` permission for it. However, it will only be granted once their spellbook is reloaded using the [`/ms reload [player]`](Commands#ms-reload) command or by re-logging. The spell will not be removed from their spellbook once the permission is removed either, as you will have to cast a [`ForgetSpell`](ForgetSpell) on them instead. If all of your spells are granted this way, and none are taught, you can make the player forget all spells (`*`). |
+| `magicspells.grant.*` | `false` | Gives the above permission for all spells. |
+| <a id=tempgrant></a> |  |  |
+| `magicspells.tempgrant.`+[`(permission-name)`](#spell-permission-name) | `false` | This permission is similar to the `grant` permission, however, the player's spell book does not need to be reloaded, nor do you need to make the player forget the spell, as the player is considered to own the spell while they have this permission for it. |
+| `magicspells.tempgrant.*` | `false` | Gives the above permission for all spells. |
+| <a id=learn></a> |  |  |
+| `magicspells.learn.`+[`(permission-name)`](#spell-permission-name) | [Spell Default](#spell-default) | Players with this permission are allowed to learn the associated spells. |
+| `magicspells.learn.*` | [Spell Default](#spell-default) | Gives the above permission for all spells. |
+| <a id=cast></a> |  |  |
+| `magicspells.cast.`+[`(permission-name)`](#spell-permission-name) | [Spell Default](#spell-default) | Players with this permission are allowed to cast the associated spells. |
+| `magicspells.cast.*` | [Spell Default](#spell-default) | Gives the above permission for all spells. |
+| <a id=teach></a> |  |  |
+| `magicspells.teach.`+[`(permission-name)`](#spell-permission-name) | [Spell Default](#spell-default) | Players with this permission are allowed to teach the associated spells to other players. They will need to learn a [`TeachSpell`](TeachSpell) in order to utilise it. |
+| `magicspells.teach.*` | [Spell Default](#spell-default) | Gives the above permission for all spells. |
+
+
+## Spell Permission Name:
+
+Refers to a spell's `permission-name`, which defaults to the spell's internal name. Multiple spells can have the same `permission-name`, meaning one permission could control multiple spells.
+
+
+## Spell Default:
+
+Default permission value depends on `default-all-perms-false` in `general.yml` being `false`, which it is by default. This means that by default, all players are given said permission. You can optionally turn toggle that option off if you want to give out that permission for specific spells, but in most servers you don't need to change this.
 
 
 
-## Casting:
-```yaml
-magicspells.cast.spellname
-magicspells.cast.*
-```
-A player must have the magicspells.cast.spellname permission to cast a spell. This permission does not give them the spell, it just allows them to cast it (if they already have it). For many servers, modifying this permission node will not be necessary. It can be used if you want to deny access to certain spells on certain worlds. This defaults to true for all players. The `magicspells.cast.*` node will permit you to cast all spells. Example: `magicspells.cast.blink`
-
-## Teaching:
-```yaml
-magicspells.teach.spellname
-magicspells.teach.*
-```
-The magicspells.teach.spellname permission is required if a player needs to teach a spell to another player. This also affects the creation of spellbooks and (optionally) scrolls. Keep in mind that even if a player has this permission, they will not be able to teach spells unless they have learned the "teach" spell themselves. This defaults to true for all players. The `magicspells.teach.*` node will permit you to teach all spells. Example: `magicspells.teach.blink`
-
-## Mana Ranks:
-Mana ranks can be assigned using the permission `magicspells.rank.(rank)`
-
-## Advanced:
-```yaml
-magicspells.advanced.*
-magicspells.advanced.list - Allows you to use the List Spell to see a list of that player's known spells (`/cast list <player>`)
-magicspells.advanced.forget - Allows you to use the Forget Spell to force a player to forget a spell (`/cast forget <player>`)
-magicspells.advanced.scroll - Allows you to use the Scroll Spell to create a base scroll (`/cast scroll -base <spell> [uses]`)
-magicspells.advanced.imbue - Allows you to imbue (bind) spells to a scroll for a certain amount of time (`/cast imbue <spell> [uses]`)
-```
+---
+<!--suppress HtmlDeprecatedAttribute -->
+<div align="center">
+    <h2><i>Magic without writing Java</i></h2>
+    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
+    <br>
+    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
+    <hr>
+</div>
