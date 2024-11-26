@@ -14,14 +14,14 @@ A spell system is multiple spells chained together. There's always one or multip
 ## Sub-spells:
 
 - All sub-spells (non-entry-point spells) are cast with the [`partial` cast mode](Cast-arguments#mode), skipping some processing, but the mode can be overridden as the [[cast arguments]] page covers.
-- Usually, all spells generate [5 different permissions](Permissions) per spell (`grant`, `learn`, `cast`, `teach`, and `tempgrant`), which takes a toll on plugin load time. For that reason, **it is recommended that all sub-spells should be configured as [helper spells](#helper-spells)** to skip unnecessary checks.
+- Usually, all spells generate [5 spell permissions](Permissions#spell-permissions), which takes a toll on plugin load time. For that reason, **it is recommended that all sub-spells should be configured as [helper spells](#helper-spells)** to skip unnecessary checks.
 
 
 ## Helper spells:
 
 - They are spells that are configured with `helper-spell: true`.
 - They cannot be listed in <code>[ListSpell](ListSpell)</code> or bound with <code>[BindSpell](BindSpell)</code>.
-- They will not generate any spell permissions at all.
+- They will not generate any [spell permissions](Permissions#spell-permissions) at all.
 - All players can cast them without having them in their spell book (taught or granted). They cannot be cast by the `/cast` command by default by non-ops because the `magicspells.command.cast.self.helper` permission is not given by default. If you do give it out, an alternative to preventing command casting is `can-cast-by-command: false`.
 - **Since 4.0 Beta 17** Passive Spells marked as Helper Spells will trigger for all players.
 
