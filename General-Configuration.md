@@ -17,11 +17,11 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `broadcast-range` | The range in blocks that certain string messages in spells should broadcast, such as `str-cast-others`. | Integer | `20` |
 | `effectlib-instance-limit` | It's the limit for effectlib effect instances. | Integer | `20000` |
 | `ops-have-all-spells` | Whether to give opped players all the spells in the game. | Boolean | `true` |
-| `default-all-perms-false` | Whether to negate all permissions by default so that you can set which ones you'd like to have given to all players yourself. | Boolean | `false` |
-| `ignore-grant-perms` | Defines if MagicSpells should ignore grant permissions while checking if a player's spellbook has a spell. | Boolean | `false` |
-| `ignore-grant-perms-fake-value` | Defines if MagicSpells should ignore fake values of grant permissions while checking if a player's spellbook has a spell. | Boolean | `true` |
+| `default-all-perms-false` | Whether to negate [spell permissions](Permissions#spell-permissions) (and [some "advanced" permissions](Permissions#advanced-permissions)) by default so that you can set which ones you'd like to have given to all players yourself. | Boolean | `false` |
+| `ignore-grant-perms` | Defines if MagicSpells should ignore [`grant` permissions](Permissions#grant) while adding spells to player spellbooks and checking if a player's spellbook has a spell. | Boolean | `false` |
+| `ignore-grant-perms-fake-value` | If `ignore-grant-perms` is `true`, this option being `true` means all spells are given to all players. If it's `false`, **which is recommended**, ops still respect `ops-have-all-spells`, but other players are not given spells by their [`grant` permissions](Permissions#grant). | Boolean | `true` |
 | `ignore-cast-perms` | Defines if a player can cast a spell. | Boolean | `false` |
-| `enable-tempgrant-perms` | Defines if `tempgrant` permission should be enabled or not. | Boolean | `true` |
+| `enable-tempgrant-perms` | Defines if [`tempgrant` permissions](Permissions#tempgrant) should be enabled or not. | Boolean | `true` |
 | `separate-player-spells-per-world` | Whether to create separate spellbooks for a player per world. This would allow you to have different kinds of spell sets per world. | Boolean | `false` |
 | `allow-cycle-to-no-spell` | The option to let players cycle to "no spell" on any bound item. | Boolean | `false` |
 | `reverse-bow-cycle-buttons` | Defines, if cycling spells while holding a bow, should function with reverse buttons - left to cycle, right to cast. | Boolean | `true` |
