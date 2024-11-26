@@ -17,14 +17,14 @@ spell-class: ".instant.EnderchestSpell"
 
 # Description:
 
-The EnderChest spell is an instant spell that Opens the enderchest inventory of the caster. the player has the permission `magicspells.advanced.<internalSpellName>` and spell cast arguments are passed either with [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args) then the caster will open the enderchest of the player passed as the first argument.
+An instant spell that opens the ender chest inventory of the caster. If the player has the `magicspells.advanced.<internalSpellName>` permission (none by default), and spell cast arguments are passed either with [the cast command](Commands#ms-cast-self) or [subspell `args`](Cast-arguments#args), then the caster will open the ender chest of the player passed as the first argument.
 
 
 
 # Example:
 
 ```yml
-Enderchest:
+enderchest:
     spell-class: ".instant.EnderchestSpell"
     cast-item: blaze_rod
     description: Opens your ender chest inventory.
