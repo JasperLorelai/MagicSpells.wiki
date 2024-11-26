@@ -19,7 +19,7 @@ spell-class: ".TargetedMultiSpell"
 
 # Description:
 
-This is a special type of <code>[MultiSpell](MultiSpell)</code> that only works with targeted spells. It works with any spell that can target an entity or the ground. The difference with this spell is that it maintains the initial target, even if the caster moves or looks around, unlike the normal Multi Spell.
+This is a special type of [`MultiSpell`](MultiSpell) that only works with targeted spells. It works with any spell that can target an entity or the ground. The difference with this spell is that it maintains the initial target, even if the caster moves or looks around, unlike the normal Multi Spell.
 
 
 
