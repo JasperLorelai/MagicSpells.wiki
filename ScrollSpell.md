@@ -30,11 +30,11 @@ This spell creates scrolls from a required held material, binding a spell onto i
 | `str-console-usage` |  | [Rich Text](Expression#rich-text) | `"Invalid arguments defined!\nValid arguments: <playerName> <spell> <scrollUses>"` | `true` |
 | `max-uses` | This helps clip pass uses down to a maximum value. | Integer | `10` | `false` |
 | `default-uses` | If no uses are passed with spell cast arguments, this is how many are used. | Integer | `5` | `false` |
-| `cast-for-free` | Defines whether reagents are enabled for this spell. | Boolean | `false` | `false` |
+| `cast-for-free` | Defines whether reagents are checked for this spell. | Boolean | `false` | `false` |
 | `left-click-cast` | Defines whether to allow left-click cast. | Boolean | `true` | `false` |
 | `right-click-cast` | Defines whether to allow right-click cast. | Boolean | `true` | `false` |
-| `ignore-cast-perm` | Defines whether the player is given cast permissions to cast the scroll spell. | Boolean | `true` | `false` |
-| `require-teach-perm` | Defines whether teach permissions for the passed spell are required to imbue their handheld item with that spell. | Boolean | `false` | `false` |
+| `ignore-cast-perm` | Defines whether the player needs the [`cast` permissions](Permissions#cast) for the spell they want to make a scroll for. | Boolean | `true` | `false` |
+| `require-teach-perm` | Defines whether [`teach` permissions](Permissions#teach) for the passed spell are required to imbue their handheld item with that spell. | Boolean | `false` | `false` |
 | `bypass-normal-checks` | If true, this spell is cast with [`direct` cast mode](Cast-arguments#mode), otherwise it is cast with [`hard` mode](Cast-arguments#mode). | Boolean | `false` | `false` |
 | `remove-scroll-when-depleted` | Defines whether the scroll item is removed once depleted. | Boolean | `false` | `false` |
 | `require-scroll-cast-perm-on-use` | Defines whether the scroll user is required permission to cast this scroll spell. This is a way to only allow players who can create this scroll to use it. | Boolean | `false` | `false` |
