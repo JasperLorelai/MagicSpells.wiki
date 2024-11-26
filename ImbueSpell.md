@@ -30,7 +30,7 @@ This spell imbues the handheld item with the passed spell, making it a temporary
 | `left-click-cast` | Defines whether to allow left-click cast. | Boolean | `true` | `false` |
 | `right-click-cast` | Defines whether to allow right-click cast. | Boolean | `false` | `false` |
 | `allow-specify-uses` | Defines whether to allow the passing of uses with spell cast arguments. It will otherwise always be allowed if the player has the `magicspells.advanced.imbue` permission. If set to false, it will always imbue with `default-uses` instead. | Boolean | `true` | `true` |
-| `require-teach-perm` | Defines whether teach permissions for the passed spell are required to imbue their handheld item with that spell. | Boolean | `true` | `true` |
+| `require-teach-perm` | Defines whether [`teach` permissions](Permissions#teach) for the passed spell are required to imbue their handheld item with that spell. | Boolean | `true` | `true` |
 | `charge-reagents-for-spell-per-use` | Defines whether reagents of the passed spell are charged per use. | Boolean | `true` | `true` |
 
 
