@@ -8,7 +8,7 @@ spell-class: ".instant.LeapSpell"
 
 # Description:
 
-An [[instant spell]] that propels the caster in a certain direction depending on the options set. Compare this to the <code>[VelocitySpell](VelocitySpell)</code>.
+An [[instant spell]] that propels the caster in a certain direction depending on the options set. Compare this to the [`VelocitySpell`](VelocitySpell).
 
 
 
