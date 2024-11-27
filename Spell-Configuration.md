@@ -37,7 +37,8 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 
 ## Table of contents:
 - [Common Options](#common-options)
-- [Less-Common Options](#Less-common-options)
+- [Cooldown Options](#cooldown-options)
+- [Less Common Options](#less-common-options)
 - [Targeting Options](#targeting-options)
 - [Cast Item Options](#cast-item-options)
 - [Cast Time Options](#cast-time-options)
@@ -61,11 +62,6 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `cost` | A string list of [reagents](Other-Data-Types#reagents) required for the spell to be cast. | String List |  | `false` |
 | `str-cost` | String that gets displayed under Cost on the Help spell. | [Rich Text](Expression#rich-text) |  | `true` |
 | `str-missing-reagents` | String sent to the caster if the caster does not have the reagents required for the spell to cast successfully. | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
-| `cooldown` | Defines in seconds and is applied post-cast. You can even apply a random cooldown from a range using the format: `min-max` (e.g. `0-5`), max exclusive. It can be modified using the `cooldown` modifier action and the [`ModifyCooldownSpell`](ModifyCooldownSpell). `general.yml` includes an option that defines whether the cooldown is reset on plugin reload. It can also be reset using the command `/ms resetcd`. | Float | `0` | **Since 4.0 Beta 17** for non-ranged cooldown. |
-| `use-precise-cooldowns` | When using the `min-max` ranged `cooldown`, enabling this option yields more precise random float numbers rather than rounded numbers. | `false` | `false` |
-| `server-cooldown` | Same as above but the cooldown is applied to everyone on the cast. It doesn't support ranged cooldown. | Float | `0` | `false` |
-| `shared-cooldowns` | Applies a cooldown for each entry in the list. Entries are formatted as `<spell name> <cooldown>`. | String List |  | `false` |
-| `str-on-cooldown` | Additional placeholders:<br>- `%s`: Spell's name.<br>- `%c`: Spell's rounded cooldown. | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
 | `modifiers` | View further documentation on [this page](Modifiers). | String List |  | `false` |
 | `target-modifiers` | Conditions for the target to consider for the target handler. View further documentation on [this page](Modifiers). | String List |  | `false` |
 | `str-modifier-failed` | String sent to the caster when but a modifier that was specified failed. | [Rich Text](Expression#rich-text) |  | `true` |
@@ -76,24 +72,59 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `tags` | This is a list of strings which some spells support to refer to a group of spells that are tagged with a specific tag. This is most commonly used in a [[Spell Filter]] which some spells like the [`SilenceSpell`](SilenceSpell) or [[No Magic Zones]] use. | String List |  | `false` |
 
 
+#### [**Back To Top**](#general-spell-options)
+---
+## Cooldown Options:
+
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `cooldown` | Defines in seconds and is applied post-cast. You can even apply a random cooldown from a range using the format: `min-max` (e.g. `0-5`), max exclusive. It can be modified using the `cooldown` modifier action and the [`ModifyCooldownSpell`](ModifyCooldownSpell). `general.yml` includes an option that defines whether the cooldown is reset on plugin reload. It can also be reset using the command `/ms resetcd`. | Float | `0` | **Since 4.0 Beta 17** for non-ranged cooldown. |
+| `use-precise-cooldowns` | When using the `min-max` ranged `cooldown`, enabling this option yields more precise random float numbers rather than rounded numbers. | `false` | `false` |
+| `server-cooldown` | Same as above but the cooldown is applied to everyone on the cast. It doesn't support ranged cooldown. | Float | `0` | `false` |
+| `str-on-cooldown` | Additional placeholders:<br>- `%s`: Spell's name.<br>- `%c`: Spell's rounded cooldown. | [Rich Text](Expression#rich-text) | Defined in `general.yml` | `true` |
+| `ignore-global-cooldown` | Ignores the cast item cooldown set by  `global-cooldown` in [`general.yml`](General-Configuration). | Boolean | `false` | `false` |
+| `sound-on-cooldown` | Plays the sound by defining if the spell is currently on cooldown, at a constant volume and pitch value of 1. | String | Defined in `general.yml` | `false` |
+| `shared-cooldowns` | Applies a cooldown for each entry in the list. | [Shared Cooldown Entry](#shared-cooldown-entry) List |  |  |
+
+
+### Shared Cooldown Entry:
+
+- **Before 4.0 Beta 17:** String formatted as `<spell name> <cooldown>`. Does not support expressions.
+- **Since 4.0 Beta 17:** Aside from the string format, you can make a list of config sections:
+
+| Option | Description | Type | Supports expressions |
+|:-------|:------------|:----:|:--------------------:|
+| `filter` | All spells passing this Spell Filter will be affected by the shared cooldown. | [Spell Filter Config](Spell-Filter#config) and [Spell Filter String](Spell-Filter#string) | `false` |
+| `cooldown` | Cooldown to set. | Float | `true` |
+
+```yml
+example_spell:
+    spell-class: ".instant.DummySpell"
+    tags: [trinket]
+    cooldown: 60
+    shared-cooldowns:
+        # Apply a long cooldown on other spells tagged 'trinket'.
+      - filter: "#trinket & !test"
+        cooldown: 600
+```
+
+
 
 #### [**Back To Top**](#general-spell-options)
 ---
-## Less-Common Options:
+## Less Common Options:
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `debug` | Enables spell-specific debug mode. | Boolean | `false` | `false` |
 | `aliases` | A list of strings that can act as internal spell names. They cannot be used when specifying the spell as a sub-spell. | String List |  | `false` |
 | `experience` | Amount of experience given to the caster upon successful cast. | Integer | `0` | `true` |
-| `ignore-global-cooldown` | Ignores the cast item cooldown set by  `global-cooldown` in [`general.yml`](General-Configuration). | Boolean | `false` | `false` |
 | `charges` | Defines how many times this spell can be cast before the cooldown is applied. | Integer | `0` | `false` |
 | `recharge-sound` | Plays the sound by defined on `charges` decrement at a constant volume and pitch value of 1. | String |  | `false` |
 | `prerequisites` | A list of spells that the caster is required to already know to **learn** this spell. | String List |  | `false` |
 | `replaces` | Define a list of spells that this spell would replace upon when it gets learned by the caster. | String List |  | `false` |
 | `precludes` | A list of spells the player can no longer **learn** if they know this spell. | String List |  | `false` |
 | `restrict-to-worlds` | List of worlds this spell would be restricted to. It would not be castable in any other world. | String List |  | `false` |
-| `sound-on-cooldown` | Plays the sound by defining if the spell is currently on cooldown, at a constant volume and pitch value of 1. | String | Defined in `general.yml` | `false` |
 | `sound-missing-reagents` | Plays the sound by defining if the caster is missing the reagents required, at a constant volume and pitch value of 1. | String | Defined in `general.yml` | `false` |
 
 
@@ -164,7 +195,7 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 | `interrupt-on-teleport` | Same as above, but this listens for any kind of teleport event to cancel the warm-up. | Boolean | `true` | `true` |
 | `interrupt-on-damage` | Same as above, but this listens for when the caster receives damage to cancel the warm-up. | Boolean | `false` | `true` |
 | `interrupt-on-cast` | Same as above, but this listens for whenever a spell is cast, that is not a Passive spell, to cancel `cast-time`. | Boolean | `true` | `true` |
-| `interrupt-filter` | **Since 4.0 Beta 14.** Spell Filter for `interrupt-on-cast`. While empty, all spells interrupt `cast-time` except Passive spells. | [Spell Filter Config](Spell-Filter#config) |  | `false` |
+| `interrupt-filter` | **Since 4.0 Beta 14.** Spell Filter for `interrupt-on-cast`. While empty, all spells interrupt `cast-time` except Passive spells. | [Spell Filter Config](Spell-Filter#config) and, **since 4.0 Beta 17**, [Spell Filter String](Spell-Filter#string) |  | `false` |
 | `spell-on-interrupt` | Spell to cast if `cast-time` fails for the above-mentioned reasons. | String |  | `false` |
 | `str-interrupted` | String sent to the caster if `cast-time` has been interrupted. | [Rich Text](Expression#rich-text) |  | `true` |
 
