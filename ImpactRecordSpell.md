@@ -19,7 +19,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the entity is targeted.
 |:-------|:------------|:----:|:-------:|
 | `variable-name` |  | String |  |
 | `record-cancelled` | Defines whether the spell should record cancelled spells too. | Boolean | `false` |
-| `filter` |  | [Spell Filter config section](Spell-Filter#config) |  |
+| `filter` |  | Spell Filter Config](Spell-Filter#config) and, **since 4.0 Beta 17**, [Spell Filter String](Spell-Filter#string) |  |
 
 # Example:
 ```yml
