@@ -25,7 +25,7 @@
 | <a id=ms-mana-set></a> |  |  |
 | `/ms mana set [player] <amount>` | Set your or another player's mana to a new value. | `magicspells.command.mana.set` (OP) |
 | <a id=ms-mana-updaterank></a> |  |  |
-| `/ms mana updaterank [player]` | Update your or another player's mana rank. | `magicspells.command.mana.updaterank` (OP) |
+| `/ms mana updaterank [player]` | Update your or another player's mana rank if it does not match the targets's [mana rank permissions](Permissions#mana-ranks). | `magicspells.command.mana.updaterank` (OP) |
 | <a id=ms-variable-show></a> |  |  |
 | `/ms variable show <variable> [player]` | Display value of a variable. | `magicspells.command.variable.show` (OP) |
 | <a id=ms-variable-modify></a> |  |  |
