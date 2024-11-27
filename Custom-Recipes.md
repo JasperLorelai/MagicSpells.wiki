@@ -22,9 +22,9 @@ recipes:
 | `namespace-key` | This [namespaced key](https://minecraft.wiki/w/Resource_location) makes the recipe unique from all other recipes. You can only specify the key as the namespace is always `magicspells`. |
 
 
-## Recipe types:
+# Recipe types:
 
-* `shaped`:
+## `shaped`:
 
 | Option | Description |
 |--------|-------------|
@@ -43,7 +43,7 @@ ingredients:
 ```
 
 
-* `shapeless`:
+## `shapeless`:
 
 | Option | Description |
 |--------|-------------|
@@ -61,14 +61,14 @@ ingredients:
 ```
 
 
-* `stonecutter`:
+## `stonecutter`:
 
 | Option | Description |
 |--------|-------------|
 | `ingredient` | [Recipe Choice](#recipe-choice) |
 
 
-* `smithing`:
+## `smithing`:
 
 | Option | Description |
 |--------|-------------|
@@ -78,7 +78,9 @@ ingredients:
 | `copyNbt` | **Since 4.0 Beta 13.** `true` by default. Defines whether to copy the NBT from the `base` item to the `result`. |
 
 
-* Cooking recipes - recipe `type` for these may be: `blasting`, `campfire`, `furnace`, or `smoking`.
+## `blasting`, `campfire`, `furnace`, or `smoking`
+
+Cooking recipes.
 
 | Option | Description |
 |--------|-------------|
