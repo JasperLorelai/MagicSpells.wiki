@@ -23,4 +23,4 @@ This spell lists the player's known spells, which may be filtered with options. 
 | `only-show-castable-spells` | Boolean | `false` | `true` |
 | `str-prefix` | [Rich Text](Expression#rich-text) | `"Known spells:"` | `true` |
 | `str-no-spells` | [Rich Text](Expression#rich-text) | `"You do not know any spells."` | `true` |
-| `filter` | [Spell Filter](Spell-Filter#config) |  | `false` |
+| `filter` | Spell Filter Config](Spell-Filter#config) and, **since 4.0 Beta 17**, [Spell Filter String](Spell-Filter#string) |  | `false` |
