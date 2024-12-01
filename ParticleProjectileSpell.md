@@ -47,8 +47,11 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `projectile-acceleration-delay` | How often should it increase the projectile's speed? (in ticks). | Integer | `0` | `true` |
 | `projectile-turn` | Rotates the projectile around this angle each tick it flies (forms a circle) | Float | `0` | `true` |
 | `projectile-velocity` | How fast the projectile moves, roughly in blocks per second. | Float | `10` | `true` |
-| `projectile-vert-offset` | An offset of the direction the projectile moves vertically in tangent values. | Float | `0` | `true` |
-| `projectile-horiz-offset` | An offset of the direction the projectile moves horizontally in degrees. | Float | `0` | `true` |
+| `projectile-vert-offset` | See `vertical-rotation` instead due to this option's inaccurate rotations. This is an offset of the direction the projectile moves vertically, defined in tangent values. | Float | `0` | `true` |
+| `projectile-horiz-offset` | See `horizontal-rotation` instead due to this option's inaccurate rotations. This is an offset of the direction the projectile moves horizontally, defined in degrees. | Float | `0` | `true` |
+| `vertical-rotation` | Accurate rotation around the Z axis, defined in degrees. | Double | `0` | `true` |
+| `horizontal-rotation` | Accurate rotation around the Y axis, defined in degrees. | Double | `0` | `true` |
+| `x-rotation` | Accurate rotation around the X axis, defined in degrees. | Double | `0` | `true` |
 | `projectile-gravity` | How fast the projectile falls, roughly in blocks per second. | Float | `0` | `true` |
 | `projectile-vert-gravity` | How fast the projectile falls, roughly in blocks per second. (overrides `projectile-gravity`) | Float | `0` | `true` |
 | `projectile-horiz-gravity` | Applies gravity affecting its horizontal rotation (forms a spiral) | Float | `0` | `true` |
@@ -75,6 +78,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `max-height-check` | **Since 4.0 Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check as the projectile travels. | Integer | `10` | `true` |
 | `start-height-check` | **Since 4.0 Beta 13.** Checks how far above the projectile can be when `hug-surface` is set to true. This option does the check only when you cast the projectile. | Integer | `10` | `true` | 
 | `controllable` | If set to true, the projectile will follow your cursor's direction | Boolean | `false` | `true` |
+| `check-plugins` | Alerts plugins of this projectile's movement so that they can tap into MagicSpells and control its movements. | Boolean | `true` | `true` |
 | `change-pitch` | If set to false, the projectile's start location will set its pitch to 0 | Boolean | `true` | `true` |
 | `hit-ground` | Whether the projectile should trigger the spell upon running into the ground. | Boolean | `true` | `true` |
 | `hit-air-at-end` | Whether the projectile should trigger the spell if it reaches `max-distance` without hitting anything. | Boolean | `false` | `true` |
