@@ -28,7 +28,15 @@ subSpell(mode=partial; power=1; delay=-1; chance=-1)
 
 - `full` or `f` - Casts like a main spell, like the first spell in a cast chain.
 - `hard` or `h` - Same as `full`, but even if the main spell casting the sub-spell had targets, the sub-spell cast in `hard` mode is cast without targets, looking for targets on the line of sight instead.
-- `partial` or `p` - **Default [subspell](Spell-chaining#sub-spells) cast mode.** Cast without setting cooldown, removing reagents, adding experience, displaying cast time, or sending `str-<type>` messages.
+- `partial` or `p` - **Default [subspell](Spell-chaining#sub-spells) cast mode.** Cast without:
+    - checking if the caster has the spell in their spellbook
+    - the spell's `restrict-to-worlds` option
+    - [[No Magic Zones]]
+    - setting cooldown
+    - removing reagents
+    - awarding spell `experience`
+    - displaying spell `cast-time`
+    - sending the following spell messages: `str-cast-self`, `str-cast-target`, or `str-cast-others`
 - `direct` or `d` - No plugin, spell, or such is notified that the sub-spell was cast to trigger their logic otherwise. No [general spell processing](Spell-Configuration#general-spell-options) is done. The sub-spell's `spell-class` effect is executed directly. 
 
 
