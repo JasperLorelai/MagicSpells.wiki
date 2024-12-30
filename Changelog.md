@@ -3,10 +3,8 @@
 > - All changes are already on the [wiki](https://github.com/TheComputerGeek2/MagicSpells/wiki/).
 
 <!--
-  Commits since: https://github.com/TheComputerGeek2/MagicSpells/compare/d501eb7...main
-  
-  Add changes to the Testers changelog first, then copy them here for the complete changelog:
- https://github.com/TheComputerGeek2/MagicSpells/wiki/Changelog-Testers
+  Add changes to the Testers changelog first, then copy them here for the release changelog:
+  https://github.com/TheComputerGeek2/MagicSpells/wiki/Changelog-Testers
 -->
 
 
@@ -44,5 +42,5 @@
 - Fixed an issue with the `LightwalkSpell` throwing errors while turning off and not removing light blocks in some cases.
 - Fixed an issue with the `LilywalkSpell` not working correctly.
 - Fixed an issue with Subspell's `chance` cast argument being in the range `0-1` instead of `0-100`.
-- Fixed an issue with the `ExternalCommandSpell`'s `block-chat-output` and `store-chat-output` options which didn't correctly capture plugin chat message types. Those options unfortunately can no longer capture Vanilla command chat output.
+- Fixed an issue with the `ExternalCommandSpell`'s `block-chat-output` and `store-chat-output` options, which didn't correctly capture plugin chat message types. Those options unfortunately can no longer capture Vanilla command chat output.
 - Fixed an issue with the `DisguiseSpell` sending errors when LibsDisguises wasn't present.
