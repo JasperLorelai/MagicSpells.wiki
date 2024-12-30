@@ -45,7 +45,7 @@ A ranged mechanic that shoots in a line that travels instantly to its end destin
 | `horizontal-rotation` | **Since 4.0 Beta 13.** Rotates the beam on the horizontal axis constantly. | Double | `0` | `true` |
 | `y-offset` | Starting position of the beam according to the caster's location. (Overrides `relative-offset`) | Double | `0` | `true` |
 | `gravity` | How fast the beam falls, roughly in blocks per travelled distance. | Float | `0` | `true` |
-| `interval` | How often will it play the spell's listed effects in ticks? | Float | `1` | `true` |
+| `interval` | Defines how many blocks the Beam should travel per step. | Float | `1` | `true` |
 | `rotation` | Rotation of the beam over time and distance to the degree given. | Float | `0` | `true` |
 | `beam-vert-offset` | Starting position vertically. | Float | `0` | `true` |
 | `beam-horiz-offset` | Starting position horizontally. | Float | `0` | `true` |
@@ -55,11 +55,11 @@ A ranged mechanic that shoots in a line that travels instantly to its end destin
 | `change-pitch` | Whether to change the start location's pitch. | Boolean | `true` | `true` |
 | `stop-on-hit-entity` | Should the beam stop itself when it hits an entity? | Boolean | `false` | `true` |
 | `stop-on-hit-ground` | Should the beam stop itself when it hits the ground? | Boolean | `false` | `true` |
-| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | String |  | `float` |
-| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | String |  | `float` |
-| `spell-on-travel` | [Sub-spell](Spell-chaining#sub-spells) cast on each block along the beam's length | String |  | `float` |
-| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits ground. | String |  | `float` |
-| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the beam hits a target, firing at the location where the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be cast at the zombie's head. It must be a targeted spell that can hit the ground. | String |  | `float` |
+| `spell` | [Sub-spell](Spell-chaining#sub-spells) cast on hit. | String |  | `false` |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) cast on beam's end position. | String |  | `false` |
+| `spell-on-travel` | [Sub-spell](Spell-chaining#sub-spells) cast on each block along the beam's length | String |  | `false` |
+| `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the beam hits ground. | String |  | `false` |
+| `spell-on-entity-location` | [Sub-spell](Spell-chaining#sub-spells) to cast when the beam hits a target, firing at the location where the beam hits the entity. For example, if the beam hits the head of a zombie, the spell provided will be cast at the zombie's head. It must be a targeted spell that can hit the ground. | String |  | `false` |
 
 
 
