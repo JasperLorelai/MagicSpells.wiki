@@ -170,7 +170,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `underblock` | Passes if the entity or location is under a block. | `block;height`<br>`block` refers to [block data](Other-Data-Types#block-data), and it can be multiple blocks separated by a comma, with no space after. | `true` | `true` |
 | `underwater` | **Since 4.0 Beta 14.** Passes if the checked entity is underwater. |  | `true` | `false` |
 | `uptime` | Passes if the time in seconds since the server started is greater than the amount specified in **ConditionVar**. | In Description | `false` (not needed) | `false` (not needed) |
-| `usingitem` | **Since 4.0 Beta 17.** Passes if the item specified is being actively "used" or consumed. | [[Magic Item String]] | `true` | `false` (not needed) |
+| `usingitem` | **Since 4.0 Beta 17.** Passes if the item specified is being actively "used" or consumed. If no item is specified, it passes for any item. | [[Magic Item String]] or nothing. | `true` | `false` (not needed) |
 | `variable` | Checks the player's variable. | <code>[varName][[operator]](#operator)[number/variableName]</code> | `true` | `true` (checks caster's `modifiers`) |
 | `variablematches` | Passes if the player's value of the variable matches the value of the target's variable. | Variable name | `true` | `true` (checks caster's `modifiers`) |
 | `variablestringequals` | Passes if the player's string variable value matches the one specified. | `varName:value`<br>The value must be a string, with no space character. Value can be "null" to check for empty values.<br>**Since 4.0 Beta 13** it may also be a variable: `varName1:varName2`.<br>**Since 4.0 Beta 14** you may separate variables with `=` instead. | `true` | `true` (checks caster's `modifiers`) |
