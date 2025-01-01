@@ -34,7 +34,7 @@
 - Added meta variable `meta_attack_cooldown`. It gets the current cooldown for a player's attack, with `1.0` representing a fully charged attack.
 - Adds the `respect-item-cooldowns` option to `general.yml`, which defaults to `false`. When `true`, an item with a cooldown (white hotbar overlay) cannot be used to cast or cycle spells.
 - Spell `shared-cooldown` has been expanded with a [Config format and Spell Filters](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Configuration#shared-cooldown-entry).
-- Added `usingitem` modifier condition. Passes if the Magic Item in the **ConditionArg*** is actively "used" or consumed.
+- Added `usingitem` modifier condition. Passes if the Magic Item in the **ConditionArg** is actively "used" or consumed.
 
 
 
