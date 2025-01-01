@@ -18,7 +18,7 @@ spell-class: ".targeted.RegrowSpell"
 
 # Description:
 
-A targeted spell that regrows sheep's wool.
+A targeted spell that regrows a Sheep's wool. **Since 4.0 Beta 17** this spell can target Sheep and Bogged.
 
 
 
@@ -28,9 +28,9 @@ A targeted spell that regrows sheep's wool.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `wool-color` | Color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
-| `force-wool-color` | Should it force the wool's color? | Boolean | `false` |
-| `random-wool-color` | Should it make the wool color random? | Boolean | `false` |
+| `force-wool-color` | If this is `false`, a Sheep will regrow its natural wool color. | Boolean | `false` |
+| `wool-color` | If `force-wool-color` is `true`, this defines the color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `random-wool-color` | If `force-wool-color` and this is `true`, the Sheep's color will be randomised. | Boolean | `false` |
 
 
 
