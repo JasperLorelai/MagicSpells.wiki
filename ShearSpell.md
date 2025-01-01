@@ -18,16 +18,18 @@ spell-class: ".targeted.ShearSpell"
 
 # Description:
 
-Shears the targeted sheep.
+Shears the targeted Sheep. **Since 4.0 Beta 17** this spell can target any [`Shearable`](https://jasperlorelai.eu/paperdocs/io/papermc/paper/entity/class-use/Shearable.html#org.bukkit.entity).
 
 
 
 # Configuration:
 
-**Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+- **Since 4.0 Beta 13** these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+- **Since 4.0 Beta 17** the following options only affect `Sheep`.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
+| `vanilla-sheep-shearing` | **Since 4.0 Beta 17.** If this is `false`, the options below define the explicit wool drop amounts and their color. | Boolean | `false` |
 | `wool-color` | Color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
 | `min-wool-drop` | Minimal amount of wool to drop. | Integer | `1` |
 | `max-wool-drop` | Maximum amount of wool to drop. | Integer | `3` |
