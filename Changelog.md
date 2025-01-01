@@ -44,3 +44,4 @@
 - Fixed an issue with Subspell's `chance` cast argument being in the range `0-1` instead of `0-100`.
 - Fixed an issue with the `ExternalCommandSpell`'s `block-chat-output` and `store-chat-output` options, which didn't correctly capture plugin chat message types. Those options unfortunately can no longer capture Vanilla command chat output.
 - Fixed an issue with the `DisguiseSpell` sending errors when LibsDisguises wasn't present.
+- Fixed an issue with the `SpawnEntitySpell` throwing an error during reload if an entity with `duration` did not expire.
