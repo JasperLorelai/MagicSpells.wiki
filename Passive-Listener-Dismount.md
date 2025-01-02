@@ -22,7 +22,7 @@ The listener activates whenever the caster dismounts from an entity.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-The argument is optional, but it may be a comma-separated of [Entity Types](Registry#entity-type).
+The argument is optional, but it may be a comma-separated list of [Entity Types](Registry#entity-type).
 ```yml
 triggers:
     - dismount (types)
