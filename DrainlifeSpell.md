@@ -35,20 +35,31 @@ This spell is used to drain resources from the target.
 
 | Option | Description | Type | Default | Supports Expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `take-type` | Valid values: `health`, `mana`, `hunger`, `experience`. | String | `"health"` | `true` |
-| `give-type` | Defines what should be given to the caster. | String | `"health"` | `true` |
-| `spell-damage-type` | This is a custom damage type which can be used together with the [`ResistSpell`](ResistSpell). It's very optional. | String |  | `true` |
+| `take-type` | Defines what type is taken from the target. | [Drain Type](#drain-types) | `"health"` | `true` |
+| `give-type` | Defines what type should be given to the caster. | [Drain Type](#drain-types) | `"health"` | `true` |
 | `take-amt` | Amount to take from the target. | Float | `2` | `true` |
 | `give-amt` | The amount to give to the caster. | Float | `2` | `true` |
 | `power-affects-amount` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
-| `animation-speed` | The speed of the spell effect. A smaller number is faster. | Integer | `2` | `true` |
 | `instant` | Defines if the caster should receive the effect instantly or wait until the animation brings them to the caster. | Boolean | `true` | `true` |
-| `ignore-armor` | Ignores armor. | Boolean | `true` | `true` |
-| `check-plugins` | Whether to attempt to check other plugins for PvP restrictions. | Boolean | `true` | `true` |
+| `animation-speed` | The speed of the spell effect. A smaller number is faster. | Integer | `2` | `true` |
 | `show-spell-effect` | Whether to show the animated smoke moving from target to caster. | Boolean | `true` | `true` |
-| `avoid-damage-modification` | Whether the damage of this spell shouldn't be modified by any spells. | Boolean | `true` | `true` |
 | `spell-on-animation` | [Sub-spell](Spell-chaining#sub-spells) to cast when the animation reaches the caster. | String |  | `false` |
-| `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` | `true` |
+
+
+## Drain Types:
+
+* `health`:
+  | Option | Description | Type | Default | Supports Expressions |
+  |:-------|:------------|:----:|:-------:|:--------------------:|
+  | `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` | `true` |
+  | `check-plugins` | Whether to attempt to check other plugins for PvP restrictions. | Boolean | `true` | `true` |
+  | `spell-damage-type` | This custom damage type can be used with the [`ResistSpell`](ResistSpell). It's very optional. | String |  | `true` |
+  | `avoid-damage-modification` | Defienes whether any spells shouldn't modify the damage amount of this spell. | Boolean | `true` | `true` |
+  | `ignore-armor` | Ignores armor. | Boolean | `true` | `true` |
+
+* `mana`
+* `hunger`
+* `experience`
 
 
 
