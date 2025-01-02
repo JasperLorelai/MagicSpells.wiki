@@ -22,7 +22,7 @@ The listener activates whenever a player puts an item in a slot of an anvil and 
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-Arguments can be `any` or items with the [[Magic Item String]] format separated by `|`.
+Arguments are optional. They can individually be `any` or items with the [[Magic Item String]] format separated by `|`.
 ```yml
 triggers:
     - anvil (firstItems) (secondItems) (resultItems)
