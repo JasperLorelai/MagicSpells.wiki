@@ -16,7 +16,7 @@
 
 # Description:
 
-The listener activates whenever a player equips or removes their armor.
+The listener activates whenever a player equips their armor.
 
 
 
