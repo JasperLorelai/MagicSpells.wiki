@@ -49,7 +49,7 @@ Opens a chat prompt that can be used to store the target's response in a variabl
 | `variable-name` | The variable to save the response to. |
 
 Expand that same section with the prompt type's specific options. For:
-- `regex` - add `regexp` option which accepts a valid RegExp string. To capture any chat message, set this to `*+`
+- `regex` - add `regexp` option which accepts a valid RegExp string. To capture any chat message, set this to `.*`
 - `fixed-set` - add an `options` string list for valid expected responses.
 - `enum` - add `enum-class` string with the full qualified class name of an enum. For example, limit valid responses to [Paper's potion effect types](<https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html>) by setting the string to the package and class name: `org.bukkit.potion.PotionEffectType`.
 
