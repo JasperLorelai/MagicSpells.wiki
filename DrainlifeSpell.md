@@ -53,7 +53,7 @@ This spell is used to drain resources from the target.
   |:-------|:------------|:----:|:-------:|:--------------------:|
   | `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) of this spell. | String | `"entity_attack"` | `true` |
   | `check-plugins` | Whether to attempt to check other plugins for PvP restrictions. | Boolean | `true` | `true` |
-  | `spell-damage-type` | This custom damage type can be used with the [`ResistSpell`](ResistSpell). It's very optional. | String |  | `true` |
+  | `spell-damage-type` | This custom damage type can be used with the [`ResistSpell`](ResistSpell). | String |  | `true` |
   | `avoid-damage-modification` | Defienes whether any spells shouldn't modify the damage amount of this spell. | Boolean | `true` | `true` |
   | `ignore-armor` | Ignores armor. | Boolean | `true` | `true` |
 
