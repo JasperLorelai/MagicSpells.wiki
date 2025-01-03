@@ -5,6 +5,8 @@
 spell-class: ".PassiveSpell"
 ```
 
+
+
 # Description:
 
 Passive spells are different from the rest of the spells in a way that they cannot be cast by the cast command, by cast items (clicking) or as sub-spells (by another spell like the Multi spell). Instead, Passive spells are considered as [main spells](Spell-chaining#main-spells), and they are only cast successfully when the listener listed in `triggers` happens. Only then will the Passive spell process its sub-spells listed in `spells`.
@@ -24,11 +26,11 @@ Based on the trigger specified the sub-spells cast can target entities that have
 | `can-trigger` | [Target list](Valid-Target-List#mixed) | String List | `players` | `false` |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | Boolean | `true` | `false` |
 | `send-failure-messages` | If the casting failed due to the passive's cooldown or reagents (cost) missing, this controls whether the `str-on-cooldown`, `str-missing-reagents` & `str-cost` should be sent. | Boolean | `false` | `false` |
-| `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. | Boolean | `false` | `false` |
+| `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. Note that only triggers with the **Cancellable** property can be cancelled. | Boolean | `false` | `false` |
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` | `false` |
 | `cancel-default-action-when-cast-fails` | Cancels the event even if the passive spell failed. | Boolean | `false` | `false` |
 | `triggers` | A list of triggers that the passive spell will attach itself to. | String List |  | `false` |
-| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. Some triggers pass a targeted entity or location involved in the trigger event the spell, if targeted, would be cast on. **Note that before 4.0 Beta 14** Buff spells with `targeted: false` (default) and `ExternalCommandSpell` with `require-player-target: false` (default) on targeted triggers were cast on the caster instead of the target, which is no longer the case. | String List |  | `false` |
+| `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. Some triggers pass a targeted entity or location involved in the trigger event the spell, if targeted, would be cast on.<br><br>**Note that before 4.0 Beta 14** Buff spells with `targeted: false` (default) and `ExternalCommandSpell` with `require-player-target: false` (default) on targeted triggers were cast on the caster instead of the target, which is no longer the case. | String List |  | `false` |
 | `cast-without-target` | When `true`, any targeted spells cast by the passive are cast without a targeted entity or location, even if one is available. | Boolean | `false` | `false` |
 
 
@@ -39,36 +41,57 @@ Based on the trigger specified the sub-spells cast can target entities that have
 
 
 
-## Triggers:
+# String Format Trigger:
 
-**TriggerVar** references the string after the listener is separated by a space. Some listeners have extra data which can be configured there (e.g. `ticks 1`).
+**String Format Trigger** references the string after the listener is separated by a space. Some listeners have extra data which can be configured there (e.g. `ticks 1`).
 ```yml
 triggers:
-    - ListenerName TriggerVar
-    # No trigger var:
-    - startsneak
-    # With:
-    - ticks 1
+    # With string parameters:
+    - <Listener Name> [String Parameters...]
+    # Without string parameters:
+    - <Listener Name>
 ```
 
-| Listener Name | Description | TriggerVar | Cancellable | Has Entity Target | Has Location Target |
+An event priority can be appended to your listener's name, separated by an `_` (e.g. `dismount_highestpriority`). This will let your server know in which order of priority to handle all event listeners (not just Passive spells, but events from other sources too).
+
+| Priority | Description |
+|:---------|:------------|
+| `highpriority` | Event call is of high importance. |
+| `highestpriority` | Event call is critical and must have the final say in what happens to the event. |
+| `lowpriority` | Event call is of low importance. |
+| `lowestpriority` | Event call is of very low importance and should be run first, to allow other plugins to customise the outcome further. |
+| `monitorpriority` | Event is listened to purely for monitoring the outcome of an event. |
+| `normalpriority` | Event call is neither important nor unimportant and may run normally. |
+
+
+
+## Triggers:
+
+
+### Documented on another page:
+
+- [`anvil`](Passive-Listener-Anvil)
+- [`blockbreak`](Passive-Listener-Block-Break)
+- [`blockplace`](Passive-Listener-Block-Place)
+- [`buff`](Passive-Listener-Buff)
+- [`craft`](Passive-Listener-Craft)
+- [`death`](Passive-Listener-Death)
+- [`dismount`](Passive-Listener-Dismount)
+- [`dropitem`](Passive-Listener-Drop-Item)
+- [`enchant`](Passive-Listener-Enchant)
+- [`entitytarget`](Passive-Listener-Entity-Target)
+- [`enterbed`](Passive-Listener-Enter-Bed)
+- [`equip`](Passive-Listener-Equip)
+- [`fataldamage`](Passive-Listener-Fatal-Damage)
+- [`fish`](Passive-Listener-Fish)
+- [`foodlevelchange`](Passive-Listener-Food-Level-Change)
+- [`gamemodechange`](Passive-Listener-Game-Mode-Change)
+
+
+### Documented on the same page:
+
+| Listener Name | Description | TriggerArg | Cancellable | Has Entity Target | Has Location Target |
 |:--------------|:------------|:-----------|:-----------:|:-----------------:|:-------------------:|
-| `anvil` | Fires whenever a player puts an item in a slot of an anvil and attempts to repair it. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items with the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
-| `blockbreak` | Fires whenever a player breaks a block. | Comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
-| `blockplace` | Fires whenever a player places a block. | Comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
-| `buff` | Ensures the buff spells specified in `spells` are always active. **Since 4.0 Beta 13** non-buff spells listed are also cast on enable.<br><br>Enables spells on:<br>- MagicSpells reloads<br>- Entity caster spawns<br>- Chunk where the entity caster is is loaded<br>- GameMode is switched to `survival` or `adventure`<br>- Player caster joins<br>- Player caster respawns<br>- Player caster learns this passive spell<br><br>Disables buffs on: chunk where entity caster is is unloaded<br>- GameMode of the player caster is switched to `creative` or `spectator`<br>- Player caster leaves<br>- Player caster dies<br>- Caster is forced to forget this passive spell | | `false` | `false` | `false` |
-| `craft` | Fires whenever a player crafts an item. | `item1\|item2\|...` where `item` can be in the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `death` | Fires whenever an entity dies. | | `true` | `false` | `false` |
-| `dismount` | Fires whenever the caster dismounts from an entity. | | `true` | `false` | `false` |
-| `dropitem` | Fires whenever a player drops an item. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `enchant` | | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `entitytarget` | Fires when an entity targets another entity. | Pipe separated list of [target reasons](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html#enum-constant-summary). | `true` | `true` | `false` |
-| `enterbed` | Fires whenever a player enters a bed. | | `true` | `false` | `false` |
-| `equip/unequip` | Fires whenever a player equips or removes their armor. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `false` | `false` | `false` |
-| `fataldamage` | Fires whenever an entity is dealt fatal damage. | **Since 4.0 Beta 13**, you can optionally list [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary): `cause_1\|cause_2\|...` | `true` | `false` | `false` |
-| `fish` | Fires whenever a player is fishing. | Comma separated list of [fishing states](https://jasperlorelai.eu/paperdocs/org/bukkit/event/player/PlayerFishEvent.State.html#enum-constant-summary) or [entity types](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary). | `true` | `true` | `true` |
-| `foodlevelchange` | Fires whenever a player's food level changes. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `true` | `false` |
-| `gamemodechange` | Fires whenever a player's game mode changes. | Comma-separated list of [game modes](https://jasperlorelai.eu/paperdocs/org/bukkit/GameMode.html#enum-constant-summary). | `true` | `false` | `false` |
 | `givedamage` | Fires whenever an entity deals damage to another entity. | `item1\|item2\|...` (where `item` follows the [[Magic Item String]] format). Along with items you can put [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) too. | `true` | `true` | `false` |
 | `grindstone` | Fires whenever a player puts an item in a grindstone slot. | `(upperItems) (lowerItems) (resultItems)` where arguments can be `any` or items using the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
 | `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `true` | `false` |
@@ -109,7 +132,7 @@ triggers:
 | `rightclickitem` | Fires whenever a player right-clicks. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `sheepshear` | Fires whenever a player shears a sheep. | Comma-separated list of [dye colors](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary). | `true` | `true` | `false` |
 | `shoot` | Fires whenever an entity shoots a bow. | | `true` | `false` | `false` |
-| `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the edited book contains a page specified in the **TriggerVar**. | `true` | `false` | `false` |
+| `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the edited book contains a page specified. | `true` | `false` | `false` |
 | `smith` | Fires whenever a player puts an item in a smithing table slot. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items following the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
 | `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `false` | `false` |
 | `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). |`false` | `false` | `false` |
@@ -131,22 +154,8 @@ triggers:
 | `takedamage` | Fires whenever an entity takes damage from another entity. | `item1\|item2\|...` (where `item` follows the [[Magic Item String]] format). Among items you can put [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | `true` | `true` | `false` |
 | `teleport` | Fires whenever a player teleports. | Comma separated list of [teleport causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/player/PlayerTeleportEvent.TeleportCause.html#enum-constant-summary). | `true` | `false` | `false` |
 | `ticks` | Fires on a tick interval defined. | Server ticks | `false` | `false` | `false` |
+| `unequip` | Fires whenever a player removes their armor. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `false` | `false` | `false` |
 | `worldchange` | Fires whenever a player teleports to another world. | Comma-separated list of world names. | `true` | `false` | `false` |
-
-
-
-## Event Priority:
-
-An event priority can be appended to your **TriggerVar**. This will let your server know in which order of priority to handle all event listeners (not just PassiveSpells, but events from other sources too). E.g. `dismount_highestpriority`
-
-| Priority | Description |
-|:---------|:------------|
-| `highpriority` | Event call is of high importance. |
-| `highestpriority` | Event call is critical and must have the final say in what happens to the event. |
-| `lowpriority` | Event call is of low importance. |
-| `lowestpriority` | Event call is of very low importance and should be run first, to allow other plugins to customise the outcome further. |
-| `monitorpriority` | Event is listened to purely for monitoring the outcome of an event. |
-| `normalpriority` | Event call is neither important nor unimportant and may run normally. |
 
 
 
