@@ -11,7 +11,7 @@ Poing-TpTestG1:
     particle-count: 10
     effects:
         eff1:
-            position: special1. > * * 
+            position: special
             effect: particles
             horiz-spread: 0.1
             vert-spread: 0.1
