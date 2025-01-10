@@ -22,7 +22,7 @@ The listener activates whenever an entity deals damage to another entity.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-The argument is optional, but it may be a pipe-separated (˙|˙) list of items in the [[Magic Item String]] format or [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary).
+The argument is optional, but it may be a pipe-separated (`|`) list of items in the [[Magic Item String]] format or [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary).
 ```yml
 triggers:
     - givedamage (items or damage causes)
