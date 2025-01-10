@@ -22,7 +22,7 @@ The listener activates whenever an entity hits an arrow shot on another entity.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-The argument is optional, but it may be a pipe-separated (˙|˙) list of items in the [[Magic Item String]] format.
+The argument is optional, but it may be a pipe-separated (`|`) list of items in the [[Magic Item String]] format.
 ```yml
 triggers:
     - hitarrow (items)
