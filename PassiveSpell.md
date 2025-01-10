@@ -86,40 +86,40 @@ An event priority can be appended to your listener's name, separated by an `_` (
 - [`fish`](Passive-Listener-Fish)
 - [`foodlevelchange`](Passive-Listener-Food-Level-Change)
 - [`gamemodechange`](Passive-Listener-Game-Mode-Change)
+- [`givedamage`](Passive-Listener-Give-Damage)
+- [`grindstone`](Passive-Listener-Grindstone)
+- [`hitarrow`](Passive-Listener-Hit-Arrow)
+- [`hotbardeselect`](Passive-Listener-Hotbar-Deselect)
+- [`hotbarselect`](Passive-Listener-Hotbar-Select)
+- [`insideblock`](Passive-Listener-Inside-Block)
+- [`inventoryaction`](Passive-Listener-Inventory-Action)
+- [`inventoryclick`](Passive-Listener-Inventory-Click)
+- [`inventoryclose`](Passive-Listener-Inventory-Close)
+- [`inventoryopen`](Passive-Listener-Inventory-Open)
+- [`join`](Passive-Listener-Join)
+- [`jump`](Passive-Listener-Jump)
+- [`kill`](Passive-Listener-Kill)
+- [`leavebed`](Passive-Listener-Leave-Bed)
+- [`leftclickblockcoord`](Passive-Listener-Left-Click-Block-Coord)
+- [`leftclickblocktype`](Passive-Listener-Left-Click-Block-Type)
+- [`leftclickitem`](Passive-Listener-Left-Click-Item)
+- [`magicspellsloaded`](Passive-Listener-MagicSpells-Loaded)
+- [`manachange`](Passive-Listener-Mana-Change)
+- [`missarrow`](Passive-Listener-Miss-Arrow)
+- [`mount`](Passive-Listener-Mount)
+- [`offhandswap`](Passive-Listener-Offhand-Swap)
+- [`pickupitem`](Passive-Listener-Pickup-Item)
+- [`playeranimate`](Passive-Listener-Player-Animate)
+- [`playermove`](Passive-Listener-Player-Move)
+- [`playermovetoblock`](Passive-Listener-Player-Move-To-Block)
+- [`portalenter`](Passive-Listener-Portal-Enter)
+- [`portaleave`](Passive-Listener-Portal-Leave)
 
 
 ### Documented on the same page:
 
 | Listener Name | Description | TriggerArg | Cancellable | Has Entity Target | Has Location Target |
 |:--------------|:------------|:-----------|:-----------:|:-----------------:|:-------------------:|
-| `givedamage` | Fires whenever an entity deals damage to another entity. | `item1\|item2\|...` (where `item` follows the [[Magic Item String]] format). Along with items you can put [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary) too. | `true` | `true` | `false` |
-| `grindstone` | Fires whenever a player puts an item in a grindstone slot. | `(upperItems) (lowerItems) (resultItems)` where arguments can be `any` or items using the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
-| `hitarrow` | Fires whenever an entity hits an arrow shot on another entity. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `true` | `false` |
-| `hotbardeselect` | Fires whenever a player deselects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `hotbarselect` | Fires whenever a player selects an item on their hotbar. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
-| `insideblock` | **Since 4.0 Beta 14.** Fires whenever an entity enters a block as specified [here](https://jasperlorelai.eu/paperdocs/io/papermc/paper/event/entity/EntityInsideBlockEvent.html). | List of [Block Data](Other-Data-Types#block-data), separated by a comma. | `true` | `false` | `true` |
-| `inventoryaction` | Fires whenever a player opens or closes an inventory (excluding opening the player inventory). | Comma-separated list of `OPEN` or `CLOSE`. Only the opening action can be cancelled. | `true` | `false` | `false` |
-| `inventoryclick` | Fires whenever a player performs an inventory action. | `<inventory action> <magic item> <magic item>` - `<inventory action>` can either be `null` (all inventory actions) or action as listed [here](https://jasperlorelai.eu/paperdocs/org/bukkit/event/inventory/InventoryAction.html#enum-constant-summary). The first item (defined using the [[Magic Item String]] format) filters the item in the clicked inventory slot (if any), and the second filters the item on the player's cursor (if any). Use `null` in either case to match any item. | `true` | `false` | `false` |
-| `inventoryclose` | Fires whenever a player closes an inventory. | Comma-separated list of valid inventory names. | `false` | `false` | `false` |
-| `inventoryopen` | Fires whenever a player opens an inventory (excluding the player's inventory). | Comma-separated list of valid inventory names. | `true` | `false` | `false` |
-| `join` | Fires whenever a player logs in to the server. | | `false` | `false` | `false` |
-| `jump` | Fires whenever an entity jumps. Cancelling the jump causes the entity to be teleported back to the location it jumped from. Teleport is not visible to players, but if the event is triggered by a player, it will be visible to the jumping player. | | `true` | `false` | `false` |
-| `kill` | Fires whenever a player kills an entity. | Comma-separated list of entity types that can activate this passive trigger (should instead the use option `can-trigger`). | `true` | `true` | `false` |
-| `leavebed` | Fires whenever a player leaves a bed. | `true` | `false` | `false` |
-| `leftclickblockcoord` | Fires whenever a player left-clicks a block at a specified location. | Semicolon-separated list of locations to listen to, with the format  `worldname,x,y,z`. | `true` | `false` | `true` |
-| `leftclickblocktype` | Fires whenever a player left-clicks a block. | Comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). | `true` | `false` | `true` |
-| `leftclickitem` | Fires whenever a player left-clicks. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `magicspellsloaded` | Fires whenever the plugin finishes loading. | | `false` | `false` | `false` |
-| `manachange` | Fires whenever a player's mana changes. | Comma-separated list of [mana change reasons](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/mana/ManaChangeReason.java) | `true` | `false` | `false` |
-| `missarrow` | Fires whenever an entity misses an arrow shot. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `false` | `true` | `false` |
-| `mount` | Fires whenever the caster mounts an entity. | Comma-separated list of mountable entities | `true` | `false` | `false` |
-| `offhandswap` | Fires whenever a player swaps their items between their main hand and offhand. | | `true` | `false` | `false` |
-| `pickupitem` | Fires whenever a player picks up an item. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `playeranimate` | Fires whenever a player's arm animates due to performing an action. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format.  | `true` | `false` | `false` |
-| `playermove` | Fires whenever a player moves. | Tolerance value that dictates how big a movement has to be to activate the passive trigger. | `true` | `false` | `false` |
-| `playermovetoblock` | Fires whenever a player moves from one block location to another. | | `true` | `false` | `false` |
-| `portalenter` | **Since 4.0 Beta 14.** Fires whenever an entity enters a portal created by the [`PortalSpell`](PortalSpell). | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `false` | `false` |
-| `portaleave` | **Since 4.0 Beta 14.** Fires whenever an entity exits a portal created by the [`PortalSpell`](PortalSpell). | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `false` | `false` |
 | `potioneffect` | Fires whenever the state of an entity's potion effect status changes. | `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary), `action` is a list of [actions](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html#enum-constant-summary) that caused the change in status of the potion effect and `cause` is the [cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html#enum-constant-summary) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | `true` | `false` | `false` |
 | `prepareenchant` | Fires whenever a player puts an item in an enchantment table slot. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
 | `quit` | Fires whenever a player logs off the server. | | `false` | `false` | `false` |
