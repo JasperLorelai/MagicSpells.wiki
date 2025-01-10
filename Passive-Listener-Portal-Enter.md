@@ -19,7 +19,6 @@
 # Description:
 
 The listener activates whenever an entity enters a portal created by the [`PortalSpell`](PortalSpell).
-String-based [Spell Filter](Spell-Filter#legacy-string).
 
 
 
