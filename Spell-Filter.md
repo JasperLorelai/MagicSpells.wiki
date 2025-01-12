@@ -39,7 +39,7 @@
 - Aside from using `*` to match all spells, you can select a specific spell by its name (e.g. `spell_name`) or a group of spells by one of their `tags`, starting with `#` (e.g. `#tag`).
 - You can refine the selection with logical operators (e.g. `spell_name & #tag`):
   - And (`&`) - Select spells that match both conditions.
-  - Or (`|`) - Select spells that either condition.
+  - Or (`|`) - Select spells that match either condition.
   - XOR (`^`) - Select spells that match only one of the conditions.
 - Prefix an expression with `!` to exclude spells that match it.
 - You can use parentheses to group expressions. All the above operators can be applied to groups too to craft more complex filters:
