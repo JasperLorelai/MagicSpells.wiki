@@ -43,7 +43,7 @@ In this variant only one potion effect can be applied.
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `type` | The type of potion to use. List of potion effects can be found [here](Registry#potion-effect-type) | String | `"speed"` | `true` |
-| `duration` | How long, in ticks, to apply the potion effect for. | Integer | `0` | `true` |
+| `duration` | Defines duration in server ticks. **Since `1.19.4`** you can use `-1` for an infinite duration. | Integer | `0` | `true` |
 | `strength` | The level of potion to apply. This starts at 0, meaning `strength: 0` will give a level 1 potion effect. `strength: 1` will apply level 2, and so on. | Integer | `0` | `true` |
 | `hidden` | Makes the potion swirls invisible if turned on. | Boolean | `false` | `true` |
 | `ambient` | Makes the potion swirls more translucent if turned on. | Boolean | `false` | `true` |
