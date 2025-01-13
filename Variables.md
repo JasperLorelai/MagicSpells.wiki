@@ -4,7 +4,8 @@
 * Variables can be defined in the `general.yml` file or any spell file. The main configuration looks like this:
 ```yml
 variables:
-   varName:
+   (varName):
+       type: . . .
        # (Variable configuration)
 ```
 * The variable name should be meaningful to its use and **only contain word characters (a-z + `_`)**.
