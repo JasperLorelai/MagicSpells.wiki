@@ -1,0 +1,34 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/passive/StopSprintListener.java)
+
+[`PassiveSpell`](PassiveSpell) trigger: `stopsprint`
+
+
+
+# Properties:
+
+| Property | Value |
+|:--------:|:-----:|
+| Cancellable | `true` |
+| Has Entity Target | `false` |
+| Has Location Target | `false` |
+
+
+
+# Description:
+
+The listener activates whenever a player stops sprinting.
+
+
+
+## [String Format](PassiveSpell#string-format-trigger) Options:
+
+```yml
+triggers:
+    - stopsprint
+```
+
+
+
+## Config Format Options:
+
+(Unsupported for now.)
