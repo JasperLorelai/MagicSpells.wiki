@@ -51,6 +51,18 @@ triggers:
     # Without string parameters:
     - <Listener Name>
 ```
+```yml
+# Example:
+darkcloak:
+    spell-class: ".PassiveSpell"
+    triggers:
+        - ticks 20
+    spells:
+        - darkcloak_invis
+    modifiers:
+        - lightlevel <7 required
+```
+
 
 An event priority can be appended to your listener's name, separated by an `_` (e.g. `dismount_highestpriority`). This will let your server know in which order of priority to handle all event listeners (not just Passive spells, but events from other sources too).
 
@@ -66,9 +78,6 @@ An event priority can be appended to your listener's name, separated by an `_` (
 
 
 ## Triggers:
-
-
-### Documented on another page:
 
 - [`anvil`](Passive-Listener-Anvil)
 - [`blockbreak`](Passive-Listener-Block-Break)
@@ -114,60 +123,39 @@ An event priority can be appended to your listener's name, separated by an `_` (
 - [`playermovetoblock`](Passive-Listener-Player-Move-To-Block)
 - [`portalenter`](Passive-Listener-Portal-Enter)
 - [`portaleave`](Passive-Listener-Portal-Leave)
-
-
-### Documented on the same page:
-
-| Listener Name | Description | TriggerArg | Cancellable | Has Entity Target | Has Location Target |
-|:--------------|:------------|:-----------|:-----------:|:-----------------:|:-------------------:|
-| `potioneffect` | Fires whenever the state of an entity's potion effect status changes. | `(type) (action) (cause)`. Each option is a comma separated list. `type` is a list of [potion effect types](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary), `action` is a list of [actions](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityPotionEffectEvent.Action.html#enum-constant-summary) that caused the change in status of the potion effect and `cause` is the [cause](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityPotionEffectEvent.Cause.html#enum-constant-summary) of why the potion effect status changed. Each option can be replaced with a wildcard (`*`), which matches all types/actions/causes. | `true` | `false` | `false` |
-| `prepareenchant` | Fires whenever a player puts an item in an enchantment table slot. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `quit` | Fires whenever a player logs off the server. | | `false` | `false` | `false` |
-| `regainhealth` | Fires whenever an entity regenerates health. | Comma-separated list of [health regain reasons](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityRegainHealthEvent.RegainReason.html#enum-constant-summary) | `true` | `false` | `false` |
-| `resourcepack` | Fires whenever a player's resource pack status changes. | Comma-separated list of [resource pack statuses](https://jasperlorelai.eu/paperdocs/org/bukkit/event/player/PlayerResourcePackStatusEvent.Status.html#enum-constant-summary) | `false` | `false` | `false` |
-| `respawn` | Fires whenever a player respawns. | | `false` | `false` | `false` |
-| `rightclickblockcoord` | Fires whenever a player right-clicks a block at a specified location. | Semi-colon-separated list of locations to listen to, with the format  `worldname,x,y,z`. | `true` | `false` | `true` |
-| `rightclickblocktype` | Fires whenever a player right-clicks a block. | Comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to listen to. | `true` | `false` | `true` |
-| `rightclickentity` | Fires whenever a player right-clicks an entity. | Comma-separated list of [entity types](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary) to listen to. | `true` | `true` | `true` |
-| `rightclickitem` | Fires whenever a player right-clicks. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `true` | `false` | `false` |
-| `sheepshear` | Fires whenever a player shears a sheep. | Comma-separated list of [dye colors](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary). | `true` | `true` | `false` |
-| `shoot` | Fires whenever an entity shoots a bow. | | `true` | `false` | `false` |
-| `signbook` | Fires whenever a player edits a book. | Comma-separated list of pages. If specified, the trigger will only activate if the edited book contains a page specified. | `true` | `false` | `false` |
-| `smith` | Fires whenever a player puts an item in a smithing table slot. | `(firstItems) (secondItems) (resultItems)` where arguments can be `any` or items following the [[Magic Item String]] format separated by a `\|`. | `true` | `false` | `false` |
-| `spellcast` | Fires whenever an entity has started casting a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `false` | `false` |
-| `spellcasted` | Fires whenever an entity has finished casting a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). |`false` | `false` | `false` |
-| `spellselect` | Fires whenever a player has selected a spell on a cast item or bound item. | String-based [Spell Filter](Spell-Filter#legacy-string). | `false` | `false` | `false` |
-| `spelltarget` | Fires whenever an entity has targeted another entity with a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `true` | `false` |
-| `spelltargeted` | Fires whenever an entity has been targeted by another entity with a spell. | String-based [Spell Filter](Spell-Filter#legacy-string). | `true` | `true` | `false` |
-| `startfly` | Fires whenever a player starts flying. | | `true` | `false` | `false` |
-| `startglide` | Fires whenever an entity starts gliding. | | `true` | `false` | `false` |
-| `startpose` | **Since 4.0 Beta 14.** Fires whenever an entity starts posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
-| `startsneak` | Fires whenever a player starts sneaking. | | `true` | `false` | `false` |
-| `startsprint` | Fires whenever a player starts sprinting. | | `true` | `false` | `false` |
-| `startswim` | Fires whenever an entity starts swimming. | | Bugged. Removed **since 4.0 Beta 14.** | `false` | `false` |
-| `stopfly` | Fires whenever a player stops flying. | | `true` | `false` | `false` |
-| `stopglide` | Fires whenever an entity stops gliding. | | `true` | `false` | `false` |
-| `stoppose` | **Since 4.0 Beta 14.** Fires whenever an entity stops posing with a specific pose. | `pose_1,pose_2,...` (list of [Pose](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Pose.html#enum-constant-summary)s) | `false` | `false` | `false` |
-| `stopsneak` | Fires whenever a player stops sneaking. | | `true` | `false` | `false` |
-| `stopsprint` | Fires whenever a player stops sprinting. | | `true` | `false` | `false` |
-| `stopswim` | Fires whenever an entity stops swimming. | | Bugged. Removed **since 4.0 Beta 14.** | `false` | `false` |
-| `takedamage` | Fires whenever an entity takes damage from another entity. | `item1\|item2\|...` (where `item` follows the [[Magic Item String]] format). Among items you can put [damage causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#enum-constant-summary). | `true` | `true` | `false` |
-| `teleport` | Fires whenever a player teleports. | Comma separated list of [teleport causes](https://jasperlorelai.eu/paperdocs/org/bukkit/event/player/PlayerTeleportEvent.TeleportCause.html#enum-constant-summary). | `true` | `false` | `false` |
-| `ticks` | Fires on a tick interval defined. | Server ticks | `false` | `false` | `false` |
-| `unequip` | Fires whenever a player removes their armor. | `item1\|item2\|...` where `item` follows the [[Magic Item String]] format. | `false` | `false` | `false` |
-| `worldchange` | Fires whenever a player teleports to another world. | Comma-separated list of world names. | `true` | `false` | `false` |
-
-
-
-# Example:
-
-```yml
-darkcloak:
-    spell-class: ".PassiveSpell"
-    triggers:
-        - ticks 20
-    spells:
-        - darkcloak_invis
-    modifiers:
-        - lightlevel <7 required
-```
+- [`potioneffect`](Passive-Listener-Potion-Effect)
+- [`prepareenchant`](Passive-Listener-Prepare-Enchant)
+- [`quit`](Passive-Listener-Quit)
+- [`regainhealth`](Passive-Listener-Regain-Health)
+- [`resourcepack`](Passive-Listener-Resource-Pack)
+- [`respawn`](Passive-Listener-Respawn)
+- [`rightclickblockcoord`](Passive-Listener-Right-Click-Block-Coord)
+- [`rightclickblocktype`](Passive-Listener-Right-Click-Block-Type)
+- [`rightclickentity`](Passive-Listener-Right-Click-Entity)
+- [`rightclickitem`](Passive-Listener-Right-Click-Item)
+- [`sheepshear`](Passive-Listener-Sheep-Shear)
+- [`shoot`](Passive-Listener-Shoot)
+- [`signbook`](Passive-Listener-Sign-Book)
+- [`smith`](Passive-Listener-Smith)
+- [`spellcast`](Passive-Listener-Spell-Cast)
+- [`spellcasted`](Passive-Listener-Spell-Casted)
+- [`spellselect`](Passive-Listener-Spell-Select)
+- [`spelltarget`](Passive-Listener-Spell-Target)
+- [`spelltargeted`](Passive-Listener-Spell-Targeted)
+- [`startfly`](Passive-Listener-Start-Fly)
+- [`startglide`](Passive-Listener-Start-Glide)
+- [`startpose`](Passive-Listener-Start-Pose)
+- [`startsneak`](Passive-Listener-Start-Sneak)
+- [`startsprint`](Passive-Listener-Start-Sprint)
+- [`startswim`](Passive-Listener-Start-Swim)
+- [`stopfly`](Passive-Listener-Stop-Fly)
+- [`stopglide`](Passive-Listener-Stop-Glide)
+- [`stoppose`](Passive-Listener-Stop-Pose)
+- [`stopsneak`](Passive-Listener-Stop-Sneak)
+- [`stopsprint`](Passive-Listener-Stop-Sprint)
+- [`stopswim`](Passive-Listener-Stop-Swim)
+- [`takedamage`](Passive-Listener-Take-Damage)
+- [`teleport`](Passive-Listener-Teleport)
+- [`ticks`](Passive-Listener-Ticks)
+- [`unequip`](Passive-Listener-Unequip)
+- [`worldchange`](Passive-Listener-World-Change)
