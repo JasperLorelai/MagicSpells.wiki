@@ -22,7 +22,7 @@ The listener activates whenever an entity has finished casting a spell.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-The argument must be a string-based [Spell Filter](Spell-Filter#legacy-string).
+Arguments are optional and may be a string-based [Spell Filter](Spell-Filter#legacy-string).
 ```yml
 triggers:
     - spellcasted (filter)
