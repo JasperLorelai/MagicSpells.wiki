@@ -22,7 +22,7 @@ The listener activates whenever a player right-clicks a block at a specified loc
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-Arguments are optional but may be a semi-colon-separated list of locations to listen to, with the format  `worldname,x,y,z`.
+The argument must be a semi-colon-separated list of locations to listen to, with the format  `worldname,x,y,z`.
 ```yml
 triggers:
     - rightclickblockcoord (locations)
