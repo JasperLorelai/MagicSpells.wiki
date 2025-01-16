@@ -1,0 +1,35 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/passive/SpellCastedListener.java)
+
+[`PassiveSpell`](PassiveSpell) trigger: `spellcasted`
+
+
+
+# Properties:
+
+| Property | Value |
+|:--------:|:-----:|
+| Cancellable | `false` |
+| Has Entity Target | `false` |
+| Has Location Target | `false` |
+
+
+
+# Description:
+
+The listener activates whenever an entity has finished casting a spell.
+
+
+
+## [String Format](PassiveSpell#string-format-trigger) Options:
+
+The argument must be a string-based [Spell Filter](Spell-Filter#legacy-string).
+```yml
+triggers:
+    - spellcasted (filter)
+```
+
+
+
+## Config Format Options:
+
+(Unsupported for now.)
