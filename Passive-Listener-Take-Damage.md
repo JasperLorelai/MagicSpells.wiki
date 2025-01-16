@@ -1,0 +1,35 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/blob/main/core/src/main/java/com/nisovin/magicspells/spells/passive/TakeDamageListener.java)
+
+[`PassiveSpell`](PassiveSpell) trigger: `takedamage`
+
+
+
+# Properties:
+
+| Property | Value |
+|:--------:|:-----:|
+| Cancellable | `true` |
+| Has Entity Target | `true` |
+| Has Location Target | `false` |
+
+
+
+# Description:
+
+The listener activates whenever an entity takes damage from another entity.
+
+
+
+## [String Format](PassiveSpell#string-format-trigger) Options:
+
+Arguments are optional but may be a pipe-separated (`|`) list of [DamageCause](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) or items following the [[Magic Item String]] format.
+```yml
+triggers:
+    - takedamage (causes or items)
+```
+
+
+
+## Config Format Options:
+
+(Unsupported for now.)
