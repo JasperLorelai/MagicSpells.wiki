@@ -30,7 +30,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the carpet moves.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `platform-block` | What [material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) the platform is made of. | String | `"glass"` |
+| `platform-block` | What [material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) the platform is made of. | String | `"glass"` |
 | `size` |  | Integer | `2` |
 
 
