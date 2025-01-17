@@ -35,7 +35,7 @@ Spawns a block which disappears after a delay, casting a spell at its location.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `block` | [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) of the block. | String | `"stone"` | `true` |
+| `block` | [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) of the block. | String | `"stone"` | `true` |
 | `fuse` | Delay before the block disappears. | Integer | `100` | `true` |
 | `interval` | Interval between playing effects. | Integer | `20` | `true` |
 | `spell` | [Sub-spell](Spell-chaining#sub-spells) to cast after the block disappears. | String |  | `false` |
