@@ -16,7 +16,7 @@
 - Passive spells configured with `helper-spell: true` will now trigger for any player.
 - Spell `cooldown` now supports [function expressions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function).
 - `RegrowSpell` can now target `bogged`.
-- `ShearSpell` can now target all [`Shearable`](https://jasperlorelai.eu/paperdocs/io/papermc/paper/entity/class-use/Shearable.html#org.bukkit.entity). Added `vanilla-sheep-shearing` boolean option for backward compatibility, which defaults to `false`.
+- `ShearSpell` can now target all [`Shearable`](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Shearable.html). Added `vanilla-sheep-shearing` boolean option for backward compatibility, which defaults to `false`.
 
 
 
