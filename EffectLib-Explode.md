@@ -29,7 +29,7 @@ This effect creates a large explosion.
 | `particle1` | The first particle that is displayed in the explosion. | [Particle](Registry#particle) | `"explosion_normal"` |
 | `particle2` | The second particle that is displayed in the explosion. | [Particle](Registry#particle) | `"explosion_huge"` |
 | `amount` | The number of smoke-sparks spawned by the explosion. | Integer | `25` |
-| `sound` | The sound effect played by the explosion. | [Sound](https://jasperlorelai.eu/paperdocs/org/bukkit/Sound.html#enum-constant-summary) | `"entity_generic_explosion"` |
+| `sound` | The sound effect played by the explosion. | [Sound](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Sound.html) | `"entity_generic_explosion"` |
 
 
 
