@@ -22,7 +22,7 @@ All options aren't forced to be constants but may be expressions instead - [func
 
 | Option | Description |
 |--------|-------------|
-| `entity` | String with a case insensitive [Entity Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary). |
+| `entity` | String with a case insensitive [Entity Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/EntityType.html). |
 | `relative-offset` | [Vector](Other-Data-Types#vector) |
 | `glowing` | Boolean |
 | `visible-by-default` | Boolean |
@@ -103,7 +103,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary><h3>
-  <h3><a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/LivingEntity.html#org.bukkit.entity">Living Entity</a></h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/LivingEntity.html">Living Entity</a></h3>
 </h3></summary>
 
 | Option | Description |
@@ -127,7 +127,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary><h3>
-  <h3><a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Mob.html#org.bukkit.entity">Mob</a></h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Mob.html">Mob</a></h3>
 </h3></summary>
 
 | Option | Description |
@@ -155,7 +155,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary><h3>
-  <h3><a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Ageable.html#org.bukkit.entity">Ageable</a></h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Ageable.html">Ageable</a></h3>
 </h3></summary>
 
 | Option | Description |
@@ -168,7 +168,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary><h3>
-  <h3><a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Tameable.html#org.bukkit.entity">Tameable</a></h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html">Tameable</a></h3>
 </h3></summary>
 
 | Option | Description | Default |
@@ -197,14 +197,14 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 | Option | Description |
 |:------:|:-----------:|
-| `collar-color` | [Dye Color](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |
+| `collar-color` | [Dye Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |
 </details>
 
 
 
 <details>
 <summary><h3>
-  <h3><a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity">Steerable</a></h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Steerable.html">Steerable</a></h3>
 </h3></summary>
 
 Horses have this too, but in their own section.
@@ -220,7 +220,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |
+| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) |
 | `will-age` | Boolean |
 | `pickup-delay` | Integer |
 | `can-mob-pickup` | Boolean |
@@ -294,7 +294,7 @@ Horses have this too, but in their own section.
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `shulker-color` (old `color`) | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `shulker-color` (old `color`) | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |  |
 </details>
 
 
@@ -305,7 +305,7 @@ Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `sheared` | Boolean | `false` |
-| `sheep-color` (old `color`) | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `sheep-color` (old `color`) | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |  |
 </details>
 
 
@@ -337,7 +337,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `mooshroom-type` (old `type`) | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/MushroomCow.Variant.html#enum-constant-summary) |
+| `mooshroom-type` (old `type`) | [Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/MushroomCow.Variant.html) |
 </details>
 
 
@@ -348,8 +348,8 @@ Horses have this too, but in their own section.
 | Option | Description | Default |
 |--------|-------------|---------|
 | `saddled` | Boolean | `false` |
-| `horse-color` (old `color`) | [Horse Color](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Horse.Color.html#enum-constant-summary) |  |
-| `horse-style` (old `style`) | [Horse Style](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Horse.Style.html#enum-constant-summary) |  |
+| `horse-color` (old `color`) | [Horse Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Horse.Color.html) |  |
+| `horse-style` (old `style`) | [Horse Style](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Horse.Style.html) |  |
 </details>
 
 
@@ -359,7 +359,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `rabbit-type` (old `type`) | [Rabbit Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Rabbit.Type.html#enum-constant-summary) |
+| `rabbit-type` (old `type`) | [Rabbit Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Rabbit.Type.html) |
 </details>
 
 
@@ -369,8 +369,8 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| (old `color`) | [Llama Color](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Llama.Color.html#enum-constant-summary) |
-| (old `material`) | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) as decor. |
+| (old `color`) | [Llama Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Llama.Color.html) |
+| (old `material`) | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) as decor. |
 </details>
 
 
@@ -380,7 +380,7 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| `parrot-variant` (old `type`) | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Parrot.Variant.html#enum-constant-summary) |
+| `parrot-variant` (old `type`) | [Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Parrot.Variant.html) |
 </details>
 
 
@@ -423,9 +423,9 @@ Horses have this too, but in their own section.
 While its old `color`, `pattern-color` and `type` base options still work, they have been moved and renamed to be in a `tropical-fish` section.
 | Option | Description |
 |--------|-------------|
-| `body-color` | [Color](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |
-| `pattern-color` | [Pattern Color](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |
-| `pattern` | [Pattern](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/TropicalFish.Pattern.html#enum-constant-summary) |
+| `body-color` | [Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |
+| `pattern-color` | [Pattern Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |
+| `pattern` | [Pattern](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/TropicalFish.Pattern.html) |
 ```yml
 entity: tropical_fish
 tropical-fish:
@@ -452,8 +452,8 @@ tropical-fish:
 
 | Option | Description |
 |--------|-------------|
-| `main-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
-| `hidden-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Panda.Gene.html#enum-constant-summary) |
+| `main-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Panda.Gene.html) |
+| `hidden-gene` | [Panda Gene](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Panda.Gene.html) |
 </details>
 
 
@@ -463,7 +463,7 @@ tropical-fish:
 
 | Option | Description |
 |--------|-------------|
-| `fox-type` (old `type`) | [Fox Type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Fox.Type.html#enum-constant-summary) |
+| `fox-type` (old `type`) | [Fox Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Fox.Type.html) |
 </details>
 
 
@@ -473,7 +473,7 @@ tropical-fish:
 
 | Option | Description |
 |--------|-------------|
-| `axolotl-variant` (old `type`) | [Variant](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Axolotl.Variant.html#enum-constant-summary) |
+| `axolotl-variant` (old `type`) | [Variant](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Axolotl.Variant.html) |
 </details>
 
 
@@ -524,7 +524,7 @@ tropical-fish:
 | `view-range` | Float |
 | `shadow-radius` & `shadow-strength` | Float |
 | `height` & `width` | Float |
-| `billboard` | Can be [one of these](<https://jasperlorelai.eu/paperdocs/org/bukkit/entity/Display.Billboard.html>). |
+| `billboard` | Can be [one of these](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Display.Billboard.html). |
 | `glow-color-override` | [ARGB Color](Other-Data-Types#argb-color) |
 | `brightness` | Config section with Integer options `block` & `sky`. |
 
@@ -570,7 +570,7 @@ Either in:
 | Option | Description |
 |--------|-------------|
 | `item` | [[Magic Item String]] |
-| `item-display-transform` | [Item Display Transform](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html) |
+| `item-display-transform` | [Item Display Transform](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html) |
 </details>
 
 
@@ -587,7 +587,7 @@ Either in:
 | `shadow` | Boolean |
 | `see-through` | Boolean |
 | `default-background` | Boolean |
-| `alignment` | [Text Alignment](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/TextDisplay.TextAlignment.html#enum-constant-summary) |
+| `alignment` | [Text Alignment](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/TextDisplay.TextAlignment.html) |
 </details>
 
 </details>
