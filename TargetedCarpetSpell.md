@@ -27,7 +27,7 @@ Summon a block at the targeted location which when stepped on will be restored a
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `block` | [Block material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) the platform is made of. | String | `"white_carpet"` | `true` |
+| `block` | [Block material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) the platform is made of. | String | `"white_carpet"` | `true` |
 | `radius` | Radius of the platform (in blocks). | Integer | `1` | `true` |
 | `duration` | Duration of the platform (int ticks). | Integer | `0` | `true` |
 | `touch-check-interval` | Defines how often in server ticks it should check players touching the carpet. | Integer | `3` | `false` |
