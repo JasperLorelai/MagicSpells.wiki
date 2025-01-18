@@ -6,13 +6,13 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| âŒ |
 
 - Data-driven registries can have their values extended by external sources such as modified server software (a PaperMC fork), other plugins, data packs, etc.
 
 | Data-driven |
 |:-----------:|
-| ✅ since **X.Y.Z** version. |
+| âœ… since **X.Y.Z** version. |
 
 
 
@@ -21,9 +21,9 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| âŒ |
 
-[Vanilla entity type resource location](https://minecraft.wiki/w/Java_Edition_data_values/Entities) or [case-insensitive Spigot's entity type](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/EntityType.html#enum-constant-summary) (underscores are also optional).
+[Vanilla entity type resource location](https://minecraft.wiki/w/Java_Edition_data_values/Entities) or [case-insensitive Spigot's entity type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/EntityType.html) (underscores are also optional).
 
 
 
@@ -32,9 +32,9 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| âŒ |
 
-[Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values/Effects) or [case-insensitive Spigot's potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary).
+[Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values/Effects) or [case-insensitive Spigot's potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionEffectType.html).
 
 
 
@@ -43,9 +43,9 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| âŒ |
 
-[Vanilla particle type resource location](https://minecraft.wiki/w/Particles_(Java_Edition)#Types_of_particles) or [case-insensitive Spigot's particle type](https://jasperlorelai.eu/paperdocs/org/bukkit/Particle.html#enum-constant-summary).
+[Vanilla particle type resource location](https://minecraft.wiki/w/Particles_(Java_Edition)#Types_of_particles) or [case-insensitive Spigot's particle type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Particle.html).
 
 
 
@@ -54,9 +54,9 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 
 | Data-driven |
 |:-----------:|
-| ✅ |
+| âœ… |
 
-In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Tag#Block_tags_2) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/com/destroystokyo/paper/MaterialTags.html#field-summary) (e.g. `paper:armor_settag`) class.
+In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Tag#Block_tags_2) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/-/com/destroystokyo/paper/MaterialTags.html) (e.g. `paper:armor_settag`) class.
 
 
 
@@ -65,9 +65,9 @@ In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Tag#Blo
 
 | Data-driven |
 |:-----------:|
-| ✅ |
+| âœ… |
 
-In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/Tag#Entity_type_tags_2) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/io/papermc/paper/tag/EntityTags.html#field-summary) (e.g. `paper:horses_settag`) class.
+In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/Tag#Entity_type_tags_2) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/tag/EntityTags.html) (e.g. `paper:horses_settag`) class.
 
 
 
@@ -76,7 +76,7 @@ In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/T
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| âŒ |
 
 In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/DV).
 
@@ -87,7 +87,7 @@ In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/D
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| âŒ |
 
 In Vanilla the provided values are [Frog Variants](https://minecraft.wiki/w/Frog/DV).
 
@@ -98,7 +98,7 @@ In Vanilla the provided values are [Frog Variants](https://minecraft.wiki/w/Frog
 
 | Data-driven |
 |:-----------:|
-| ✅ |
+| âœ… |
 
 In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf#Variants).
 
@@ -109,7 +109,7 @@ In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| âŒ |
 
 In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Villager/DV).
 
@@ -120,7 +120,7 @@ In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Vil
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| âŒ |
 
 In Vanilla the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/DV2).
 
@@ -131,7 +131,7 @@ In Vanilla the provided values are [Villager Professions](https://minecraft.wiki
 
 | Data-driven |
 |:-----------:|
-| ✅ since `4.0 Beta 16` |
+| âœ… since `4.0 Beta 16` |
 
 In Vanilla the provided values are [Banner Pattern resource "names"](https://minecraft.wiki/w/Banner/Patterns). Due to legacy support, we still support some BE banner codes but discourage their use.
 
@@ -142,7 +142,7 @@ In Vanilla the provided values are [Banner Pattern resource "names"](https://min
 
 | Data-driven |
 |:-----------:|
-| ✅ since `4.0 Beta 16` |
+| âœ… since `4.0 Beta 16` |
 
 In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_Edition_data_values#Enchantments).
 
@@ -153,9 +153,9 @@ In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_
 
 | Data-driven |
 |:-----------:|
-| ✅ since `4.0 Beta 16` |
+| âœ… since `4.0 Beta 16` |
 
-[Vanilla attribute resource location](https://minecraft.wiki/w/Attribute#Attributes) or [case-insensitive Spigot's attribute name](https://jasperlorelai.eu/paperdocs/org/bukkit/attribute/Attribute.html#enum-constant-summary).
+[Vanilla attribute resource location](https://minecraft.wiki/w/Attribute#Attributes) or [case-insensitive Spigot's attribute name](https://jasperlorelai.eu/paperdocs/-/org/bukkit/attribute/Attribute.html).
 
 
 
