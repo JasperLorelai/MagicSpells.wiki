@@ -13,7 +13,7 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `enable-error-logging` | This will turn on or off the error logging feature. While on, any errors that occur will generate a file in an errors folder. You may want to turn this off if you run into a spell generating errors at incredibly fast speeds, as it can cause a massive amount of error files to pile up if you don't take care of the issue fast. | Boolean | `true` |
 | `enable-profiling` | Defines if MagicSpells should run the profiler tasks. | Boolean | `false` |
 | `error-log-limit` | Defaults to `-1`. If greater than `0`, limits the total size of the errors folder to the specified file limit | Integer | `-1` |
-| `text-color` | The default color code for MagicSpells messages. Follows [Minecraft Color Codes](https://minecraft.wiki/w/Formatting_codes#Color_codes) but without the `§` symbol prefix. | String | `3` |
+| `text-color` | The default color code for MagicSpells messages. Follows [Minecraft Color Codes](https://minecraft.wiki/w/Formatting_codes#Color_codes) but without the `Â§` symbol prefix. | String | `3` |
 | `broadcast-range` | The range in blocks that certain string messages in spells should broadcast, such as `str-cast-others`. | Integer | `20` |
 | `effectlib-instance-limit` | It's the limit for effectlib effect instances. | Integer | `20000` |
 | `ops-have-all-spells` | Whether to give opped players all the spells in the game. | Boolean | `true` |
@@ -41,7 +41,7 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `show-str-cost-on-missing-reagents` | Defines if MagicSpells should send info of missing reagents. | Boolean | `true` |
 | `los-ray-size` | **Since 4.0 Beta 14.** Determines the size of the ray used for checking the line of sight to entities when retrieving an entity target. | Double | `0.2` |
 | `los-ignore-passable-blocks` | **Since 4.0 Beta 14.** When `true`, passable blocks (blocks that do not have any colliding parts that stop movement) are ignored for entity/location targeting. For example, air and tall grass are passable. | Boolean | `true` |
-| `los-fluid-collision-mode` | **Since 4.0 Beta 14.** Determines whether or not fluids are collided with when retrieving entity/location targets. | [Fluid Collision Mode](https://jasperlorelai.eu/paperdocs/org/bukkit/FluidCollisionMode.html#enum-constant-summary) | `never` |
+| `los-fluid-collision-mode` | **Since 4.0 Beta 14.** Determines whether or not fluids are collided with when retrieving entity/location targets. | [Fluid Collision Mode](https://jasperlorelai.eu/paperdocs/-/org/bukkit/FluidCollisionMode.html) | `never` |
 | `los-transparent-blocks` | A list of blocks that count as "transparent" in line-of-sight dependent spells, such as targeted spells. It also determines whether beam and particle projectiles (among others) will go through the blocks listed. | String List | **Before 4.0 Beta 14:** `[air, cave_air, void_air, powered_rail, detector_rail, grass, fern, dead_bush, dandelion, poppy, brown_mushroom, red_mushroom, torch, fire, redstone_wire, ladder, rail, lever, redstone_torch, repeater, vine, lily_pad]`<br>**Since 4.0 Beta 14:** `[air, cave_air, void_air]` |
 | `global-radius` | Global radius limit for all spells that support it. | Integer | `500` |
 | `global-cooldown` | Cooldown, in milliseconds, affecting cast items. It can be disabled on spells with `ignore-global-cooldown` under [[Spell Configuration]]. | Integer | `500` |
@@ -87,7 +87,7 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `ignore-cast-item-author` | Whether to ignore the book author of cast items. | Boolean | `true` |
 | `ignore-cast-item-lore` | Whether to ignore the lore of cast items. | Boolean | `true` |
 | `ignore-cast-item-custom-model-data` | Whether to ignore the custom model data of cast items. | Boolean | `true` |
-| `ignore-cast-item-durability` | A list of [Materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) to ignore durability on when looking at cast items. | String List | |
+| `ignore-cast-item-durability` | A list of [Materials](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) to ignore durability on when looking at cast items. | String List | |
 
 
 ## Entity Names:
