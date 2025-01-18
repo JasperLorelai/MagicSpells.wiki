@@ -22,7 +22,7 @@ The listener activates whenever a player's resource pack status changes.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-Arguments are optional but may a comma-separated list of [resource pack statuses](https://jasperlorelai.eu/paperdocs/org/bukkit/event/player/PlayerResourcePackStatusEvent.Status.html#enum-constant-summary).
+Arguments are optional but may a comma-separated list of [resource pack statuses](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/player/PlayerResourcePackStatusEvent.Status.html).
 ```yml
 triggers:
     - resourcepack (statuses)
