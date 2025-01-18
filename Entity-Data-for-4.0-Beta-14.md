@@ -177,7 +177,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary><h3>
-  <a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Steerable.html#org.bukkit.entity">Steerable</a>
+  <a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Steerable.html">Steerable</a>
 </h3></summary>
 
 Horses have this too, but in their own section.
