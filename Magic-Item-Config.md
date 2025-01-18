@@ -69,7 +69,7 @@ When options specify a format, arguments indicated with angle brackets (`<>`) ar
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `type` | Material name, as listed [here](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary). As mentioned above, `type` can also be the the name of a different item-reading format. | String |  |
+| `type` | Material name, as listed [here](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html). As mentioned above, `type` can also be the the name of a different item-reading format. | String |  |
 | `name` |  | [Formatted Text](Expression#formatted-text) |  |
 | `amount` | The amount of the item. | Integer | `1` |
 | `lore` |  | [Formatted Text](Expression#formatted-text) List |  |
@@ -101,10 +101,10 @@ magic-items:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
-| `potion-effects` | A string list of status effects from. Format: `<potion effect type> [level] [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
+| `potion-effects` | A string list of status effects from. Format: `<potion effect type> [level] [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionEffectType.html). | List |
 | **Before 4.0 Beta 14:** `potion-color`<br>**Since 4.0 Beta 14:** `color` | Color (hex code) of the potion. | String |
-| `potion-data` | **Before 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) of the item. It may be followed up by `extended` or `upgraded` keywords. | String |
-| `potion-type` | **Since 4.0 Beta 14.** | [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) |
+| `potion-data` | **Before 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionType.html) of the item. It may be followed up by `extended` or `upgraded` keywords. | String |
+| `potion-type` | **Since 4.0 Beta 14.** | [Potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionType.html) |
 
 ```yml
 magic-items:
@@ -122,7 +122,7 @@ magic-items:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
-| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionEffectType.html#field-summary). | List |
+| `potion-effects` | Potion effects of the stew. Format: `<potion effect> [duration]`. Duration is in ticks (600 by default). A list of effects can be found [here](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionEffectType.html). | List |
 
 ```yml
 magic-items:
@@ -138,7 +138,7 @@ magic-items:
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `firework-type` | Type of the firework, as defined [here](https://jasperlorelai.eu/paperdocs/org/bukkit/FireworkEffect.Type.html#enum-constant-summary). | String |  |
+| `firework-type` | Type of the firework, as defined [here](https://jasperlorelai.eu/paperdocs/-/org/bukkit/FireworkEffect.Type.html). | String |  |
 | `trail` | Should the firework have a trail? | Boolean | `false` |
 | `flicker` | Should the firework flicker? | Boolean | `false` |
 | `colors` | Colors (hex codes) of the firework, separated by a comma. | String |  |
@@ -242,7 +242,7 @@ magic-items:
 
 | Option | Description |
 |:-------|:------------|
-| `patterns` | A list of strings representing banner patterns - <code>[(pattern)](Registry#banner-patterns) [(color)](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary)</code>. |
+| `patterns` | A list of strings representing banner patterns - <code>[(pattern)](Registry#banner-patterns) [(color)](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html)</code>. |
 
 
 ```yml
