@@ -32,8 +32,8 @@ Capable of placing Minecraft structures in the world. You can use built-in struc
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `structure-key` |  | [Namespaced Key](https://minecraft.wiki/w/Resource_location) |  |
-| `mirror` |  | [Mirror](https://jasperlorelai.eu/paperdocs/org/bukkit/block/structure/Mirror.html#enum-constant-summary) | `0` |
-| `rotation` |  | [StructureRotation](https://jasperlorelai.eu/paperdocs/org/bukkit/block/structure/StructureRotation.html#enum-constant-summary) | `none` |
+| `mirror` |  | [Mirror](https://jasperlorelai.eu/paperdocs/-/org/bukkit/block/structure/Mirror.html) | `0` |
+| `rotation` |  | [StructureRotation](https://jasperlorelai.eu/paperdocs/-/org/bukkit/block/structure/StructureRotation.html) | `none` |
 | `palette` | The palette index of the structure to use, starting at `0`, or `-1` to pick a random palette. | Integer | `0` |
 | `integrity` | Determines how damaged the building should look by randomly skipping blocks to place. This value can range from 0 to 1. With 0 removing all blocks and 1 spawning the structure in pristine condition. | Float | `1` |
 | `include-entities` |  | Boolean | `true` |
