@@ -30,7 +30,7 @@ Shears the targeted Sheep. **Since 4.0 Beta 17** this spell can target any [`She
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `vanilla-sheep-shearing` | **Since 4.0 Beta 17.** If this is `false`, the options below define the explicit wool drop amounts and their color. | Boolean | `false` |
-| `wool-color` | Color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `wool-color` | Color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |  |
 | `min-wool-drop` | Minimal amount of wool to drop. | Integer | `1` |
 | `max-wool-drop` | Maximum amount of wool to drop. | Integer | `3` |
 | `drop-offset` | Y-offset of the drop. | Double | `1` |
