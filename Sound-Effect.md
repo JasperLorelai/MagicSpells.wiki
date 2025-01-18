@@ -21,7 +21,7 @@ Plays a Minecraft sound. You can use [the Soundboard resource](https://jasperlor
 | `sound` | Sound name. Can be a resource pack's sound name. | String | `entity.llama.spit` |
 | `volume` | The volume of the sound. | Float | `1` |
 | `pitch` | The pitch of the sound. (0-2) | Float | `1` |
-| `category` | Define a [sound category](https://jasperlorelai.eu/paperdocs/org/bukkit/SoundCategory.html#enum-constant-summary). | String | `"master"` |
+| `category` | Define a [sound category](https://jasperlorelai.eu/paperdocs/-/org/bukkit/SoundCategory.html). | String | `"master"` |
 
 
 
