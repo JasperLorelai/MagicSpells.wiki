@@ -22,7 +22,7 @@ The listener activates whenever a player left-clicks a block.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-The argument is optional but may be a comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary).
+The argument is optional but may be a comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html).
 ```yml
 triggers:
     - leftclickblocktype (blocks)
