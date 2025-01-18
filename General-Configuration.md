@@ -13,7 +13,7 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `enable-error-logging` | This will turn on or off the error logging feature. While on, any errors that occur will generate a file in an errors folder. You may want to turn this off if you run into a spell generating errors at incredibly fast speeds, as it can cause a massive amount of error files to pile up if you don't take care of the issue fast. | Boolean | `true` |
 | `enable-profiling` | Defines if MagicSpells should run the profiler tasks. | Boolean | `false` |
 | `error-log-limit` | Defaults to `-1`. If greater than `0`, limits the total size of the errors folder to the specified file limit | Integer | `-1` |
-| `text-color` | The default color code for MagicSpells messages. Follows [Minecraft Color Codes](https://minecraft.wiki/w/Formatting_codes#Color_codes) but without the `Â§` symbol prefix. | String | `3` |
+| `text-color` | The default color code for MagicSpells messages. Follows [Minecraft Color Codes](https://minecraft.wiki/w/Formatting_codes#Color_codes) but without the `§` symbol prefix. | String | `3` |
 | `broadcast-range` | The range in blocks that certain string messages in spells should broadcast, such as `str-cast-others`. | Integer | `20` |
 | `effectlib-instance-limit` | It's the limit for effectlib effect instances. | Integer | `20000` |
 | `ops-have-all-spells` | Whether to give opped players all the spells in the game. | Boolean | `true` |
