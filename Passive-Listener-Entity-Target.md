@@ -22,7 +22,7 @@ The listener activates whenever an entity targets another entity.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-The argument is optional, but it may be a pipe-separated (`|`) list of [target reasons](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html#enum-constant-summary).
+The argument is optional, but it may be a pipe-separated (`|`) list of [target reasons](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityTargetEvent.TargetReason.html).
 ```yml
 triggers:
     - entitytarget (reasons)
