@@ -51,7 +51,7 @@ A targeted spell that shoots a homing missile made of a projectile.
 | `vertical-hit-radius` | How far vertically from the center of the missile to look for entities to hit. | Float | `2` | `true` |
 | `visible` | **Since 4.0 Beta 14.** Toggles projectile's visibility by default. | Boolean | `true` | `true` |
 | `charged` | **Since 4.0 Beta 14.** Set whether or not the wither skull is charged. | Boolean | `false` | `true` |
-| `incendiary` | **Since 4.0 Beta 14.** Set whether or not this explosive's explosion causes fire. Applies to [these following projectile types](https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/Explosive.html#org.bukkit.entity). | Boolean | `false` | `true` |
+| `incendiary` | **Since 4.0 Beta 14.** Set whether or not this explosive's explosion causes fire. Applies to [these following projectile types](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Explosive.html). | Boolean | `false` | `true` |
 | `stop-on-modifier-fail` | Whether the missile should disappear if `homing-modifiers` will fail | Boolean | `true` | `true` |
 | `max-duration` | The maximum duration this missile is allowed to exist. (in seconds) | Double | `20` | `true` |
 | `spell` | The default [sub-spell](Spell-chaining#sub-spells) to cast on hit. It must be a targeted spell that can hit the ground or an entity, depending on how the options above are set up. | String |  | `false` |
