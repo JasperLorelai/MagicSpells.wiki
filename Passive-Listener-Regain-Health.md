@@ -22,7 +22,7 @@ The listener activates whenever an entity regenerates health.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-Arguments are optional but may be a comma-separated list of [health regain reasons](https://jasperlorelai.eu/paperdocs/org/bukkit/event/entity/EntityRegainHealthEvent.RegainReason.html#enum-constant-summary).
+Arguments are optional but may be a comma-separated list of [health regain reasons](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityRegainHealthEvent.RegainReason.html).
 ```yml
 triggers:
     - regainhealth (reasons)
