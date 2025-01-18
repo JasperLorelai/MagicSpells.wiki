@@ -22,7 +22,7 @@ The listener activates whenever a player breaks a block.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-Argument is optional, but it may be a comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary).
+Argument is optional, but it may be a comma-separated list of block [materials](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html).
 ```yml
 triggers:
     - blockbreak (materials)
