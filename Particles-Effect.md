@@ -99,7 +99,7 @@ Some particles have motion. You apply it by having:
 
 | Option | Type |
 |:-------|:----:|
-| `material` | [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) |
+| `material` | [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) |
 
 
 ### `block_crack`, `falling_dust`, and `block_marker`:
