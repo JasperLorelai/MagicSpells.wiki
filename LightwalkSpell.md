@@ -31,7 +31,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the player moves.
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `block-type` | [Block](Other-Data-Types#block-data) used as the light source. | String | `light` | `true` |
-| `allowed-types` | [Material](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) list to allow the light block to spawn. | String List | `[air]` | `false` |
+| `allowed-types` | [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) list to allow the light block to spawn. | String List | `[air]` | `false` |
 | `y-offset` | Offset of the light block along the y-axis. | Double | `0` | `true` |
 
 
