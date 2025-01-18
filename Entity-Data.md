@@ -192,7 +192,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary><h3>
-  <h3><a href="https://jasperlorelai.eu/paperdocs/io/papermc/paper/entity/class-use/CollarColorable.html#org.bukkit.entity">Collar Colorable</a></h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/CollarColorable.html">Collar Colorable</a></h3>
 </h3></summary>
 
 | Option | Description |
