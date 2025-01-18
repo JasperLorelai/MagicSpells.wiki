@@ -29,7 +29,7 @@ A spell used to create walls.
 
 | Option | Description | Type | Default | Supports Expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `wall-types` | List of [block types](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) the wall is made of. | String List |  | `false` |
+| `wall-types` | List of [block types](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) the wall is made of. | String List |  | `false` |
 | `str-no-target` | Message sent to the caster when it's unable to create a wall. | [Rich Text](Expression#rich-text) | `"Unable to create a wall."` | `true` |
 | `str-at-cap` | **Since 4.0 Beta 13.** Message sent to the caster when they have reached `cap-per-entity`. | [Rich Text](Expression#rich-text) | `"You have too many effects at once."` | `true` |
 | `spell-on-break` | [Sub-spell](Spell-chaining#sub-spells) which is casted at the broken wall block. | String |  | `false` |
