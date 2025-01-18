@@ -23,7 +23,7 @@ The listener activates whenever a player performs an inventory action.
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
 Each argument is optional:
-- `action` - May be `null` (all actions) or an [InventoryAction](https://jasperlorelai.eu/paperdocs/org/bukkit/event/inventory/InventoryAction.html#enum-constant-summary).
+- `action` - May be `null` (all actions) or an [InventoryAction](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/inventory/InventoryAction.html).
 - `clickedItem` - Item in the clicked inventory slot (if any). It may be `null` or an item using the [[Magic Item String]] format.
 - `cursorItem` - Item on the player's cursor (if any). It may be `null` or an item using the [[Magic Item String]] format.
 ```yml
