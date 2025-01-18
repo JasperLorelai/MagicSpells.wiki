@@ -18,7 +18,7 @@ spell-class: ".targeted.ShearSpell"
 
 # Description:
 
-Shears the targeted Sheep. **Since 4.0 Beta 17** this spell can target any [`Shearable`](https://jasperlorelai.eu/paperdocs/io/papermc/paper/entity/class-use/Shearable.html#org.bukkit.entity).
+Shears the targeted Sheep. **Since 4.0 Beta 17** this spell can target any [`Shearable`](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Shearable.html).
 
 
 
