@@ -22,7 +22,7 @@ The listener activates whenever a player's game mode changes.
 
 ## [String Format](PassiveSpell#string-format-trigger) Options:
 
-The argument is optional, but it may be a comma-separated list of [game modes](https://jasperlorelai.eu/paperdocs/org/bukkit/GameMode.html#enum-constant-summary).
+The argument is optional, but it may be a comma-separated list of [game modes](https://jasperlorelai.eu/paperdocs/-/org/bukkit/GameMode.html).
 ```yml
 triggers:
     - gamemodechange (modes)
