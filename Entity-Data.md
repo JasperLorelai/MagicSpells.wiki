@@ -180,7 +180,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary><h3>
-  <h3><a href="https://jasperlorelai.eu/paperdocs/org/bukkit/entity/class-use/ChestedHorse.html#org.bukkit.entity">Chested "Horse"</a></h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/ChestedHorse.html">Chested "Horse"</a></h3>
 </h3></summary>
 
 | Option | Description | Default |
