@@ -29,7 +29,7 @@ A targeted spell that regrows a Sheep's wool. **Since 4.0 Beta 17** this spell c
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `force-wool-color` | If this is `false`, a Sheep will regrow its natural wool color. | Boolean | `false` |
-| `wool-color` | If `force-wool-color` is `true`, this defines the color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary) |  |
+| `wool-color` | If `force-wool-color` is `true`, this defines the color of the wool. | [DyeColor](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html) |  |
 | `random-wool-color` | If `force-wool-color` and this is `true`, the Sheep's color will be randomised. | Boolean | `false` |
 
 
