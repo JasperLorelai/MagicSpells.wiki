@@ -32,7 +32,7 @@ spell-class: ".targeted.ext.GlowSpell"
 |:-------|:------------|:----:|:-------:|
 | `duration` | Duration specified in ticks before the glow expires. Set to 0 to define an infinite duration. | Integer | `0` |
 | `power-affects-duration` | **Since 4.0 Beta 13.** | Boolean | `true` |
-| `color` | Determines the [color of the glow](https://jasperlorelai.eu/paperdocs/org/bukkit/ChatColor.html#enum-constant-summary) (ignore **Depricated** flags). | String | `"white"` |
+| `color` | Determines the [color of the glow](https://jasperlorelai.eu/paperdocs/-/org/bukkit/ChatColor.html) (ignore **Depricated** flags). | String | `"white"` |
 
 
 
