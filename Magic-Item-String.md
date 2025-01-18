@@ -1,7 +1,7 @@
 # Configuration:
 
 * Note that it's usually ideal to reference a predefined [Magic Item](Magic-Items) instead.
-* The item data is optional, meaning it is sufficient to just specify the [item type](https://jasperlorelai.eu/paperdocs/org/bukkit/Material.html#enum-constant-summary) instead.
+* The item data is optional, meaning it is sufficient to just specify the [item type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) instead.
 * This format follows JSON in string form: `'itemType{itemData, itemData, ...}'`.
 * Instead of that format you can also extend existing [predefined magic items](Magic-Items) (e.g. `magicItem`) with `magicItem{itemData, itemData, ...}`.
 
@@ -13,13 +13,13 @@
 | `repair-cost` | Repair penalty | Integer | `stone_sword{repair_cost:10}` |
 | `custom-model-data` | Custom model data of the item. | Integer | `stone_sword{customModelData:20}` |
 | `power` | Sets the approximate power of the firework. Each level of power is half a second of flight time. It should be `[0, 127]`. | Integer | `firework_rocket{power:1}` |
-| `firework-effect` | Follows strict format: `fireworkType hasTrail hasFlicker colors fadeColors`. `fireworkType` must be one of [these](https://jasperlorelai.eu/paperdocs/org/bukkit/FireworkEffect.Type.html#enum-constant-summary). `hasTrail` & `hasFlicker` must be either `true` or `false`. `colors` must be hex colors (without the `#` character), and you can list multiple separated by `,`. `fadeColors` follows the same format as `colors`, but it is optional unlike all other options. | String | `firework_rocket{firework_effect:"ball true true ff0000,ffffff,0000ff"}` |
+| `firework-effect` | Follows strict format: `fireworkType hasTrail hasFlicker colors fadeColors`. `fireworkType` must be one of [these](https://jasperlorelai.eu/paperdocs/-/org/bukkit/FireworkEffect.Type.html). `hasTrail` & `hasFlicker` must be either `true` or `false`. `colors` must be hex colors (without the `#` character), and you can list multiple separated by `,`. `fadeColors` follows the same format as `colors`, but it is optional unlike all other options. | String | `firework_rocket{firework_effect:"ball true true ff0000,ffffff,0000ff"}` |
 | `firework-effects` | Same as above, but in list form. | String list | `firework_rocket{firework_effects:["ball true true ff0000,ffffff,0000ff", "ball true true 000000"]}` |
 | `unbreakable` | Make the item unbreakable. | Boolean | `stone_sword{unbreakable:true}` |
 | `hide-tooltip` | **Since `1.21` this does not work. We don't have an alternative yet.** Hide extra [item tooltip](https://minecraft.wiki/w/Tooltip#Item_tooltips) information. | Boolean | `stone_sword{hide_tooltip:true}` |
 | `color` | Hex color of the item. | String | `leather_boots{color:#214365}` |
-| `potion-data` | **Before 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
-| `potion-type` | **Since 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/org/bukkit/potion/PotionType.html#enum-constant-summary) | String | `potion{potion-type:mundane}` |
+| `potion-data` | **Before 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionType.html) of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
+| `potion-type` | **Since 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionType.html) | String | `potion{potion-type:mundane}` |
 | `potion-effects` | A list of potion effects following the format: `type strength duration ambient particles icon`. Aside from type, all options are optional. `duration` should be in server ticks. `ambient`, `particles`, and `icon` must either be that word, `true` or, `false`. | String list | `potion{potion-effects:["speed 1 600"]}` |
 | `skull-owner` | Player username of a skull (`player_head`). This (or `uuid`) and `texture` are required for the skull to be generated. | String | |
 | `uuid` | UUID of the skull owner - used instead of `skull-owner` username. | String | |
@@ -32,7 +32,7 @@
 | `fake-glint` | Applies a fake enchantment glint to the item if it has no enchantments. | Boolean | `stone_sword{fake-glint:true}` |
 | `attributes` |  | [[Attributes]] | |
 | `lore` | Lore of the item. | [Formatted Text](Expression#formatted-text) List | `stone_sword{lore:["&aVery Strong", "&bStrong", Sword]}` |
-| `patterns` | A list of strings representing banner patterns - <code>[(pattern)](Registry#banner-patterns) [(color)](https://jasperlorelai.eu/paperdocs/org/bukkit/DyeColor.html#enum-constant-summary)</code>. | String list | |
+| `patterns` | A list of strings representing banner patterns - <code>[(pattern)](Registry#banner-patterns) [(color)](https://jasperlorelai.eu/paperdocs/-/org/bukkit/DyeColor.html)</code>. | String list | |
 | `ignored-attributes` | Documented [here](Magic-Items#ignored-attributes). | String list | |
 | `blacklisted-attributes` | Documented [here](Magic-Items#blacklisted-attributes). | String list | |
 | `block-data` | [Block States](https://minecraft.wiki/w/Block_states) key-value pairs, stored in square brackets list. | String | `stone_sword{block-data: [state_1=value, state_2=value, ...]}` |
