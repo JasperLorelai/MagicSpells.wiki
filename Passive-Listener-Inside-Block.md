@@ -18,7 +18,7 @@
 
 # Description:
 
-The listener activates whenever an entity enters a block as specified [here](https://jasperlorelai.eu/paperdocs/io/papermc/paper/event/entity/EntityInsideBlockEvent.html).
+The listener activates whenever an entity enters a block as specified [here](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/event/entity/EntityInsideBlockEvent.html).
 
 
 
