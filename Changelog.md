@@ -22,7 +22,7 @@
 
 ## Additions:
 
-- Added [predefined Spell Filter tags](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#description):
+- Added [predefined spell tags](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#description):
   - `magicspells:beneficial` for spells configured with `beneficial: true`
   - `magicspells:helper-spell` for spells configured with `helper-spell: true`
 - The **Legacy String Spell Filter** now supports a new form of a [String Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#string) with logical expressions. Some options that only supported the Config Spell Filter now also support the new String filter (but not the legacy one):
