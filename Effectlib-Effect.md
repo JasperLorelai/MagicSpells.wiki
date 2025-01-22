@@ -94,3 +94,15 @@ A list of classes and their specific options can be found here:
 ### Color:
 
 A string representing a hex color of a particle. The hex color may be prefixed with `#` but must be followed by hexadecimal digits (0-9 & a-f), either 6 for RGB (2 per red, blue, and green, e.g. `#c0ffee`) or, **since 4.0 Beta 16**, 8 for ARGB (2 per alpha (opacity), red, blue, and green, e.g. `#ffc0ffee`). You can also use `random`.
+
+
+
+---
+<!--suppress HtmlDeprecatedAttribute -->
+<div align="center">
+    <h2><i>Magic without writing Java</i></h2>
+    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
+    <br>
+    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
+    <hr>
+</div>
