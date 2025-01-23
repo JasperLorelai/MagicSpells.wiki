@@ -93,7 +93,7 @@ A list of classes and their specific options can be found here:
 
 ### Color:
 
-A string representing a hex color of a particle. The hex color may be prefixed with `#` but must be followed by hexadecimal digits (0-9 & a-f), either 6 for RGB (2 per red, blue, and green, e.g. `#c0ffee`) or, **since 4.0 Beta 16**, 8 for ARGB (2 per alpha (opacity), red, blue, and green, e.g. `#ffc0ffee`). You can also use `random`.
+A string representing a hex color of a particle. The hex color may be prefixed with `#` but must be followed by hexadecimal digits (0-9 & a-f), either 6 for RGB (2 per red, blue, and green, e.g. `"#c0ffee"`) or, **since 4.0 Beta 16**, 8 for ARGB (2 per alpha (opacity), red, blue, and green, e.g. `"#ffc0ffee"`). You can also use `random`.
 
 
 
