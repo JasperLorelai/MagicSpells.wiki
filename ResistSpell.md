@@ -36,8 +36,9 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the entity resists a spell
 | `flat-modifier` | **Since 4.0 Beta 14.** Applies a flat modifier to damage. | Double | `0` | `true` |
 | `power-affects-flat-modifier` | **Since 4.0 Beta 14.** | Boolean | `true` | `true` |
 | `constant-flat-modifier` | **Since 4.0 Beta 14.** Defines expression evaluation behaviour. | Boolean | `true` | `true` |
-| `spell-damage-types` | A list of the types of damage to reduce, specifically from spells. **Since 4.0 Beta 16** you can list `*` to filter all damage types. | String List |  | `false` |
-| `normal-damage-types` | A general list of damage types to reduce globally. List of damage types [here](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). **Since 4.0 Beta 16** you can list `*` to filter all damage types. | String List |  | `false` |
+| `spell-damage-types` | A filter list of damage tags. **Since 4.0 Beta 16** you can list `*` to filter all damage types. | String List |  | `false` |
+| ~~`normal-damage-types`~~ | A filter list of damage causes.<br/><br/>**Since 4.0 Beta 16** you can list `*` to filter all damage types.<br/><br/>**Since 4.0 Beta 17** this option [has been deprecated](Deprecations#buffresistspell-normal-damage-types) in favour of `damage-types`. | [DamageCause](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) List |  | `false` |
+| `damage-types` | **Since 4.0 Beta 17.** | `true` for all types, otherwise a list of [Damage Types](Registry#damage-type) or [Damage Type Tags](Registry#damage-type-tags) (prepend with `#`) | `false` | `false` |
 
 
 
@@ -50,7 +51,6 @@ Pavise:
     toggle: false
     str-cast-self: "**Pavise**"
     str-fade: "&7**Pavise Over**"
-    normal-damage-types:
-        - ENTITY_ATTACK
+    damage-types: [player_attack, mob_attack]
     multiplier: 0.5
 ```
