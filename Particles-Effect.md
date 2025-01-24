@@ -151,6 +151,23 @@ Some particles have motion. You apply it by having:
 | `argb-color` | [ARGB color](Other-Data-Types#argb-color) |
 
 
+### `trial`:
+
+> [!NOTE]
+> Since 4.0 Beta 17.
+
+The following options should be under a `trial` section.
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `origin` | Can be: `caster`, `target`, or `position` (effect's `position`). | `position` |
+| `target` | Can be: `caster`, `target`, or `position` (effect's `position`). |  |
+| `color` | [Color](Other-Data-Types#color) |  |
+| `duration` | Integer |  |
+| `target-offset` | [Vector](Other-Data-Types#vector) | `0,0,0` |
+| `target-relative-offset` | [Vector](Other-Data-Types#vector) | `0,0,0` |
+
+
 
 # Example:
 
