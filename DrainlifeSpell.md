@@ -35,8 +35,8 @@ This spell is used to drain resources from the target.
 
 | Option | Description | Type | Default | Supports Expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `take-type` | Defines what type is taken from the target. | [Drain Type](#drain-types) | `"health"` | `true` |
-| `give-type` | Defines what type should be given to the caster. | [Drain Type](#drain-types) | `"health"` | `true` |
+| `take-type` | Defines what type is taken from the target. | [Drain Type](#drain-types) | **Before 4.0 Beta 17:**<br/>`health`<br/>**Since 4.0 Beta 17:**<br/>`health_points` | `true` |
+| `give-type` | Defines what type should be given to the caster. | [Drain Type](#drain-types) | **Before 4.0 Beta 17:**<br/>`health`<br/>**Since 4.0 Beta 17:**<br/>`health_points` | `true` |
 | `take-amt` | Amount to take from the target. | Float | `2` | `true` |
 | `give-amt` | The amount to give to the caster. | Float | `2` | `true` |
 | `power-affects-amount` | **Since 4.0 Beta 13.** | Boolean | `true` | `true` |
@@ -48,7 +48,7 @@ This spell is used to drain resources from the target.
 
 ## Drain Types:
 
-* `health`:
+* ~~`health`~~ - **Since 4.0 Beta 17** this type [has been deprecated](Deprecations#targeteddrainlifespell-health-drain-type) in favour of `health_points`:
   | Option | Description | Type | Default | Supports Expressions |
   |:-------|:------------|:----:|:-------:|:--------------------:|
   | `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `"entity_attack"` | `true` |
@@ -56,6 +56,12 @@ This spell is used to drain resources from the target.
   | `spell-damage-type` | This custom damage type can be used with the [`ResistSpell`](ResistSpell). | String |  | `true` |
   | `avoid-damage-modification` | Defienes whether any spells shouldn't modify the damage amount of this spell. | Boolean | `true` | `true` |
   | `ignore-armor` | Ignores armor. | Boolean | `true` | `true` |
+
+* `health_points` - **Since 4.0 Beta 17**:
+  | Option | Description | Type | Default | Supports Expressions |
+  |:-------|:------------|:----:|:-------:|:--------------------:|
+  | `drain-damage-type` | Damage type to use when draining the target of their health. | List of [Damage Types](Registry#damage-type) or [Damage Type Tags](Registry#damage-type-tags) (prepend with `#`) | `player_attack` for players, `mob_attack` for non-players. | `true` |
+  | `spell-damage-type` | This custom damage type can be used with the [`ResistSpell`](ResistSpell) and similar. | String |  | `true` |
 
 * `mana`
 * `hunger`
