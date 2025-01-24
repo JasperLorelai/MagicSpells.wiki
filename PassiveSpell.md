@@ -75,7 +75,7 @@ An event priority can be appended to your listener's name, separated by an `_` (
 | `monitorpriority` | Event is listened to purely for monitoring the outcome of an event. |
 
 
-## Config Format Trigger:
+## Section Format Trigger:
 
 | Option | Description | Type | Default |
 |:------:|:------------|:----:|:-------:|
