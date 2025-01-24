@@ -29,7 +29,7 @@ Damage spell that deals direct damage to the target.
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `spell-damage-type` | This is a custom damage type which can be used together with the [`ResistSpell`](ResistSpell). It's very optional. | String |  |
-| `damage-type` | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. | String | `"entity_attack"` |
+| ~~`damage-type`~~ | Defines the [damage cause](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) of this spell. **Since 4.0 Beta 17** this option [has been deprecated](Deprecations#targetedpainspell-damage-type). | String | `"entity_attack"` |
 | `damage` | Defines how much damage should be dealt to. | Float | `4` |
 | `power-affects-damage` | **Since 4.0 Beta 13.** | Boolean | `true` |
 | `ignore-armor` | Whether or not the spell should ignore armor that the target is wearing, ignores resistance. | Boolean | `false` |
