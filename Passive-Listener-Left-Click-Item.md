@@ -30,6 +30,6 @@ triggers:
 
 
 
-## Config Format Options:
+## [Section Format](PassiveSpell#section-format-trigger) Options:
 
 (Unsupported for now.)
