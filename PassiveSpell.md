@@ -29,7 +29,7 @@ Based on the trigger specified the sub-spells cast can target entities that have
 | `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. Note that only triggers with the **Cancellable** property can be cancelled. | Boolean | `false` | `false` |
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` | `false` |
 | `cancel-default-action-when-cast-fails` | Cancels the event if the `spells` failed to cast. | Boolean | `false` | `false` |
-| `triggers` | A list of triggers that the passive spell will attach itself to. | String List |  | `false` |
+| `triggers` | A list of triggers that the passive spell will attach itself to, either with the [String Format Trigger](#string-format-trigger) or the [Config Format Trigger](#config-format-trigger). | List |  | `false` |
 | `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. Some triggers pass a targeted entity or location involved in the trigger event the spell, if targeted, would be cast on.<br><br>**Note that before 4.0 Beta 14** Buff spells with `targeted: false` (default) and `ExternalCommandSpell` with `require-player-target: false` (default) on targeted triggers were cast on the caster instead of the target, which is no longer the case. | String List |  | `false` |
 | `cast-without-target` | When `true`, any targeted spells cast by the passive are cast without a targeted entity or location, even if one is available. | Boolean | `false` | `false` |
 
@@ -41,7 +41,7 @@ Based on the trigger specified the sub-spells cast can target entities that have
 
 
 
-# String Format Trigger:
+## String Format Trigger:
 
 **String Format Trigger** references the string after the listener is separated by a space. Some listeners have extra data which can be configured there (e.g. `ticks 1`).
 ```yml
@@ -63,21 +63,38 @@ darkcloak:
         - lightlevel <7 required
 ```
 
-
 An event priority can be appended to your listener's name, separated by an `_` (e.g. `dismount_highestpriority`). This will let your server know in which order of priority to handle all event listeners (not just Passive spells, but events from other sources too).
 
 | Priority | Description |
 |:---------|:------------|
+| `lowestpriority` | Event call is of very low importance and should be run first, to allow other plugins to customise the outcome further. |
+| `lowpriority` | Event call is of low importance. |
+| `normalpriority` | Event call is neither important nor unimportant and may run normally. |
 | `highpriority` | Event call is of high importance. |
 | `highestpriority` | Event call is critical and must have the final say in what happens to the event. |
-| `lowpriority` | Event call is of low importance. |
-| `lowestpriority` | Event call is of very low importance and should be run first, to allow other plugins to customise the outcome further. |
 | `monitorpriority` | Event is listened to purely for monitoring the outcome of an event. |
-| `normalpriority` | Event call is neither important nor unimportant and may run normally. |
 
 
+## Config Format Trigger:
 
-## Triggers:
+| Option | Description | Type | Default |
+|:------:|:------------|:----:|:-------:|
+| `trigger` | Trigger name. | [Trigger](#triggers) |  |
+| `priority` | Priority in execution. | [Event Priority](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/EventPriority.html) | `normal` |
+| .  .  . | Per-trigger options. |  |  |
+
+```yml
+# Example:
+passive:
+  spell-class: ".PassiveSpell"
+  triggers:
+    - trigger: <trigger name>
+      priority: normal
+      # . . .
+```
+
+
+### Triggers:
 
 - [`anvil`](Passive-Listener-Anvil)
 - [`blockbreak`](Passive-Listener-Block-Break)
