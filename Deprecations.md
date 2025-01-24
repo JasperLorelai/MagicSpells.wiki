@@ -75,7 +75,7 @@ As such, all options relying on Bukkit damage causes are deprecated.
 | <a id="passivespell-passive-triggers-give-damage"></a>`givedamage` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage` passive trigger with `mode: give`. |
 | <a id="passivespell-passive-triggers-take-damage"></a>`takedamage` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage` passive trigger with `mode: take`. |
 
-1. <a id="passivespell-passive-triggers-note-1"></a> A variety of factors can the trigger to not fire, or to fire erroneously.
+1. <a id="passivespell-passive-triggers-note-1"></a> A variety of factors can cause the trigger not to fire, or to fire erroneously.
 2. <a id="passivespell-passive-triggers-note-2"></a> The `damage` passive trigger has a `minimum-damage` option that can simulate the `fataldamage` passive trigger with variable replacement; this can only currently be used for players.
 
 ---
