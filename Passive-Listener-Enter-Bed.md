@@ -17,3 +17,18 @@
 # Description:
 
 The listener activates whenever a player enters a bed.
+
+
+
+## [String Format](PassiveSpell#string-format-trigger) Options:
+
+```yml
+triggers:
+    - enterbed
+```
+
+
+
+## [Section Format](PassiveSpell#section-format-trigger) Options:
+
+(Unsupported for now.)
