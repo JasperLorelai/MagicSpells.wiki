@@ -30,14 +30,14 @@ The listener activates on damage events.
 
 ## [Section Format](PassiveSpell#section-format-trigger) Options:
 
-| Option | Description | Type | Default |
-|:-------|:------------|:----:|:-------:|
-| `mode` | Must be `give` or `take`. | String |  |
-| `damage-types` | List of [Damage Types](Registry#damage-type) or [Damage Type Tags](Registry#damage-type-tags) (prepend with `#`). | List |  |
-| `indirect-damager` | If true, if the damage is indirect, the causing entity (i.e. an entity that shoots a projectile) is used instead of the direct damaging entity (i.e. a projectile, such as an arrow). | Boolean | `true` |
-| `minimum-damage` | Specifies the minimum damage (inclusive) needed to fire the trigger. | Double | `-1` |
-| `weapon-items` | List of magic item filters for the weapon item. | List of [Magic Items](Magic-Item-String) |  |
-| `projectile-items` | List of magic item filters for a projectile's item. | List of [Magic Items](Magic-Item-String) |  |
+| Option | Description | Type | Default | Supports [numeric](Expression#function) or [string](Expression#string) expressions |
+|:-------|:------------|:----:|:-------:|:-:|
+| `mode` | Must be `give` or `take`. | String |  | `false` |
+| `damage-types` | List of [Damage Types](Registry#damage-type) or [Damage Type Tags](Registry#damage-type-tags) (prepend with `#`). | List |  | `false` |
+| `indirect-damager` | If true, if the damage is indirect, the causing entity (i.e. an entity that shoots a projectile) is used instead of the direct damaging entity (i.e. a projectile, such as an arrow). | Boolean | `true` | `false` |
+| `minimum-damage` | Specifies the minimum damage (inclusive) needed to fire the trigger. | Double | `-1` | `true` |
+| `weapon-items` | List of magic item filters for the weapon item. | List of [Magic Items](Magic-Item-String) |  | `false` |
+| `projectile-items` | List of magic item filters for a projectile's item. | List of [Magic Items](Magic-Item-String) |  | `false` |
 
 ```yml
 triggers:
