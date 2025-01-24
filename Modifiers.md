@@ -98,6 +98,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `incuboid` | Passes if the entity is inside the cuboid location specified. A cuboid region is a region between two opposite corner locations. | `world,x1,y1,z1,x2,y2,z2` | `true` | `true` |
 | `innomagiczone` | Passes if the entity is inside the [[No Magic Zones]] specified in **ConditionVar**. | In Description | `true` | `true` |
 | `inregion` | Passes if the entity is inside the WorldGuard region specified. | `world:regionName` | `true` | `true` |
+| `input` | **Since 4.0 Beta 17.** Passes if the player's current movement input passes the filter. | [Input Filter](Other-Data-Types#input-filter) without spaces | `true` | `false` |
 | `isnpc` | Passes if the target is an NPC. |  | `true` | `false` |
 | `lastdamagetype` | Passes if the entity's last [Damage Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) matches the one specified in **ConditionVar**. |  | `true` | `false` |
 | `lastlife` | Checks the lifetime of the previous life, which is specified in ticks. | <code>[[operator]](#operator)[number]</code> | `true` | `false` |
