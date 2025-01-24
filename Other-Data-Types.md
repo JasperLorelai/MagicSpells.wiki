@@ -71,6 +71,36 @@ One of:
 
 
 ---
+# Movement Input:
+
+## Input Type:
+
+One of:
+- `forward`
+- `backward`
+- `left`
+- `right`
+- `jump`
+- `sneak`
+- `sprint`
+
+
+## Input Filter:
+
+- You can select a specific [Input Type](#input-type).
+- You can refine the selection with logical operators (e.g. `left & forward`):
+  - And (`&`) - Select inputs that match both conditions.
+  - Or (`|`) - Select inputs that match either condition.
+  - XOR (`^`) - Select inputs that match only one of the conditions.
+- Prefix an expression with `!` to exclude inputs that match it.
+- You can use parentheses to group expressions. All the above operators can be applied to groups too to craft more complex filters:
+```
+(left | right) & forward & !(sneak & sprint)
+```
+
+
+
+---
 # Color:
 
 You can find a [color picker tool here](https://g.co/kgs/fvnExM). May be in formats:
@@ -145,3 +175,15 @@ vector_expanded:
   - 3
 vector_compact: [1, 4, 3]
 ```
+
+
+
+---
+<!--suppress HtmlDeprecatedAttribute -->
+<div align="center">
+    <h2><i>Magic without writing Java</i></h2>
+    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
+    <br>
+    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
+    <hr>
+</div>
