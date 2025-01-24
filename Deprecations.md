@@ -19,9 +19,11 @@
 			- [`givedamage`](#passivespell-passive-triggers-give-damage)
 			- [`takedamage`](#passivespell-passive-triggers-take-damage)
 
+
 # Introduction
 
 A feature is deprecated when its use is heavily discouraged. Deprecations are usually issued because the feature is poorly implemented, and are generally accompanied with a better alternative. Deprecated features may be removed in future releases, after adequate time is given to migrate away from their use.
+
 
 # Bukkit Damage Causes
 
@@ -31,52 +33,58 @@ Some spell classes that deal damage, such as `.targeted.PainSpell`, have options
 
 As such, all options relying on Bukkit damage causes are deprecated.
 
+
 # Deprecations by Spell
 
-## [`.buff.InvulernabilitySpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/InvulnerabilitySpell)
+## [`.buff.InvulernabilitySpell`](InvulnerabilitySpell)
 
 | Option | Reason | Replacement |
 | :----: | :----- | :---------- |
 | <a id="buffinvulernabilityspell-damage-causes"></a>`damage-causes` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage-types` option. |
 
-## [`.buff.ResistSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/ResistSpell)
+
+## [`.buff.ResistSpell`](ResistSpell)
 
 | Option | Reason | Replacement |
 | :----: | :----- | :---------- |
 | <a id="buffresistspell-normal-damage-types"></a>`normal-damage-types` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage-types` option. |
 
-## [`.targeted.DotSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DotSpell)
+
+## [`.targeted.DotSpell`](DotSpell)
 
 | Option | Reason | Replacement |
 | :----: | :----- | :---------- |
-| <a id="targeteddotspell-damage-type"></a>`damage-type` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `.targeted.DamageSpell` and `.targeted.LoopSpell` spell classes. |
+| <a id="targeteddotspell-damage-type"></a>`damage-type` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the [`.targeted.DamageSpell`](DamageSpell) and [`.targeted.LoopSpell`](LoopSpell) spell classes. |
 
-## [`.targeted.DrainlifeSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DrainlifeSpell)
 
-| Option | Reason | Replacement |
-| :----: | :----- | :---------- |
-| <a id="targeteddrainlifespell-health-drain-type"></a>`health` [drain type](https://github.com/TheComputerGeek2/MagicSpells/wiki/DrainlifeSpell#drain-types) | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `health_points` drain type.<sup>[\[1\]](#targeteddrainlifespell-note-1)</sup> |
-
-1. <a id="targeteddrainlifespell-note-1"></a> Prior to Beta 17, `health` had been the default drain type. As of Beta 17, `health_points` has become the default; as the option does not respect the `damage-type` and `ignore-armor` options, the `drain-damage-type` option should be used to replace them.
-
-## [`.targeted.PainSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/PainSpell)
+## [`.targeted.DrainlifeSpell`](DrainlifeSpell)
 
 | Option | Reason | Replacement |
 | :----: | :----- | :---------- |
-| <a id="targetedpainspell-damage-type"></a>`damage-type` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `.targeted.DamageSpell` spell class. |
+| <a id="targeteddrainlifespell-health-drain-type"></a>`health` [drain type](DrainlifeSpell#drain-types) | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `health_points` drain type.<sup>[\[1\]](#targeteddrainlifespell-note-1)</sup> |
 
-## [`.PassiveSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/PassiveSpell)
+1. <a id="targeteddrainlifespell-note-1"></a> Prior to 4.0 Beta 17, `health` had been the default drain type. As of 4.0 Beta 17, `health_points` has become the default; as the option does not respect the `damage-type` and `ignore-armor` options, the `drain-damage-type` option should be used to replace them.
+
+
+## [`.targeted.PainSpell`](PainSpell)
+
+| Option | Reason | Replacement |
+| :----: | :----- | :---------- |
+| <a id="targetedpainspell-damage-type"></a>`damage-type` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the [`.targeted.DamageSpell`](DamageSpell) spell class. |
+
+
+## [`.PassiveSpell`](PassiveSpell)
 
 ### Passive Triggers
 
 | Passive Trigger | Reason | Replacement |
 | :----: | :----- | :---------- |
-| <a id="passivespell-passive-triggers-fatal-damage"></a>`fataldamage` | Relies on [Bukkit damage causes](#bukkit-damage-causes), and can be inaccurate.<sup>[\[1\]](#passivespell-passive-triggers-note-1)</sup> | Use the `damage`<sup>[\[2\]](#passivespell-passive-triggers-note-1)</sup> or `death` passive triggers. |
-| <a id="passivespell-passive-triggers-give-damage"></a>`givedamage` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage` passive trigger with `mode: give`. |
-| <a id="passivespell-passive-triggers-take-damage"></a>`takedamage` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage` passive trigger with `mode: take`. |
+| <a id="passivespell-passive-triggers-fatal-damage"></a>[`fataldamage`](Passive-Listener-Fatal-Damage) | Relies on [Bukkit damage causes](#bukkit-damage-causes), and can be inaccurate.<sup>[\[1\]](#passivespell-passive-triggers-note-1)</sup> | Use the [`damage`](Passive-Listener-Damage)<sup>[\[2\]](#passivespell-passive-triggers-note-1)</sup> or [`death`](Passive-Listener-Death) passive triggers. |
+| <a id="passivespell-passive-triggers-give-damage"></a>[`givedamage`](Passive-Listener-Give-Damage) | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the [`damage`](Passive-Listener-Damage) passive trigger with `mode: give`. |
+| <a id="passivespell-passive-triggers-take-damage"></a>[`takedamage`](Passive-Listener-Take-Damage) | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the [`damage`](Passive-Listener-Damage) passive trigger with `mode: take`. |
 
 1. <a id="passivespell-passive-triggers-note-1"></a> A variety of factors can cause the trigger not to fire, or to fire erroneously.
-2. <a id="passivespell-passive-triggers-note-2"></a> The `damage` passive trigger has a `minimum-damage` option that can simulate the `fataldamage` passive trigger with variable replacement; this can only currently be used for players.
+2. <a id="passivespell-passive-triggers-note-2"></a> The [`damage`](Passive-Listener-Damage) passive trigger has a `minimum-damage` option that can simulate the [`fataldamage`](Passive-Listener-Fatal-Damage) passive trigger with variable replacement; this can only currently be used for players.
 
 ---
 <!--suppress HtmlDeprecatedAttribute -->
