@@ -17,112 +17,13 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 
 
 ---
-## Entity Type:
+## Attributes:
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| ✅ since `4.0 Beta 16` |
 
-[Vanilla entity type resource location](https://minecraft.wiki/w/Java_Edition_data_values/Entities) or [case-insensitive Spigot's entity type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/EntityType.html) (underscores are also optional).
-
-
-
----
-## Potion Effect Type:
-
-| Data-driven |
-|:-----------:|
-| ❌ |
-
-[Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values/Effects) or [case-insensitive Spigot's potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionEffectType.html).
-
-
-
----
-## Particle:
-
-| Data-driven |
-|:-----------:|
-| ❌ |
-
-[Vanilla particle type resource location](https://minecraft.wiki/w/Particles_(Java_Edition)#Types_of_particles) or [case-insensitive Spigot's particle type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Particle.html).
-
-
-
----
-## Block Tags:
-
-| Data-driven |
-|:-----------:|
-| ✅ |
-
-In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Tag#Block_tags_2) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/-/com/destroystokyo/paper/MaterialTags.html) (e.g. `paper:armor_settag`) class.
-
-
-
----
-## Entity Tags:
-
-| Data-driven |
-|:-----------:|
-| ✅ |
-
-In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/Tag#Entity_type_tags_2) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/tag/EntityTags.html) (e.g. `paper:horses_settag`) class.
-
-
-
----
-## Cat Variants:
-
-| Data-driven |
-|:-----------:|
-| ❌ |
-
-In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/DV).
-
-
-
----
-## Frog Variants:
-
-| Data-driven |
-|:-----------:|
-| ❌ |
-
-In Vanilla the provided values are [Frog Variants](https://minecraft.wiki/w/Frog/DV).
-
-
-
----
-## Wolf Variants:
-
-| Data-driven |
-|:-----------:|
-| ✅ |
-
-In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf#Variants).
-
-
-
----
-## Villager Types:
-
-| Data-driven |
-|:-----------:|
-| ❌ |
-
-In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Villager/DV).
-
-
-
----
-## Villager Professions:
-
-| Data-driven |
-|:-----------:|
-| ❌ |
-
-In Vanilla the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/DV2).
+[Vanilla attribute resource location](https://minecraft.wiki/w/Attribute#Attributes) or [case-insensitive Spigot's attribute name](https://jasperlorelai.eu/paperdocs/-/org/bukkit/attribute/Attribute.html).
 
 
 
@@ -138,6 +39,28 @@ In Vanilla the provided values are [Banner Pattern resource "names"](https://min
 
 
 ---
+## Block Tags:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Tag#Block_tags_2) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/-/com/destroystokyo/paper/MaterialTags.html) (e.g. `paper:armor_settag`) class.
+
+
+
+---
+## Cat Variants:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/DV).
+
+
+
+---
 ## Enchantments:
 
 | Data-driven |
@@ -149,13 +72,90 @@ In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_
 
 
 ---
-## Attributes:
+## Entity Tags:
 
 | Data-driven |
 |:-----------:|
-| ✅ since `4.0 Beta 16` |
+| ✅ |
 
-[Vanilla attribute resource location](https://minecraft.wiki/w/Attribute#Attributes) or [case-insensitive Spigot's attribute name](https://jasperlorelai.eu/paperdocs/-/org/bukkit/attribute/Attribute.html).
+In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/Tag#Entity_type_tags_2) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/tag/EntityTags.html) (e.g. `paper:horses_settag`) class.
+
+
+
+---
+## Entity Type:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+[Vanilla entity type resource location](https://minecraft.wiki/w/Java_Edition_data_values/Entities) or [case-insensitive Spigot's entity type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/EntityType.html) (underscores are also optional).
+
+
+
+---
+## Frog Variants:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Frog Variants](https://minecraft.wiki/w/Frog/DV).
+
+
+
+---
+## Particle:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+[Vanilla particle type resource location](https://minecraft.wiki/w/Particles_(Java_Edition)#Types_of_particles) or [case-insensitive Spigot's particle type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Particle.html).
+
+
+
+---
+## Potion Effect Type:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+[Vanilla potion resource location](https://minecraft.wiki/w/Java_Edition_data_values/Effects) or [case-insensitive Spigot's potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionEffectType.html).
+
+
+
+---
+## Villager Professions:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/DV2).
+
+
+
+---
+## Villager Types:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Villager/DV).
+
+
+
+---
+## Wolf Variants:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf#Variants).
 
 
 
