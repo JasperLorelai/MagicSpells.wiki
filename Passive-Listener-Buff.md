@@ -31,3 +31,18 @@ The listener ensures the buff spells specified in `spells` are always active. **
   - Player leaves.
   - Player dies.
   - Caster is forced to forget this passive spell.
+
+
+
+## [String Format](PassiveSpell#string-format-trigger) Options:
+
+```yml
+triggers:
+    - buff
+```
+
+
+
+## [Section Format](PassiveSpell#section-format-trigger) Options:
+
+(Unsupported for now.)
