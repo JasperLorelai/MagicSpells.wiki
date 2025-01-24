@@ -427,11 +427,27 @@ public void onMSLoading(MagicSpellsLoadingEvent event) {
 > Since 4.0 Beta 14.
 
 Registering custom cleansers for the [Cleanse Spell](CleanseSpell) to list under its `remove` option is possible. You can find some examples of how to implement a cleanser [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/spells/targeted/cleanse).
+
+<details>
+<summary><b>Before 4.0 Beta 17:</b></summary>
+
 ```java
 import com.nisovin.magicspells.spells.targeted.cleanse.util.Cleansers;
 . . .
 Cleansers.addCleanserClass(/* <Class which extends Cleanser>*/);
 ```
+</details>
+
+<details>
+<summary><b>Since 4.0 Beta 17:</b></summary>
+
+```java
+@EventHandler
+public void onMSLoading(MagicSpellsLoadingEvent event) {
+	MagicSpells.getCleanserManager().addCleanser(/* <Class which extends Cleanser>*/);
+}
+```
+</details>
 
 #### [Back to top](#description)
 
@@ -442,11 +458,27 @@ Cleansers.addCleanserClass(/* <Class which extends Cleanser>*/);
 > [!WARNING]
 > Since 4.0 Beta 14.
 
-You can find some examples of how to implement a mob goal [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/util/ai/goals). The difference between PaperMC goals is that you extend `CustomGoal` instead, implement its `CustomGoal#initialize(ConfigurationSection)` method, and annotate the goal with `@Name` holding its goal key. Goals are 
+You can find some examples of how to implement a mob goal [here](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/util/ai/goals). The difference between PaperMC goals is that you extend `CustomGoal` instead, implement its `CustomGoal#initialize(ConfigurationSection)` method, and annotate the goal with `@Name` holding its goal key.
+
+<details>
+<summary><b>Before 4.0 Beta 17:</b></summary>
+
 ```java
 import com.nisovin.magicspells.util.ai.CustomGoals;
 . . .
 CustomGoals.addGoal(/* <Class which extends CustomGoal>*/);
 ```
+</details>
+
+<details>
+<summary><b>Since 4.0 Beta 17:</b></summary>
+
+```java
+@EventHandler
+public void onMSLoading(MagicSpellsLoadingEvent event) {
+	MagicSpells.getCustomGoalsManager().addGoal(/* <Class which extends CustomGoal>*/);
+}
+```
+</details>
 
 #### [Back to top](#description)
