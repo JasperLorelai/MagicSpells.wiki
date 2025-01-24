@@ -125,6 +125,7 @@
 * [`CreatureTargetSpell`](CreatureTargetSpell)
 * [`CrippleSpell`](CrippleSpell)
 * [`CustomNameVisibilitySpell`](CustomNameVisibilitySpell)
+* [`DamageSpell`](DamageSpell)
 * [`DataSpell`](DataSpell)
 * [`DestroySpell`](DestroySpell)
 * [`DisarmSpell`](DisarmSpell)
