@@ -2,6 +2,9 @@
 
 [`PassiveSpell`](PassiveSpell) trigger: `fataldamage`
 
+> [!WARNING]
+> Since **4.0 Beta 17** this trigger [has been deprecated](Deprecations#passivespell-passive-triggers-fatal-damage).
+
 
 
 # Properties:
