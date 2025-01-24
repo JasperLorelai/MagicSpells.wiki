@@ -61,7 +61,7 @@ In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/D
 
 
 ---
-# Damage Type:
+## Damage Type:
 
 | Data-driven |
 |:-----------:|
@@ -72,7 +72,7 @@ In Vanilla the provided values are [Damage Types](https://minecraft.wiki/w/Damag
 
 
 ---
-# Damage Type Tags:
+## Damage Type Tags:
 
 | Data-driven |
 |:-----------:|
