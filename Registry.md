@@ -61,6 +61,28 @@ In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/D
 
 
 ---
+# Damage Type:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla the provided values are [Damage Types](https://minecraft.wiki/w/Damage_type#List_of_damage_types).
+
+
+
+---
+# Damage Type Tags:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla the provided values are [Damage Type Tags](https://minecraft.wiki/w/Tag#Damage_type_tags).
+
+
+
+---
 ## Enchantments:
 
 | Data-driven |
