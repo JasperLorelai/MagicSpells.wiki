@@ -17,3 +17,18 @@
 # Description:
 
 The listener activates whenever an entity dies.
+
+
+
+## [String Format](PassiveSpell#string-format-trigger) Options:
+
+```yml
+triggers:
+    - death
+```
+
+
+
+## [Section Format](PassiveSpell#section-format-trigger) Options:
+
+(Unsupported for now.)
