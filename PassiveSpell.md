@@ -118,6 +118,7 @@ passive:
 - [`hitarrow`](Passive-Listener-Hit-Arrow)
 - [`hotbardeselect`](Passive-Listener-Hotbar-Deselect)
 - [`hotbarselect`](Passive-Listener-Hotbar-Select)
+- [`input`](Passive-Listener-Input)
 - [`insideblock`](Passive-Listener-Inside-Block)
 - [`inventoryaction`](Passive-Listener-Inventory-Action)
 - [`inventoryclick`](Passive-Listener-Inventory-Click)
