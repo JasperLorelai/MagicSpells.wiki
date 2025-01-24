@@ -101,6 +101,7 @@ passive:
 - [`blockplace`](Passive-Listener-Block-Place)
 - [`buff`](Passive-Listener-Buff)
 - [`craft`](Passive-Listener-Craft)
+- [`damage`](Passive-Listener-Damage)
 - [`death`](Passive-Listener-Death)
 - [`dismount`](Passive-Listener-Dismount)
 - [`dropitem`](Passive-Listener-Drop-Item)
