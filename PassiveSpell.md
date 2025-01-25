@@ -21,7 +21,7 @@ Based on the trigger specified the sub-spells cast can target entities that have
 
 | Option | Description | Type | Default | Supports expression |
 |:-------|:------------|:----:|:-------:|:-------------------:|
-| `chance` | The likelihood that the passive spell will cast its sub-spells. | Float | `100` | `true` |
+| `chance` | The likelihood that the passive spell will cast its sub-spells, in the interval `[0, 100]`. | Float | `100` | `true` |
 | `delay` | The amount of time in ticks the passive spell will wait before casting spells. | Integer | `-1` | `true` |
 | `can-trigger` | [Target list](Valid-Target-List#mixed) | String List | `players` | `false` |
 | `ignore-cancelled` | Even if the trigger was cancelled, for instance through other plugins, the passive spell's sub-spells will still be cast when enabled. | Boolean | `true` | `false` |
