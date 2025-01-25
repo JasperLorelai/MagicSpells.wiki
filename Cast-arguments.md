@@ -107,5 +107,5 @@ Create spell arguments passed to the sub-spell. Arguments can be fetched with th
 
 ## `chance`:
 
-* Chance for the spell to cast, 0-100.
+* Chance for the spell to cast, in interval `<0, 100>`, where `0` is equivalent to `100%`.
 * **Since 4.0 Beta 13** the value may be a [function expression](Expression#function).
