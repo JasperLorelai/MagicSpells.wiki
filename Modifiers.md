@@ -58,7 +58,7 @@ Some conditions don't require a condition variable. If they do it will be specif
 | `burnable` | **Since 4.0 Beta 14.** Passes if this block is a block that fire can destroy. |  | `false` | `true` |
 | `canpickupitems` | If the target can pick up items. |  | `true` | `false` |
 | `cast` | **Since 4.0 Beta 14.** Passes if the specified sub-spell successfully casts. | [Sub-spell](Spell-chaining#sub-spells) | `true` | `true` |
-| `chance` | This generates a random number below 100. If the **ConditionVar** is lower than this number, the condition passes. This condition is in that way random. | In Description | `false` (not needed) | `false` (not needed) |
+| `chance` | Passes based on the chance defined. | In interval `[0, 100]` | `false` (not needed) | `false` (not needed) |
 | `chestcontains` | Passes if the chest at the defined location contains the defined magic item. | `world,x,y,z,item`. `item` should be written using the [[Magic Item String]] format. | `false` (not needed) | `false` (not needed) |
 | `clientname` | **Since 4.0 Beta 14.** If the client didn't send this information, the brand name will be `null`. For the Notchian client this name defaults to `vanilla`. Some modified clients report other names such as `forge` & `fabric`. | Value to compare to. | `true` | `true` (caster) |
 | `climbing` | **Since 4.0 Beta 14.** Passes if the checked entity is climbing. |  | `true` | `false` |
