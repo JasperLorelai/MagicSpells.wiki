@@ -21,7 +21,7 @@ MultiSpells can be used to combine spells to form new spells, to cast more than 
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `cast-random-spell-instead` | If no `enable-x` option is used, this selects a random spell to cast. | Boolean | `false` | `true` |
 | `enable-custom-spell-cast-chance` | Requires `cast-random-spell-instead`. If this is true, a random spell from the list is picked based on each spell's weights (`spell:<weight>`). For example, if two spells are listed, one with weight 3 and one with weight 1, the first will have 3 times as much chance to cast compared to the second spell. | Boolean | `false` | `true` |
-| `enable-individual-chances` | Requires `cast-random-spell-instead`. If this is true, each spell's chance to cast is defined by the chance listed after the spell name (`spell:<chance>`). NOTE: This can already be achieved with the [`chance` subspell cast argument](Cast-arguments#chance). | Boolean | `false` | `true` |
+| `enable-individual-chances` | Requires `cast-random-spell-instead`. If this is true, each spell's chance to cast is defined by the chance listed after the spell name (`spell:<chance>`) in interval `[0, 100]`. NOTE: This can already be achieved with the [`chance` subspell cast argument](Cast-arguments#chance). | Boolean | `false` | `true` |
 | `spells` | A list of actions: either a [sub-spell](Spell-chaining#sub-spells), `DELAY <delay>`, or a ranged variant `DELAY <minDelay> <maxDelay>`. If `cast-random-spell-instead` is set to true, `spells` must only contain spells, and if one of the `enable-x` options is set to true, a spell's chance/weight can be specified with `spell:<chance/weight>`. | String List |  | `false` |
 
 
