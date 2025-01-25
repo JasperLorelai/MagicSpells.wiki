@@ -73,7 +73,7 @@ Due to default values, `data` in this goal isn't required.
 | Option | Type | Default |
 |:-------|:----:|:-------:|
 | `range` | Float | `10` |
-| `chance` | Float | `100` |
+| `chance` | Float in interval `[0, 100]` | `100` |
 | `only-horizontal` | Boolean | `false` |
 | `type` | [Entity Type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/EntityType.html) | `player` |
 
