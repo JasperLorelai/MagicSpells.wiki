@@ -32,7 +32,7 @@
     - [`fataldamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-fatal-damage) passive trigger
     - [`givedamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-give-damage) passive trigger
     - [`takedamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-take-damage) passive trigger
-- `MagicSpellsEntityDamageByEntityEvent` now has its own `HandlerList`; this requires plugins to explicitly listen for it. This event should generally not be used. `InvulnerabilitySpell`, `ResistSpell`, `fataldamage`, `givedamage`, `takedamage` still listen to the event for legacy support.
+- `MagicSpellsEntityDamageByEntityEvent` now has its own `HandlerList`; this requires plugins to listen for it explicitly. This event should generally not be used. `InvulnerabilitySpell`, `ResistSpell`, `fataldamage`, `givedamage`, `takedamage` still listen to the event for legacy support.
 - Removed most usages of `MagicSpellsEntityDamageByEntityEvent`.
 
 
@@ -55,6 +55,7 @@
 - Added the [`input`](Passive-Listener-Input) passive trigger.
 - Added the `input` modifier condition.
 - Added the [`trail` section](Particles-Effect#trial) to the `particles` spell effect, for use with `particle-name: trail`.
+- Added the `stop-on-success` option to `TargetedMultiSpell`. Defaults to `false`. Stops subspell processing when a subspell successfully casts.
 
 
 
@@ -67,8 +68,10 @@
 - Fixed an issue with the `ExternalCommandSpell`'s `block-chat-output` and `store-chat-output` options, which didn't correctly capture plugin chat message types. Those options unfortunately can no longer capture Vanilla command chat output.
 - Fixed an issue with the `DisguiseSpell` sending errors when LibsDisguises wasn't present.
 - Fixed an issue with the `SpawnEntitySpell` throwing an error during reload if an entity with `duration` did not expire.
-- Fixed an issue with the `ticks` passive trigger causing errors when configured incorrectly.
+- Fixed an issue with the `ticks` passive trigger causing errors when misconfigured.
 - Fixed an issue with the `effectlib` effect particle `color` option throwing errors when set to `random`.
 - Fixed an issue where playing the `entity` and `armorstand` effect with `delay` did not pass the spawned entities to spells which are supposed to remove them on reload or drag them along their path, such as orbits, projectiles, etc.
 - Fixed an issue where the `HomingMissileSpell` was not cleaned up on plugin reload.
 - Fixed an issue with the `vibration-origin` option that prevented it from functioning.
+- Fixed an issue with the `stop-on-fail` option of `TargetedMultiSpell` that prevented delayed spells from being cancelled when a subspell cast failed.
+- Fixed an edge case bug with buff spells expiration.
