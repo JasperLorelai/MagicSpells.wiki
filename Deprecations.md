@@ -3,21 +3,24 @@
 - [Introduction](#introduction)
 - [Bukkit Damage Causes](#bukkit-damage-causes)
 - [Deprecations by Spell](#deprecations-by-spell)
-	- [`.buff.InvulernabilitySpell`](#buffinvulernabilityspell)
-		- [`damage-causes`](#buffinvulernabilityspell-damage-causes)
-	- [`.buff.ResistSpell`](#buffresistspell)
-		- [`normal-damage-types`](#buffresistspell-normal-damage-types)
-	- [`.targeted.DotSpell`](#targeteddotspell)
-		- [`damage-type`](#targeteddotspell-damage-type)
-	- [`.targeted.DrainlifeSpell`](#targeteddrainlifespell)
-		- [`health` drain type](#targeteddrainlifespell-health-drain-type)
-	- [`.targeted.PainSpell`](#targetedpainspell)
-		- [`damage-type`](#targetedpainspell-damage-type)
-	- [`.PassiveSpell`](#passivespell)
-		- [Passive Triggers](#passive-triggers)
-			- [`fataldamage`](#passivespell-passive-triggers-fatal-damage)
-			- [`givedamage`](#passivespell-passive-triggers-give-damage)
-			- [`takedamage`](#passivespell-passive-triggers-take-damage)
+    - [`.buff.InvulernabilitySpell`](#buffinvulernabilityspell)
+        - [`damage-causes`](#buffinvulernabilityspell-damage-causes)
+    - [`.buff.ResistSpell`](#buffresistspell)
+        - [`normal-damage-types`](#buffresistspell-normal-damage-types)
+    - [`.targeted.DotSpell`](#targeteddotspell)
+        - [`damage-type`](#targeteddotspell-damage-type)
+    - [`.targeted.DrainlifeSpell`](#targeteddrainlifespell)
+        - [`health` drain type](#targeteddrainlifespell-health-drain-type)
+    - [`.targeted.PainSpell`](#targetedpainspell)
+        - [`damage-type`](#targetedpainspell-damage-type)
+    - [`.PassiveSpell`](#passivespell)
+        - [Passive Triggers](#passive-triggers)
+            - [`fataldamage`](#passivespell-passive-triggers-fatal-damage)
+            - [`givedamage`](#passivespell-passive-triggers-give-damage)
+            - [`takedamage`](#passivespell-passive-triggers-take-damage)
+- [Modifiers](#modifiers)
+    - [Modifier Conditions](#modifier-conditions)
+        - [`hasitem`](#modifier-condition-hasitem)
 
 
 # Introduction
@@ -85,6 +88,16 @@ As such, all options relying on Bukkit damage causes are deprecated.
 
 1. <a id="passivespell-passive-triggers-note-1"></a> A variety of factors can cause the trigger not to fire, or to fire erroneously.
 2. <a id="passivespell-passive-triggers-note-2"></a> The [`damage`](Passive-Listener-Damage) passive trigger has a `minimum-damage` option that can simulate the [`fataldamage`](Passive-Listener-Fatal-Damage) passive trigger with variable replacement; this can only currently be used for players.
+
+
+# Modifiers
+
+## Modifier Conditions
+
+| Condition | Reason | Replacement |
+|:---------:|:-------|:------------|
+| <a id="modifier-condition-hasitem"></a>`hasitem` | The Magic Item format, conditions like `hasitemprecise` use, is preferred, so conditions like these were planned for deprecation for a while. We recently found many issues with this condition and decided to deprecate it early. | Use the `hasitemprecise` condition. |
+
 
 ---
 <!--suppress HtmlDeprecatedAttribute -->
