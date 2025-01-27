@@ -511,7 +511,7 @@ Either in:
 
 | Option | Description |
 |--------|-------------|
-| `item` | [[Magic Item String]] |
+| `item` | [[Magic Item String]] - doesn't support expressions |
 | `item-display-transform` | [Item Display Transform](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html) |
 </details>
 
