@@ -46,7 +46,10 @@
   - General Spell Config | `interrupt-filter`
   - `ImpactRecordSpell` | `filter`
   - `ListSpell` | `filter`
-- Added meta variable `meta_attack_cooldown`. It gets the current cooldown for a player's attack, with `1.0` representing a fully charged attack.
+- Added meta variables:
+  - `meta_attack_cooldown` - It gets the current cooldown for a player's attack, with `1.0` representing a fully charged attack.
+  - `meta_current_tick`
+  - `meta_body_yaw`
 - Adds the `respect-item-cooldowns` option to `general.yml`, which defaults to `false`. When `true`, an item with a cooldown (white hotbar overlay) cannot be used to cast or cycle spells.
 - Spell `shared-cooldown` has been expanded with a [Config format and Spell Filters](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Configuration#shared-cooldown-entry).
 - Added `usingitem` modifier condition. Passes if the Magic Item in the **ConditionArg** is actively "used" or consumed.
@@ -56,7 +59,6 @@
 - Added the `input` modifier condition.
 - Added the [`trail` section](Particles-Effect#trial) to the `particles` spell effect, for use with `particle-name: trail`.
 - Added the `stop-on-success` option to `TargetedMultiSpell`. Defaults to `false`. Stops subspell processing when a subspell successfully casts.
-- Added `meta_current_tick` and `meta_body_yaw` meta variables.
 
 
 
