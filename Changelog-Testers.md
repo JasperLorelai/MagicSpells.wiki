@@ -1,19 +1,19 @@
 > [!NOTE]
-> - `4.0 Beta 17` has been tested on `1.21.4`.
-> - All changes are already on the [wiki](https://github.com/TheComputerGeek2/MagicSpells/wiki/).
+> `4.0 Beta 17` has been tested on `1.21.4`.
 
 <!--
-  Commits since: https://github.com/TheComputerGeek2/MagicSpells/compare/f0f7c57...main
-  
-  After editing, add these changes to the release changelog:
-  https://github.com/TheComputerGeek2/MagicSpells/wiki/Changelog
+  Do not use relative links to the wiki page.
+
+  Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/47ecdbb...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/abb6f64...main
 -->
 
 
 
 ## Breaking Changes:
 
-- The default value for the `DrainlifeSpell` options `take-type` & `give-type` has been changed from the deprecated `health` type to `health_points`.
+- The default value for the [`DrainlifeSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DrainlifeSpell) options `take-type` & `give-type` has been changed from [the deprecated `health` type](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddrainlifespell-health-drain-type) to `health_points`. `health` and its related spell options `damage-type` and `ignore-armor`, which depend on [Bukkit Damage Causes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#bukkit-damage-causes), should be replaced with the new `drain-damage-type` option.
+- Passive spells configured with `helper-spell: true` will now trigger for any player.
 
 
 
@@ -21,11 +21,10 @@
 
 - Removed character limitation (alphanumeric + `_`) on default values of the `%arg` placeholder in spell messages and string expressions.
 - Removed `[3, 16]` length limitation on player names in string expressions for the `%playervar` and `%playerpapi` placeholders.
-- Passive spells configured with `helper-spell: true` will now trigger for any player.
 - Spell `cooldown` now supports [function expressions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function).
 - `RegrowSpell` can now target `bogged`.
 - `ShearSpell` can now target all [`Shearable`](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Shearable.html). Added `vanilla-sheep-shearing` boolean option for backward compatibility, which defaults to `false`.
-- Some of our features have been deprecated and better alternatives have been added. More information can be found on the linked pages:
+- Some of our features have been deprecated and better alternatives added. More information can be found on the linked pages:
     - [`InvulernabilitySpell` - `damage-causes`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffinvulernabilityspell-damage-causes)
     - [`ResistSpell` - `normal-damage-types`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffresistspell-normal-damage-types)
     - [`DotSpell` - `damage-type`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddotspell-damage-type)
@@ -34,6 +33,7 @@
     - [`fataldamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-fatal-damage) passive trigger
     - [`givedamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-give-damage) passive trigger
     - [`takedamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-take-damage) passive trigger
+    - [`hasitem`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#modifier-condition-hasitem) modifier condition
 - `MagicSpellsEntityDamageByEntityEvent` now has its own `HandlerList`; this requires plugins to listen for it explicitly. This event should generally not be used. `InvulnerabilitySpell`, `ResistSpell`, `fataldamage`, `givedamage`, `takedamage` still listen to the event for legacy support.
 - Removed most usages of `MagicSpellsEntityDamageByEntityEvent`.
 
@@ -52,7 +52,7 @@
   - `meta_attack_cooldown` - It gets the current cooldown for a player's attack, with `1.0` representing a fully charged attack.
   - `meta_current_tick`
   - `meta_body_yaw`
-- Adds the `respect-item-cooldowns` option to `general.yml`, which defaults to `false`. When `true`, an item with a cooldown (white hotbar overlay) cannot be used to cast or cycle spells.
+- Added the `respect-item-cooldowns` option to `general.yml`, which defaults to `false`. When `true`, an item with a cooldown (white hotbar overlay) cannot be used to cast or cycle spells.
 - Spell `shared-cooldown` has been expanded with a [Config format and Spell Filters](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Configuration#shared-cooldown-entry).
 - Added `usingitem` modifier condition. Passes if the Magic Item in the **ConditionArg** is actively "used" or consumed.
 - Added the `transform-entities` option to `LightningSpell`. Defaults to `true`. When `transform-entities: false`, the lightning spawned by the spell will not transform entities (turn villagers into witches, pigs into zombified piglins, etc.).
@@ -75,7 +75,7 @@
 - Fixed an issue with the `SpawnEntitySpell` throwing an error during reload if an entity with `duration` did not expire.
 - Fixed an issue with the `ticks` passive trigger causing errors when misconfigured.
 - Fixed an issue with the `effectlib` effect particle `color` option throwing errors when set to `random`.
-- Fixed an issue where playing the `entity` and `armorstand` effect with `delay` did not pass the spawned entities to spells which are supposed to remove them on reload or drag them along their path, such as orbits, projectiles, etc.
+- Fixed an issue where playing the `entity` and `armorstand` effect with `delay` did not pass the spawned entities to spells that should remove them on reload or drag them along their path, such as orbits, projectiles, etc.
 - Fixed an issue where the `HomingMissileSpell` was not cleaned up on plugin reload.
 - Fixed an issue with the `vibration-origin` option that prevented it from functioning.
 - Fixed an issue with the `stop-on-fail` option of `TargetedMultiSpell` that prevented delayed spells from being cancelled when a subspell cast failed.
