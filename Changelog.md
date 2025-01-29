@@ -56,6 +56,7 @@
 - Added the `input` modifier condition.
 - Added the [`trail` section](Particles-Effect#trial) to the `particles` spell effect, for use with `particle-name: trail`.
 - Added the `stop-on-success` option to `TargetedMultiSpell`. Defaults to `false`. Stops subspell processing when a subspell successfully casts.
+- Added `meta_current_tick` and `meta_body_yaw` meta variables.
 
 
 
