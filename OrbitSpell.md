@@ -39,7 +39,7 @@ A targeted spell that creates an orbit rotating around the target.
 | `can-hit` | Target list. | **Before 4.0 Beta 14:** [Valid Target](Valid-Target-List#list-based) List<br>**Since 4.0 Beta 14:** [Valid Target List](Valid-Target-List#mixed) |  | `false` |
 | `max-duration` | Max duration, in seconds, of the orbit. | Double | `20` | `true` |
 | `tick-interval` | Defines how often, in ticks, to play the particle effect and check hitboxes. | Integer | `2` | `true` |
-| `vert-expand-delay` | Defines how often, in ticsk, to expand the orbit vertically. (requires `vert-expand-radius`) | Integer | `0` | `true` |
+| `vert-expand-delay` | Defines how often, in ticks, to expand the orbit vertically. (requires `vert-expand-radius`) | Integer | `0` | `true` |
 | `horiz-expand-delay` | Defines how often to expand the orbit horizontally. (requires `horiz-expand-radius`) | Integer | `0` | `true` |
 | `y-offset` | Modifies the start height location. | Float | `0.6` | `true` |
 | `hit-radius` | Defines how far from the center of the orbit to look for entities to hit. | Float | `1` | `true` |
