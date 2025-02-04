@@ -43,7 +43,7 @@ As such, all options relying on Bukkit damage causes are deprecated.
 
 | Option | Reason | Replacement |
 | :----: | :----- | :---------- |
-| <a id="buffinvulnerabilityspell-damage-causes"></a>`damage-causes` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage-types` option. |
+| <a id="buffinvulernabilityspell-damage-causes"></a>`damage-causes` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage-types` option. |
 
 
 ## [`.buff.ResistSpell`](ResistSpell)
