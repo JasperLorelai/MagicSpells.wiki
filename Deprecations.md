@@ -4,7 +4,7 @@
 - [Bukkit Damage Causes](#bukkit-damage-causes)
 - [Deprecations by Spell](#deprecations-by-spell)
     - [`.buff.InvulnerabilitySpell`](#buffinvulnerabilityspell)
-        - [`damage-causes`](#buffinvulernabilityspell-damage-causes)
+        - [`damage-causes`](#buffinvulnerabilityspell-damage-causes)
     - [`.buff.ResistSpell`](#buffresistspell)
         - [`normal-damage-types`](#buffresistspell-normal-damage-types)
     - [`.targeted.DotSpell`](#targeteddotspell)
@@ -43,7 +43,7 @@ As such, all options relying on Bukkit damage causes are deprecated.
 
 | Option | Reason | Replacement |
 | :----: | :----- | :---------- |
-| <a id="buffinvulernabilityspell-damage-causes"></a>`damage-causes` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage-types` option. |
+| <a id="buffinvulnerabilityspell-damage-causes"></a>`damage-causes` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage-types` option. |
 
 
 ## [`.buff.ResistSpell`](ResistSpell)
