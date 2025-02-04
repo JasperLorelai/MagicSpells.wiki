@@ -24,8 +24,8 @@
 - Spell `cooldown` now supports [function expressions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function).
 - `RegrowSpell` can now target `bogged`.
 - `ShearSpell` can now target all [`Shearable`](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Shearable.html). Added `vanilla-sheep-shearing` boolean option for backward compatibility, which defaults to `false`.
-- Some of our features have been deprecated and better alternatives added. More information can be found on the linked pages:
-    - [`InvulernabilitySpell` - `damage-causes`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffinvulernabilityspell-damage-causes)
+- Some of our features have been deprecated and better alternatives have been added. More information can be found on the linked pages:
+    - [`InvulernabilitySpell` - `damage-causes`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffinvulnerabilityspell-damage-causes)
     - [`ResistSpell` - `normal-damage-types`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffresistspell-normal-damage-types)
     - [`DotSpell` - `damage-type`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddotspell-damage-type)
     - [`DrainlifeSpell` - `health`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddrainlifespell-health-drain-type) drain type
