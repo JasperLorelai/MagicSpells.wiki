@@ -2,81 +2,36 @@
 > `4.0 Beta 17` has been tested on `1.21.4`.
 
 <!--
-  Do not use relative links to the wiki page.
+  Please don't use relative links to the wiki page, so that the markdown is valid in Releases.
 
-  Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/47ecdbb...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/abb6f64...main
+  Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/abb6f64...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/417a176...main
 -->
-
-
-
-## Breaking Changes:
-
-- The default value for the [`DrainlifeSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DrainlifeSpell) options `take-type` & `give-type` has been changed from [the deprecated `health` type](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddrainlifespell-health-drain-type) to `health_points`. `health` and its related spell options `damage-type` and `ignore-armor`, which depend on [Bukkit Damage Causes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#bukkit-damage-causes), should be replaced with the new `drain-damage-type` option.
-- Passive spells configured with `helper-spell: true` will now trigger for any player.
 
 
 
 ## Changes:
 
-- Removed character limitation (alphanumeric + `_`) on default values of the `%arg` placeholder in spell messages and string expressions.
-- Removed `[3, 16]` length limitation on player names in string expressions for the `%playervar` and `%playerpapi` placeholders.
-- Spell `cooldown` now supports [function expressions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function).
-- `RegrowSpell` can now target `bogged`.
-- `ShearSpell` can now target all [`Shearable`](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Shearable.html). Added `vanilla-sheep-shearing` boolean option for backward compatibility, which defaults to `false`.
-- Some of our features have been deprecated and better alternatives have been added. More information can be found on the linked pages:
-    - [`InvulernabilitySpell` - `damage-causes`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffinvulnerabilityspell-damage-causes)
-    - [`ResistSpell` - `normal-damage-types`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffresistspell-normal-damage-types)
-    - [`DotSpell` - `damage-type`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddotspell-damage-type)
-    - [`DrainlifeSpell` - `health`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddrainlifespell-health-drain-type) drain type
-    - [`PainSpell` - `damage-type`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targetedpainspell-damage-type)
-    - [`fataldamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-fatal-damage) passive trigger
-    - [`givedamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-give-damage) passive trigger
-    - [`takedamage`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#passivespell-passive-triggers-take-damage) passive trigger
-    - [`hasitem`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#modifier-condition-hasitem) modifier condition
-- `MagicSpellsEntityDamageByEntityEvent` now has its own `HandlerList`; this requires plugins to listen for it explicitly. This event should generally not be used. `InvulnerabilitySpell`, `ResistSpell`, `fataldamage`, `givedamage`, `takedamage` still listen to the event for legacy support.
-- Removed most usages of `MagicSpellsEntityDamageByEntityEvent`.
+- Lowered the default value of the `buff-check-interval` option in `general.yml` from `100` to `1`.
+- The `duration` option of buff spells now supports variable replacement.
+- In the last tester build, buff spells were switched to being fully tracked using real time. This change has been reverted. This behavior can be re-enabled using the `real-time-duration` option, listed below.
 
 
 
 ## Additions:
 
-- Added [predefined spell tags](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#description):
-  - `magicspells:beneficial` for spells configured with `beneficial: true`
-  - `magicspells:helper-spell` for spells configured with `helper-spell: true`
-- The **Legacy String Spell Filter** now supports a new form of a [String Spell Filter](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Filter#string) with logical expressions. Some options that only supported the Config Spell Filter now also support the new String filter (but not the legacy one):
-  - General Spell Config | `interrupt-filter`
-  - `ImpactRecordSpell` | `filter`
-  - `ListSpell` | `filter`
-- Added meta variables:
-  - `meta_attack_cooldown` - It gets the current cooldown for a player's attack, with `1.0` representing a fully charged attack.
-  - `meta_current_tick`
-  - `meta_body_yaw`
-- Added the `respect-item-cooldowns` option to `general.yml`, which defaults to `false`. When `true`, an item with a cooldown (white hotbar overlay) cannot be used to cast or cycle spells.
-- Spell `shared-cooldown` has been expanded with a [Config format and Spell Filters](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Configuration#shared-cooldown-entry).
-- Added `usingitem` modifier condition. Passes if the Magic Item in the **ConditionArg** is actively "used" or consumed.
-- Added the `transform-entities` option to `LightningSpell`. Defaults to `true`. When `transform-entities: false`, the lightning spawned by the spell will not transform entities (turn villagers into witches, pigs into zombified piglins, etc.).
-- Added support for the `armorstand` effect on the `ProjectileSpell`.
-- Added the [`input`](Passive-Listener-Input) passive trigger.
-- Added the `input` modifier condition.
-- Added the [`trail` section](Particles-Effect#trial) to the `particles` spell effect, for use with `particle-name: trail`.
-- Added the `stop-on-success` option to `TargetedMultiSpell`. Defaults to `false`. Stops subspell processing when a subspell successfully casts.
+- Added the `real-time-duration` option to buff spells. Defaults to `false`. When `true`, duration is tracked using real time, instead of ticks. As such, lag will not impact the duration of the buff spell.
 
 
 
 ## Fixes:
 
-- Fixed an issue where the `ModifyCooldownSpell` only worked if the spell was on cooldown.
-- Fixed an issue with the `LightwalkSpell` throwing errors while turning off and not removing light blocks in some cases.
-- Fixed an issue with the `LilywalkSpell` not working correctly.
-- Fixed an issue with Subspell's `chance` cast argument being in the range `0-1` instead of `0-100`.
-- Fixed an issue with the `ExternalCommandSpell`'s `block-chat-output` and `store-chat-output` options, which didn't correctly capture plugin chat message types. Those options unfortunately can no longer capture Vanilla command chat output.
-- Fixed an issue with the `DisguiseSpell` sending errors when LibsDisguises wasn't present.
-- Fixed an issue with the `SpawnEntitySpell` throwing an error during reload if an entity with `duration` did not expire.
-- Fixed an issue with the `ticks` passive trigger causing errors when misconfigured.
-- Fixed an issue with the `effectlib` effect particle `color` option throwing errors when set to `random`.
-- Fixed an issue where playing the `entity` and `armorstand` effect with `delay` did not pass the spawned entities to spells that should remove them on reload or drag them along their path, such as orbits, projectiles, etc.
-- Fixed an issue where the `HomingMissileSpell` was not cleaned up on plugin reload.
-- Fixed an issue with the `vibration-origin` option that prevented it from functioning.
-- Fixed an issue with the `stop-on-fail` option of `TargetedMultiSpell` that prevented delayed spells from being cancelled when a subspell cast failed.
-- Fixed an edge case bug with buff spells expiration.
+- Fixed an issue with `DamageSpell` that caused the `credit-caster` option to function properly.
+- Fixed an issue with `defaults.yml` that caused certain options to fail to inherit default values.
+- Fixed an issue with string expressions and rounding in [placeholders](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#placeholders) that supports specifying precision.
+- Fixed an issue that prevented buff spells with `toggle: false` from properly re-applying.
+- Fixed an issue where orbit and buff spell effects stopped playing after player death even if the buff remained active. It will now resume after respawn.
+- Fixed issues with `LoopSpell`:
+  - If the target was a dead Player, the loop used to end instead of pausing.
+  - If there was no target, the Loop didn't check if the caster was dead to cancel the loop or pause it if the caster was a Player.
+  - If the Loop was cast without a caster, some errors used to be thrown under some circumstances.
