@@ -29,7 +29,7 @@ Based on the trigger specified the sub-spells cast can target entities that have
 | `cancel-default-action` | Cancel the event that activated this passive spell. For example, cancelling a `takedamage` trigger would negate the damage. Note that only triggers with the **Cancellable** property can be cancelled. | Boolean | `false` | `false` |
 | `require-cancelled-event` | If enabled the trigger must be cancelled for the passive spell to cast its sub-spells. | Boolean | `false` | `false` |
 | `cancel-default-action-when-cast-fails` | Cancels the event if the `spells` failed to cast. | Boolean | `false` | `false` |
-| `triggers` | A list of triggers that the passive spell will attach itself to, either with the [String Format Trigger](#string-format-trigger) or the [Config Format Trigger](#section-format-trigger). | List |  | `false` |
+| `triggers` | A list of triggers that the passive spell will attach itself to, either with the [String Format Trigger](#string-format-trigger) or the [Section Format Trigger](#section-format-trigger). | List |  | `false` |
 | `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast. Some triggers pass a targeted entity or location involved in the trigger event the spell, if targeted, would be cast on.<br><br>**Note that before 4.0 Beta 14** Buff spells with `targeted: false` (default) and `ExternalCommandSpell` with `require-player-target: false` (default) on targeted triggers were cast on the caster instead of the target, which is no longer the case. | String List |  | `false` |
 | `cast-without-target` | When `true`, any targeted spells cast by the passive are cast without a targeted entity or location, even if one is available. | Boolean | `false` | `false` |
 
