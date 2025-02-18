@@ -16,7 +16,7 @@
 
 # Description:
 
-The listener activates whenever a player equips their armor.
+The listener activates whenever a player equips their armor. **Since 4.0 beta 17** the trigger activates for non-players as well.
 
 
 
