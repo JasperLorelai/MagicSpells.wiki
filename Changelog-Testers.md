@@ -2,10 +2,10 @@
 > `4.0 Beta 17` has been tested on `1.21.4`.
 
 <!--
-  Please don't use relative links to the wiki page, so that the markdown is valid in Releases.
+  Please don't use relative links to the wiki page, so the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/abb6f64...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/417a176...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/d7392b2...main
 -->
 
 
@@ -14,7 +14,8 @@
 
 - Lowered the default value of the `buff-check-interval` option in `general.yml` from `100` to `1`.
 - The `duration` option of buff spells now supports variable replacement.
-- In the last tester build, buff spells were switched to being fully tracked using real time. This change has been reverted. This behavior can be re-enabled using the `real-time-duration` option, listed below.
+- In the last tester build, buff spells were switched to being fully tracked using real-time. This change has been reverted. This behavior can be re-enabled using the `real-time-duration` option, listed below.
+- Non-players can now activate the `equip` and `unequip` passive triggers.
 
 
 
