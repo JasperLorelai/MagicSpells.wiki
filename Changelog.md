@@ -35,6 +35,7 @@
 - Removed most usages of `MagicSpellsEntityDamageByEntityEvent`.
 - Lowered the default value of the `buff-check-interval` option in `general.yml` from `100` to `1`.
 - The `duration` option of buff spells now supports variable replacement.
+- Non-players can now activate the `equip` and `unequip` passive triggers.
 
 
 
