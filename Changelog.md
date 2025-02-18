@@ -33,6 +33,8 @@
     - [`hasitem`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#modifier-condition-hasitem) modifier condition
 - `MagicSpellsEntityDamageByEntityEvent` now has its own `HandlerList`; this requires plugins to listen for it explicitly. This event should generally not be used. `InvulnerabilitySpell`, `ResistSpell`, `fataldamage`, `givedamage`, `takedamage` still listen to the event for legacy support.
 - Removed most usages of `MagicSpellsEntityDamageByEntityEvent`.
+- Lowered the default value of the `buff-check-interval` option in `general.yml` from `100` to `1`.
+- The `duration` option of buff spells now supports variable replacement.
 
 
 
@@ -58,6 +60,7 @@
 - Added the `input` modifier condition.
 - Added the [`trail` section](Particles-Effect#trial) to the `particles` spell effect, for use with `particle-name: trail`.
 - Added the `stop-on-success` option to `TargetedMultiSpell`. Defaults to `false`. Stops subspell processing when a subspell successfully casts.
+- Added the `real-time-duration` option to buff spells. Defaults to `false`. When `true`, duration is tracked using real time, instead of ticks. As such, lag will not impact the duration of the buff spell.
 
 
 
@@ -76,4 +79,11 @@
 - Fixed an issue where the `HomingMissileSpell` was not cleaned up on plugin reload.
 - Fixed an issue with the `vibration-origin` option that prevented it from functioning.
 - Fixed an issue with the `stop-on-fail` option of `TargetedMultiSpell` that prevented delayed spells from being cancelled when a subspell cast failed.
-- Fixed an edge case bug with buff spells expiration.
+- Fixed an issue with tick-based buff spell duration being inaccurate.
+- Fixed an issue with `defaults.yml` that caused certain options to fail to inherit default values.
+- Fixed an issue with string expressions and rounding in [placeholders](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#placeholders) that supports specifying precision.
+- Fixed an issue where orbit and buff spell effects stopped playing after player death even if the buff remained active. It will now resume after respawn.
+- Fixed issues with `LoopSpell`:
+  - If the target was a dead Player, the loop used to end instead of pausing.
+  - If there was no target, the Loop didn't check if the caster was dead to cancel the loop or pause it if the caster was a Player.
+  - If the Loop was cast without a caster, some errors used to be thrown under some circumstances.
