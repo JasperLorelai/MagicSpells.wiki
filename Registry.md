@@ -45,7 +45,7 @@ In Vanilla the provided values are [Banner Pattern resource "names"](https://min
 |:-----------:|
 | ✅ |
 
-In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Tag#Block_tags_2) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/-/com/destroystokyo/paper/MaterialTags.html) (e.g. `paper:armor_settag`) class.
+In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Block_tag_(Java_Edition)) or one of Paper's custom material tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [MaterialTags](https://jasperlorelai.eu/paperdocs/-/com/destroystokyo/paper/MaterialTags.html) (e.g. `paper:armor_settag`) class.
 
 
 
@@ -78,7 +78,7 @@ In Vanilla the provided values are [Damage Types](https://minecraft.wiki/w/Damag
 |:-----------:|
 | ❌ |
 
-In Vanilla the provided values are [Damage Type Tags](https://minecraft.wiki/w/Tag#Damage_type_tags).
+In Vanilla the provided values are [Damage Type Tags](https://minecraft.wiki/w/Damage_type_tag_(Java_Edition)).
 
 
 
@@ -100,7 +100,7 @@ In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_
 |:-----------:|
 | ✅ |
 
-In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/Tag#Entity_type_tags_2) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/tag/EntityTags.html) (e.g. `paper:horses_settag`) class.
+In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/Entity_type_tag_(Java_Edition)) or one of Paper's custom entity tags, the format for which should be `paper:<field>_settag`, where `<field>` should be a lowercase element from their [EntityTags](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/tag/EntityTags.html) (e.g. `paper:horses_settag`) class.
 
 
 
@@ -177,7 +177,7 @@ In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Vil
 |:-----------:|
 | ✅ |
 
-In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf#Variants).
+In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf/DV).
 
 
 
