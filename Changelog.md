@@ -88,3 +88,4 @@
   - If the target was a dead Player, the loop used to end instead of pausing.
   - If there was no target, the Loop didn't check if the caster was dead to cancel the loop or pause it if the caster was a Player.
   - If the Loop was cast without a caster, some errors used to be thrown under some circumstances.
+- `UnbindSpell` no longer reloads the spellbook (which removes all active buffs of the target) when cast to unbind all spells of an item (`/c (unbind) *`).
