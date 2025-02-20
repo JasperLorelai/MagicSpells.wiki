@@ -12,6 +12,9 @@ Mana ranks can be assigned using the permission `magicspells.rank.(rank)`.
 
 # OP Permissions:
 
+> [!NOTE]
+> **Avoid using wildcard permissions** `*` or `magicspells.*` because it can set some unwanted permissions, like `magicspells.notarget`. Only use the wildcards we document.
+
 | Permission | Default | Description |
 |:----------:|:-------:|:------------|
 | `magicspells.noreagents` | OPs, depending on `ops-ignore-reagents` in `general.yml`, which defaults to `true`. | Allows the player to cast without needing reagents (`cost`). |
