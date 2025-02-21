@@ -43,7 +43,7 @@ subSpell(mode=partial; power=1; delay=-1; chance=-1)
 
 ## `targeting`:
 
-> [!WARNING]
+> [!NOTE]
 > Added in **4.0 Beta 13**.
 
 * The option changes how a sub-spell is cast regarding targeting an entity and/or location.
@@ -54,7 +54,7 @@ subSpell(mode=partial; power=1; delay=-1; chance=-1)
 
 ## `invert`:
 
-> [!WARNING]
+> [!NOTE]
 > Added in **4.0 Beta 13**.
 
 It can be `true` or `false` (default). When enabled, the following takes place:
@@ -66,7 +66,7 @@ It can be `true` or `false` (default). When enabled, the following takes place:
 
 ## `pass-power`:
 
-> [!WARNING]
+> [!NOTE]
 > Added in **4.0 Beta 13**.
 
 It can be `true` (default) or `false`.
@@ -75,16 +75,16 @@ It can be `true` (default) or `false`.
 
 ## `pass-targeting`:
 
-> [!WARNING]
+> [!NOTE]
 > Added in **4.0 Beta 13**.
 
-It can be `true` or `false`, or a [string expression](Expression#string) with those values. The default depends on the spell which casts the sub-spell.
+Can be `true` or `false`, or a [string expression](Expression#string). When `false`, sub-spells recheck their individual `can-target` lists if the sub-spell cast `mode` is not `hard` (default mode is `partial`). This is `false` by default. Some spells have a `pass-targeting` option which when set to `true` override this default for their sub-spells. [`LoopSpell`](LoopSpell)'s option defaults to `true`. Other spells with this option are the [`TargetedMultiSpell`](TargetedMultiSpell) and [`AreaEffectSpell`](AreaEffectSpell).
 
 
 
 ## `args`:
 
-> [!WARNING]
+> [!NOTE]
 > Added in **4.0 Beta 13**.
 
 Create spell arguments passed to the sub-spell. Arguments can be fetched with the [`%arg` placeholder](Expression#placeholders). The value should be a JSON array of strings (e.g. `args=[1, 2.5, "text"]`). Each element may be a [string expression](Expression#string).
