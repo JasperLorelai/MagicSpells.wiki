@@ -1,0 +1,35 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/conditions/LoopActiveCondition.java)
+
+[Modifier](Modifiers) condition: `loopactive`
+
+
+
+# Properties:
+
+| Property | Value |
+|:--------:|:-----:|
+| Has Entity Target | `true` |
+| Has Location Target | `false` |
+
+
+
+# Description:
+
+Checks if the target currently has a loop active in the spell specified.
+
+
+## [String Format](Modifiers#string-format-condition) Options:
+
+Arguments:
+- `loop` - [`LoopSpell`](LoopSpell) internal name
+- `operator` - **Before 4.0 Beta 14.** [Operator](Modifiers#operator)
+- `amount` - **Before 4.0 Beta 14.** Integer - amount of loops if they were stacked
+```yml
+- loopactive (loop)(operator)(amount) [modifier action]
+```
+
+
+
+## [Section Format](Modifiers#string-format-condition) Options:
+
+(Unsupported for now.)
