@@ -1,0 +1,34 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/conditions/CollidableCondition.java)
+
+[Modifier](Modifiers) condition: `collidable`
+
+> [!WARNING]
+> **Since 4.0 Beta 14.**
+
+
+
+# Properties:
+
+| Property | Value |
+|:--------:|:-----:|
+| Has Entity Target | `false` |
+| Has Location Target | `true` |
+
+
+
+# Description:
+
+Passes if this block is collidable.
+
+
+## [String Format](Modifiers#string-format-condition) Options:
+
+```yml
+- collidable [modifier action]
+```
+
+
+
+## [Section Format](Modifiers#string-format-condition) Options:
+
+(Unsupported for now.)
