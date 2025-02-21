@@ -1,0 +1,31 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/conditions/TimeCondition.java)
+
+[Modifier](Modifiers) condition: `time`
+
+
+
+# Properties:
+
+| Property | Value |
+|:--------:|:-----:|
+| Has Entity Target | `true` |
+| Has Location Target | `true` |
+
+
+
+# Description:
+
+Passes if time at the entity's location or the targeted location is within the integer range specified.
+
+
+## [String Format](Modifiers#string-format-condition) Options:
+
+```yml
+- time (start)-(end) [modifier action]
+```
+
+
+
+## [Section Format](Modifiers#string-format-condition) Options:
+
+(Unsupported for now.)
