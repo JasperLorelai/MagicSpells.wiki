@@ -48,8 +48,10 @@ The 'Area of Effect' spell is used for converting or applying all spells listed 
 | `reverse-proximity` | Defines reverse proximity, if `use-proximity` is enabled. This makes the AOE look for further away targets instead. | Boolean | `false` | `true` |
 | `point-blank` | While set to true, when cast the start location of the AOE will be the caster's location. When it's set to false, the AOE center will be the block the caster pointed at while casting the spell. | Boolean | `true` | `true` |
 | `fail-if-no-targets` | If set to false, if the AOE fails to find targets, it won't play any effects specified on it. | Boolean | `true` | `true` |
-| `pass-targeting` | Defines whether or not to pass targeting list to sub spells or not. | Boolean | `false` | `true` |
+| `pass-targeting` | When `false`, sub-spells will recheck their individual `can-target` lists. | Boolean | `false` | `true` |
 | `spell-source-in-center` | If `point-blank` is set to false and this to true, it will attempt to make the source of all targeted spells the center of the AOE. For example, if the AOE casts a HomingMissileSpell, the missile will spawn in the center of the AOE. | Boolean | `false` | `true` |
+
+Can be `true` or `false`, or a [string expression](Expression#string). When `false`, sub-spells recheck their individual `can-target` lists if the sub-spell cast `mode` is not `hard` (default mode is `partial`). This is `false` by default. Some spells have a `pass-targeting` option which when set to `true` override this default for their sub-spells. [`LoopSpell`](LoopSpell)'s option defaults to `true`. Other spells with this option are the [`TargetedMultiSpell`](TargetedMultiSpell) and [`AreaEffectSpell`](AreaEffectSpell).
 
 
 
