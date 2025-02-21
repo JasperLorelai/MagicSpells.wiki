@@ -1,0 +1,34 @@
+[Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/conditions/YawCondition.java)
+
+[Modifier](Modifiers) condition: `yaw`
+
+
+
+# Properties:
+
+| Property | Value |
+|:--------:|:-----:|
+| Has Entity Target | `true` |
+| Has Location Target | `true` |
+
+
+
+# Description:
+
+Checks the entity's yaw value.
+
+
+## [String Format](Modifiers#string-format-condition) Options:
+
+Arguments:
+- `operator` - [Operator](Modifiers#operator)
+- `value` - Float
+```yml
+- yaw (operator)(value) [modifier action]
+```
+
+
+
+## [Section Format](Modifiers#string-format-condition) Options:
+
+(Unsupported for now.)
