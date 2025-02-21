@@ -13,7 +13,8 @@ A spell that once activated stays active for a set duration. The options below e
 
 # Configuration:
 
-This spell supports [Spell Filter](Spell-Filter#config) options used with the option `cancel-on-spell-cast`.
+- **Since 4.0 Beta 13** some of these options support dynamic values through [numeric](Expression#function) or [string](Expression#string) expressions.
+- This spell supports [Spell Filter](Spell-Filter#config) options used with the option `cancel-on-spell-cast`.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
