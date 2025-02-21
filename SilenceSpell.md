@@ -54,7 +54,7 @@ Silence:
     prevent-commands: false
     duration: 30
     cooldown: 16
-    allowed-spells:
+    spells: # Spell Filter option
         - list
         - help
     cost:
