@@ -1,5 +1,3 @@
-Condition Absorption
-
 [Source Code](https://github.com/TheComputerGeek2/MagicSpells/tree/main/core/src/main/java/com/nisovin/magicspells/castmodifiers/conditions/AbsorptionCondition.java)
 
 [Modifier](Modifiers) condition: `absorption`
