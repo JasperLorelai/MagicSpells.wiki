@@ -32,6 +32,7 @@ Like the [`MultiSpell`](MultiSpell), this spell can cast multiple sub-spells, wh
 | `spells` | A list of [sub-spells](Spell-chaining#sub-spells) to cast, in order. You can delay spells individually using sub-spell cast modes, or alternatively you can also list `DELAY <delayInTicks>` to delay all subsequent spells by the specified delay. | String List |  | `false` |
 | `y-offset` | Modifies the height of the targeted location | Float | `0` | `true` |
 | `point-blank` | Whether the spell should be centered on the player, or if it should be targeted. If this is true, the spell is centered on the casting player. If it's false, it will be centered at the targeted block. | Boolean | `false` | `true` |
+| `pass-targeting` | When `false`, sub-spells will recheck their individual `can-target` lists. | Boolean | `false` | `true` |
 | `stop-on-fail` | If this is true, the spell will stop executing spells if one of them fails. | Boolean | `true` | `true` |
 | `require-entity-target` | Whether this spell requires the caster to target an entity. | Boolean | `false` | `true` |
 | `cast-random-spell-instead` | Casts a random spell from the list instead of casting all the spells. | Boolean | `false` | `true` |
