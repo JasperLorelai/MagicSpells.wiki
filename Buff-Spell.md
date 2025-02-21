@@ -15,25 +15,26 @@ A spell that once activated stays active for a set duration. The options below e
 
 This spell supports [Spell Filter](Spell-Filter#config) options used with the option `cancel-on-spell-cast`.
 
-| Option | Description | Type | Default |
-|:-------|:------------|:----:|:-------:|
-| `duration` | Buff spell duration specified in seconds before the buff expires. Set to 0 to define an infinite duration. | Float | `0` |
-| `toggle` | Defines whether the spell can be deactivated while it's still active. It will only apply cooldown when its duration fades. | Boolean | `true` |
-| `targeted` | Defines if this spell should become a targeted spell. | Boolean | `false` |
-| `cancel-on-join` | Defines whether the buff spell will cancel if the caster joins the game. | Boolean | `false` |
-| `cancel-on-move` | Defines whether the buff spell will cancel if the caster moves. | Boolean | `false` |
-| `cancel-on-death` | Defines whether the buff spell will cancel if the caster dies. | Boolean | `false` |
-| `cancel-on-logout` | Defines whether the buff spell will cancel if the caster leaves the game. | Boolean | `false` |
-| `cancel-on-teleport` | Defines whether the buff spell will cancel if the server emits a teleport event for the caster. | Boolean | `false` |
-| `cancel-on-spell-cast` | Defines whether the buff spell will cancel if the caster casts a spell. **Since 4.0 Beta 14** this cancels all spells if the Spell Filter is left undefined. | Boolean | `false` |
-| `cancel-on-take-damage` | Defines whether the buff spell will cancel if the caster receives damage. | Boolean | `false` |
-| `cancel-on-give-damage` | Defines whether the buff spell will cancel if the caster deals damage to another entity. | Boolean | `false` |
-| `cancel-on-change-world` | Defines whether the buff spell will cancel if the caster switches worlds. | Boolean | `false` |
-| `cancel-affects-target` | If the buff spell is `targeted`, cancelling logic will be affected by and to the target instead. | Boolean | `false` |
-| `power-affects-duration` | Defines whether Spell Power can affect the duration of the spell. | Boolean | `true` |
-| `end-spell-from-target` | Defines caster of the `spell-on-end`. If the spell isn't `targeted`, the "target" is technically the caster, so they cast the spell. | Boolean | `true` |
-| `str-fade` | Message sent after the buff ends. | [Rich Text](Expression#rich-text) | `true` |
-| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell reaches the end of its duration. | String |  |
+| Option | Description | Type | Default | Supports expressions |
+|:-------|:------------|:----:|:-------:|:--------------------:|
+| `duration` | Buff spell duration specified in seconds before the buff expires. Set to 0 to define an infinite duration. | Float | `0` | **Since 4.0 Beta 17** |
+| `toggle` | Defines whether the spell can be deactivated while still active. It will only apply cooldown when its duration fades. | Boolean | `true` | `false` |
+| `targeted` | Defines if this spell should become a targeted spell. | Boolean | `false` | `false` |
+| `cancel-on-join` | Defines whether the buff spell will cancel if the caster joins the game. | Boolean | `false` | `false` |
+| `cancel-on-move` | Defines whether the buff spell will cancel if the caster moves. | Boolean | `false` | `false` |
+| `cancel-on-death` | Defines whether the buff spell will cancel if the caster dies. | Boolean | `false` | `false` |
+| `cancel-on-logout` | Defines whether the buff spell will cancel if the caster leaves the game. | Boolean | `false` | `false` |
+| `cancel-on-teleport` | Defines whether the buff spell will cancel if the server emits a teleport event for the caster. | Boolean | `false` | `false` |
+| `cancel-on-spell-cast` | Defines whether the buff spell will cancel if the caster casts a spell. **Since 4.0 Beta 14** this cancels all spells if the Spell Filter is left undefined. | Boolean | `false` | `false` |
+| `cancel-on-take-damage` | Defines whether the buff spell will cancel if the caster receives damage. | Boolean | `false` | `false` |
+| `cancel-on-give-damage` | Defines whether the buff spell will cancel if the caster deals damage to another entity. | Boolean | `false` | `false` |
+| `cancel-on-change-world` | Defines whether the buff spell will cancel if the caster switches worlds. | Boolean | `false` | `false` |
+| `cancel-affects-target` | If the buff spell is `targeted`, cancelling logic will be affected by and to the target instead. | Boolean | `false` | `false` |
+| `real-time-duration` | **Since 4.0 Beta 17.** When `true`, duration is tracked using real time, instead of ticks. As such, lag will not impact the duration of the buff spell. | Boolean | `false` | `false` |
+| `power-affects-duration` | Defines whether Spell Power can affect the spell's duration. | Boolean | `true` | `false` |
+| `end-spell-from-target` | Defines caster of the `spell-on-end`. If the spell isn't `targeted`, the "target" is technically the caster, so they cast the spell. | Boolean | `true` | `false` |
+| `str-fade` | Message sent after the buff ends. | [Rich Text](Expression#rich-text) | `true` | `false` |
+| `spell-on-end` | [Sub-spell](Spell-chaining#sub-spells) that will be cast whenever the buff spell reaches the end of its duration. | String |  | `false` |
 
 
 
