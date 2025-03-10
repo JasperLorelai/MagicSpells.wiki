@@ -12,7 +12,7 @@
 
 ## Changes:
 
-- The `invert` and `pass-power` subspell cast arguments now support replacement.
+- The `invert` and `pass-power` subspell cast arguments now support expressions.
 
 
 
