@@ -168,6 +168,30 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 <details>
 <summary><h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/attribute/class-use/Attributable.html">Attributable</a></h3>
+</h3></summary>
+
+| Option | Description |
+|--------|-------------|
+| `attribute-modifiers` | [[Attributes]] |
+</details>
+
+
+
+<details>
+<summary><h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Damageable.html">Damageable</a></h3>
+</h3></summary>
+
+| Option | Description |
+|--------|-------------|
+| `health` | Double |
+</details>
+
+
+
+<details>
+<summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html">Tameable</a></h3>
 </h3></summary>
 
