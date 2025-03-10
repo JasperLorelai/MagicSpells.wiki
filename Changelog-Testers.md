@@ -4,36 +4,28 @@
 <!--
   Please don't use relative links to the wiki page, so the markdown is valid in Releases.
 
-  Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/abb6f64...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/4f27f4b...main
+  Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4f27f4b...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/5dab9e4...main
 -->
 
 
 
 ## Changes:
 
-- Lowered the default value of the `buff-check-interval` option in `general.yml` from `100` to `1`.
-- The `duration` option of buff spells now supports variable replacement.
-- In the last tester build, buff spells were switched to being fully tracked using real-time. This change has been reverted. This behavior can be re-enabled using the `real-time-duration` option, listed below.
-- Non-players can now activate the `equip` and `unequip` passive triggers.
+- The `invert` and `pass-power` subspell cast arguments now support replacement.
 
 
 
 ## Additions:
 
-- Added the `real-time-duration` option to buff spells. Defaults to `false`. When `true`, duration is tracked using real time, instead of ticks. As such, lag will not impact the duration of the buff spell.
+- Added `health` (Double) option to Entity Data.
+- Added `attribute-modifiers` ([Attributes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Attributes)) option to Entity Data.
+- Added the `pass-args` subspell cast argument. With `pass-args=true`, arguments from the parent spell cast are used for the subspell cast, instead of the value of the `args` subspell cast argument.
 
 
 
 ## Fixes:
 
-- Fixed an issue with `DamageSpell` that caused the `credit-caster` option to function properly.
-- Fixed an issue with `defaults.yml` that caused certain options to fail to inherit default values.
-- Fixed an issue with string expressions and rounding in [placeholders](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#placeholders) that supports specifying precision.
-- Fixed an issue that prevented buff spells with `toggle: false` from properly re-applying.
-- Fixed an issue where orbit and buff spell effects stopped playing after player death even if the buff remained active. It will now resume after respawn.
-- Fixed issues with `LoopSpell`:
-  - If the target was a dead Player, the loop used to end instead of pausing.
-  - If there was no target, the Loop didn't check if the caster was dead to cancel the loop or pause it if the caster was a Player.
-  - If the Loop was cast without a caster, some errors used to be thrown under some circumstances.
-- `UnbindSpell` no longer reloads the spellbook (which removes all active buffs of the target) when cast to unbind all spells of an item (`/c (unbind) *`).
+- Fixed an issue with `AreaEffectSpell` not shuffling collected targets.
+- Fixed an issue where boolean expressions used `false` for invalid values, instead of the supplied default value.
+
