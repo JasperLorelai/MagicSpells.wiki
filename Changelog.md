@@ -36,6 +36,7 @@
 - Lowered the default value of the `buff-check-interval` option in `general.yml` from `100` to `1`.
 - The `duration` option of buff spells now supports variable replacement.
 - Non-players can now activate the `equip` and `unequip` passive triggers.
+- The `invert` and `pass-power` subspell cast arguments now support expressions.
 
 
 
@@ -62,6 +63,9 @@
 - Added the [`trail` section](Particles-Effect#trial) to the `particles` spell effect, for use with `particle-name: trail`.
 - Added the `stop-on-success` option to `TargetedMultiSpell`. Defaults to `false`. Stops subspell processing when a subspell successfully casts.
 - Added the `real-time-duration` option to buff spells. Defaults to `false`. When `true`, duration is tracked using real time, instead of ticks. As such, lag will not impact the duration of the buff spell.
+- Added `health` (Double) option to Entity Data.
+- Added `attribute-modifiers` ([Attributes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Attributes)) option to Entity Data.
+- Added the `pass-args` subspell cast argument. With `pass-args=true`, arguments from the parent spell cast are used for the subspell cast, instead of the value of the `args` subspell cast argument.
 
 
 
@@ -89,3 +93,5 @@
   - If there was no target, the Loop didn't check if the caster was dead to cancel the loop or pause it if the caster was a Player.
   - If the Loop was cast without a caster, some errors used to be thrown under some circumstances.
 - `UnbindSpell` no longer reloads the spellbook (which removes all active buffs of the target) when cast to unbind all spells of an item (`/c (unbind) *`).
+- Fixed an issue with `AreaEffectSpell` not shuffling collected targets.
+- Fixed an issue where boolean expressions used `false` for invalid values, instead of the supplied default value.
