@@ -30,7 +30,7 @@ Rotates the target's yaw or pitch by a specified amount. Other options allow the
 |:-------|:------------|:----:|:-------:|
 | `rotation-yaw` | Amount of degrees the target's yaw rotates in. | Float | `10` |
 | `rotation-pitch` | Amount of degrees the target's pitch rotates in. | Float | `0` |
-| `affect-pitch` | Enables the use of rotation-pitch. | Boolean | `false` |
+| `affect-pitch` | Enables the use of `rotation-pitch`. | Boolean | `false` |
 | `face` | Controls the relation between the target and the caster - where they face. Valid values: `caster` (target faces caster), `target` (caster faces their target), `away-from-caster` and `away-from-target`. | String |  |
 | `random` | The target rotates with a random amount of degrees. | Boolean | `false` |
 | `mimic-direction` | Causes the caster/target to face in the same direction as the target/caster. This changes depending on whether you have `face-target` or `face-caster` enabled. | Boolean | `false` |
