@@ -55,7 +55,7 @@ subSpell(mode=partial; power=1; delay=-1; chance=-1)
 ## `invert`:
 
 > [!NOTE]
-> Added in **4.0 Beta 13**.
+> Added in **4.0 Beta 13**. **Since 4.0 Beta 17**, it can be a [string expression](Expression#string).
 
 It can be `true` or `false` (default). When enabled, the following takes place:
 - If a caster is present, it becomes an entity target.
@@ -64,12 +64,21 @@ It can be `true` or `false` (default). When enabled, the following takes place:
 
 
 
+## `pass-args`:
+
+> [!NOTE]
+> Added in **4.0 Beta 17**.
+
+Can be `true` or `false` (default), or a [string expression](Expression#string). When `true`, `args` from the parent spell cast are used for the sub-spell cast, instead of the value of the `args` sub-spell cast argument.
+
+
+
 ## `pass-power`:
 
 > [!NOTE]
 > Added in **4.0 Beta 13**.
 
-It can be `true` (default) or `false`.
+It can be `true` (default) or `false`. **Since 4.0 Beta 17**, it can be a [string expression](Expression#string).
 
 
 
