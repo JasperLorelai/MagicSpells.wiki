@@ -46,7 +46,7 @@ A targeted spell that takes away the target's ability to cast spells.
 # Example:
 
 ```yml
-Silence:
+SilenceAllow:
     spell-class: ".targeted.SilenceSpell"
     range: 12
     prevent-cast: true
@@ -54,7 +54,7 @@ Silence:
     prevent-commands: false
     duration: 30
     cooldown: 16
-    spells: # Spell Filter option
+    spells: # Spell Filter option, allows casting of only these spells
         - list
         - help
     cost:
@@ -65,3 +65,25 @@ Silence:
     str-cast-target: "%a silences you."
     str-silenced: "You are silenced."
 ```
+
+```yml
+Silence:
+    spell-class: ".targeted.SilenceSpell"
+    range: 12
+    prevent-cast: true
+    prevent-chat: false
+    prevent-commands: false
+    duration: 30
+    cooldown: 16
+    denied-spells: # Spell Filter option, denies casting of only these spells
+        - list
+        - help
+    cost:
+        - mana 35
+    str-cost: 35 mana
+    str-no-target: No target.
+    str-cast-self: "You silence %t."
+    str-cast-target: "%a silences you."
+    str-silenced: "You are silenced."
+```
+
