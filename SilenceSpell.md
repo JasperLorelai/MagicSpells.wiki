@@ -67,7 +67,7 @@ SilenceAllow:
 ```
 
 ```yml
-Silence:
+SilenceDeny:
     spell-class: ".targeted.SilenceSpell"
     range: 12
     prevent-cast: true
