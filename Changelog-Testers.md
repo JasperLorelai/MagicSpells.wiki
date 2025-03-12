@@ -5,7 +5,7 @@
   Please don't use relative links to the wiki page, so the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4f27f4b...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/5dab9e4...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/680f633...main
 -->
 
 
@@ -28,4 +28,4 @@
 
 - Fixed an issue with `AreaEffectSpell` not shuffling collected targets.
 - Fixed an issue where boolean expressions used `false` for invalid values, instead of the supplied default value.
-
+- Fixed an issue with `ResistSpell` not properly checking `damage-types`.
