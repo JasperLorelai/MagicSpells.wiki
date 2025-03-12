@@ -67,7 +67,7 @@ Usually, the caster is also the recipient. In Buff spells, the recipient is the 
 ---
 # Rich Text:
 
-Rich Text extends [string expressions](#string) by adding [Formatted Text](#formatted-text) to them. An example of Rich Text is: `str-cast-self: "<aqua>Health<white>: <red>%var:meta_current_health:0%<black>/</black>%var:meta_current_health:0%</red>"`
+Rich Text extends [string expressions](#string) by adding [Formatted Text](#formatted-text) to them. An example of Rich Text is: `str-cast-self: "<aqua>Health<white>: <red>%var:meta_current_health:0%<black>/</black>%var:meta_max_health:0%</red>"`
 
 ![Rich Text](https://files.jasperlorelai.eu/magicspells/images/expression_rich_text_example.png "Rich Text")
 
