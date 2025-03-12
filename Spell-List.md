@@ -102,7 +102,7 @@
 > The following spells extend from the [[Instant Spell]] (which contains targeting options).
 
 ## External:
-* Deprecated [`GlowSpell`](Deprecated)
+* Deprecated [`GlowSpell`](DeprecatedGlowSpell)
 * [`PlaceholderAPIDataSpell`](PlaceholderAPIDataSpell)
 
 
