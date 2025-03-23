@@ -18,8 +18,6 @@ Extends configuration from the [[Particles Effect]]. **Since 4.0 Beta 13** these
 
 | Option | Description | Type | Default |
 |--------|-------------|-----|---------|
-| `particle-name` |  | [Particle](Registry#particle) |  |
-| `color` | Will be applied as a tint to its particles. | Integer | `FF0000` |
 | `duration` | Defines how long should the cloud last (in ticks). | Integer | `60` |
 | `y-offset` | The starting y offset of the effect. | Float | `0` |
 | `radius` | The initial radius for the cloud. | Float | `5` |
