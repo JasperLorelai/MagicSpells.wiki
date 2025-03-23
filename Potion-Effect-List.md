@@ -1,13 +1,13 @@
 # Value Types:
 
-| Value | Type |
-|:-----:|:----:|
-| `type` | [Potion effect](Registry#potion-effect-type) |
-| `duration` | Integer (ticks) |
-| `strength` | Integer |
-| `ambient` | Boolean |
-| `hidden` | Boolean |
-| `icon` | Boolean |
+| Value | Type | Default |
+|:-----:|:----:|:-------:|
+| `type` | [Potion effect](Registry#potion-effect-type) |  |
+| `duration` | Integer (ticks) | `0` |
+| `strength` | Integer | `0` |
+| `ambient` | Boolean | `false` |
+| `hidden` | Boolean | `true` |
+| `icon` | Boolean | `true` |
 
 
 
