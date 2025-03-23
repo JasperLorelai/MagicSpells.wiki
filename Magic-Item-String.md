@@ -20,7 +20,7 @@
 | `color` | Hex color of the item. | String | `leather_boots{color:#214365}` |
 | `potion-data` | **Before 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionType.html) of the item. It may be followed up by `extended` or `upgraded` keywords. | String | `potion{potion-data:mundane}`, `potion{potion-data:"fire_resistance upgraded"}` |
 | `potion-type` | **Since 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionType.html) | String | `potion{potion-type:mundane}` |
-| `potion-effects` | A list of potion effects following the format: `type strength duration ambient particles icon`. Aside from type, all options are optional. `duration` should be in server ticks. `ambient`, `particles`, and `icon` must either be that word, `true` or, `false`. | String list | `potion{potion-effects:["speed 1 600"]}` |
+| `potion-effects` | A list of potion effects in the format: <code>[\<type\>](Registry#potion-effect-type) [strength] [duration] [ambient] [particles] [icon]</code><br>- Only `type` is required.<br>- `duration` is `600` ticks, by default.<br>- `amplifier` is at `0` by default.<br>- `ambient`, `particles`, and `icon` are `false` by default, but may be `true`. | String list | `potion{potion-effects:["speed 1 600"]}` |
 | `skull-owner` | Player username of a skull (`player_head`). This (or `uuid`) and `texture` are required for the skull to be generated. | String | |
 | `uuid` | UUID of the skull owner - used instead of `skull-owner` username. | String | |
 | `texture` | You can find this and `signature` from a player's username using [this tool](https://mineskin.org/). | String | |
