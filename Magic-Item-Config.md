@@ -101,7 +101,7 @@ magic-items:
 
 | Option | Description | Type |
 |:-------|:------------|:----:|
-| `potion-effects` | A string list of status effects from. Format: `<potion effect type> [level] [duration] [ambient] [particles] [icon]`. Duration is in ticks (600 by default). A list of potion effect types can be found [here](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionEffectType.html). | List |
+| `potion-effects` | A list of potion effects in the format: <code>[\<type\>](Registry#potion-effect-type) [strength] [duration] [ambient] [particles] [icon]</code><br>- Only `type` is required.<br>- `duration` is `600` ticks, by default.<br>- `amplifier` is at `0` by default.<br>- `ambient`, `particles`, and `icon` are `false` by default, but may be `true`. | List |
 | **Before 4.0 Beta 14:** `potion-color`<br>**Since 4.0 Beta 14:** `color` | Color (hex code) of the potion. | String |
 | `potion-data` | **Before 4.0 Beta 14.** [Potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionType.html) of the item. It may be followed up by `extended` or `upgraded` keywords. | String |
 | `potion-type` | **Since 4.0 Beta 14.** | [Potion type](https://jasperlorelai.eu/paperdocs/-/org/bukkit/potion/PotionType.html) |
