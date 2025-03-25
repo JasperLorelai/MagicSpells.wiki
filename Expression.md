@@ -85,51 +85,62 @@ An additional `power` [placeholder](#placeholders) is possible to use in these e
 
 ## Operators:
 
-| Name | Example |
-|------|---------|
-| Addition | `2 + 2` |
-| Subtraction | `2 - 2` |
-| Multiplication | `2 * 2` |
-| Division | `2 / 2` |
-| Exponents | `2 ^ 2` |
-| Unary Minus & Plus (Sign Operators) | `+2 - (-2)` |
-| Modulo (remainder of division) | `2 % 2` |
+| Name | Example | Precedence |
+|:-----|:-------:|:----------:|
+| Addition | `2 + 2` | `20` |
+| Subtraction | `2 - 2` | `20` |
+| Multiplication | `2 * 2` | `30` |
+| Division | `2 / 2` | `30` |
+| Power | `2 ^ 2` | `80` |
+| Unary Minus & Plus (Sign Operators) | `+2 - (-2)` | `60` |
+| Modulo (remainder of division) | `2 % 2` | `30` |
 
 
 ## Math Functions:
 
-| Name | Function |
-|------|----------|
-| Absolute value | `abs` |
-| Arc cosine | `acos` |
-| Arc sine | `asin` |
-| Arc tangent | `atan` |
-| Cubic root | `cbrt` |
-| Nearest upper integer | `ceil` |
-| Cosine | `cos` |
-| Hyperbolic cosine | `cosh` |
-| Euler's number raised to the power (e^x) | `exp` |
-| Nearest lower integer | `floor` |
-| Logarithmus naturalis (base e) | `log` |
-| Logarithm (base 10) | `log10` |
-| Logarithm (base 2) | `log2` |
-| Sine | `sin` |
-| Hyperbolic sine | `sinh` |
-| Square root | `sqrt` |
-| Tangent | `tan` |
-| Hyperbolic tangent | `tanh` |
-| Signum function | `signum` |
+| Name | Function | Description |
+|:-----|:--------:|:------------|
+| Sine | `sin(x)` |  |
+| Cosine | `cos(x)` |  |
+| Tangent | `tan(x)` |  |
+| Cotangent | `cot(x)` | `1 / tan(x)` |
+| Natural logarithm (base e) | `log(x)` |  |
+| Logarithm (base 2) | `log2(x)` |  |
+| Logarithm (base 10) | `log10(x)` |  |
+| Logarithm of `x + 1` | `log1p(x)` |  |
+| Absolute value | `abs(x)` |  |
+| Arc cosine | `acos(x)` |  |
+| Arc sine | `asin(x)` |  |
+| Arc tangent | `atan(x)` |  |
+| Cubic root | `cbrt(x)` |  |
+| Nearest lower integer | `floor(x)` |  |
+| Hyperbolic sine | `sinh(x)` |  |
+| Square root | `sqrt(x)` |  |
+| Hyperbolic tangent | `tanh(x)` |  |
+| Hyperbolic cosine | `cosh(x)` |  |
+| Nearest upper integer | `ceil(x)` |  |
+| Power (`x ^ y`) | `pow(x, y)` |  |
+| `e` powered | `exp(x)` | Euler's number raised to the power (`e ^ x`) |
+| Signum | `signum(x)` | Returns `-1`, `0`, or `1` as the value of `x` is negative, zero, or positive. |
+| Cosecant | `csc(x)` | `1 / sin(x)` |
+| Secant | `sec(x)` | `1 / cos(x)` |
+| Hyperbolic cosecant | `csch(x)` | `1 / sinh(x)` |
+| Hyperbolic secant | `sech(x)` | `1 / cosh(x)` |
+| Hyperbolic cotangent | `coth(x)` | `cosh(x) / sinh(x)` |
+| Arbitrary base logarithm | `logb(value, base)` | `log(value) / log(base)` |
+| Radian conversion | `toradian(x)` |  |
+| Degree conversion | `todegree(x)` |  |
 
 
 ## Extra Functions:
 
 | Function | Description |
-|----------|-------------|
-| `rand(x,y)` | Generate a random number from x to y. |
-| `prob(p,x,y)` | A random (p%) chance to return x, else return y. |
-| `min(x,y)` | Return the minimum of x or y. |
-| `max(x,y)` | Return the maximum of x or y. |
-| `select(v,x,y,z)` | If `v < 0`, return x, if `v = 0` return y, if `v > 0` return z. |
+|:--------:|:------------|
+| `rand(x, y)` | Generate a random number from x to y. |
+| `prob(p, x, y)` | A random (p%) chance to return x, else return y. |
+| `min(x, y)` | Return the minimum of x or y. |
+| `max(x, y)` | Return the maximum of x or y. |
+| `select(v, x, y, z)` | If `v < 0`, return x, if `v = 0` return y, if `v > 0` return z. |
 
 
 
