@@ -83,6 +83,15 @@ Function expression evaluates into one numeric output. They support [placeholder
 An additional `power` [placeholder](#placeholders) is possible to use in these expressions, which refers to spell power (e.g. `damage: "4 * power"`).
 
 
+## Constants:
+
+| Name | Constant |
+|:----:|:--------:|
+| PI | `pi` or `π` |
+| E | `e` |
+| Golden Ratio | `φ` |
+
+
 ## Operators:
 
 | Name | Example | Precedence |
