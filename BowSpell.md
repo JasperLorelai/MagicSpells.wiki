@@ -38,15 +38,15 @@ A spell that fires when a player shoots a bow or crossbow. Options exist for cas
 | `spell-on-hit-entity` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits an entity. | String |  | `false` |
 | `spell-on-hit-ground` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits a block. | String |  | `false` |
 | `spell-on-hit-entity-location` | [Sub-spell](Spell-chaining#sub-spells) cast when the arrow associated with the bow spell hits an entity, firing at the location the arrow hits the entity. For example, if the arrow hits the head of a zombie, the spell provided will be cast at the zombie's head. Must be a targeted spell that can hit the ground. | String |  | `false` |
-| `bindable` | Whether the bow spell can be bound to an item. | Boolean | `false` | `false` |
+| `bindable` | Defines whether the bow spell can be bound to an item. | Boolean | `false` | `false` |
 | `require-bind` | Requires bow spell to be bound to be cast. | Boolean | `false` | `false` |
-| `cancel-shot` | Cancels the bow's arrow shot if the bow spell successfully casts. | Boolean | `true` | `true` |
-| `deny-offhand` | If `true`, the bow spell will not be cast if the arrow is being shot from a bow in the offhand. | Boolean | `false` | `true` |
+| `cancel-shot` | Cancels the bow's arrow shot if the bow spell is successfully cast. | Boolean | `true` | `true` |
+| `deny-offhand` | If `true`, the bow spell will not be cast if the arrow is shot from a bow in the offhand. | Boolean | `false` | `true` |
 | `remove-arrow` | Removes the arrow associated with a bow spell after casting spells from hitting the ground or an entity. | Boolean | `false` | `true` |
 | `use-bow-force` | Uses the bow's force when shot as the power for the spells being cast. 0 force translates to 0 power; 1 force translates to 1 power. Spells by default have 1 power. | Boolean | `true` | `true` |
 | `cancel-shot-on-fail` | When `true`, if the bow spell fails to cast, the bow's arrow shot is cancelled. | Boolean | `true` | `true` |
-| `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0 to 1 | Boolean | `0` | `true` |
-| `maximum-force` | Maximum force (how far the bow is pulled back) for the bow spell to trigger. Ranges from 0 to 1 | Boolean | `1` | `true` |
+| `minimum-force` | Minimum force (how far the bow is pulled back) for the bow spell to trigger, in the interval `[0, 1]`. | Float | `0` | `true` |
+| `maximum-force` | Maximum force (how far the bow is pulled back) for the bow spell to trigger, in the interval `[0, 1]`. | Float | **Before 4.0 Beta 17:** `1`<br><br>**Since 4.0 Beta 17:** `0` | `true` |
 
 
 
