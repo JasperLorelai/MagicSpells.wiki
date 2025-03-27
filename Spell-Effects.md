@@ -23,6 +23,22 @@ spell:
 
 The map keys `1` and `2` are the names of the effects. The name of the effect does not matter. You could use them to describe the effect - you could rename `2` to `Particles` if you want. It's just important you don't have two same map keys in a map.
 
+**Since 4.0 Beta 17:** You don't need to map effects to keys, but `effects` may be a list of effect configuration sections:
+```yml
+spell:
+    spell-class: ".targeted.DummySpell"
+    effects:
+      - position: target
+        effect: lightning
+      - position: caster
+        effect: particles
+        particle-name: end_rod
+        horiz-spread: .5
+        vert-spread: .5
+        speed: .1
+        count: 10
+```
+
 
 
 # Configuration:
