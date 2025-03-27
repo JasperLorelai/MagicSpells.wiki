@@ -1,11 +1,12 @@
+
 > [!NOTE]
 > `4.0 Beta 17` has been tested on `1.21.4`.
 
 <!--
-  Please don't use relative links to the wiki page, so the markdown is valid in Releases.
+  Please don't use relative links to the wiki page so the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4f27f4b...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/680f633...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/332bf24...main
 -->
 
 
@@ -13,6 +14,14 @@
 ## Changes:
 
 - The `invert` and `pass-power` subspell cast arguments now support expressions.
+- Item [Entity Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Data) options, such as entity equipment and the `item_display`'s `item`, now support [string expressions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#string) and the [vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack).
+- Due to a [Paper bug](https://github.com/PaperMC/Paper/issues/10640) which causes maximum bow force not to be restrained in the `[0, 1]` interval, the default for the `BowSpell` option `maximum-force` has been changed from `1` to `0` so that it's not checked by default.
+- Spell `effects` may now be a list of configuration sections rather than being mapped to a name.
+  ```yml
+  effects:
+    - position: target
+      effect: lightning
+  ```
 
 
 
@@ -29,3 +38,4 @@
 - Fixed an issue with `AreaEffectSpell` not shuffling collected targets.
 - Fixed an issue where boolean expressions used `false` for invalid values, instead of the supplied default value.
 - Fixed an issue with `ResistSpell` not properly checking `damage-types`.
+- Fixed an issue with the `ParticleCloudSpell` spawning in a cloud with a visible empty name tag even if `custom-name` was left empty.
