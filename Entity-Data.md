@@ -113,7 +113,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 ## Equipment Config:
 
-[[Magic Item String]] options:
+Items defined in the [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [[Magic Item String]] (supports [string expressions](Expression#string)):
 - `main-hand`
 - `off-hand`
 - `helmet`
@@ -593,7 +593,7 @@ Either in:
 
 | Option | Description |
 |--------|-------------|
-| `item` | [[Magic Item String]] - doesn't support expressions |
+| `item` | [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [[Magic Item String]] (supports [string expressions](Expression#string)) |
 | `item-display-transform` | [Item Display Transform](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html) |
 </details>
 
