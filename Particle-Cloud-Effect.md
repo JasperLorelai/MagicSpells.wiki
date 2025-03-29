@@ -36,5 +36,4 @@ cloud:
             effect: particlecloud
             duration: 200
             radius-per-tick: 0.1
-            y-offset: 8
 ```
