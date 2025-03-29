@@ -36,6 +36,9 @@ This effect creates a large explosion.
 # Example:
 
 ```yml
+** CURRENTLY DOES NOT WORK, HERE IS THE RESPONSE FROM DISCORD : 
+ ```skip using the ExplodeEffect. It doesn't seem to be doing anything too special, though. By default, it just plays 25 particles of poof and explosion_emmiter, as well as plays that sound. You can just recreate that with 2 simple MagicSpells particles effects and a sound effect.```
+
 ExplodeExample:
     spell-class: ".instant.DummySpell"
     effects:
