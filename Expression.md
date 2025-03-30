@@ -129,7 +129,8 @@ An additional `power` [placeholder](#placeholders) is possible to use in these e
 | Hyperbolic cosine | `cosh(x)` |  |
 | Nearest upper integer | `ceil(x)` |  |
 | Power (`x ^ y`) | `pow(x, y)` |  |
-| `e` powered | `exp(x)` | Euler's number raised to the power (`e ^ x`) |
+| `e^x` | `exp(x)` |  |
+| `e^x - 1` | `expm1(x)` |  |
 | Signum | `signum(x)` | Returns `-1`, `0`, or `1` as the value of `x` is negative, zero, or positive. |
 | Cosecant | `csc(x)` | `1 / sin(x)` |
 | Secant | `sec(x)` | `1 / cos(x)` |
