@@ -33,7 +33,7 @@ GlowSpell's `color` option relies on scoreboard teams to change the target's glo
 - Disable player collisions.
 - Allow viewing the "ghosts" of invisible players.
 
-Such issues can generally be fixed by adjusting the options present in the `glow-spell-scoreboard-teams` section of `general.yml`.
+Such issues can generally be fixed by adjusting [the options present in the `glow-spell-scoreboard-teams` section of `general.yml`](General-Configuration#glow-spell-scoreboard-teams).
 
 
 ## Lib's Disguises
