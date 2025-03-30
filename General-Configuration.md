@@ -70,6 +70,15 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `enable-magic-xp` | Defines if the MagicXP system should be enabled. | Boolean | `false` |
 | `enable-dance-casting` | Defines if dance casting should be enabled. | Boolean | `true` |
 | `enable-logging` | Defines if the MagicSpells logger should be enabled - the logger writes to log files in the root directory. | Boolean | `false` |
+| `glow-spell-scoreboard-teams` | **Since 4.0 Beta 17.** A configuration section to configure some [`GlowSpell`](GlowSpell) compatibility behaviour. | [Glow Spell Scoreboard Teams](#glow-spell-scoreboard-teams) Section |  |
+
+## Glow Spell Scoreboard Teams:
+
+| Option | Description | Type | Default |
+|:-------|:------------|:----:|:-------:|
+| `see-friendly-invisibles` |  | Boolean | `false` |
+| `name-tag-visibility` | May be `always`, `never`, `hideForOtherTeams`, or `hideForOwnTeam`. | String | `always` |
+| `collision-rule` | May be `always`, `never`, `pushOtherTeams`, or `pushOwnTeam`. | String | `always` |
 
 
 ## Cast Item Configuration:
