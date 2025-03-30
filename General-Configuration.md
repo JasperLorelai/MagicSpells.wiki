@@ -69,10 +69,11 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `hide-magic-item-tooltips` | Whether to hide the tooltips of magic items. | Boolean | `false` |
 | `enable-magic-xp` | Defines if the MagicXP system should be enabled. | Boolean | `false` |
 | `enable-dance-casting` | Defines if dance casting should be enabled. | Boolean | `true` |
-| `enable-logging` | Defines if the MagicSpells logger should be enabled - the logger writes to log files in the root directory. | Boolean | `false` |
-| `glow-spell-scoreboard-teams` | **Since 4.0 Beta 17.** A configuration section to configure some [`GlowSpell`](GlowSpell) compatibility behaviour. | [Glow Spell Scoreboard Teams](#glow-spell-scoreboard-teams) Section |  |
+
 
 ## Glow Spell Scoreboard Teams:
+
+The options below must be under a `glow-spell-scoreboard-teams` section. They are [general scoreboard team options](https://minecraft.wiki/w/Scoreboard#Teams) that can affect client behaviour and apply to the scoreboard teams created by the [`GlowSpell`](GlowSpell).
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
