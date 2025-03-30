@@ -102,7 +102,7 @@
 > The following spells extend from the [[Instant Spell]] (which contains targeting options).
 
 ## External:
-* Deprecated [`GlowSpell`](DeprecatedGlowSpell)
+* [Old `GlowSpell`](DeprecatedGlowSpell) (Deprecated **since 4.0 Beta 17**)
 * [`PlaceholderAPIDataSpell`](PlaceholderAPIDataSpell)
 
 
@@ -142,6 +142,7 @@
 * [`ForcetossSpell`](ForcetossSpell)
 * [`GeyserSpell`](GeyserSpell)
 * [`GlideSpell`](GlideSpell)
+* [`GlowSpell`](GlowSpell)
 * [`GripSpell`](GripSpell)
 * [`HealSpell`](HealSpell)
 * [`HoldRightSpell`](HoldRightSpell)
