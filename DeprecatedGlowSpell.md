@@ -5,7 +5,7 @@ spell-class: ".targeted.ext.GlowSpell"
 ```
 
 > [!WARNING]
-> We have reports of the spell not working since `1.20.4`, but it likely broke in earlier `1.20.x` versions. This is because **XGlow** has been abandoned. To replace it, we are working on an alternative version of the spell which won't use **XGlow**, but internal code. Note that this will likely mean that we will transition the `spell-class` to `.targeted.GlowSpell`.
+> The spell has stopped working since early `1.20.x` versions because **XGlow** has been abandoned. This spell has been deprecated **since 4.0 Beta 17**, and as an alternative we have added a [`GlowSpell`](GlowSpell) that relies on our own glow code.
 
 
 # [`targeting` cast argument values](Cast-arguments#targeting):
@@ -32,7 +32,7 @@ spell-class: ".targeted.ext.GlowSpell"
 |:-------|:------------|:----:|:-------:|
 | `duration` | Duration specified in ticks before the glow expires. Set to 0 to define an infinite duration. | Integer | `0` |
 | `power-affects-duration` | **Since 4.0 Beta 13.** | Boolean | `true` |
-| `color` | Determines the [color of the glow](https://jasperlorelai.eu/paperdocs/-/org/bukkit/ChatColor.html) (ignore **Depricated** flags). | String | `"white"` |
+| `color` | Determines the [color of the glow](https://jasperlorelai.eu/paperdocs/-/org/bukkit/ChatColor.html) (ignore **Deprecated** flags). | String | `"white"` |
 
 
 
