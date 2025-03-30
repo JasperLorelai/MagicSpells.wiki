@@ -31,19 +31,19 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 | `custom-name` | Name that displays above the cloud. | [Rich Text](Expression#rich-text) |  | `true` |
 | **Before 4.0 Beta 13**: `particle-name`<br>**Since 4.0 Beta 13**: `particle` | [Particle](Registry#particle) used to make the cloud. | String | `"explosion_normal"` | `true` |
 | `material` | [Block Data](Other-Data-Types#block-data) for particles that use it. | String |  | `true` |
-| `size` | Redstone size. | Float | `1` | `true` |
-| `dust-color` | Redstone color. | [Color](Other-Data-Types#color) | `"#FF0000"` | `true` |
-| `color` | Potion color. | Integer - hex color | `0xFF0000` | `true` |
-| `wait-time-ticks` | Wait time ticks. | Integer | `10` | `true` |
-| `duration-ticks` | Duration ticks. | Integer | `60` | `true` |
-| `duration-ticks-on-use` | Duration ticks on use. | Integer | `0` | `true` |
-| `reapplication-delay-ticks` | Reapplication delay ticks. | Integer | `60` | `true` |
-| `radius` | Radius of the cloud. | Float | `5` | `true` |
-| `radius-on-use` | Radius on use. | Float | `0` | `true` |
-| `radius-per-tick` | Radius per tick. | Float | `0` | `true` |
-| `use-gravity` | Should the cloud use gravity? | Boolean | `false` | `true` |
-| `can-target-entities` | Should the cloud target entities? | Boolean | `true` | `true` |
-| `can-target-location` | Should the cloud target location? | Boolean | `true` | `true` |
+| `size` | Defines the `dust` particle color. | Float | `1` | `true` |
+| `dust-color` | Defines the `dust` particle color. | [Color](Other-Data-Types#color) | `"#FF0000"` | `true` |
+| `color` | Defines the `entity_effect` particle color. | Integer - hex color | `0xFF0000` | `true` |
+| `wait-time-ticks` | Defines the wait time before the cloud is applied. During this time, the particles only spawn at the center of the cloud. | Integer | `10` | `true` |
+| `duration-ticks` | Defines the maximum cloud age after `wait-time-ticks`. | Integer | `60` | `true` |
+| `duration-ticks-on-use` | Defines the number of ticks the duration of the cloud is reduced when the potion effects are applied. | Integer | `0` | `true` |
+| `reapplication-delay-ticks` | Defines the number of ticks before applying the potion effects. | Integer | `60` | `true` |
+| `radius` | Defines the radius of the cloud. | Float | `5` | `true` |
+| `radius-on-use` | Defines the amount the radius changes upon applying the effect. Normally negative. | Float | `0` | `true` |
+| `radius-per-tick` | Defines the amount the radius changes per tick. Normally negative. | Float | `0` | `true` |
+| `use-gravity` | Defines whether the cloud should respect gravity. | Boolean | `false` | `true` |
+| `can-target-entities` | Defines whether this spell, when cast directly, should only spawn on a targeted entity. This is checked before `can-target-location`. | Boolean | `true` | `true` |
+| `can-target-location` | Defines whether this spell, when cast directly, should only spawn on a targeted location. This is checked after `can-target-entities˙. | Boolean | `true` | `true` |
 | `potion-effects` | String list of potion effects, each following the format: `potion duration amplifier ambient particles icon`.<br>- `potion`: [potion type](Registry#potion-effect-type)<br>- `duration`: integer defining server tick duration<br>- `amplifier`: integer<br>- `ambient`: boolean<br>- `particles`: boolean<br>- `icon`: boolean | String List |  | `false` |
 
 
