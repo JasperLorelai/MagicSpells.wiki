@@ -75,6 +75,7 @@
   - `health` (Double)
   - `attribute-modifiers` ([Attributes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Attributes))
 - Added the `pass-args` subspell cast argument. With `pass-args=true`, arguments from the parent spell cast are used for the subspell cast, instead of the value of the `args` subspell cast argument.
+- Added the [`.targeted.GlowSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlowSpell) as a replacement to the now deprecated [`.targeted.ext.GlowSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DeprecatedGlowSpell).
 
 
 
