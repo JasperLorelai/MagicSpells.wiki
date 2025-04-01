@@ -43,6 +43,7 @@ A targeted spell - replaces the targeted block.
 | `resolve-duration-per-block` | **Since 4.0 Beta 13.** Defines expression evaluation behaviour. | Boolean | `false` | `true` |
 | `point-blank` | Should it target blocks at the caster's location? | Boolean | `false` | `true` |
 | `check-plugins` | Let plugins recognise the modification of this block by the player. | Boolean | `true` | `true` |
+| `apply-physics` | **Since 4.0 Beta 17.** Defines whether to make the summoned block use normal physics. (Sand and gravel would fall, sugar cane would require sand/grass and water, etc.) | Boolean | `true` | `true` |
 | `replace-random` | Should it replace blocks with random blocks from replace-with? | Boolean | `true` | `true` |
 | `power-affects-radius` | Should spell power affect radius? | Boolean | `false` | `true` |
 | `replace-blocks` | List of [blocks](Other-Data-Types#block-data) which can be replaced by other blocks. List `all` to allow all blocks. | String List |  | `false` |
