@@ -11,6 +11,7 @@
 
 - The default value for the [`DrainlifeSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DrainlifeSpell) options `take-type` & `give-type` has been changed from [the deprecated `health` type](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddrainlifespell-health-drain-type) to `health_points`. `health` and its related spell options `damage-type` and `ignore-armor`, which depend on [Bukkit Damage Causes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#bukkit-damage-causes), should be replaced with the new `drain-damage-type` option.
 - Passive spells configured with `helper-spell: true` will now trigger for any player.
+- The `ParticleCloudSpell` option `potion-effects` now relies on the common [Potion Effects List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-List) format, which causes a minor breaking change in the string variant of the format (`<potion> <duration> <amplifier> <ambient> <particles> <icon>`), where `ambient` now refers toggles `hidden`, and `particles` now toggles `ambient`.
 
 
 
@@ -73,9 +74,15 @@
 - Added the `real-time-duration` option to buff spells. Defaults to `false`. When `true`, duration is tracked using real time, instead of ticks. As such, lag will not impact the duration of the buff spell.
 - Added options to **Entity Data**:
   - `health` (Double)
-  - `attribute-modifiers` ([Attributes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Attributes))
+  - [`attribute-modifiers`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Attributes)
+  - [`potion-effects`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-List)
 - Added the `pass-args` subspell cast argument. With `pass-args=true`, arguments from the parent spell cast are used for the subspell cast, instead of the value of the `args` subspell cast argument.
 - Added the [`.targeted.GlowSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlowSpell) as a replacement to the now deprecated [`.targeted.ext.GlowSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DeprecatedGlowSpell).
+- Added options `ParticleCloudSpell` to configure particles:
+  - `dust_color_transition` - `color`, `to-color` and `size` options under a `dust-transition` section
+  - `entity_effect` - `argb-color` option
+- Added `apply-physics` to `ReplaceSpell`, a boolean option, defaulting to `true`.
+- Added `wait-time` (Integer, defaults to `0`) to `particlecloud` spell effect. This overrides the default behaviour where the radius is ignored for 20 ticks and particles only spawn at the center of the cloud.
 
 
 
@@ -106,3 +113,5 @@
 - Fixed an issue with `AreaEffectSpell` not shuffling collected targets.
 - Fixed an issue where boolean expressions used `false` for invalid values, instead of the supplied default value.
 - Fixed an issue with the `ParticleCloudSpell` spawning in a cloud with a visible empty name tag even if `custom-name` was left empty.
+- Fixed an issue with the `particlecloud` spell effect not playing correctly when played on an entity rather than a location.
+- Fixed an issue with the color of the `entity_effect` particle in the `ParticleCloudSpell` being overridden by the `potion-effects` color.
