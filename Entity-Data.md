@@ -109,6 +109,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 | Option | Description |
 |--------|-------------|
 | `ai` | Boolean |
+| `potion-effects` | [[Potion Effect List]] |
 | `equipment` | [Equipment Config](#equipment-config) |
 
 ## Equipment Config:
