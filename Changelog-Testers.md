@@ -6,8 +6,14 @@
   Please don't use relative links to the wiki page so the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4f27f4b...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/590ec57...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/c4eb9eb...main
 -->
+
+
+
+## Breaking Changes:
+
+- The `ParticleCloudSpell` option `potion-effects` now relies on the common [Potion Effects List](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-List) format, which causes a minor breaking change in the string variant of the format (`<potion> <duration> <amplifier> <ambient> <particles> <icon>`), where `ambient` now refers toggles `hidden`, and `particles` now toggles `ambient`.
 
 
 
@@ -22,6 +28,8 @@
     - position: target
       effect: lightning
   ```
+- The `particlecloud` spell effect can now utilise the `argb-color` option to color the `entity_effect` particle.
+- Restored the `particle-name` option to `ParticleCloudSpell` as an alias to the `particle` option, as it was unintentionally renamed in `4.0 Beta 13`.
 
 
 
@@ -31,6 +39,12 @@
 - Added `attribute-modifiers` ([Attributes](https://github.com/TheComputerGeek2/MagicSpells/wiki/Attributes)) option to Entity Data.
 - Added the `pass-args` subspell cast argument. With `pass-args=true`, arguments from the parent spell cast are used for the subspell cast, instead of the value of the `args` subspell cast argument.
 - Added the [`.targeted.GlowSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/GlowSpell) as a replacement to the now deprecated [`.targeted.ext.GlowSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DeprecatedGlowSpell).
+- Added [`potion-effects`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Potion-Effect-List) to Entity Data.
+- Added options `ParticleCloudSpell` to configure particles:
+  - `dust_color_transition` - `color`, `to-color` and `size` options under a `dust-transition` section
+  - `entity_effect` - `argb-color` option
+- Added `apply-physics` to `ReplaceSpell`, a boolean option, defaulting to `true`.
+- Added `wait-time` (Integer, defaults to `0`) to `particlecloud` spell effect. This overrides the default behaviour where the radius is ignored for 20 ticks and particles only spawn at the center of the cloud.
 
 
 
@@ -40,3 +54,5 @@
 - Fixed an issue where boolean expressions used `false` for invalid values, instead of the supplied default value.
 - Fixed an issue with `ResistSpell` not properly checking `damage-types`.
 - Fixed an issue with the `ParticleCloudSpell` spawning in a cloud with a visible empty name tag even if `custom-name` was left empty.
+- Fixed an issue with the `particlecloud` spell effect not playing correctly when played on an entity rather than a location.
+- Fixed an issue with the color of the `entity_effect` particle in the `ParticleCloudSpell` being overridden by the `potion-effects` color.
