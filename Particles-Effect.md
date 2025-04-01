@@ -87,7 +87,7 @@ Some particles have motion. You apply it by having:
 
 ## Particle-specific options:
 
-### `redstone`:
+### `DustOptions`:
 
 | Option | Type | Default |
 |:-------|:----:|:-------:|
@@ -95,21 +95,7 @@ Some particles have motion. You apply it by having:
 | `size` | Integer | `1` |
 
 
-### `item_crack`:
-
-| Option | Type |
-|:-------|:----:|
-| `material` | [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) |
-
-
-### `block_crack`, `falling_dust`, and `block_marker`:
-
-| Option | Type |
-|:-------|:----:|
-| `material` | [Block Data](Other-Data-Types#block-data) |
-
-
-### `dust_color_transition`:
+### `DustTransition`:
 
 | Option | Type | Default |
 |:-------|:----:|:-------:|
@@ -118,7 +104,21 @@ Some particles have motion. You apply it by having:
 | `size` | Integer | `1` |
 
 
-### `vibration`:
+### `ItemStack`:
+
+| Option | Type |
+|:-------|:----:|
+| `material` | [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) |
+
+
+### `BlockData`:
+
+| Option | Type |
+|:-------|:----:|
+| `material` | [Block Data](Other-Data-Types#block-data) |
+
+
+### `Vibration`:
 
 | Option | Type | Default |
 |:-------|:----:|:-------:|
@@ -130,28 +130,28 @@ Some particles have motion. You apply it by having:
 | `arrival-time` | Integer | `-1` |
 
 
-### `sculk_charge`:
+### `Float`:
 
 | Option | Type | Default |
 |:-------|:----:|:-------:|
 | `sculk-charge-rotation` | Float | `0` |
 
 
-### `shriek`:
+### `Integer`:
 
 | Option | Type | Default |
 |:-------|:----:|:-------:|
 | `shriek-delay` | Integer | `0` |
 
 
-### `entity_effect`:
+### `Color`:
 
 | Option | Type |
 |:-------|:----:|
 | `argb-color` | [ARGB color](Other-Data-Types#argb-color) |
 
 
-### `trial`:
+### `Trial`:
 
 > [!NOTE]
 > Since 4.0 Beta 17.
