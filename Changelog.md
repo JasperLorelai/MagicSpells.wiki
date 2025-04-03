@@ -115,3 +115,4 @@
 - Fixed an issue with the `ParticleCloudSpell` spawning in a cloud with a visible empty name tag even if `custom-name` was left empty.
 - Fixed an issue with the `particlecloud` spell effect not playing correctly when played on an entity rather than a location.
 - Fixed an issue with the color of the `entity_effect` particle in the `ParticleCloudSpell` being overridden by the `potion-effects` color.
+- Fixed an issue with MagicSpells registering permissions, where they are now bulk-registered instead of individually, causing multiple recalculations. It also only added permissions on initial load, meaning that permission defaults would remain the same (e.g. `ops-have/ignore-...` options in `general.yml`). You should notice a significant reduction in the time taken for new spells to be loaded, whether on startup or later.
