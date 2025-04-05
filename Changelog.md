@@ -83,6 +83,7 @@
   - `entity_effect` - `argb-color` option
 - Added `apply-physics` to `ReplaceSpell`, a boolean option, defaulting to `true`.
 - Added `wait-time` (Integer, defaults to `0`) to `particlecloud` spell effect. This overrides the default behaviour where the radius is ignored for 20 ticks and particles only spawn at the center of the cloud.
+- Added `str-cant-cast-by-command` to `general.yml`. This lets you configure the existing message sent by `/ms cast self` (`/c`) when the spell is configured with `can-cast-by-command: false`.
 
 
 
