@@ -56,7 +56,7 @@ sphere:
 | `subEffect` | Sub-effect played at the position of particles of the current effect. You can set `particleCount` to `-1` to disable them. Note that this effect uses `subEffectClass` instead of `class`. Sub-effects may have their own sub-effects. | Configuration Section containing an [[Effectlib Effect]] |  |
 | `subEffectClass` | Same as `class`. Used when defining a `subEffect`. | String |  |
 | `colors` | String list of [colors](#color) separated by `,`. A random one is chosen. | String |  |
-| `toColor` | The [color](#color) for a redstone particle to transition to. | String | `000000` |
+| `toColor` | The [color](#color) for a `dust_color_transition` particle to transition to. | String | `000000` |
 | `toColors` | String list of [colors](#color) separated by `,`. A random one is selected. | String |  |
 | `shriekDelay` | Used only by the `shriek` particle. | Integer |  |
 | `sculkChargeRotation` | Used only by the `sculk_charge` particle. | Float |  |
