@@ -1,4 +1,4 @@
-The section covers all base (general) spell options. For individual spell options visit the [[Spell List]]. Links to specific spell types: [[Instant spell]] & [[Buff spell]].
+The section covers all base (general) spell options. For individual spell options, visit the [[Spell List]].
 
 
 
@@ -44,13 +44,15 @@ Inside the `defaults.yml` file you can override the hardcoded spell default opti
 - [Cast Time Options](#cast-time-options)
 - [Other Message Options](#other-message-options)
 
+Note that these are general spell options. Some spells extend from [[Instant spell]] or even [[Buff spell]] options (e.g. they have `can-cast-by-command`, while spells like `PassiveSpell` do not).
+
 
 ---
 ## Common Options:
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `spell-class` | Aside from these general options every class has its options - you can find them along with their class name in the [[Spell List]]. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisivin.spells` may be omitted. | String |  | `false` |
+| `spell-class` | Aside from these general options, every class has its options - you can find them along with their class name in the [[Spell List]]. The spell class is the Java class' fully qualified class name - if the class is from MS, then `com.nisivin.spells` may be omitted. | String |  | `false` |
 | `name` | String that gets displayed as a spell name when scrolling through a spell list. We call it the external spell name because when listing a spell with this option as a sub-spell, you wouldn't use this name, but the internal spell name. It supports color codes, but when trying to cast the spell using the cast command, you have to specify the spell in quotations, without color codes. | String |  | `false` |
 | `helper-spell` | This option is documented [here](Spell-chaining#helper-spells). | Boolean | `false` | `false` |
 | `always-granted` | If enabled, all players will be taught this spell. For more about permissions check [this page](Permissions) of our wiki. | Boolean | `false` | `false` |
