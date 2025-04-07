@@ -57,7 +57,7 @@ Note that these are general spell options. Some spells extend from [[Instant spe
 | `helper-spell` | This option is documented [here](Spell-chaining#helper-spells). | Boolean | `false` | `false` |
 | `always-granted` | If enabled, all players will be taught this spell. For more about permissions check [this page](Permissions) of our wiki. | Boolean | `false` | `false` |
 | `permission-name` | It defaults to the internal spell name, but it can be changed to any string. Multiple spells can have the same `permission-name`. For more about permissions visit [this page](Permissions). | String | Spell name | `false` |
-| `incantations` | A list of strings that would cast the spell when sent in chat by a player. | String List |  | `false` |
+| `incantations` | A list of strings that would cast the spell when sent in chat by a player. They may even be prepended with `/` to act as fake commands. There's a special syntax where if you list an incantation as `one_word *` then in chat type `one_word arg1 arg2 arg...`, the spell with that incantation will be cast with those spell cast `args` strings, which can be referenced by the [`%arg` placeholder](Expression#placeholders) in options that support **expressions**. | String List |  | `false` |
 | `description` | A string that would be sent to chat when using the Help spell. | String |  | `false` |
 | `broadcast-range` | Distance that spells messages are broadcast from the casting player to other players nearby. This option overwrites the default range specified in your `general.yml` file. | Integer | Defined in `general.yml` | `true` |
 | `effects` | Configuration section for [[Spell Effects]]. | Config section |  | `false` |
