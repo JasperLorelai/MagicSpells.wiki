@@ -14,9 +14,10 @@ This effect only works on the `projectile` effect position. The effect spawns an
 
 # Configuration:
 
+You must specify an `armorstand` configuration section holding [[Entity Data]], which can include the options below.
+
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `armorstand` | A configuration section holding [[Entity Data]]. | Section |  |
 | `gravity` |  | Boolean | `false` |
 | `custom-name` |  | [Rich Text](Expression#rich-text) |  |
 | `custom-name-visible` |  | Boolean | `false` |
