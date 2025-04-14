@@ -1,6 +1,6 @@
 
 > [!NOTE]
-> `4.0 Beta 17` has been tested on `1.21.4`.
+> `4.0 Beta 17` only supports `1.21.4`.
 
 <!--
   Please don't use relative links to the wiki page so the markdown is valid in Releases.
