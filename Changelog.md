@@ -84,6 +84,7 @@
 - Added `apply-physics` to `ReplaceSpell`, a boolean option, defaulting to `true`.
 - Added `wait-time` (Integer, defaults to `0`) to `particlecloud` spell effect. This overrides the default behaviour where the radius is ignored for 20 ticks and particles only spawn at the center of the cloud.
 - Added `str-cant-cast-by-command` to `general.yml`. This lets you configure the existing message sent by `/ms cast self` (`/c`) when the spell is configured with `can-cast-by-command: false`.
+- Spells with `helper-spell: true` now allow for any player to use their configured `incantations`.
 
 
 
@@ -117,3 +118,5 @@
 - Fixed an issue with the `particlecloud` spell effect not playing correctly when played on an entity rather than a location.
 - Fixed an issue with the color of the `entity_effect` particle in the `ParticleCloudSpell` being overridden by the `potion-effects` color.
 - Fixed an issue with MagicSpells registering permissions, where they are now bulk-registered instead of individually, causing multiple recalculations. It also only added permissions on initial load, meaning that permission defaults would remain the same (e.g. `ops-have/ignore-...` options in `general.yml`). You should notice a significant reduction in the time taken for new spells to be loaded, whether on startup or later.
+- Fixed an issue with `ProjectileSpell` that prevented effects in the `caster` and `target` effect positions from playing properly.
+- Fixed an issue with the `hitarrow` and `missarrow` passive triggers that caused them to check the currently held item, instead of the item the arrow was shot with.
