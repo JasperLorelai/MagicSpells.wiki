@@ -35,9 +35,9 @@ Requires [PlaceholderAPI](https://placeholderapi.com/) plugin. When used it will
 |:--------|:------------|:----:|:-------:|:-------------------:|
 | `variable-name` | Variable of playerstring type to save the placeholder value to. | String |  | `true` |
 | `placeholderapi-template` | The placeholder to save to the [`playerstring` variable](Variables#variable-types). This supports bracket placeholders and variable replacement. [List of placeholders]. | String |  | Only the following placeholders: `%var`, `%castervar`, `%targetvar`, and `%playervar`. |
-| `use-target-variables` |  | Boolean | `true` | `true` |
-| `set-target-variable` |  | Boolean | `false` | `true` |
-| `set-target-placeholders` | Target of placeholders. | Boolean | `true` | `true` |
+| `use-target-variables` | If `true` the spell uses the target's variables. If `false` it uses the caster’s variables. | Boolean | `true` | `true` |
+| `set-target-variable` | If `true` the final value gets stored into the variable on the target. Otherwise, if `false` the value is stored on the caster's variable.  | Boolean | `false` | `true` |
+| `set-target-placeholders` | Target of placeholders. If `true` it parses using the target’s placeholders. If `false` it uses the caster's. | Boolean | `true` | `true` |
 
 
 
