@@ -156,7 +156,7 @@ Some particles have motion. You apply it by having:
 > [!NOTE]
 > Since 4.0 Beta 17.
 
-The following options should be under a `trial` section.
+The following options should be under a `trail` section.
 
 | Option | Type | Default |
 |:-------|:----:|:-------:|
