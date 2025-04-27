@@ -151,7 +151,7 @@ Some particles have motion. You apply it by having:
 | `argb-color` | [ARGB color](Other-Data-Types#argb-color) |
 
 
-### `Trial`:
+### `Trail`:
 
 > [!NOTE]
 > Since 4.0 Beta 17.
