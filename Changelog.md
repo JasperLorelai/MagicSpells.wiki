@@ -69,7 +69,7 @@
 - Added support for the `armorstand` effect on the `ProjectileSpell`.
 - Added the [`input`](Passive-Listener-Input) passive trigger.
 - Added the `input` modifier condition.
-- Added the [`trail` section](Particles-Effect#trial) to the `particles` spell effect, for use with `particle-name: trail`.
+- Added the [`trail` section](Particles-Effect#trail) to the `particles` spell effect, for use with `particle-name: trail`.
 - Added the `stop-on-success` option to `TargetedMultiSpell`. Defaults to `false`. Stops subspell processing when a subspell successfully casts.
 - Added the `real-time-duration` option to buff spells. Defaults to `false`. When `true`, duration is tracked using real time, instead of ticks. As such, lag will not impact the duration of the buff spell.
 - Added options to **Entity Data**:
