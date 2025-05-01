@@ -1,5 +1,5 @@
 > [!NOTE]
-> `4.0 Beta 17` has been tested on `1.21.4`.
+> `4.0 Beta 17` has been tested on `1.21.4` and `1.21.5`.
 
 <!--
   https://github.com/TheComputerGeek2/MagicSpells/wiki/Changelog-Testers
@@ -21,8 +21,8 @@
 - Removed `[3, 16]` length limitation on player names in string expressions for the `%playervar` and `%playerpapi` placeholders.
 - Spell `cooldown` now supports [function expressions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#function).
 - `RegrowSpell` can now target `bogged`.
-- `ShearSpell` can now target all [`Shearable`](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Shearable.html). Added `vanilla-sheep-shearing` boolean option for backward compatibility, which defaults to `false`.
-- Some of our features have been deprecated and better alternatives have been added. More information can be found on the linked pages:
+- `ShearSpell` can now target all [`Shearable`](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/Shearable.html). Added `vanilla-sheep-shearing` boolean option for backwards compatibility, which defaults to `false`.
+- Some of our features have been deprecated, and better alternatives have been added. More information can be found on the linked pages:
     - [`InvulernabilitySpell` - `damage-causes`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffinvulnerabilityspell-damage-causes)
     - [`ResistSpell` - `normal-damage-types`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#buffresistspell-normal-damage-types)
     - [`DotSpell` - `damage-type`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Deprecations#targeteddotspell-damage-type)
@@ -120,3 +120,5 @@
 - Fixed an issue with MagicSpells registering permissions, where they are now bulk-registered instead of individually, causing multiple recalculations. It also only added permissions on initial load, meaning that permission defaults would remain the same (e.g. `ops-have/ignore-...` options in `general.yml`). You should notice a significant reduction in the time taken for new spells to be loaded, whether on startup or later.
 - Fixed an issue with `ProjectileSpell` that prevented effects in the `caster` and `target` effect positions from playing properly.
 - Fixed an issue with the `hitarrow` and `missarrow` passive triggers that caused them to check the currently held item, instead of the item the arrow was shot with.
+- Fixed an issue with `intermediate-special-effect-locations` option in `HomingMissileSpell` & `HomingProjectileSpell` always setting the value to `0`.
+- Fixed an issue where the team applied to the non-players could not be identified through `onsameteam` & `onteam` modifier conditions.
