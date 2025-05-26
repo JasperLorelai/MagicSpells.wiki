@@ -15,7 +15,7 @@
 
 # Description:
 
-Passes if the entity is holding, in the offhand slot, the items specified.
+Passes if the entity is holding, in the offhand slot, the item specified.
 
 
 ## [String Format](Modifiers#string-format-condition) Options:
@@ -23,7 +23,7 @@ Passes if the entity is holding, in the offhand slot, the items specified.
 Arguments:
 - `item` - [[Magic Item String]]
 ```yml
-- offhandprecise (item 1),... [modifier action]
+- offhandprecise (item) [modifier action]
 ```
 
 
