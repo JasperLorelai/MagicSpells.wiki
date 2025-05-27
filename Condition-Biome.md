@@ -21,7 +21,7 @@ Passes if the entity is in the biome.
 ## [String Format](Modifiers#string-format-condition) Options:
 
 Arguments:
-- `biome` - [Biome](https://jasperlorelai.eu/paperdocs/-/org/bukkit/block/Biome.html)
+- `biome` - [Biome](https://jasperlorelai.eu/paperdocs/-/org/bukkit/block/Biome.html) or **since 4.0 Beta 17** a [Biome tag](Registry#biome-tags) (starting with `#`).
 ```yml
 - biome (biome 1),... [modifier action]
 ```
