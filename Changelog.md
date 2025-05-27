@@ -6,6 +6,11 @@
 -->
 
 
+## Notes for developers:
+
+As of [#1024](https://github.com/TheComputerGeek2/MagicSpells/pull/1024) `BuffSpell#turnOff` is no longer an abstract method, but it now calls `BuffSpell#turnOff(LivingEntity)` for all entities in a new `BuffSpell#getActiveEntities` method, so you don't have to call it yourself. When implementing Buff spells, please override `BuffSpell#getActiveEntities`, and if you implement `BuffSpell#turnOff` optionally, call `super.turnOff()`.
+
+
 
 ## Breaking Changes:
 
@@ -85,6 +90,7 @@
 - Added `wait-time` (Integer, defaults to `0`) to `particlecloud` spell effect. This overrides the default behaviour where the radius is ignored for 20 ticks and particles only spawn at the center of the cloud.
 - Added `str-cant-cast-by-command` to `general.yml`. This lets you configure the existing message sent by `/ms cast self` (`/c`) when the spell is configured with `can-cast-by-command: false`.
 - Spells with `helper-spell: true` now allow for any player to use their configured `incantations`.
+- Added biome tag support to the `biome˙ modifier condition.
 
 
 
@@ -122,3 +128,4 @@
 - Fixed an issue with the `hitarrow` and `missarrow` passive triggers that caused them to check the currently held item, instead of the item the arrow was shot with.
 - Fixed an issue with `intermediate-special-effect-locations` option in `HomingMissileSpell` & `HomingProjectileSpell` always setting the value to `0`.
 - Fixed an issue where the team applied to the non-players could not be identified through `onsameteam` & `onteam` modifier conditions.
+- Fixed an issue where most buff spells during plugin reload did not run turn off logic properly, such as sending `str-fade` and casting `spell-on-end`.
