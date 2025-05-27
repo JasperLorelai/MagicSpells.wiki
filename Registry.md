@@ -39,6 +39,17 @@ In Vanilla the provided values are [Banner Pattern resource "names"](https://min
 
 
 ---
+## Biome Tags:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla, the provided values are [Biome tags](https://minecraft.wiki/w/Biome_tag_(Java_Edition)).
+
+
+
+---
 ## Block Tags:
 
 | Data-driven |
