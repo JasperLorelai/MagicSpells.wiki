@@ -4,6 +4,9 @@
 effect: swinghand
 ```
 
+> [!WARNING]
+> Introduced in 4.0 Beta 17.
+
 
 
 # Description:
