@@ -91,7 +91,7 @@ As of [#1024](https://github.com/TheComputerGeek2/MagicSpells/pull/1024) `BuffSp
 - Added `str-cant-cast-by-command` to `general.yml`. This lets you configure the existing message sent by `/ms cast self` (`/c`) when the spell is configured with `can-cast-by-command: false`.
 - Spells with `helper-spell: true` now allow for any player to use their configured `incantations`.
 - Added biome tag support to the `biome˙ modifier condition.
-
+- Added the [`swinghand`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Swing-Hand-Effect) spell effect.
 
 
 ## Fixes:
