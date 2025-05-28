@@ -165,6 +165,7 @@ These options extend [Buff position options](#buff-position-specific-options).
 * [`soundpersonal`](Sound-Personal-Effect)
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * [`splash`](Splash-Potion-Effect)
+* [`swinghand`](Swing-Hand-Effect)
 * [`title`](Title-Effect)
 * [`toast`](Toast-Effect)
 * [`effectlib`](Effectlib-Effect)
