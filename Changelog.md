@@ -8,7 +8,7 @@
 
 ## Notes for developers:
 
-As of [#1024](https://github.com/TheComputerGeek2/MagicSpells/pull/1024) `BuffSpell#turnOff` is no longer an abstract method, but it now calls `BuffSpell#turnOff(LivingEntity)` for all entities in a new `BuffSpell#getActiveEntities` method, so you don't have to call it yourself. When implementing Buff spells, please override `BuffSpell#getActiveEntities`, and if you implement `BuffSpell#turnOff` optionally, call `super.turnOff()`.
+As of [#1024](https://github.com/TheComputerGeek2/MagicSpells/pull/1024) `BuffSpell#turnOff` is no longer an abstract method, but it now calls `BuffSpell#turnOff(LivingEntity)` for all entities in a new `BuffSpell#getActiveEntities` method, so you don't have to call it yourself. When implementing Buff spells, please override `BuffSpell#getActiveEntities`, and if you implement `BuffSpell#turnOff`, call `super.turnOff()`.
 
 
 
