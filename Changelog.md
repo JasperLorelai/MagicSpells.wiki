@@ -129,3 +129,5 @@ As of [#1024](https://github.com/TheComputerGeek2/MagicSpells/pull/1024) `BuffSp
 - Fixed an issue with `intermediate-special-effect-locations` option in `HomingMissileSpell` & `HomingProjectileSpell` always setting the value to `0`.
 - Fixed an issue where the team applied to the non-players could not be identified through `onsameteam` & `onteam` modifier conditions.
 - Fixed an issue where most buff spells during plugin reload did not run turn off logic properly, such as sending `str-fade` and casting `spell-on-end`.
+- Since `1.21.2`, attributes were renamed to remove prefixes such as `generic`, `player`, and `zombie`. Since `4.0 Beta 16`, attribute meta variables have been automatically renamed. In this release, we have reintroduced the old meta variables for legacy support.
+- Fixed an old issue where `MenuSpell` and `PlayerMenuSpell` spells with options that open new menu spells automatically close all menus with `stay-open: false` instead of only the initial menu.
