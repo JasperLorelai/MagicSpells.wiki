@@ -6,7 +6,7 @@
   Please don't use relative links to the wiki page so the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4f27f4b...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/e16ccbe...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/4296ac9...main
 -->
 
 
