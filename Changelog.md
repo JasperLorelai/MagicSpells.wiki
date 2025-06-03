@@ -90,7 +90,7 @@ As of [#1024](https://github.com/TheComputerGeek2/MagicSpells/pull/1024) `BuffSp
 - Added `wait-time` (Integer, defaults to `0`) to `particlecloud` spell effect. This overrides the default behaviour where the radius is ignored for 20 ticks and particles only spawn at the center of the cloud.
 - Added `str-cant-cast-by-command` to `general.yml`. This lets you configure the existing message sent by `/ms cast self` (`/c`) when the spell is configured with `can-cast-by-command: false`.
 - Spells with `helper-spell: true` now allow for any player to use their configured `incantations`.
-- Added biome tag support to the `biome˙ modifier condition.
+- Added biome tag support to the `biome` modifier condition.
 - Added the [`swinghand`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Swing-Hand-Effect) spell effect.
 
 
