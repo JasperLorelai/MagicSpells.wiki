@@ -28,8 +28,8 @@
 # Useful Links:
 * [Discord](http://discord.magicspells.dev/)
 * [Plugin Releases](https://github.com/TheComputerGeek2/MagicSpells/releases)
-* [[Dev API]]
-* [JasperLorelai's Soundboard](https://jasperlorelai.eu/soundboard)
-* [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)
 * [Frequently Asked Questions](FAQ)
+* [[Dev API]]
 * [Source Code](https://github.com/TheComputerGeek2/MagicSpells)
+* [JasperLorelai's Soundboard](https://jasperlorelai.eu/soundboard)
+* [Niblexis' Example Library](https://github.com/Niblexis/ms-examples)   ![Deprecated](https://img.shields.io/badge/Deprecated-3003fc)
