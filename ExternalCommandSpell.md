@@ -40,9 +40,9 @@ Spell executes the specified commands. It can be configured to run the commands 
 | `command-to-execute-later` | Works just like `command-to-execute` after `command-delay`. The only placeholders this option supports are `%a` for the caster's [Entity Name](Expression#entity-name), and `%t` for the target's if they exist. | String List |  | `false` |
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permission to execute. Using `temporary-op` is easier. | String List |  | `false` |
 | `command-delay` | The delay in server ticks to execute the commands in `command-to-execute-later`. | Integer | `0` | `true` |
-| `temporary-op` | It's almost instant so you don't have to worry about players using commands they are not supposed to while they are opped.  | Boolean | `false` | `true` |
-| `block-chat-output` | This blocks message chat output from commands, when enabled. There are two variants of this handler; one with the ProtocolLib plugin installed and one without. The one without is unreliable as it only works for certain commands and will send `str-blocked-output` instead even if it's empty (blank chat line) **below 4.0 Beta 14**. The one with ProtocolLib was broken **since 1.19 for versions below 4.0 Beta 13**. | Boolean | `false` | `false` |
-| `store-chat-output` | **Since 4.0 Beta 14.** String variable name to store command out to. **Requires ProtocolLib.** | String |  | `false` |
+| `temporary-op` | It's almost instant, so you don't have to worry about players using commands they are not supposed to while they are opped.  | Boolean | `false` | `true` |
+| `block-chat-output` | This blocks message chat output from commands, when enabled. There are two variants of this handler: one with the ProtocolLib plugin installed and one without. The one without is unreliable, as it only works for certain commands, and **below 4.0 Beta 14** will send `str-blocked-output` instead, even if it's empty (a blank chat line). The one with ProtocolLib was broken **since 1.19 for versions below 4.0 Beta 13**. | Boolean | `false` | `false` |
+| `store-chat-output` | **Since 4.0 Beta 14.** String variable name to store the command output in. **Requires ProtocolLib.** | String |  | `false` |
 | `require-player-target` |  | Boolean | `false` | `false` |
 | `do-variable-replacement` | Lets you use [string expressions](Expression#string) in commands. **Before 4.0 Beta 14** `%a` & `%t` worked regardless of this option. | Boolean | `false` | `true` |
 | `execute-as-target-instead` | Executes specified commands as the targeted player if `require-player-target` is set to true. | Boolean | `false` | `true` |
@@ -62,10 +62,11 @@ Spell executes the specified commands. It can be configured to run the commands 
 # Example:
 
 ```yml
-console:
+hello:
     spell-class: ".ExternalCommandSpell"
     execute-on-console-instead: true
-    command-to-execute: ["say %a cast an External Command spell!"]
+    do-variable-replacement: true
+    command-to-execute: ['say %a says "hello"!']
 ```
 ```yml
 version:
@@ -81,6 +82,7 @@ maxhp:
     # /c maxhp (number)
     spell-class: ".ExternalCommandSpell"
     temporary-op: true
+    do-variable-replacement: true
     command-to-execute: ["ms variable modify meta_max_health %a =%1"]
 ```
 ```yml
@@ -90,5 +92,5 @@ tpToBed:
     temporary-op: true
     do-variable-replacement: true
     command-to-execute: ["minecraft:teleport %a %var:meta_bed_location_x:0% %var:meta_bed_location_y:0% %var:meta_bed_location_z:0%"]
-    str-cast-self: "Teleported to bed location. If nothing happened, your bed location is not set and you should see an error in the console."
+    str-cast-self: "Teleported to bed location. If nothing happened, your bed location is not set, and you should see an error in the console."
 ```
