@@ -188,7 +188,7 @@ In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Vil
 |:-----------:|
 | ✅ |
 
-In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf/DV).
+In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Mob_variant_definitions#Wolf).
 
 
 
