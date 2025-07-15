@@ -24,7 +24,7 @@
 
 # Legacy String:
 
-- Follows the format: `"allowedSpell,!disallowedSpell,tag:allowedTag,!tag:disallowedTag"`.
+- Follows the format: `"allowedSpellName,!disallowedSpellName,tag:allowedTag,!tag:disallowedTag"` (e.g. `fire_multi,!fire_water_mix`).
 - **Since 4.0 Beta 13**, you may use `#` instead of `tag:` to denote a tag. E.g. `"allowedSpell,!disallowedSpell,#allowedTag,!#disallowedTag"`.
 - **Since 4.0 Beta 14**, you may use `*` for the entire filter to allow all spells, but an empty string filter can achieve the same effect.
 - **Since 4.0 Beta 17**, you can use the new [String Spell Filter](#string) format instead.
