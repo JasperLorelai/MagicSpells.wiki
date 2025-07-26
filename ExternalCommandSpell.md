@@ -37,7 +37,7 @@ Spell executes the specified commands. It can be configured to run the commands 
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `command-to-block` | Leave out the first `/`. The command is blocked if it starts with a listed item. | String List |  | `false` |
 | `command-to-execute` | Leave out the first `/`. You may list `DELAY <ticks>` to delay listed commands. | String List |  | Depends on `do-variable-replacement` |
-| `command-to-execute-later` | Works just like `command-to-execute` after `command-delay`. The only placeholders this option supports are `%a` for the caster's [Entity Name](Expression#entity-name), and `%t` for the target's if they exist. | String List |  | `false` |
+| `command-to-execute-later` | Works just like `command-to-execute` after `command-delay`. The only placeholders this option supports **before 4.0 Beta 18** are `%a` for the caster's [Entity Name](Expression#entity-name), and `%t` for the target's if they exist. | String List |  | `false` |
 | `temporary-permissions` | A list of temporary permission nodes to grant for casting specific commands they won't have permission to execute. Using `temporary-op` is easier. | String List |  | `false` |
 | `command-delay` | The delay in server ticks to execute the commands in `command-to-execute-later`. | Integer | `0` | `true` |
 | `temporary-op` | It's almost instant, so you don't have to worry about players using commands they are not supposed to while they are opped.  | Boolean | `false` | `true` |
