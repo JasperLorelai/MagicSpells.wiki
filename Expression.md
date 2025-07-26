@@ -35,9 +35,14 @@ Here's a list of MS placeholders:
 
 * String expressions support [placeholder](#placeholders) text replacement.
 * Additional placeholders used in string expressions are:
-  - `%a` for the caster's [Entity Name](#entity-name).
-  - `%t` for the target's [Entity Name](#entity-name).
-  - `%r` for the [recipient](#recipient)'s [Entity Name](#entity-name).
+  - List:
+    * `%a` for the caster's [Entity Name](#entity-name).
+    * `%t` for the target's [Entity Name](#entity-name).
+    * `%r` for the [recipient](#recipient)'s [Entity Name](#entity-name).
+  - **Since 4.0 Beta 18**:
+    * `%a_uuid` for the caster's UUID.
+    * `%t_uuid` for the target's UUID.
+    * `%r_uuid` for the [recipient](#recipient)'s UUID.
 
 
 ## Entity Name:
@@ -45,7 +50,7 @@ Here's a list of MS placeholders:
 * If the entity is a player, this will return their username.
 * **Since 4.0 Beta 14** if it's a non-player, it will return the entity's custom name first.
 * If they don't have a custom name, it will return their configured name from `entity-names` in `general.yml`.
-* If they don't have a configured name, it will return their custom or vanilla entity names (e.g., Zombie).
+* If they don't have a configured name, it will return their custom or vanilla entity names (e.g. Zombie).
 
 
 
@@ -158,3 +163,16 @@ An additional `power` [placeholder](#placeholders) is possible to use in these e
 # Testing:
 
 If it isn't clear if an option has support for expressions instead of constant values, use a placeholder or a function with a predictable value that differs from its default value (e.g. `1+1` for functions, `"%arg:10:x%"` for strings - default value `x` is used since 10th arg wasn't supplied).
+
+
+
+---
+<!--suppress HtmlDeprecatedAttribute -->
+<div align="center">
+    <h2><i>Magic without writing Java</i></h2>
+    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
+    <br>
+    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
+    <hr>
+</div>
+
