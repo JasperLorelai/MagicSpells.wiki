@@ -144,6 +144,7 @@ These options extend [Buff position options](#buff-position-specific-options).
 * [`bossbar`](Boss-Bar-Effect)
 * [`broadcast`](Broadcast-Effect)
 * [`cloud`](Cloud-Effect)
+* [`completeusingitem`](Complete-Using-Item-Effect)
 * `dragondeath` - Creates the visual of an ender dragon death.
 * `ender` - Plays the effect when an eye of ender is broken.
 * [`entity`](Entity-Effect)
@@ -165,6 +166,8 @@ These options extend [Buff position options](#buff-position-specific-options).
 * [`soundpersonal`](Sound-Personal-Effect)
 * `spawn` - Plays the effect when a spawner spawns a mob.
 * [`splash`](Splash-Potion-Effect)
+* [`startusingitem`](Start-Using-Item-Effect)
+* [`stopusingitem`](Stop-Using-Item-Effect)
 * [`swinghand`](Swing-Hand-Effect)
 * [`title`](Title-Effect)
 * [`toast`](Toast-Effect)
