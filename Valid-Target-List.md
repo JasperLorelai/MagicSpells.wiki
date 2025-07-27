@@ -32,5 +32,5 @@ can-target: [element1,element2,element3]
 - `entitytarget` or `mobtarget`
 - `markerstand`, `markerstands`, `markerarmorstand`, or `markerarmorstands` - **Since 4.0 Beta 16.**
 - [Entity Type](Registry#entity-type)
-- [Entity Type Tags](Registry#entity-tags) - **Since 4.0 Beta 16.** Must start with `#` (e.g. `#undead`).
+- [Entity Type Tags](https://minecraft.wiki/w/Entity_type_tag_(Java_Edition)) - **Since 4.0 Beta 16.** Must start with `#` (e.g. `#undead`).
 - [Game Mode](https://jasperlorelai.eu/paperdocs/-/org/bukkit/GameMode.html) - **Since 4.0 Beta 14.** When listed, players in that game mode will be valid targets for these spells. This does not change the behaviour of the `player`/`players` options, which still only allow players in adventure and survival.
