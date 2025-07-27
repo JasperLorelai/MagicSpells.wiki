@@ -34,8 +34,8 @@ The listener activates on player movement input.
 |:-------|:------------|:----:|
 | `on-press` | Checks if the keys were pressed. | [Input Type](Other-Data-Types#input-type) List |
 | `on-release` | Checks if the keys were released. | [Input Type](Other-Data-Types#input-type) List |
-| `old-input` | Checks if the old input had the specified keys held. | [Input Filter](Other-Data-Types#input-filter) |
-| `new-input` | Checks if the new input has the specified keys held. | [Input Filter](Other-Data-Types#input-filter) |
+| `old-input` | Checks if the old input had the specified keys held. | [Predicate](Other-Data-Types#predicate) of [Input Type](Other-Data-Types#input-type) |
+| `new-input` | Checks if the new input has the specified keys held. | [Predicate](Other-Data-Types#predicate) of [Input Type](Other-Data-Types#input-type) |
 
 ```yml
 triggers:
