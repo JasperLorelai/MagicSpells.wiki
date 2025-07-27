@@ -3,16 +3,14 @@
 A registry of Minecraft objects (particles, potion effects, mob variants, etc.) that may be retrieved by a [Namespaced Key](https://minecraft.wiki/w/Resource_location) or by other sets of listed values.
 
 - Registries that are not data-driven only support linked or listed vanilla values. **Note that the `minecraft` namespace is optional (e.g. `minecraft:cat` -> `cat`).**
-
-| Data-driven |
-|:-----------:|
-| ❌ |
+  | Data-driven |
+  |:-----------:|
+  | ❌ |
 
 - Data-driven registries can have their values extended by external sources such as modified server software (a PaperMC fork), other plugins, data packs, etc.
-
-| Data-driven |
-|:-----------:|
-| ✅ since **X.Y.Z** version. |
+  | Data-driven |
+  |:-----------:|
+  | ✅ since **X.Y.Z** version. |
 
 
 
@@ -34,7 +32,7 @@ A registry of Minecraft objects (particles, potion effects, mob variants, etc.) 
 |:-----------:|
 | ✅ since `4.0 Beta 16` |
 
-In Vanilla the provided values are [Banner Pattern resource "names"](https://minecraft.wiki/w/Banner/Patterns). Due to legacy support, we still support some BE banner codes but discourage their use.
+In Vanilla, the provided values are [Banner Pattern resource "names"](https://minecraft.wiki/w/Banner/Patterns). Due to legacy support, we still support some BE banner codes but discourage their use.
 
 
 
@@ -67,7 +65,7 @@ In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Block_t
 |:-----------:|
 | ❌ |
 
-In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/DV).
+In Vanilla, the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/DV).
 
 
 
@@ -78,7 +76,7 @@ In Vanilla the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/D
 |:-----------:|
 | ✅ |
 
-In Vanilla the provided values are [Damage Types](https://minecraft.wiki/w/Damage_type#List_of_damage_types).
+In Vanilla, the provided values are [Damage Types](https://minecraft.wiki/w/Damage_type#List_of_damage_types).
 
 
 
@@ -87,9 +85,9 @@ In Vanilla the provided values are [Damage Types](https://minecraft.wiki/w/Damag
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| ✅ |
 
-In Vanilla the provided values are [Damage Type Tags](https://minecraft.wiki/w/Damage_type_tag_(Java_Edition)).
+In Vanilla, the provided values are [Damage Type Tags](https://minecraft.wiki/w/Damage_type_tag_(Java_Edition)).
 
 
 
@@ -100,7 +98,7 @@ In Vanilla the provided values are [Damage Type Tags](https://minecraft.wiki/w/D
 |:-----------:|
 | ✅ since `4.0 Beta 16` |
 
-In Vanilla the provided values are [Enchantments](https://minecraft.wiki/w/Java_Edition_data_values#Enchantments).
+In Vanilla, the provided values are [Enchantments](https://minecraft.wiki/w/Java_Edition_data_values#Enchantments).
 
 
 
@@ -133,7 +131,18 @@ In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/E
 |:-----------:|
 | ❌ |
 
-In Vanilla the provided values are [Frog Variants](https://minecraft.wiki/w/Frog/DV).
+In Vanilla, the provided values are [Frog Variants](https://minecraft.wiki/w/Frog/DV).
+
+
+
+---
+## Item Tags:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla, the provided values are [Item tags](https://minecraft.wiki/w/Item_tag_(Java_Edition)).
 
 
 
@@ -166,7 +175,7 @@ In Vanilla the provided values are [Frog Variants](https://minecraft.wiki/w/Frog
 |:-----------:|
 | ❌ |
 
-In Vanilla the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/DV2).
+In Vanilla, the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/DV2).
 
 
 
@@ -177,7 +186,7 @@ In Vanilla the provided values are [Villager Professions](https://minecraft.wiki
 |:-----------:|
 | ❌ |
 
-In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Villager/DV).
+In Vanilla, the provided values are [Villager Types](https://minecraft.wiki/w/Villager/DV).
 
 
 
@@ -188,7 +197,7 @@ In Vanilla the provided values are [Villager Types](https://minecraft.wiki/w/Vil
 |:-----------:|
 | ✅ |
 
-In Vanilla the provided values are [Wolf Variants](https://minecraft.wiki/w/Mob_variant_definitions#Wolf).
+In Vanilla, the provided values are [Wolf Variants](https://minecraft.wiki/w/Mob_variant_definitions#Wolf).
 
 
 
