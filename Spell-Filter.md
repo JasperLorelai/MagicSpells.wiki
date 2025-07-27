@@ -36,15 +36,9 @@
 > [!NOTE]
 > **Since 4.0 Beta 17.**
 
-- Aside from using `*` to match all spells, you can select a specific spell by its name (e.g. `spell_name`) or a group of spells by one of their `tags`, starting with `#` (e.g. `#tag`).
-- You can refine the selection with logical operators (e.g. `spell_name & #tag`):
-  - And (`&`) - Select spells that match both conditions.
-  - Or (`|`) - Select spells that match either condition.
-  - XOR (`^`) - Select spells that match only one of the conditions.
-- Prefix an expression with `!` to exclude spells that match it.
-- You can use parentheses to group expressions. All the above operators can be applied to groups too to craft more complex filters:
-```
-(#water | #earth | #fire | #air) & !(#novice | #advanced)
+Use `*` to match all spells, or define a [Predicate](Other-Data-Types#predicate) of individual spell names or a group of spells using their `tags` (prefixed with `#`). Example:
+```js
+(#water | #earth | #fire | #air) & !(#novice | #advanced | singular_spell)
 ```
 
 
