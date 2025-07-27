@@ -71,9 +71,7 @@ One of:
 
 
 ---
-# Movement Input:
-
-## Input Type:
+# Input Type:
 
 One of:
 - `forward`
@@ -85,17 +83,20 @@ One of:
 - `sprint`
 
 
-## Input Filter:
 
-- You can select a specific [Input Type](#input-type).
-- You can refine the selection with logical operators (e.g. `left & forward`):
-  - And (`&`) - Select inputs that match both conditions.
-  - Or (`|`) - Select inputs that match either condition.
-  - XOR (`^`) - Select inputs that match only one of the conditions.
-- Prefix an expression with `!` to exclude inputs that match it.
-- You can use parentheses to group expressions. All the above operators can be applied to groups too to craft more complex filters:
-```
-(left | right) & forward & !(sneak & sprint)
+---
+# Predicate:
+
+A Predicate checks if the target value passed to it matches a Boolean expression.
+- If you specify a value alone, only that value can match the target value.
+- You can refine the selection with logical operators (e.g. `value_1 & value_2`):
+  - And (`&`) - Select values that match both conditions.
+  - Or (`|`) - Select values that match either condition.
+  - XOR (`^`) - Select values that match only one of the conditions.
+- Prefix an expression with `!` to exclude values that match it.
+- You can use parentheses (e.g. `(` and `)`) to group expressions. All the above operators can be applied to groups too to craft more complex filters:
+```js
+(value_1 | value_2) & value_3 & !(value_4 & value_5)
 ```
 
 
@@ -103,7 +104,7 @@ One of:
 ---
 # Color:
 
-You can find a [color picker tool here](https://g.co/kgs/fvnExM). May be in formats:
+You can find a [color picker tool here](https://www.google.com/search?q=hex+color+picker). May be in formats:
 
 ## String:
 
