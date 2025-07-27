@@ -129,6 +129,7 @@
 * [`DataSpell`](DataSpell)
 * [`DestroySpell`](DestroySpell)
 * [`DisarmSpell`](DisarmSpell)
+* [`DiscoverRecipeSpell`](DiscoverRecipeSpell)
 * [`DotSpell`](DotSpell)
 * [`DrainlifeSpell`](DrainlifeSpell)
 * [`EntityEditSpell`](EntityEditSpell)
