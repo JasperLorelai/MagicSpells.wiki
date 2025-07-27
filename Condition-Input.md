@@ -24,7 +24,7 @@ Passes if the player's current movement input passes the filter.
 ## [String Format](Modifiers#string-format-condition) Options:
 
 Arguments:
-- `filter` - [Input Filter](Other-Data-Types#input-filter) without spaces
+- `filter` - [Predicate](Other-Data-Types#predicate) (without spaces) of [Input Type](Other-Data-Types#input-type)
 ```yml
 - input (filter) [modifier action]
 ```
