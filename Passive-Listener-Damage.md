@@ -33,7 +33,7 @@ The listener activates on damage events.
 | Option | Description | Type | Default | Supports [numeric](Expression#function) or [string](Expression#string) expressions |
 |:-------|:------------|:----:|:-------:|:-:|
 | `mode` | Must be `give` or `take`. | String |  | `false` |
-| `damage-types` | List of [Damage Types](Registry#damage-type) or [Damage Type Tags](Registry#damage-type-tags) (prepend with `#`). | List |  | `false` |
+| `damage-types` | List of [Damage Types](Registry#damage-type) or [Damage Type Tags](Registry#damage-type-tags) (prepend with `#`).<br><br>**Since 4.0 Beta 18,** this may be a string [Predicate](Other-Data-Types#predicate) of previously mentioned values. |  |  | `false` |
 | `indirect-damager` | If true, if the damage is indirect, the causing entity (i.e. an entity that shoots a projectile) is used instead of the direct damaging entity (i.e. a projectile, such as an arrow). | Boolean | `true` | `false` |
 | `minimum-damage` | Specifies the minimum damage (inclusive) needed to fire the trigger. | Double | `-1` | `true` |
 | `weapon-items` | List of magic item filters for the weapon item. | List of [Magic Items](Magic-Item-String) |  | `false` |
