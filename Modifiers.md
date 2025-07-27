@@ -98,6 +98,7 @@ Some conditions do not have a dualistic sibling (e.g. night and day), an inverte
 - [`hasitemamount`](Condition-Has-Item-Amount)
 - [`hasitemprecise`](Condition-Has-Item-Precise)
 - [`hasmark`](Condition-Has-Mark)
+- [`hasrecipe`](Condition-Has-Recipe)
 - [`hasscoreboardtag`](Condition-Has-Scoreboard-Tag)
 - [`hasspell`](Condition-Has-Spell)
 - [`hastarget`](Condition-Has-Target)
