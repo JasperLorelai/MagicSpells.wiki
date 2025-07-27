@@ -24,7 +24,7 @@ Passes if the checked block has at least one block tag.
 ## [String Format](Modifiers#string-format-condition) Options:
 
 Arguments:
-- `tag` - [Block tags](Registry#block-tags)
+- `tag` - [Block tag](https://minecraft.wiki/w/Block_tag_(Java_Edition))
 ```yml
 - blocktag (tag 1),... [modifier action]
 ```
