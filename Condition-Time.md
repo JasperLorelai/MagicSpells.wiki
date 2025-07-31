@@ -15,11 +15,12 @@
 
 # Description:
 
-Passes if time at the entity's location or the targeted location is within the integer range specified.
+Passes if time at the entity's location or the targeted location is within the range specified.
 
 
 ## [String Format](Modifiers#string-format-condition) Options:
 
+`start` and `end` - integer ticks
 ```yml
 - time (start)-(end) [modifier action]
 ```
