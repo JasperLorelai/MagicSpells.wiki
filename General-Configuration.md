@@ -67,7 +67,7 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `ops-ignore-cooldowns` | Whether to let opped players ignore all cooldowns. | Boolean | `false` **since 4.0 Beta 18** |
 | `ops-ignore-cast-times` | Whether to let opped players ignore all cast times. | Boolean | `false` **since 4.0 Beta 18** |
 | `hide-magic-item-tooltips` | Whether to hide the tooltips of magic items. | Boolean | `false` |
-| `enable-magic-xp` | Defines if the MagicXP system should be enabled. | Boolean | `false` |
+| `enable-magic-xp` | Defines if the MagicXP system should be enabled. [deprecated] | Boolean | `false` |
 | `enable-dance-casting` | Defines if dance casting should be enabled. | Boolean | `true` |
 
 
