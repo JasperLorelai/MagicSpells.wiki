@@ -17,6 +17,7 @@
 - Added `namespaced-key` to custom recipes as a more appropriate alias to `namespace-key`. Any namespace may now be used, while `magicspells` remains the default.
 - Custom recipe choices now support item and block tags. Tags can now be prefixed with `#` instead of just `tag:`.
 - Added [Predicate](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#predicate) support to `ResistSpell`, `InvulnerabilitySpell` and `damage` passive trigger's Damage Type list.
+- With `can-cast-with-item: false`, spells will remain disabled from casting with items, but the spell will now be bound to its cast item.
 
 
 
@@ -31,6 +32,7 @@
 - Added [`potion`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Custom-Recipes#potion) custom recipe for brewing stands.
 - Added [`hasrecipe`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Condition-Has-Recipe) modifier condition.
 - Added [`.targeted.DiscoverRecipeSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DiscoverRecipeSpell) for discovering or un-discovering recipes.
+- Added `check-can-cast-with-item` to `BindSpell`, which defaults to `true`. When `false`, the `can-cast-with-item` will no longer prevent binding.
 
 
 
