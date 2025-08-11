@@ -21,6 +21,7 @@ The spell binds the passed spell to the held item so that it would act as a cast
 | `bindable-items` | Items this spell may be bound to. | [[Magic Item String]] List |  | `false` |
 | `allowed-spells` | Spells allowed to be bound by this Bind spell. | String List |  | `false` |
 | `allow-bind-to-fist` |  | Boolean | `false` | `true` |
+| `check-can-cast-with-item` | **Since 4.0 Beta 18.** When `false`, the `can-cast-with-item` option will no longer prevent binding. | Boolean | `true` | `true` | 
 | `str-usage` | Message sent if no cast arguments were passed. | [Rich Text](Expression#rich-text) | `"You must specify a spell name and hold an item in your hand."` | `true` |
 | `str-no-spell` |  | [Rich Text](Expression#rich-text) | `"You do not know a spell by that name."` | `true` |
 | `str-cant-bind-item` |  | [Rich Text](Expression#rich-text) | `"That spell cannot be bound to that item."` | `true` |
