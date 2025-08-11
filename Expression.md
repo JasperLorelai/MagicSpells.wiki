@@ -84,78 +84,13 @@ Rich Text extends [string expressions](#string) by adding [Formatted Text](#form
 > [!WARNING]
 > This is only possible **since 4.0 Beta 13**. It has to be an unchanging "constant" value in older versions.
 
-Function expression evaluates into one numeric output. They support [placeholder](#placeholders) value replacement. Note: we use [exp4j](https://www.objecthunter.net/exp4j/) for this.
-An additional `power` [placeholder](#placeholders) is possible to use in these expressions, which refers to spell power (e.g. `damage: "4 * power"`).
+Function expression evaluates to one numeric output. Even if other types such as booleans are used through EvalEx (**since 4.0 Beta 18**), the final result will always resolve to a numeric value (where `true` will be `1`, and `false` will be `0`).
 
+They support [placeholder](#placeholders) value replacement. An additional `power` [placeholder](#placeholders) is possible to use in these expressions, which refers to spell power (e.g. `damage: "4 * power"`).
 
-## Constants:
-
-| Name | Constant |
-|:----:|:--------:|
-| PI | `pi` or `π` |
-| E | `e` |
-| Golden Ratio | `φ` |
-
-
-## Operators:
-
-| Name | Example | Precedence |
-|:-----|:-------:|:----------:|
-| Addition | `2 + 2` | `20` |
-| Subtraction | `2 - 2` | `20` |
-| Multiplication | `2 * 2` | `30` |
-| Division | `2 / 2` | `30` |
-| Power | `2 ^ 2` | `80` |
-| Unary Minus & Plus (Sign Operators) | `+2 - (-2)` | `60` |
-| Modulo (remainder of division) | `2 % 2` | `30` |
-
-
-## Math Functions:
-
-| Name | Function | Description |
-|:-----|:--------:|:------------|
-| Sine | `sin(x)` |  |
-| Cosine | `cos(x)` |  |
-| Tangent | `tan(x)` |  |
-| Cotangent | `cot(x)` | `1 / tan(x)` |
-| Natural logarithm (base e) | `log(x)` |  |
-| Logarithm (base 2) | `log2(x)` |  |
-| Logarithm (base 10) | `log10(x)` |  |
-| Logarithm of `x + 1` | `log1p(x)` |  |
-| Absolute value | `abs(x)` |  |
-| Arc cosine | `acos(x)` |  |
-| Arc sine | `asin(x)` |  |
-| Arc tangent | `atan(x)` |  |
-| Cubic root | `cbrt(x)` |  |
-| Nearest lower integer | `floor(x)` |  |
-| Hyperbolic sine | `sinh(x)` |  |
-| Square root | `sqrt(x)` |  |
-| Hyperbolic tangent | `tanh(x)` |  |
-| Hyperbolic cosine | `cosh(x)` |  |
-| Nearest upper integer | `ceil(x)` |  |
-| Power (`x ^ y`) | `pow(x, y)` |  |
-| `e^x` | `exp(x)` |  |
-| `e^x - 1` | `expm1(x)` |  |
-| Signum | `signum(x)` | Returns `-1`, `0`, or `1` as the value of `x` is negative, zero, or positive. |
-| Cosecant | `csc(x)` | `1 / sin(x)` |
-| Secant | `sec(x)` | `1 / cos(x)` |
-| Hyperbolic cosecant | `csch(x)` | `1 / sinh(x)` |
-| Hyperbolic secant | `sech(x)` | `1 / cosh(x)` |
-| Hyperbolic cotangent | `coth(x)` | `cosh(x) / sinh(x)` |
-| Arbitrary base logarithm | `logb(value, base)` | `log(value) / log(base)` |
-| Radian conversion | `toradian(x)` |  |
-| Degree conversion | `todegree(x)` |  |
-
-
-## Extra Functions:
-
-| Function | Description |
-|:--------:|:------------|
-| `rand(x, y)` | Generate a random number from x to y. |
-| `prob(p, x, y)` | A random (p%) chance to return x, else return y. |
-| `min(x, y)` | Return the minimum of x or y. |
-| `max(x, y)` | Return the maximum of x or y. |
-| `select(v, x, y, z)` | If `v < 0`, return x, if `v = 0` return y, if `v > 0` return z. |
+There's a different set of functions, operators, and constants supported depending on your version, but each set is backwards compatible.
+- **Before 4.0 Beta 18:** [Exp4j expressions](Expression-exp4j)
+- **Since 4.0 Beta 18:** [EvalEx expressions](Expression-EvalEx) ([Changelog](https://github.com/TheComputerGeek2/MagicSpells/pull/1008))
 
 
 
