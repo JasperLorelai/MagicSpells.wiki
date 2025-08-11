@@ -5,7 +5,7 @@
   Please don't use relative links to the wiki page, as this ensures the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4.0-Beta-17...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/bc655e9...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/4266d80...main
 -->
 
 
@@ -32,6 +32,7 @@
 - Added [`potion`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Custom-Recipes#potion) custom recipe for brewing stands.
 - Added [`hasrecipe`](https://github.com/TheComputerGeek2/MagicSpells/wiki/Condition-Has-Recipe) modifier condition.
 - Added [`.targeted.DiscoverRecipeSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DiscoverRecipeSpell) for discovering or un-discovering recipes.
+- Function expressions are now evaluated with **EvalEx** rather than **exp4j**. This adds multiple new functions to expressions, as well as boolean logic. Check out [the full list here](https://github.com/TheComputerGeek2/MagicSpells/pull/1008).
 - Added `check-can-cast-with-item` to `BindSpell`, which defaults to `true`. When `false`, the `can-cast-with-item` will no longer prevent binding.
 
 
