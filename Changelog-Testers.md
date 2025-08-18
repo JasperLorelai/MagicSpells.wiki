@@ -5,7 +5,7 @@
   Please don't use relative links to the wiki page, as this ensures the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4.0-Beta-17...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/4266d80...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/07918dd...main
 -->
 
 
@@ -42,3 +42,4 @@
 - Fixed an issue with `MagnetSpell` where items could be picked up when they had data preventing normal pickup.
 - Fixed an issue with the Magic Items caching being unlimited, causing lag when accessed in some cases.
 - Fixed an issue with `meta_altitude` not considering the world's heightmap or, in some cases, non-passable blocks other than air.
+- Fixed Magic Item `fake-glint` not applying the `enchantment_glint_override` item component added in `1.20.x`.
