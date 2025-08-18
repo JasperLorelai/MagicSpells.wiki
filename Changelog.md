@@ -39,3 +39,4 @@
 - Fixed an issue with `MagnetSpell` where items could be picked up when they had data preventing normal pickup.
 - Fixed an issue with the Magic Items caching being unlimited, causing lag when accessed in some cases.
 - Fixed an issue with `meta_altitude` not considering the world's heightmap or, in some cases, non-passable blocks other than air.
+- Fixed Magic Item `fake-glint` not applying the `enchantment_glint_override` item component added in `1.20.x`.
