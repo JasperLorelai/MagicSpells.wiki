@@ -35,4 +35,14 @@ triggers:
 
 ## [Section Format](PassiveSpell#section-format-trigger) Options:
 
-(Unsupported for now.)
+> [!NOTE]
+> Since **4.0 Beta 18**
+
+| Option | Description | Type | Supports [expressions](Expression#string) |
+|:-------|:------------|:----:|:-:|
+| `click` |  | [ClickType](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/inventory/ClickType.html) | `true` |
+| `action` |  | [InventoryAction](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/inventory/InventoryAction.html) | `true` |
+| `slot-type` |  | [SlotType](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/inventory/InventoryType.SlotType.html) | `true` |
+| `hotbar-item` | Available with `click: number_key` | [[Magic Item String]] | `false` |
+| `current-item` |  | [[Magic Item String]] | `false` |
+| `cursor-item` |  | [[Magic Item String]] | `false` |
