@@ -28,6 +28,7 @@ Creates an expanding block nova
 | `expanding-radius-change` | How big should each wave be, in blocks. | Integer | `1` | `true` |
 | `circle-shape` | If set to true, nova will form a circle, if set to false, a square. | Boolean | `false` | `true` |
 | `remove-previous-blocks` | Whether it should remove the previous wave of blocks. | Boolean | `true` | `true` |
+| `fake-blocks` | **Since 4.0 Beta 18.** If set to `false`, real blocks will be placed instead of "packet" blocks that disappear when right-clicked. | Boolean | `true` | `true` |
 
 
 
