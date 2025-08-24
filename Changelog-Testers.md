@@ -5,7 +5,7 @@
   Please don't use relative links to the wiki page, as this ensures the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4.0-Beta-17...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/07918dd...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/6476617...main
 -->
 
 
@@ -18,6 +18,7 @@
 - Custom recipe choices now support item and block tags. Tags can now be prefixed with `#` instead of just `tag:`.
 - Added [Predicate](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#predicate) support to `ResistSpell`, `InvulnerabilitySpell` and `damage` passive trigger's Damage Type list.
 - With `can-cast-with-item: false`, spells will remain disabled from casting with items, but the spell will now be bound to its cast item.
+- Most teleportations done by MagicSpells will now attempt to retain passengers if the teleportation origin and destination are done in the same world.
 
 
 
@@ -34,6 +35,14 @@
 - Added [`.targeted.DiscoverRecipeSpell`](https://github.com/TheComputerGeek2/MagicSpells/wiki/DiscoverRecipeSpell) for discovering or un-discovering recipes.
 - Function expressions are now evaluated with **EvalEx** rather than **exp4j**. This adds multiple new functions to expressions, as well as boolean logic. Check out [the full list here](https://github.com/TheComputerGeek2/MagicSpells/pull/1008).
 - Added `check-can-cast-with-item` to `BindSpell`, which defaults to `true`. When `false`, the `can-cast-with-item` will no longer prevent binding.
+- Added `fake-blocks` boolean option (`true` by default) to `.targeted.NovaSpell` and `nova` spell effect.
+- The `inventoryclick` Passive trigger now has a section format with the following options:
+  - `click` - [ClickType](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/inventory/ClickType.html)
+  - `action` - [InventoryAction](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/inventory/InventoryAction.html)
+  - `slot-type` - [SlotType](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/inventory/InventoryType.SlotType.html)
+  - `hotbar-item` - [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String) - Available with `click: number_key`
+  - `current-item` - [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String)
+  - `cursor-item` - [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String)
 
 
 
