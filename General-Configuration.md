@@ -14,7 +14,7 @@ This section details the [`general.yml`](https://github.com/TheComputerGeek2/Mag
 | `enable-profiling` | Defines if MagicSpells should run the profiler tasks. | Boolean | `false` |
 | `error-log-limit` | Defaults to `-1`. If greater than `0`, limits the total size of the errors folder to the specified file limit | Integer | `-1` |
 | `text-color` | The default color code for MagicSpells messages. Follows [Minecraft Color Codes](https://minecraft.wiki/w/Formatting_codes#Color_codes) but without the `§` symbol prefix. | String | `3` |
-| `broadcast-range` | The range in blocks that certain string messages in spells should broadcast, such as `str-cast-others`. | Integer | `20` |
+| `broadcast-range` | The default range in blocks that certain string messages in spells should broadcast, such as `str-cast-others`. | Integer | `20` |
 | `effectlib-instance-limit` | It's the limit for effectlib effect instances. | Integer | `20000` |
 | `ops-have-all-spells` | Whether to give opped players all the spells in the game. | Boolean | `true` |
 | `default-all-perms-false` | Whether to negate [spell permissions](Permissions#spell-permissions) (and [some "advanced" permissions](Permissions#advanced-permissions)) by default so that you can set which ones you'd like to have given to all players yourself. | Boolean | `false` |
