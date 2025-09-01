@@ -59,7 +59,7 @@ Note that these are general spell options. Some spells extend from [[Instant spe
 | `permission-name` | It defaults to the internal spell name, but it can be changed to any string. Multiple spells can have the same `permission-name`. For more about permissions visit [this page](Permissions). | String | Spell name | `false` |
 | `incantations` | A list of strings that would cast the spell when sent in chat by a player. They may even be prepended with `/` to act as fake commands. You can additionally register them as a command alias in Bukkit's [commands.yml](https://docs.papermc.io/paper/reference/bukkit-commands-configuration/) so they don't appear red in chat preview. There's a special syntax where if you list an incantation as `one_word *` then in chat type `one_word arg1 arg2 arg...`, the spell with that incantation will be cast with those spell cast `args` strings, which can be referenced by the [`%arg` placeholder](Expression#placeholders) in options that support **expressions**. | String List |  | `false` |
 | `description` | A string that would be sent to chat when using the Help spell. | String |  | `false` |
-| `broadcast-range` | Distance that spells messages are broadcast from the casting player to other players nearby. This option overwrites the default range specified in your `general.yml` file. | Integer | Defined in `general.yml` | `true` |
+| `broadcast-range` | Distance that spells messages (such as `str-cast-others`) are broadcast from the casting player to other players nearby. | Integer | Defined in `general.yml` | `true` |
 | `effects` | Configuration section for [[Spell Effects]]. | Config section |  | `false` |
 | `cost` | A string list of [reagents](Other-Data-Types#reagents) required for the spell to be cast. | String List |  | `false` |
 | `str-cost` | String that gets displayed under Cost on the Help spell. | [Rich Text](Expression#rich-text) |  | `true` |
@@ -212,7 +212,7 @@ All options are of type [Rich Text](Expression#rich-text).
 | Option | Description |
 |:-------|:------------|
 | `str-cast-self` | String sent to the caster on the successful cast. |
-| `str-cast-others` | String sent to the other players nearby. The range is defined by the `broadcast-range` option which, if not defined, will assume the value specified in `general.yml` instead. |
+| `str-cast-others` | String sent to the other players nearby that are not the caster or target. The range is defined by the `broadcast-range` option, which, if not defined, will assume the value specified in `general.yml` instead. |
 | `str-cant-cast` | String sent to the caster if the spell cannot be cast (e.g. if no target is found, etc.). Default value is defined in `general.yml`. |
 | `str-wrong-world` | String sent to the caster if the world the caster is in is not defined in `restrict-to-worlds`. The default value is defined in `general.yml`. |
 | `str-cast-start` | String sent to the caster on the successful cast. |
