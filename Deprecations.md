@@ -7,6 +7,8 @@
         - [`damage-causes`](#buffinvulnerabilityspell-damage-causes)
     - [`.buff.ResistSpell`](#buffresistspell)
         - [`normal-damage-types`](#buffresistspell-normal-damage-types)
+    - [`.buff.MinionSpell`](#buffminionspell)
+        - [`baby`](#buffminionspell-baby)
     - [`.targeted.DotSpell`](#targeteddotspell)
         - [`damage-type`](#targeteddotspell-damage-type)
     - [`.targeted.DrainlifeSpell`](#targeteddrainlifespell)
@@ -25,14 +27,14 @@
 
 # Introduction
 
-A feature is deprecated when its use is heavily discouraged. Deprecations are usually issued because the feature is poorly implemented, and are generally accompanied with a better alternative. Deprecated features may be removed in future releases, after adequate time is given to migrate away from their use.
+A feature is deprecated when its use is heavily discouraged. Deprecations are usually issued because the feature is poorly implemented, and are generally accompanied by a better alternative. Deprecated features may be removed in future releases, after adequate time is given to migrate away from their use.
 
 
 # Bukkit Damage Causes
 
 Many deprecated spell options reference Bukkit damage causes, as listed [here](https://jasperlorelai.eu/paperdocs/-/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html). Bukkit damage causes are a legacy representation of Minecraft's base damage types. These damage causes do not properly align with Minecraft's damage type system; multiple damage types can be represented as a single damage cause, or have no corresponding damage cause. Additionally, they cannot represent data-driven damage types added by datapacks and plugins.
 
-Some spell classes that deal damage, such as `.targeted.PainSpell`, have options to specify a Bukkit damage cause. These options do not work properly, as there is no mechanism to damage with a provided Bukkit damage cause. Instead, these spell classes fire a fake damage event with the provided damage cause prior to dealing damage. An event is used to notify plugins that an action is being performed - for example, an event is fired whenever an entity takes damage. Firing an event does not perform the action; in firing a fake damage event, these spell classes cause a variety of issues with plugins listening to these events, including MagicSpells. For example, `.targeted.PainSpell` can cause a `givedamage` passive trigger to fire multiple times - first with the damage cause specified by the `PainSpell`'s `damage-type` option, and again when the damage is actually dealt, which will always be with the `ENTITY_ATTACK` damage cause.
+Some spell classes that deal damage, such as `.targeted.PainSpell`, have options to specify a Bukkit damage cause. These options do not work properly, as there is no mechanism to damage with the provided Bukkit damage cause. Instead, these spell classes fire a fake damage event with the provided damage cause prior to dealing damage. An event is used to notify plugins that an action is being performed - for example, an event is fired whenever an entity takes damage. Firing an event does not perform the action; in firing a fake damage event, these spell classes cause a variety of issues with plugins listening to these events, including MagicSpells. For example, `.targeted.PainSpell` can cause a `givedamage` passive trigger to fire multiple times - first with the damage cause specified by the `PainSpell`'s `damage-type` option, and again when the damage is actually dealt, which will always be with the `ENTITY_ATTACK` damage cause.
 
 As such, all options relying on Bukkit damage causes are deprecated.
 
