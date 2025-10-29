@@ -84,6 +84,6 @@ In this goal `data` is required because `position` is required.
 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
-| `speed` | Walk speed. | Double | `0.2` |
+| `speed` | Walk speed. | Double | **Before 4.0 Beta 18:** `0.2`<br>**Since 4.0 Beta 18:** `1` |
 | `position` | Position in the same world as the entity, hence a vector. | [Vector](Other-Data-Types#vector) |  |
 | `distance-allowed` | Distance above which to activate the goal. | Double | `1` |
