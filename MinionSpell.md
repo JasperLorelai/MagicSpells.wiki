@@ -30,6 +30,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the minion changes targets
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
+| `minion` | **Since 4.0 Beta 18.** | [[Entity Data]] config section |  | `true` |
 | `mob-chances` | A list of the possible entity types and a chance to spawn them, in the format `type chance`:<br>- `type` must be an [Entity Type](Registry#entity-type)<br>- `chance` must be an integer from 0 to 100 | String List | `[zombie 100]` | `false` |
 | `potion-effects` | A list of potion effects to apply to the summoned minion. Follows the format: `potionType duration strength ambient`.<br>- `potionType` should be a [potion effect type](Registry#potion-effect-type)<br>- `duration` should be an integer for server ticks duration. It is optional with a default value of 600 ticks.<br>- `strength` should be an integer. It is optional with a default value of 0.<br>- `ambient` is for ambient particles and it is also optional. To enable it you write `ambient` at that parameter position, and omit it to disable it. | String List |  | `false` |
 | `attributes` | [[Attributes]] to apply to the summoned minion. |  |  | `false` |
@@ -59,7 +60,7 @@ Buff spell [Uses](Buff-Spell#uses) increment whenever the minion changes targets
 | `health` | The beginning health of the mob on spawning. | Double | `20` | `true` |
 | `minion-name` | The name of the minion. If defined, the nameplate will always display above the mob's head. | [Rich Text](Expression#rich-text) |  | `true` |
 | `gravity` | Whether the minion should follow gravity. | Boolean | `true` | `true` |
-| `baby` | Whether the minion should be a baby version of the mob being summoned. | Boolean | `false` | `true` |
+| `baby` | Not compatible with `minion` option - use the `baby` option under `minion` in that case. | Boolean | `false` | `true` |
 | `prevent-sun-burn` | Whether to prevent the minions from taking burn damage in the sun. | Boolean | `true` | `false` |
 
 
