@@ -53,6 +53,13 @@ As such, all options relying on Bukkit damage causes are deprecated.
 | <a id="buffresistspell-normal-damage-types"></a>`normal-damage-types` | Relies on [Bukkit damage causes](#bukkit-damage-causes). | Use the `damage-types` option. |
 
 
+## [`.buff.MinionSpell`](MinionSpell)
+
+| Option | Reason | Replacement |
+| :----: | :----: | :---------: |
+| <a id="buffminionspell-baby"></a>`baby` | The 'baby' option of 'MinionSpell' overrides the one from 'minion' **Entity Data** option. | If `minion` is used, don't use the spell's `baby` option, but the one in `minion`. |
+
+
 ## [`.targeted.DotSpell`](DotSpell)
 
 | Option | Reason | Replacement |
