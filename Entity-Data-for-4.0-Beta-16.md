@@ -204,7 +204,7 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><h3><code>dropped_item</code></h3></summary>
+<summary><h3><code>item</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
