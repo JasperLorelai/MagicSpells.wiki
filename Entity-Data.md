@@ -28,6 +28,7 @@ All options aren't forced to be constants but may be expressions instead - [func
 | `relative-offset` | [Vector](Other-Data-Types#vector) |
 | `glowing` | Boolean |
 | `visible-by-default` | Boolean |
+| `custom-name-visible` | Boolean |
 | `gravity` | Boolean |
 | `silent` | Boolean |
 | `velocity` | [Vector](Other-Data-Types#vector) |
@@ -99,6 +100,12 @@ Item-Display-Example:
 
 
 
+# ItemStack Option:
+
+[Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [[Magic Item String]] (supports [string expressions](Expression#string))
+
+
+
 # Entity-Specific Configuration:
 
 Note that [Display Entities](#display-entities) are documented separately.
@@ -116,7 +123,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 ## Equipment Config:
 
-Items defined in the [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [[Magic Item String]] (supports [string expressions](Expression#string)):
+Items defined in the [ItemStack](#itemstack-option) format:
 - `main-hand`
 - `off-hand`
 - `helmet`
@@ -195,6 +202,18 @@ Items defined in the [Vanilla item format](https://minecraft.wiki/w/Argument_typ
 
 <details>
 <summary><h3>
+  <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/class-use/Nameable.html">Nameable</a></h3>
+</h3></summary>
+
+| Option | Description |
+|--------|-------------|
+| `custom-name` | [Rich Text](Expression#rich-text) |
+</details>
+
+
+
+<details>
+<summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html">Tameable</a></h3>
 </h3></summary>
 
@@ -243,11 +262,11 @@ Horses have this too, but in their own section.
 
 
 <details>
-<summary><h3><code>dropped_item</code></h3></summary>
+<summary><h3><code>item</code></h3></summary>
 
 | Option | Description |
 |--------|-------------|
-| `material` | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) |
+| `material` or `dropped-item` | [ItemStack](#itemstack-option) |
 | `will-age` | Boolean |
 | `pickup-delay` | Integer |
 | `can-mob-pickup` | Boolean |
@@ -596,7 +615,7 @@ Either in:
 
 | Option | Description |
 |--------|-------------|
-| `item` | [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [[Magic Item String]] (supports [string expressions](Expression#string)) |
+| `item` | [ItemStack](#itemstack-option) |
 | `item-display-transform` | [Item Display Transform](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/ItemDisplay.ItemDisplayTransform.html) |
 </details>
 
