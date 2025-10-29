@@ -59,7 +59,7 @@ As such, all options relying on Bukkit damage causes are deprecated.
 
 | Option | Reason | Replacement |
 | :----: | :----: | :---------: |
-| <a id="buffminionspell-baby"></a>`baby` | The 'baby' option of 'MinionSpell' overrides the one from 'minion' **Entity Data** option. | If `minion` is used, don't use the spell's `baby` option, but the one in `minion`. |
+| <a id="buffminionspell-baby"></a>`baby` | The `baby` option of `MinionSpell` overrides the one from `minion` **Entity Data** option. | If `minion` is used, don't use the spell's `baby` option, but the one in `minion`. |
 
 
 ## [`.targeted.DotSpell`](DotSpell)
