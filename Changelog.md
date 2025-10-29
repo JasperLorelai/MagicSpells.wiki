@@ -16,6 +16,8 @@
 - Added [Predicate](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#predicate) support to `ResistSpell`, `InvulnerabilitySpell` and `damage` passive trigger's Damage Type list.
 - With `can-cast-with-item: false`, spells will remain disabled from casting with items, but the spell will now be bound to its cast item.
 - Most teleportations done by MagicSpells will now attempt to retain passengers if the teleportation origin and destination are done in the same world.
+- Spells and spell effect options no longer override the Entity Data configuration with their defaults (e.g. in `SpawnEntitySpell`, the `gravity` of Entity Data is overridden by the spell's `gravity`, whether set or left as default).
+- The `armorstand` spell effect options `gravity` and `custom-name-visibility` now support expressions.
 
 
 
@@ -40,6 +42,14 @@
   - `hotbar-item` - [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String) - Available with `click: number_key`
   - `current-item` - [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String)
   - `cursor-item` - [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String)
+- Added `minion` option to `MinionSpell` which accepts an [Entity Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Data) configuration section. Due to conflicts, if `minion` is used, `baby` has to be configured within it, not the spell option.
+- New Entity Data options:
+  - [Nameable](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/class-use/Nameable.html):
+    - `custom-name` - [Rich Text](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#rich-text)
+  - [Entity](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Entity.html):
+    - `custom-name-visible` - Boolean
+  - `item`:
+    - `dropped-item` - [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String)
 
 
 
@@ -49,3 +59,7 @@
 - Fixed an issue with the Magic Items caching being unlimited, causing lag when accessed in some cases.
 - Fixed an issue with `meta_altitude` not considering the world's heightmap or, in some cases, non-passable blocks other than air.
 - Fixed Magic Item `fake-glint` not applying the `enchantment_glint_override` item component added in `1.20.x`.
+- Fixed an issue with `ResistSpell` sending a warning with `damage-types: true` - despite the feature working.
+- Fixed a rounding issue with `MultiSpell` when using `enable-custom-spell-cast-chance`.
+- Fixed an issue with `MinionSpell` option `mob-chances` not properly accounting for weighted probability total being `> 100`.
+- Fixed an issue with the `path_to` mob goal default speed being too slow.
