@@ -19,8 +19,6 @@ You must specify an `armorstand` configuration section holding [[Entity Data]], 
 | Option | Description | Type | Default |
 |:-------|:------------|:----:|:-------:|
 | `gravity` |  | Boolean | `false` |
-| `custom-name` |  | [Rich Text](Expression#rich-text) |  |
-| `custom-name-visible` |  | Boolean | `false` |
 | `head` |  | [[Magic Item String]] |  |
 | `mainhand` |  | [[Magic Item String]] |  |
 | `offhand` |  | [[Magic Item String]] |  |
