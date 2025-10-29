@@ -28,7 +28,7 @@ Spawns an entity at the targeted location.
 
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
-| `entity` | Note that at the moment, equivalent spell options or their defaults that configure the entity override what was set in Entity Data (e.g. whatever is set for `gravity` is overridden by the spell's `gravity`, either what you set it to or `false` by default). | [[Entity Data]] config section |  | `false` |
+| `entity` | Note **before 4.0 Beta 18**, equivalent spell options or their defaults that configure the entity override what was set in Entity Data (e.g. whatever is set for `gravity` is overridden by the spell's `gravity`, either what you set it to or `false` by default). | [[Entity Data]] config section |  | `true` |
 | `main-hand` |  | [[Magic Item String]] | `air` | `false` |
 | `off-hand` |  | [[Magic Item String]] | `air` | `false` |
 | `helmet` |  | [[Magic Item String]] | `air` | `false` |
