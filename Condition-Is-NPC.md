@@ -15,7 +15,7 @@
 
 # Description:
 
-Passes if the target is an NPC.
+Passes if the target has the "NPC" metadata string (NPCs from the Citizens plugin do). **Since 4.0 Beta 18**, it also passes if the entity is a mannequin entity.
 
 
 ## [String Format](Modifiers#string-format-condition) Options:
