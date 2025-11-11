@@ -4,8 +4,11 @@
 effect: gametestclearmarkers
 ```
 
+> [!NOTE]
+> Introduced in **4.0 Beta 14**.
+
 > [!WARNING]
-> Introduced in 4.0 Beta 14.
+> [Deprecated](Deprecations#spell-effect-gametestclearmarkers) since **4.0 Beta 18**.
 
 
 
