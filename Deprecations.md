@@ -23,6 +23,9 @@
 - [Modifiers](#modifiers)
     - [Modifier Conditions](#modifier-conditions)
         - [`hasitem`](#modifier-condition-hasitem)
+- [Spell Effects](#spell-effects)
+    - [`gametestaddmarker`](#spell-effect-gametestaddmarker)
+    - [`gametestclearmarkers`](#spell-effect-gametestclearmarkers)
 
 
 # Introduction
@@ -105,7 +108,16 @@ As such, all options relying on Bukkit damage causes are deprecated.
 
 | Condition | Reason | Replacement |
 |:---------:|:-------|:------------|
-| <a id="modifier-condition-hasitem"></a>`hasitem` | The Magic Item format, conditions like `hasitemprecise` use, is preferred, so conditions like these were planned for deprecation for a while. We recently found many issues with this condition and decided to deprecate it early. | Use the `hasitemprecise` condition. |
+| <a id="modifier-condition-hasitem"></a>`hasitem` | Use of conditions like `hasitemprecise`, which use the Magic Item format, is preferred. Conditions that don't use it were planned for deprecation for a while. We recently found many issues with `hasitem` and decided to deprecate it early. | Use the `hasitemprecise` condition. |
+
+
+
+# Spell Effects
+
+| Effect | Reason | Replacement |
+|:------:|:-------|:------------|
+| <a id="spell-effect-gametestaddmarker"></a>`gametestaddmarker`<br/>&<br/><a id="spell-effect-gametestclearmarkers"></a>`gametestclearmarkers` | Capabilities to customise the debug marker have been removed by Minecraft. | No replacement. |
+
 
 
 ---
