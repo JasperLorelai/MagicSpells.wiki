@@ -1,9 +1,15 @@
 > [!NOTE]
-> `4.0 Beta 18` has been tested on `1.21.4`-`1.21.8`.
+> `4.0 Beta 18` has been tested on `1.21.10`.
 
 <!--
   https://github.com/TheComputerGeek2/MagicSpells/wiki/Changelog-Testers
 -->
+
+
+
+## Breaking Changes:
+
+- The `gametestaddmarker` and `gametestclearmarkers` have been deprecated and no longer work because Mojang removed access to customise the feature.
 
 
 
@@ -18,6 +24,8 @@
 - Most teleportations done by MagicSpells will now attempt to retain passengers if the teleportation origin and destination are done in the same world.
 - Spells and spell effect options no longer override the Entity Data configuration with their defaults (e.g. in `SpawnEntitySpell`, the `gravity` of Entity Data is overridden by the spell's `gravity`, whether set or left as default).
 - The `armorstand` spell effect options `gravity` and `custom-name-visibility` now support expressions.
+- The `isnpc` modifier condition now passes for all mannequin entities.
+- `ConjureSpell`'s `auto-equip` now works with all items with the `equippable` item component.
 
 
 
@@ -61,5 +69,5 @@
 - Fixed Magic Item `fake-glint` not applying the `enchantment_glint_override` item component added in `1.20.x`.
 - Fixed an issue with `ResistSpell` sending a warning with `damage-types: true` - despite the feature working.
 - Fixed a rounding issue with `MultiSpell` when using `enable-custom-spell-cast-chance`.
-- Fixed an issue with `MinionSpell` option `mob-chances` not properly accounting for weighted probability total being `> 100`.
+- Fixed an issue with `MinionSpell` option `mob-chances` not properly accounting for the weighted probability total being `> 100`.
 - Fixed an issue with the `path_to` mob goal default speed being too slow.
