@@ -81,6 +81,17 @@ In Vanilla, the provided values are [Chicken Variants](https://minecraft.wiki/w/
 
 
 ---
+## Cow Variants:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla, the provided values are [Cow Variants](https://minecraft.wiki/w/Cow#Variants).
+
+
+
+---
 ## Damage Type:
 
 | Data-driven |
