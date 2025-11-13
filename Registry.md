@@ -70,6 +70,17 @@ In Vanilla, the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/
 
 
 ---
+## Chicken Variants:
+
+| Data-driven |
+|:-----------:|
+| ❌ |
+
+In Vanilla, the provided values are [Chicken Variants](https://minecraft.wiki/w/Chicken#Variants).
+
+
+
+---
 ## Damage Type:
 
 | Data-driven |
