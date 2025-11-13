@@ -65,7 +65,7 @@ Usually, the caster is also the recipient. In Buff spells, the recipient is the 
 # Formatted Text:
 
 * Formatted Text is normal string text which adds the [MiniMessage](https://docs.advntr.dev/minimessage/format.html) format with which you can add colors to your text (hex too), hover text, click actions, and some other features.
-* You can also color text with legacy color codes [Minecraft uses](https://minecraft.wiki/w/Formatting_codes#Usage), or Spigot's where the code starts with `&` instead of `§`. You can specify legacy hex colors (e.g. `#c0ffee`) by using `&x&c&0&f&f&e&e` or `&#c0ffee` (but in MiniMessage that would look like `<color:#c0ffee>Text</color:#c0ffee>`).
+* You can also color text with legacy color codes [Minecraft uses](https://minecraft.wiki/w/Formatting_codes#Color_codes), or Spigot's where the code starts with `&` instead of `§`. You can specify legacy hex colors (e.g. `#c0ffee`) by using `&x&c&0&f&f&e&e` or `&#c0ffee` (but in MiniMessage that would look like `<color:#c0ffee>Text</color:#c0ffee>`).
 
 
 
