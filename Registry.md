@@ -63,9 +63,9 @@ In Vanilla the provided values are [Block tags](https://minecraft.wiki/w/Block_t
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| ✅ |
 
-In Vanilla, the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/DV).
+In Vanilla, the provided values are [Cat Variants](https://minecraft.wiki/w/Cat#Appearance).
 
 
 
@@ -74,7 +74,7 @@ In Vanilla, the provided values are [Cat Variants](https://minecraft.wiki/w/Cat/
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| ✅ |
 
 In Vanilla, the provided values are [Chicken Variants](https://minecraft.wiki/w/Chicken#Variants).
 
@@ -85,7 +85,7 @@ In Vanilla, the provided values are [Chicken Variants](https://minecraft.wiki/w/
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| ✅ |
 
 In Vanilla, the provided values are [Cow Variants](https://minecraft.wiki/w/Cow#Variants).
 
@@ -151,9 +151,9 @@ In Vanilla the provided values are [Entity Type tags](https://minecraft.wiki/w/E
 
 | Data-driven |
 |:-----------:|
-| ❌ |
+| ✅ |
 
-In Vanilla, the provided values are [Frog Variants](https://minecraft.wiki/w/Frog/DV).
+In Vanilla, the provided values are [Frog Variants](https://minecraft.wiki/w/Frog/#Variants).
 
 
 
@@ -197,7 +197,7 @@ In Vanilla, the provided values are [Item tags](https://minecraft.wiki/w/Item_ta
 |:-----------:|
 | ❌ |
 
-In Vanilla, the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/DV2).
+In Vanilla, the provided values are [Villager Professions](https://minecraft.wiki/w/Villager/#Professions).
 
 
 
@@ -208,7 +208,7 @@ In Vanilla, the provided values are [Villager Professions](https://minecraft.wik
 |:-----------:|
 | ❌ |
 
-In Vanilla, the provided values are [Villager Types](https://minecraft.wiki/w/Villager/DV).
+In Vanilla, the provided values are [Villager Types](https://minecraft.wiki/w/Villager/#Appearance).
 
 
 
@@ -219,7 +219,7 @@ In Vanilla, the provided values are [Villager Types](https://minecraft.wiki/w/Vi
 |:-----------:|
 | ✅ |
 
-In Vanilla, the provided values are [Wolf Variants](https://minecraft.wiki/w/Mob_variant_definitions#Wolf).
+In Vanilla, the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf#Color_variants).
 
 
 
