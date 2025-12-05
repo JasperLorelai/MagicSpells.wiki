@@ -5,7 +5,7 @@
   Please don't use relative links to the wiki page, as this ensures the markdown is valid in Releases.
 
   Commits since last build: https://github.com/TheComputerGeek2/MagicSpells/compare/4.0-Beta-17...main
-  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/dd3002e...main
+  Commits since last edit: https://github.com/TheComputerGeek2/MagicSpells/compare/5ec8294...main
 -->
 
 
@@ -30,3 +30,4 @@
 ## Fixes:
 
 - Fixed an issue with `ResistSpell` sending a warning with `damage-types: true` - despite the feature working.
+- Fixed an issue causing `FireballSpell`, `ForcetossSpell`, `GeyserSpell`, `ThrowBlockSpell`, and `LightningSpell` not to be detected by `DamageEmpowerSpell`.
