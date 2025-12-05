@@ -1,5 +1,5 @@
 > [!NOTE]
-> `4.0 Beta 18` has been tested on `1.21.10`.
+> `4.0 Beta 18` has been tested on `1.21.10` and `1.21.11`.
 
 <!--
   https://github.com/TheComputerGeek2/MagicSpells/wiki/Changelog-Testers
@@ -71,3 +71,4 @@
 - Fixed a rounding issue with `MultiSpell` when using `enable-custom-spell-cast-chance`.
 - Fixed an issue with `MinionSpell` option `mob-chances` not properly accounting for the weighted probability total being `> 100`.
 - Fixed an issue with the `path_to` mob goal default speed being too slow.
+- Fixed an issue causing `FireballSpell`, `ForcetossSpell`, `GeyserSpell`, `ThrowBlockSpell`, and `LightningSpell` not to be detected by `DamageEmpowerSpell`.
