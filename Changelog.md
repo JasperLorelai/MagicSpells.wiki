@@ -1,10 +1,6 @@
 > [!NOTE]
 > `4.0 Beta 18` has been tested on `1.21.10` and `1.21.11`.
 
-<!--
-  https://github.com/TheComputerGeek2/MagicSpells/wiki/Changelog-Testers
--->
-
 
 
 ## Breaking Changes:
