@@ -53,7 +53,15 @@
   - [Entity](https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Entity.html):
     - `custom-name-visible` - Boolean
   - `item`:
-    - `dropped-item` - [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String)
+    - `dropped-item` - [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [Magic Item String](https://github.com/TheComputerGeek2/MagicSpells/wiki/Magic-Item-String)- Added `shriek-delay` int option (defaulting to `0`) to `ParticleCloudSpell`. Used for configuring the `shriek` particle.
+- Added `sculk-charge-rotation` float option (defaulting to `0`) to `ParticleCloudSpell`. Used for configuring the `sculk_charge` particle.
+- Added `dragon-breath-power` float option (defaulting to `1`) to `particles` spell effect and `ParticleCloudSpell`. Used for configuring the `dragon_breath` particle.
+- Added a `spell` section with `color` [Color](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#color) and `power` float options to `particles` spell effect and `ParticleCloudSpell`. Used for configuring the `effect` and `instant_effect` particles.
+- Added `color` [Color](https://github.com/TheComputerGeek2/MagicSpells/wiki/Other-Data-Types#color) option to `particles` spell effect and `ParticleCloudSpell`. `argb-color` will now use `color` as a default value, so you can use it now when you don't need to modify the alpha channel of the color (opacity). It is mainly used for coloring the `flash` and `tinted_leaves` particles (which don't support opacity).
+- EffectLib changes:
+  - Added `dragonBreathPower` float option for `dragon_breath` particle.
+  - Added `spellPower` float option, which can be used alongside `color` to color `effect` and `instant_effect` particles.
+  - Added `trailDuration` integer option, which can be used alongside `color` and a target for the `trail` particle.
 
 
 
@@ -68,3 +76,7 @@
 - Fixed an issue with `MinionSpell` option `mob-chances` not properly accounting for the weighted probability total being `> 100`.
 - Fixed an issue with the `path_to` mob goal default speed being too slow.
 - Fixed an issue causing `FireballSpell`, `ForcetossSpell`, `GeyserSpell`, `ThrowBlockSpell`, and `LightningSpell` not to be detected by `DamageEmpowerSpell`.
+- EffectLib fixes:
+  - Fixed `color` not coloring `flash` and `tinted_leaves` particles.
+  - Fixed `entity_effect` particle behaving like a directional particle and ignoring `particleCount`.
+  - Fixed `material` support for `block_crumble` and `block_marker` particle.
