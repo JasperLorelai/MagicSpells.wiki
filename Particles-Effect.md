@@ -32,9 +32,12 @@ Plays a particle effect.
 | `pitch` | **Since 4.0 Beta 15.** | [Angle](Other-Data-Types#angle) | `~0` |
 
 
-## Dumb formats:
+<details>
+<summary><h3>
+  <h2>Unusual formats</h2>
+</h3></summary>
 
-Some particles have exceptions to how the above values are used in order to configure their custom data:
+Some particles have exceptions to how the above values are used to configure their custom data. Aside from this page, you can find more info on the [PaperMC docs](https://docs.papermc.io/paper/dev/particles/#scalable-particles).
 
 ### `entity_effect` & `ambient_entity_effect`:
 
@@ -83,6 +86,8 @@ Some particles have motion. You apply it by having:
 - `count: 0` - It'll only spawn one particle.
 - `speed: 1` - Acts like a multiplier for the motion.
 - `x/y/z-spread` - Moton vector
+
+</details>
 
 
 ## Particle-specific options:
