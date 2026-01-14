@@ -89,6 +89,8 @@ Some particles have motion. You apply it by having:
 
 ### `DustOptions`:
 
+Used by particles: `dust`
+
 | Option | Type | Default |
 |:-------|:----:|:-------:|
 | `color` | [Color](Other-Data-Types#color) | `ff0000` (red) |
@@ -97,6 +99,8 @@ Some particles have motion. You apply it by having:
 
 ### `DustTransition`:
 
+Used by particles: `dust_color_transition`
+
 | Option | Type | Default |
 |:-------|:----:|:-------:|
 | `color` | [Color](Other-Data-Types#color) | `ff0000` (red) |
@@ -104,7 +108,22 @@ Some particles have motion. You apply it by having:
 | `size` | Integer | `1` |
 
 
+### `Spell`:
+
+> [!NOTE]
+> **Since 4.0 Beta 18.**
+
+Used by particles: `effect`, `instant_effect`
+
+| Option | Type | Supports expressions |
+|:-------|:----:|:--------------------:|
+| `power` | Float | `true` |
+| `color` | [Color](Other-Data-Types#color) | `true` |
+
+
 ### `ItemStack`:
+
+Used by particles: `item`
 
 | Option | Type |
 |:-------|:----:|
@@ -113,12 +132,16 @@ Some particles have motion. You apply it by having:
 
 ### `BlockData`:
 
+Used by particles: `block`, `falling_dust`, `dust_pillar`, `block_crumble`, `block_marker`
+
 | Option | Type |
 |:-------|:----:|
 | `material` | [Block Data](Other-Data-Types#block-data) |
 
 
 ### `Vibration`:
+
+Used by particles: `vibration`
 
 | Option | Type | Default |
 |:-------|:----:|:-------:|
@@ -130,31 +153,12 @@ Some particles have motion. You apply it by having:
 | `arrival-time` | Integer | `-1` |
 
 
-### `Float`:
-
-| Option | Type | Default |
-|:-------|:----:|:-------:|
-| `sculk-charge-rotation` | Float | `0` |
-
-
-### `Integer`:
-
-| Option | Type | Default |
-|:-------|:----:|:-------:|
-| `shriek-delay` | Integer | `0` |
-
-
-### `Color`:
-
-| Option | Type |
-|:-------|:----:|
-| `argb-color` | [ARGB color](Other-Data-Types#argb-color) |
-
-
 ### `Trail`:
 
 > [!NOTE]
 > Since 4.0 Beta 17.
+
+Used by particles: `trail`
 
 The following options should be under a `trail` section.
 
@@ -166,6 +170,43 @@ The following options should be under a `trail` section.
 | `duration` | Integer |  |
 | `target-offset` | [Vector](Other-Data-Types#vector) | `0,0,0` |
 | `target-relative-offset` | [Vector](Other-Data-Types#vector) | `0,0,0` |
+
+
+### `Color`:
+
+Used by particles:
+- `entity_effect` (supports Alpha)
+- `tinted_leaves` - since `1.21.5`
+- `flash` - since `1.21.9`
+
+| Option | Type | Default |
+|:------:|:----:|:-------:|
+| **Since 4.0 Beta 18:**<br/>`color` | [Color](Other-Data-Types#color) | `null` |
+| `argb-color` | [ARGB color](Other-Data-Types#argb-color) | **Before 4.0 Beta 18:**<br/>`null`<br/><br/>**Since 4.0 Beta 18:**<br/>`color` |
+
+
+### `sculk_charge`:
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `sculk-charge-rotation` | Float | `0` |
+
+
+### `shriek`:
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `shriek-delay` | Integer | `0` |
+
+
+### `dragon_breath`:
+
+> [!NOTE]
+> **Since 4.0 Beta 18.**
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `dragon-breath-power` | Float | `1` |
 
 
 
