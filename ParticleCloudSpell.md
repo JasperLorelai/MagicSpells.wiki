@@ -18,7 +18,7 @@ spell-class: ".targeted.ParticleCloudSpell"
 
 # Description:
 
-Targeted Spell that creates a particle cloud at the target location applying potion effects.
+Targeted Spell that creates a particle cloud at the target location, applying potion effects.
 
 
 
@@ -48,6 +48,8 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 
 ### `DustOptions`:
 
+Used by particles: `dust`
+
 | Option | Type | Default | Supports expressions |
 |:-------|:----:|:-------:|:--------------------:|
 | `size` | Float | `1` | `true` |
@@ -59,6 +61,8 @@ Targeted Spell that creates a particle cloud at the target location applying pot
 > [!NOTE]
 > **Since 4.0 Beta 17.**
 
+Used by particles: `dust_color_transition`
+
 Options under a `dust-transition` section.
 
 | Option | Type | Default |
@@ -68,7 +72,22 @@ Options under a `dust-transition` section.
 | `size` | Integer | `1` |
 
 
+### `Spell`:
+
+> [!NOTE]
+> **Since 4.0 Beta 18.**
+
+Used by particles: `effect`, `instant_effect`
+
+| Option | Type | Supports expressions |
+|:-------|:----:|:--------------------:|
+| `power` | Float | `true` |
+| `color` | [Color](Other-Data-Types#color) | `true` |
+
+
 ### `ItemStack`:
+
+Used by particles: `item`
 
 | Option | Type |
 |:-------|:----:|
@@ -76,6 +95,8 @@ Options under a `dust-transition` section.
 
 
 ### `BlockData`:
+
+Used by particles: `block`, `falling_dust`, `dust_pillar`, `block_crumble`, `block_marker`
 
 | Option | Type |
 |:-------|:----:|
@@ -87,10 +108,46 @@ Options under a `dust-transition` section.
 > [!NOTE]
 > **Since 4.0 Beta 17.**
 
+Used by particles:
+- `entity_effect` (supports Alpha)
+- `tinted_leaves` - since `1.21.5`
+- `flash` - since `1.21.9`
+
+| Option | Type | Default |
+|:------:|:----:|:-------:|
+| `color` | Integer | `0xff0000` |
+| **Since 4.0 Beta 18:**<br/>`color` | [Color](Other-Data-Types#color) | `color` (1st) |
+| **Since 4.0 Beta 17:**<br/>`argb-color` | [ARGB color](Other-Data-Types#argb-color) | **Before 4.0 Beta 18:**<br/>`null`<br/><br/>**Since 4.0 Beta 18:**<br/>`color` (2nd) |
+
+
+### `shriek`:
+
+> [!NOTE]
+> **Since 4.0 Beta 18.**
+
 | Option | Type | Default |
 |:-------|:----:|:-------:|
-| `color` | Integer | `0xff0000` |
-| **Since 4.0 Beta 17**<br/>`argb-color` | [ARGB color](Other-Data-Types#argb-color) |  |
+| `shriek-delay` | Integer | `0` |
+
+
+### `sculk_charge`:
+
+> [!NOTE]
+> **Since 4.0 Beta 18.**
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `sculk-charge-rotation` | Float | `0` |
+
+
+### `dragon_breath`:
+
+> [!NOTE]
+> **Since 4.0 Beta 18.**
+
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `dragon-breath-power` | Float | `1` |
 
 
 
