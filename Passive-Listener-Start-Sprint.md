@@ -8,7 +8,7 @@
 
 | Property | Value |
 |:--------:|:-----:|
-| Cancellable | `true` |
+| Cancellable | `true`<br>(Unreliable in newer versions. See [Sprint Cancellation](Utility-Systems#sprint-cancellation) instead.) |
 | Has Entity Target | `false` |
 | Has Location Target | `false` |
 
