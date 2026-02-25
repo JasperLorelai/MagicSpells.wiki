@@ -21,12 +21,13 @@ Passes if the player's string variable value matches the one specified.
 ## [String Format](Modifiers#string-format-condition) Options:
 
 Arguments:
+- `varName` - [Variable](Variables) name
+- `operator` - `:` (**Since 4.0 Beta 14** `=` may be used)
 - `value`:
-  - The value must be a string, with no space character. Value can be "null" to check for empty values.
-  - **Since 4.0 Beta 13** it may also be a variable: `varName1:varName2`.
-  - **Since 4.0 Beta 14** you may separate variables with `=` instead.
+  - The value must be a string, with no space character. Value can be `null` to check for empty values.
+  - **Since 4.0 Beta 13** it may also be a variable name to match two variables.
 ```yml
-- variablestringequals [modifier action]
+- variablestringequals (varName)(operator)(value) [modifier action]
 ```
 
 
