@@ -32,10 +32,10 @@ Capable of searching for blocks within a certain radius and casting spells on th
 | Option | Description | Type | Default | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------------------:|
 | `radius` or `x-radius`, `y-radius` & `z-radius` |  | Integer | `0` | `true` |
-| `inner-radius` or `inner-x-radius`, `inner-y-radius` & `inner-z-radius` |  | Integer | `0` | `true` |
-| `max-blocks` | Max blocks to scan. | Integer | `0` | `true` |
+| `inner-radius` or `inner-x-radius`, `inner-y-radius` & `inner-z-radius` | Defines an inner radius which can be used to create hollow shapes or make the inner radius more preferable for targeting when used with `inner-tolerance` | Integer | `0` | `true` |
+| `max-blocks` | Maximum amount of blocks to scan. | Integer | `0` | `true` |
 | `tolerance` | Used when determining what falls into the scanned area when `shape` takes the value of `x_cylinder`, `y_cylinder`, `z_cylinder`, or `ellipsoid`. A value lesser than one is more strict (and thus, fewer blocks are scanned), while a value greater than one is more lax (and thus, more blocks are scanned). | Float | `1` | `true` |
-| `inner-tolerance` | Same as above, but used in the inner radius. | Float | `tolerance` | `true` |
+| `inner-tolerance` | Used for the inner radius when determining what falls into the scanned area when `shape` takes the value of `x_cylinder`, `y_cylinder`, `z_cylinder`, or `ellipsoid`. A value lesser than one is more strict (and thus, fewer blocks are scanned), while a value greater than one is more lax (and thus, more blocks are scanned). | Float | `1` | `true` |
 | `absolute-offset` or `relative-offset` | Applies an offset to the area being scanned. | [Vector](Other-Data-Types#vector) | `"0,0,0"` | `true` |
 | `shape` | Shape of the scan. Supported options are `box`, `x_cylinder`, `y_cylinder`, `z_cylinder`, and `ellipsoid`. | String | `"box"` | `true` |
 | `x-variable`, `y-variable` & `z-variable` | If a block is successfully found, its coordinates are saved to the variables specified in these options. This occurs before `location-modifiers` is checked for the block. | String |  | `true` |
