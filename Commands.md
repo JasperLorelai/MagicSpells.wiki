@@ -31,15 +31,15 @@
 | <a id=ms-variable-modify></a> |  |  |
 | `/ms variable modify <variable> <player> <varMod>` | Modify a variable's value. | `magicspells.command.variable.modify` (OP) |
 | <a id=ms-magicitem></a> |  |  |
-| `/ms magicitem <magicItem> [amount] [player]` | Give a user a Magic Item. | `magicspells.command.magicitem` (OP) |
+| **Before 4.0 Beta 19:**<br/>`/ms magicitem <magicItem> [amount] [player]`<br/><br/>**Since 4.0 Beta 19:**<br/>`/ms magicitem <player> <magicItem> [amount] --drop-leftover` | Give players Magic Items. | `magicspells.command.magicitem` (OP) |
 | <a id=ms-util-download></a> |  |  |
-| `/ms util download <url> <fileName>` | Download a file from the specified URL and save it with the specified name. | `magicspells.command.util.download` (OP) |
+| **Before 4.0 Beta 19:**<br/>`/ms util download <url> <fileName>` | Download a file from the specified URL and save it with the specified name. | `magicspells.command.util.download` (OP) |
 | <a id=ms-util-update></a> |  |  |
-| `/ms util update <url> <fileName>` | This behaves the same as the download command, except it can overwrite existing files. | `magicspells.command.util.update` (OP) |
+| **Before 4.0 Beta 19:**<br/>`/ms util update <url> <fileName>` | This behaves the same as the download command, except it can overwrite existing files. | `magicspells.command.util.update` (OP) |
 | <a id=ms-util-saveskin></a> |  |  |
-| `/ms util saveskin [player]` | Save a player's current skin data to a readable file. | `magicspells.command.util.saveskin` (OP) |
+| **Before 4.0 Beta 19:**<br/>`/ms util saveskin [player]` | Save a player's current skin data to a readable file. | `magicspells.command.util.saveskin` (OP) |
 | <a id=ms-util-listgoals></a> |  |  |
-| `/ms util listgoals [uuid]`<br/>**Since 4.0 Beta 14** | List a Mob's goals. | `magicspells.command.util.listgoals` (OP) |
+| **Since 4.0 Beta 14:**<br/>`/ms util listgoals [uuid]` | List a Mob's goals. | `magicspells.command.util.listgoals` (OP) |
 | <a id=ms-profilereport></a> |  |  |
 | `/ms profilereport` | Save profile report to a file. | `magicspells.command.profilereport` (OP) |
 | <a id=ms-debug></a> |  |  |
@@ -47,20 +47,23 @@
 | <a id=ms-magicxp></a> |  |  |
 | `/ms magicxp`<br/>Alias: `/magicxp` | Display your MagicXp. | `magicspells.command.magicxp` (OP) |
 | <a id=ms-cast-self></a> |  |  |
-| <code>/ms cast self \<spell\> [-p:[[power]](#power-parameter) [spellArgs]</code><br/>Alias: `/cast` & `/c` | Cast a spell. | `magicspells.command.cast.self` (Everyone)<br>`magicspells.command.cast.self.helper` (OP) - to be able to cast helper spells |
+| <code>/ms cast self \<spell\> [-p](#power-parameter) [spellArgs]</code><br/>Alias: `/cast` & `/c` | Cast a spell. | `magicspells.command.cast.self` (Everyone)<br>`magicspells.command.cast.self.helper` (OP) - to be able to cast helper spells |
 | <a id=ms-cast-as></a> |  |  |
-| <code>/ms cast as \<player/UUID\> \<spell\> [-p:[[power]](#power-parameter) [spellArgs]</code> | Force a player to cast a spell. | `magicspells.command.cast.as` (OP) |
+| <code>/ms cast as \<player/UUID\> \<spell\> [-p](#power-parameter) [spellArgs]</code> | Force a player to cast a spell. | `magicspells.command.cast.as` (OP) |
 | <a id=ms-cast-on></a> |  |  |
-| **Before 4.0 Beta 14:**<br/>`/ms cast on <player/UUID> <spell>`<br/>**Since 4.0 Beta 14:**<br/><code>/ms cast on \<player/UUID\> \<spell\> [-p:[[power]](#power-parameter) [spellArgs]</code> | Cast a spell on an entity. | `magicspells.command.cast.on` (OP) |
+| **Before 4.0 Beta 14:**<br/>`/ms cast on <player/UUID> <spell>`<br/><br/>**Since 4.0 Beta 14:**<br/><code>/ms cast on \<player/UUID\> \<spell\> [-p](#power-parameter) [spellArgs]</code> | Cast a spell on an entity. | `magicspells.command.cast.on` (OP) |
 | <a id=ms-cast-at></a> |  |  |
-| `/ms cast at <spell> <world> <x> <y> <z> [pitch] [yaw]` | Cast a spell at a location. | `magicspells.command.cast.at` (OP) |
+| `/ms cast at <spell> <world> <x> <y> <z> [pitch] [yaw]`<br/><br/>**Since 4.0 Beta 19** additional arguments are:<br/><code>[-p](#power-parameter) [spellArgs]</code> | Cast a spell at a location. | `magicspells.command.cast.at` (OP) |
 
 
 
 # Power parameter:
 
-- With this parameter you can define spell power: `-p:1.0`
+- With this parameter you can define spell power the spell is cast with.
 - Access to the power parameter can be toggled using the `magicspells.command.cast.power` permission (given to OPs only by default).
+- You define it as a "flag":
+  - **Before 4.0 Beta 19:** `-p:<power>` (e.g. `-p:1.5`)
+  - **Since 4.0 Beta 19:** `--power <power>` or `-p <power>` (e.g. `--power 1.5`)
 
 
 
