@@ -70,6 +70,17 @@ In Vanilla, the provided values are [Cat Variants](https://minecraft.wiki/w/Cat#
 
 
 ---
+## Cat Sound Variants:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla, the provided values are [Cat Sound Variants](https://minecraft.wiki/w/Cat#Sound_variants).
+
+
+
+---
 ## Chicken Variants:
 
 | Data-driven |
@@ -81,6 +92,17 @@ In Vanilla, the provided values are [Chicken Variants](https://minecraft.wiki/w/
 
 
 ---
+## Chicken Sound Variants:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla, the provided values are [Chicken Sound Variants](https://minecraft.wiki/w/Chicken#Sound_variants).
+
+
+
+---
 ## Cow Variants:
 
 | Data-driven |
@@ -88,6 +110,17 @@ In Vanilla, the provided values are [Chicken Variants](https://minecraft.wiki/w/
 | ✅ |
 
 In Vanilla, the provided values are [Cow Variants](https://minecraft.wiki/w/Cow#Variants).
+
+
+
+---
+## Cow Sound Variants:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla, the provided values are [Cow Sound Variants](https://minecraft.wiki/w/Cow#Sound_variants).
 
 
 
@@ -180,6 +213,27 @@ In Vanilla, the provided values are [Item tags](https://minecraft.wiki/w/Item_ta
 
 
 ---
+## Pig Variants:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla, the provided values are [Pig Variants](https://minecraft.wiki/w/Pig/#Variants).
+
+
+
+---
+## Pig Sound Variants:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla, the provided values are [Pig Sound Variants](https://minecraft.wiki/w/Pig/#Sound_variants).
+
+
+---
 ## Potion Effect Type:
 
 | Data-driven |
@@ -220,6 +274,17 @@ In Vanilla, the provided values are [Villager Types](https://minecraft.wiki/w/Vi
 | ✅ |
 
 In Vanilla, the provided values are [Wolf Variants](https://minecraft.wiki/w/Wolf#Color_variants).
+
+
+
+---
+## Zombie Nautilus Variants:
+
+| Data-driven |
+|:-----------:|
+| ✅ |
+
+In Vanilla, the provided values are [Zombie Nautilus Variants](https://minecraft.wiki/w/Zombie_Nautilus#Entity_data).
 
 
 
