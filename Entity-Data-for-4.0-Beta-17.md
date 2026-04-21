@@ -404,7 +404,7 @@ Horses have this too, but in their own section.
 | Option | Description |
 |--------|-------------|
 | `villager-type` | [Villager Type](Registry#villager-types) |
-| `villager-profession` (old `type˙) | [Villager Profession](Registry#villager-professions) |
+| `villager-profession` (old `type`) | [Villager Profession](Registry#villager-professions) |
 </details>
 
 
