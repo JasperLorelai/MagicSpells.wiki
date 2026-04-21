@@ -357,8 +357,8 @@ Horses have this too, but in their own section.
 
 | Option | Description |
 |--------|-------------|
-| (old `color`) | [Llama Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Llama.Color.html) |
-| (old `material`) | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) as decor. |
+| `llama-variant` (old `color`) | [Llama Color](https://jasperlorelai.eu/paperdocs/-/org/bukkit/entity/Llama.Color.html) |
+| `llama-decor` (old `material`) | Case insensitive [Material](https://jasperlorelai.eu/paperdocs/-/org/bukkit/Material.html) as decor. |
 </details>
 
 
