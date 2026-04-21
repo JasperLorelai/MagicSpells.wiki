@@ -66,7 +66,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `max-duration` | The maximum duration this projectile is allowed to exist. | Double | `0` | `true` |
 | `tick-spell-limit` | How many times can the `spell-on-tick` be casted? Works only if the value is more than 0 | Integer | `0` | `true` |
 | `intermediate-hitboxes` | How often to check hitboxes between travelled locations. **Since 4.0 Beta 14** this also checks ground collisions. | Integer | `0` | `true` |
-| `max-entities-hit` | How many targets can it hit before it disappears? | Integer | `0` | `true` |
+| `max-entities-hit` | Defines how many targets the projectile can hit before it stops. Note that `stop-on-hit-entity` takes prioprity, and overwrites this to `1`. | Integer | `0` | `true` |
 | `hit-radius` | How far from the center of the projectile to look for entities to hit. | Float | `1.5` | `true` |
 | `vertical-hit-radius` | How far vertically from the center of the particle to look for entities to hit. | Float | `1.5` | `true` |
 | `ground-hit-radius` | How far from the center of the particle to look for ground blocks. | Float | `0` | `true` |
@@ -85,7 +85,7 @@ Fires a projectile that aims to hit a target with spells. You can configure it t
 | `hit-air-during` | Whether the projectile should trigger the spell all the way it travels. | Boolean | `false` | `true` |
 | `hit-air-after-duration` | Whether the projectile should trigger the spell if it reaches `max-duration` without hitting anything. | Boolean | `false` | `true` |
 | `stop-on-hit-ground` | Whether the projectile should stop upon hitting the ground. If this is false, it will pass through the ground and will not stop unless `max-distance` or `max-duration` is set | Boolean | `true` | `true` |
-| `stop-on-hit-entity` | Whether the projectile should stop upon hitting an entity. If this is false, it will continue through and could hit multiple targets. | Boolean | `true` | `true` |
+| `stop-on-hit-entity` | Configures whether the projectile should stop upon hitting an entity. Note that this option overwrites `max-entities-hit` by setting it to `1`. | Boolean | `true` | `true` |
 | `stop-on-modifier-fail` | Whether the projectile should disappear if `projectile-modifiers` will fail | Boolean | `true` | `true` |
 | `allow-caster-interact` | Whether the caster can create interactions without other players. | Boolean | `true` | `true` |
 | `ignore-passable-blocks` | **Since 4.0 Beta 14.** Sets if the projectile ignores passable blocks. | Boolean | `true` | `true` |
