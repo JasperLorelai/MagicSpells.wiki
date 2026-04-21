@@ -23,7 +23,7 @@ Here's a list of MS placeholders:
 | `%targetvar:<varName>:[precision]%` | Same as above, but for the target. |
 | `%playervar:<player>:<varName>:[precision]%` | `player` can be the username of a player. |
 | `%arg:<index>:<default>%` | Returns the spell's cast argument value. `index` starts at 1. Spell arguments are passed from subspell to subspell, created either with the cast command (e.g. `/c spellName arg1 arg2 ...`) or (**since 4.0 Beta 13**) with the [`args` sub-spell cast argument](Cast-arguments#args). |
-| `%papi:<placeholder>%` | **Since 4.0 Beta 13.** For [PlaceholderAPI](https://wiki.placeholderapi.com/) placeholders ([list](https://wiki.placeholderapi.com/users/placeholder-list/)). Returns the placeholder's value parsed against the [recipient](#recipient). Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
+| `%papi:<placeholder>%` | **Since 4.0 Beta 13.** For [PlaceholderAPI](https://wiki.placeholderapi.com/) placeholders ([list](https://wiki.placeholderapi.com/users/placeholder-list/minecraft/)). Returns the placeholder's value parsed against the [recipient](#recipient). Supports inner PAPI placeholders with `{}` (e.g. `%papi:animations_<appear>{player_name}</appear>%`). |
 | `%casterpapi:<placeholder>%` | **Since 4.0 Beta 13.** Same as above, but for the caster. |
 | `%targetpapi:<placeholder>%` | **Since 4.0 Beta 13.** Same as above, but for the target. |
 | `%playerpapi:<player>:<placeholder>%` | `player` can be a player's username. |

@@ -4,7 +4,7 @@
 spell-class: ".targeted.ext.PlaceholderAPIDataSpell"
 ```
 
-[list of placeholders]: https://wiki.placeholderapi.com/users/placeholder-list/
+[list of placeholders]: https://wiki.placeholderapi.com/users/placeholder-list/minecraft/
 
 > [!IMPORTANT]
 > **Since 4.0 Beta 13** if you're using this spell to store a placeholder into a variable to then use it in a message or any other similar string like that, you can instead use the [`%papi` MS placeholder](Expression#placeholders) directly.
