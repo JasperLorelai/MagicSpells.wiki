@@ -7,7 +7,7 @@
     - `spell-package:com.nisovin.magicspells.spells.` + `instant`/`targeted`/etc.
     - **Since 4.0 Beta 17:** `magicspells:beneficial` - for spells configured with `beneficial: true`
     - **Since 4.0 Beta 17:** `magicspells:helper-spell` - for spells configured with `helper-spell: true`
-* The filter does not support [Expressions](Expression) from **4.0 Beta 13**.
+* The filter does not support [Expressions](Expression).
 
 
 
@@ -15,10 +15,26 @@
 
 | Option | Description |
 |--------|-------------|
-| `spells` | List of spells the filter will include, ignoring other spells. |
-| `denied-spells` | List of spells not included in the filter. |
-| `spell-tags` | List of spell tags the filter will include, ignoring other tags. |
-| `denied-spell-tags` | List of spell tags not included. |
+| `spells` | List of allowed spell names. |
+| `denied-spells` | List of denied spell names. |
+| `spell-tags` | List of allowed spell `tags` (without additional prefixes). |
+| `denied-spell-tags` | List of denied spell `tags` (without additional prefixes). |
+
+
+## Example:
+
+```yml
+filter:
+    spells: [allowed_spell]
+    denied-spells: [denied_spell]
+    spell-tags: [allowed]
+    denied-spell-tags: [denied]
+```
+```yml
+some_spell:
+    spell-class: ...
+    tags: [denied]
+```
 
 
 
@@ -36,9 +52,13 @@
 > [!NOTE]
 > **Since 4.0 Beta 17.**
 
-Use `*` to match all spells, or define a [Predicate](Other-Data-Types#predicate) of individual spell names or a group of spells using their `tags` (prefixed with `#`). Example:
-```js
-(#water | #earth | #fire | #air) & !(#novice | #advanced | singular_spell)
+Use `*` to match all spells, or define a [Predicate](Other-Data-Types#predicate) of individual spell names or a group of spells using their `tags` (prefixed with `#`). Since `#` starts a comment in YML, remember to quote the string when referencing tags.
+
+
+## Example:
+
+```yml
+filter: "(#water | #earth | #fire | #air) & !(#novice | #advanced | singular_spell)"
 ```
 
 
