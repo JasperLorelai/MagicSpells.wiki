@@ -122,7 +122,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 | Option | Description |
 |--------|-------------|
-| `equipment` | Config section containing either of the [drop-chance options](#equipment-config) for the respective equipment slots or `body` [[Magic Item String]] option. |
+| `equipment` | Config section containing either of the [drop-chance options](#drop-chance-options) for the respective equipment slots or `body` [[Magic Item String]] option. |
 
 ## Drop-Chance Options:
 
@@ -525,6 +525,8 @@ tropical-fish:
 
 
 ## Transformation config:
+
+All options are required.
 
 | Option | Description |
 |--------|-------------|

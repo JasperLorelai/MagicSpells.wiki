@@ -339,6 +339,8 @@ Horses have this too, but in their own section.
 
 ## Transformation config:
 
+All options are required.
+
 | Option | Description |
 |--------|-------------|
 | `left-rotation` | [Rotation config](#rotation-config) |
