@@ -96,6 +96,7 @@ Item-Display-Example:
 
 Note that [Display Entities](#display-entities) are documented separately.
 
+<!-- Living Entity -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/LivingEntity.html">Living Entity</a></h3>
@@ -121,6 +122,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Mob -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Mob.html">Mob</a></h3>
@@ -149,6 +151,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Ageable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Ageable.html">Ageable</a></h3>
@@ -162,6 +165,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Attributable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/attribute/class-use/Attributable.html">Attributable</a></h3>
@@ -174,6 +178,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Damageable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Damageable.html">Damageable</a></h3>
@@ -186,6 +191,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Nameable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/class-use/Nameable.html">Nameable</a></h3>
@@ -198,6 +204,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Tameable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html">Tameable</a></h3>
@@ -210,6 +217,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Chested "Horse" -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/ChestedHorse.html">Chested "Horse"</a></h3>
@@ -222,6 +230,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Collar Colorable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/CollarColorable.html">Collar Colorable</a></h3>
@@ -234,6 +243,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Steerable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Steerable.html">Steerable</a></h3>

@@ -89,6 +89,7 @@ Item-Display-Example:
 
 Note that [Display Entities](#display-entities) are documented separately.
 
+<!-- Living Entity -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/LivingEntity.html">Living Entity</a></h3>
@@ -113,6 +114,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 
+<!-- Mob -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Mob.html">Mob</a></h3>
@@ -141,6 +143,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 
+<!-- Ageable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Ageable.html">Ageable</a></h3>
@@ -154,6 +157,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 
+<!-- Tameable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html">Tameable</a></h3>
@@ -166,6 +170,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 
+<!-- Chested "Horse" -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/ChestedHorse.html">Chested "Horse"</a></h3>
@@ -178,6 +183,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 
+<!-- Collar Colorable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/CollarColorable.html">Collar Colorable</a></h3>
@@ -190,6 +196,7 @@ Note that [Display Entities](#display-entities) are documented separately.
 
 
 
+<!-- Steerable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Steerable.html">Steerable</a></h3>

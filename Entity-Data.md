@@ -9,13 +9,13 @@ Entity data is a configuration section with data needed to summon an entity.
 > [!IMPORTANT]
 > This page shows the current configuration for the `4.0 Beta 19` version.
 
-* [[Entity Data for 4.0 Beta 11 & 12]]
-* [[Entity Data for 4.0 Beta 13]]
-* [[Entity Data for 4.0 Beta 14]]
-* [[Entity Data for 4.0 Beta 15]]
-* [[Entity Data for 4.0 Beta 16]]
-* [[Entity Data for 4.0 Beta 17]]
 * [[Entity Data for 4.0 Beta 18]]
+* [[Entity Data for 4.0 Beta 17]]
+* [[Entity Data for 4.0 Beta 16]]
+* [[Entity Data for 4.0 Beta 15]]
+* [[Entity Data for 4.0 Beta 14]]
+* [[Entity Data for 4.0 Beta 13]]
+* [[Entity Data for 4.0 Beta 11 & 12]]
 
 
 
@@ -60,43 +60,42 @@ Note: if `iterations <= 0` and `interval <= 0`, the entry will only be applied o
 Item-Display-Example-TMulti:
     spell-class: ".TargetedMultiSpell"
     spells:
-        - Item-Display-Example
+      - Item-Display-Example
         
 Item-Display-Example: 
     spell-class: ".targeted.DummySpell"
     effects:
-        0:
-            position: target
-            effect: entity
-            entity:
-                entity: item_display
-                item: golden_sword
-                glowing: false
-                silent: true
-                gravity: true
-                visible-by-default: true
-                scoreboard-tags: ""
-                iterations: 1
-                duration: 20
-                velocity: 0,0,0
-                relative-offset: 0,2,0
-                billboard: none
-                transformation:
-                    left-rotation: "0,0,0,1"
-                    right-rotation: "0,0,0,1"
-                    translation: "0,0,0"
-                    scale: "1,1,1"                  
-                delayed-entity-data:
-                  - delay: 5
-                    interval: 1
-                    iterations: 1
-                    entity-data:
-                        item: iron_sword
-                  - delay: 10
-                    interval: 1
-                    iterations: 1
-                    entity-data:
-                        item: diamond_sword
+      - position: target
+        effect: entity
+        entity:
+          entity: item_display
+          item: golden_sword
+          glowing: false
+          silent: true
+          gravity: true
+          visible-by-default: true
+          scoreboard-tags: ""
+          iterations: 1
+          duration: 20
+          velocity: 0,0,0
+          relative-offset: 0,2,0
+          billboard: none
+          transformation:
+            left-rotation: "0,0,0,1"
+            right-rotation: "0,0,0,1"
+            translation: "0,0,0"
+            scale: "1,1,1"                  
+          delayed-entity-data:
+            - delay: 5
+              interval: 1
+              iterations: 1
+              entity-data:
+                item: iron_sword
+            - delay: 10
+              interval: 1
+              iterations: 1
+              entity-data:
+                item: diamond_sword
 ```
 
 
@@ -111,6 +110,7 @@ Item-Display-Example:
 
 Note that [Display Entities](#display-entities) are documented separately.
 
+<!-- Living Entity -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/LivingEntity.html">Living Entity</a></h3>
@@ -136,6 +136,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Mob -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Mob.html">Mob</a></h3>
@@ -164,6 +165,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Ageable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Ageable.html">Ageable</a></h3>
@@ -177,6 +179,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Attributable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/attribute/class-use/Attributable.html">Attributable</a></h3>
@@ -189,6 +192,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Damageable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Damageable.html">Damageable</a></h3>
@@ -201,6 +205,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Nameable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/class-use/Nameable.html">Nameable</a></h3>
@@ -213,6 +218,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Tameable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Tameable.html">Tameable</a></h3>
@@ -225,6 +231,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Chested "Horse" -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/ChestedHorse.html">Chested "Horse"</a></h3>
@@ -237,6 +244,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Collar Colorable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/io/papermc/paper/entity/class-use/CollarColorable.html">Collar Colorable</a></h3>
@@ -249,6 +257,7 @@ Items defined in the [ItemStack](#itemstack-option) format:
 
 
 
+<!-- Steerable -->
 <details>
 <summary><h3>
   <h3><a href="https://jasperlorelai.eu/paperdocs/org.bukkit.entity/org/bukkit/entity/class-use/Steerable.html">Steerable</a></h3>
