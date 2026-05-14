@@ -255,8 +255,8 @@ Two action buttons in the footer. By default, the exit action is the same as the
 
 | Option | Type | Required |
 |:-------|:----:|:--------:|
-| `yes` | [Action Button](#action-button) | `true` |
-| `no` | [Action Button](#action-button) | `true` |
+| `button-yes` | [Action Button](#action-button) | `true` |
+| `button-no` | [Action Button](#action-button) | `true` |
 
 ```yml
 dialog-type:
