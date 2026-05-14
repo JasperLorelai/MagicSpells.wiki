@@ -261,9 +261,9 @@ Two action buttons in the footer. By default, the exit action is the same as the
 ```yml
 dialog-type:
   type: confirmation
-  yes:
+  button-yes:
     # ...
-  no:
+  button-no:
     # ...
 ```
 
