@@ -503,18 +503,161 @@ click:
     # Expanded:
     - key: input_1
       variable: input_1
-   # Or compacted works:
+    # Or compacted works:
     - {key: input_2, variable: input_2}
 ```
 
 
 
----
-<!--suppress HtmlDeprecatedAttribute -->
-<div align="center">
-    <h2><i>Magic without writing Java</i></h2>
-    <h6><i>This is just some padding so that the header linking experience is better.</i></h6>
-    <br>
-    <img src="https://files.jasperlorelai.eu/magicspells/images/readme_icon.png" alt="MagicSpells Icon">
-    <hr>
-</div>
+# Examples:
+
+Simple dialog with one textual input.
+```yml
+variables:
+    name:
+      type: playerstring
+
+dialog_name:
+    spell-class: ".instant.DialogSpell"
+    always-granted: true
+    base:
+      title: "Name Picker"
+      body:
+        - type: message
+          message: "Pick a name."
+      inputs:
+        - type: text
+          key: name
+          label: "Name"
+          multiline-options:
+            max-lines: 1
+    dialog-type:
+      type: notice
+      button:
+        label: 'Select Name'
+        action:
+          type: custom_click
+          click:
+            type: spell
+            spell: dialog_name_send(mode=full)
+            variables:
+              - key: name
+                variable: name
+
+dialog_name_send:
+    spell-class: ".instant.DummySpell"
+    helper-spell: true
+    str-cast-self: 'Name: <gray>"<gold>%var:name%</gold>"</gray>'
+```
+
+In this example, we have a dialog selection of Minecraft sounds. The dialog will pass a sound spell argument so that it is stored in a variable and so another dialog spell is cast. The second dialog will let the user move sliders for the sound's volume and pitch. Clicking "Play" will keep the dialog open and play the sound with the user's selections.  
+```yml
+variables:
+    sound_name:
+      type: playerstring
+    sound_volume:
+      type: player
+    sound_pitch:
+      type: player
+
+soundboard:
+    spell-class: ".instant.DialogSpell"
+    always-granted: true
+    base:
+      title: "Soundboard"
+      after-action: wait_for_response
+      body:
+        - type: message
+          message: "Pick a sound."
+    dialog-type:
+      type: multi_action
+      columns: 1
+      actions:
+        - label: '<sprite:items:item/creeper_spawn_egg> <gold>Creeper Primed</gold> Sound'
+          tooltip: "entity.creeper.primed"
+          action:
+            type: custom_click
+            click:
+              type: spell
+              spell: soundboard_pick(args=["entity.creeper.primed"])
+        - label: '<sprite:items:item/trident> <gold>Trident Return</gold> Sound'
+          tooltip: "item.trident.return"
+          action:
+            type: custom_click
+            click:
+              type: spell
+              spell: soundboard_pick(args=["item.trident.return"])
+        - label: '<sprite:items:item/brush> <gold>Brush Brushing</gold> Sound'
+          tooltip: "item.brush.brushing.generic"
+          action:
+            type: custom_click
+            click:
+              type: spell
+              spell: soundboard_pick(args=["item.brush.brushing.generic"])
+
+soundboard_pick:
+    spell-class: ".instant.DummySpell"
+    helper-spell: true
+    modifiers:
+      - always string sound_name %arg:1%
+      - always cast soundboard_configure
+
+soundboard_configure:
+    spell-class: ".instant.DialogSpell"
+    helper-spell: true
+    base:
+      title: "Soundboard"
+      after-action: none
+      body:
+        - type: message
+          message: "Picked sound: <gold>%var:sound_name%"
+        - type: message
+          message: "Optionally adjust pitch and volume before playing the sound."
+      inputs:
+        - type: number_range
+          key: sound_volume
+          label: "Volume"
+          start: 0
+          initial: 1
+          end: 10
+          step: 0.5
+        - type: number_range
+          key: sound_pitch
+          label: "Pitch"
+          start: 0
+          initial: 1
+          end: 2
+          step: 0.05
+    dialog-type:
+      type: confirmation
+      button-yes:
+        label: "Play Sound"
+        action:
+          type: custom_click
+          click:
+            type: spell
+            spell: soundboard_play(mode=full)
+            variables:
+              - {key: sound_volume, variable: sound_volume}
+              - {key: sound_pitch, variable: sound_pitch}
+      button-no:
+        label: "Close"
+        action:
+          type: custom_click
+          click:
+            type: spell
+            spell: soundboard_close
+
+soundboard_close:
+    spell-class: ".targeted.CloseDialogSpell"
+    helper-spell: true
+    target-self: true
+
+soundboard_play:
+    spell-class: ".ExternalCommandSpell"
+    helper-spell: true
+    do-variable-replacement: true
+    execute-on-console-instead: true
+    str-cast-self: "Played <gold>%var:sound_name%</gold> with volume <gold>%var:sound_volume:3%</gold> and pitch <gold>%var:sound_pitch:3%</gold>."
+    command-to-execute: ['execute at %a run playsound %var:sound_name% master %a ~ ~ ~ %var:sound_volume:3% %var:sound_pitch:3%']
+```
