@@ -47,13 +47,13 @@ If you want to add URLs to the Server Links button in the pause menu (a button w
 ---
 ## Base Config:
 
-| Option | Description | Type | Default | Required | Supports expressions |
-|:-------|:------------|:----:|:-------:|:--------:|:--------------------:|
-| `title` |  | [Rich Text](Expression#rich-text) |  | `true` | `true` |
-| `can-close-with-escape` |  | Boolean | `true` | `false` | `true` |
-| `after-action` | `wait_for_response` waits for 5s before fully closing the dialog. It is useful when your dialog leads to another dialog, to ensure the game doesn't allow head movement between dialogs, breaking immersion. | [DialogAfterAction](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/registry/data/dialog/DialogBase.DialogAfterAction.html) | `close` | `false` | `true` |
-| `body` |  | List of [Body Elements](#body-element) | `false` |  |
-| `inputs` |  | List of [Body Inputs](#body-input) | `false` |  |
+| Option | Type | Default | Required | Supports expressions |
+|:-------|:----:|:-------:|:--------:|:--------------------:|
+| `title` | [Rich Text](Expression#rich-text) |  | `true` | `true` |
+| `can-close-with-escape` | Boolean | `true` | `false` | `true` |
+| `after-action` | [DialogAfterAction](https://jasperlorelai.eu/paperdocs/-/io/papermc/paper/registry/data/dialog/DialogBase.DialogAfterAction.html) | `close` | `false` | `true` |
+| `body` | List of [Body Elements](#body-element) | `false` |  |
+| `inputs` | List of [Body Inputs](#body-input) | `false` |  |
 
 
 ### Body Element:
