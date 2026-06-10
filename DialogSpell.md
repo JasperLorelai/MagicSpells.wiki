@@ -84,7 +84,7 @@ body:
 
 | Option | Description | Type | Default | Required | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------:|:--------------------:|
-| `item` |  | [[Magic Item String]] |  | `true` | `true` |
+| `item` |  | [Vanilla item format](https://minecraft.wiki/w/Argument_types#item_stack) or [[Magic Item String]] |  | `true` | `true` |
 | `description` |  | [Plain Message](#plain-message) |  | `false` |  |
 | `show-decorations` | Defines whether the item count and damage count are rendered. | Boolean | `true` | `false` | `true` |
 | `show-tooltip` |  | Boolean | `true` | `false` | `true` |
