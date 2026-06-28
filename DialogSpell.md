@@ -298,7 +298,7 @@ A dialog with multiple scrollable action buttons.
 
 | Option | Description | Type | Default | Required | Supports expressions |
 |:-------|:------------|:----:|:-------:|:--------:|:--------------------:|
-| `actions` | Cannot be empty. | List of [Action Buttons](#action-button) |  | `true` |  |
+| `actions` | Cannot be empty. | List of [Action Buttons](#action-button) including an optional `modifiers` ([[Modifiers]]) list to control if the buttons appear. |  | `true` |  |
 | `exit` |  | [Action Button](#action-button) |  | `false` |  |
 | `columns` | Must be `> 0`. | Integer | `2` | `false` | `true` |
 
